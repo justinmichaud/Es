@@ -38,3 +38,18 @@ test('wordcloze: Spanish-only options, translations kept as gloss (not shown as 
 });
 
 test('unknown type throws', () => assert.throws(() => normalize('nope', {}), /unknown item type/));
+
+test('vocab adapter: `term` (French data) and `es` (Spanish data) both work', () => {
+  const base = { id: 1, book: 'b', pos: 'noun', en: 'station', distractors: ['a', 'b', 'c'], example: 'x', example_en: 'y' };
+  assert.equal(normalize('vocab', { ...base, term: 'la gare' }).text, 'la gare');
+  assert.equal(normalize('vocab', { ...base, es: 'la estación' }).text, 'la estación');
+});
+test('wordcloze adapter: option `term` or `es`, answer is the correct one', () => {
+  const mk = k => ({ id: 2, source: 's', text: 'a ___ b', english: 'e', explanation: 'x',
+    options: [{ [k]: 'gare', en: 'station', correct: true }, { [k]: 'pluie', en: 'rain' }, { [k]: 'clé', en: 'key' }, { [k]: 'pont', en: 'bridge' }] });
+  for (const k of ['term', 'es']) {
+    const n = normalize('wordcloze', mk(k));
+    assert.equal(n.answer, 'gare'); assert.deepEqual(n.options.map(o => o.text), ['gare', 'pluie', 'clé', 'pont']);
+    assert.equal(n.options.filter(o => o.correct).length, 1);
+  }
+});

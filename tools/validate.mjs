@@ -24,7 +24,8 @@ const checkers = {
     if (it.glossary !== undefined && (typeof it.glossary !== 'object' || Array.isArray(it.glossary))) err('glossary must be an object');
   },
   vocab(it, c, err) {
-    for (const k of ['book', 'es', 'pos', 'en', 'example', 'example_en']) if (!nonEmpty(it[k])) err('missing ' + k);
+    for (const k of ['book', 'pos', 'en', 'example', 'example_en']) if (!nonEmpty(it[k])) err('missing ' + k);
+    if (!nonEmpty(it.term ?? it.es)) err('missing term');
     const d = it.distractors || [];
     if (d.length !== 3) err('needs exactly 3 distractors');
     if (new Set([it.en, ...d].map(x => String(x).toLowerCase())).size !== d.length + 1) err('duplicate option text');
@@ -37,8 +38,8 @@ checkers.wordcloze = (it, c, err) => {
   const o = it.options || [];
   if (o.length !== 4) err('needs exactly 4 options');
   if (o.filter(x => x.correct === true).length !== 1) err('needs exactly 1 correct option');
-  for (const x of o) if (!nonEmpty(x.es) || !nonEmpty(x.en)) err('option needs es and en');
-  if (new Set(o.map(x => String(x.es).trim().toLowerCase())).size !== o.length) err('duplicate option text');
+  for (const x of o) if (!nonEmpty(x.term ?? x.es) || !nonEmpty(x.en)) err('option needs es and en (or term and en)');
+  if (new Set(o.map(x => String(x.term ?? x.es).trim().toLowerCase())).size !== o.length) err('duplicate option text');
 };
 
 export function validate(dataDir) {
@@ -58,7 +59,7 @@ export function validate(dataDir) {
       if (!Number.isInteger(it.id)) err('id must be an integer');
       else if (ids.has(it.id)) err('duplicate id (ids are global across challenges)');
       ids.add(it.id);
-      const key = c.id + '|' + (it.text || it.es);
+      const key = c.id + '|' + (it.text || it.term || it.es);
       if (texts.has(key)) err('duplicate sentence/word');
       texts.add(key);
       checkers[c.type](it, c, err);
@@ -68,8 +69,10 @@ export function validate(dataDir) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const errors = validate(join(dirname(fileURLToPath(import.meta.url)), '..', 'data'));
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const errors = [];
+  for (const d of ['data', 'fr/data']) validate(join(root, d)).forEach(e => errors.push(`${d}: ${e}`));   // one data folder per app
   errors.forEach(e => console.error(e));
-  console.log(errors.length ? `${errors.length} problem(s)` : 'data OK');
+  console.log(errors.length ? `${errors.length} problem(s)` : 'data OK (data/, fr/data/)');
   process.exit(errors.length ? 1 : 0);
 }
