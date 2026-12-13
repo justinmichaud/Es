@@ -9,7 +9,7 @@ const T = 1_700_000_000_000;
 
 test('starts empty at the current version', () => {
   const s = createStore(fake());
-  assert.deepEqual(s.data, { version: VERSION, challenge: null, base: {}, attempts: [] }); assert.deepEqual(s.records, {});
+  assert.deepEqual(s.data, { version: VERSION, challenge: null, base: {}, attempts: [], sync: { outbox: {}, since: null, uid: null, cAt: 0, cDirty: false } }); assert.deepEqual(s.records, {});
 });
 
 test('attempts are persisted and records are derived from them after reload', () => {
@@ -38,7 +38,7 @@ test('removing an attempt recomputes the schedule as if it never happened', () =
 test('v1 documents (the old format) migrate: records become the base snapshot, junk is dropped, progress survives', () => {
   const v1 = { items: { 3: { box: 2, seen: 2, right: 2, wrong: 0, due: T } }, streak: 4, log: [1], set: 'books', challenge: 'past' };
   const d = migrate(v1);
-  assert.deepEqual(d, { version: 2, challenge: 'past', base: v1.items, attempts: [] });
+  assert.deepEqual(d, { version: 3, challenge: 'past', base: v1.items, attempts: [], sync: { outbox: {}, since: null, uid: null, cAt: 0, cDirty: false } });
   const s = createStore(fake({ [KEY]: JSON.stringify(v1) }));
   assert.equal(s.records[3].box, 2);
   s.addAttempt(3, T + DAY, RIGHT, 9); assert.equal(s.records[3].box, 3, 'new attempts build on the legacy snapshot');
@@ -76,6 +76,7 @@ test('backup round-trip: export has a header and re-imports to identical state',
   assert.deepEqual(r, { attempts: 2, items: 1 });
   assert.deepEqual(b.data.attempts, a.data.attempts); assert.deepEqual(b.records, a.records); assert.equal(b.data.challenge, 'imperative');
   assert.equal(b.data.format, undefined, 'header fields are not persisted');
+  assert.equal(backup.sync, undefined, 'the sync outbox never leaves the device in a backup');
 });
 
 test('import accepts the old v1 "Copy backup" text (whole old store, no header) and rejects foreign data', () => {
@@ -84,7 +85,7 @@ test('import accepts the old v1 "Copy backup" text (whole old store, no header) 
   assert.throws(() => s.importBackup('{"format":"something-else","version":2}'), /not a Pasado backup/);
   assert.throws(() => s.importBackup('[]'), /not a Pasado/);
   assert.throws(() => s.importBackup('nope'));
-  assert.throws(() => s.importBackup(JSON.stringify({ format: FORMAT, version: 3 })), /newer version/);
+  assert.throws(() => s.importBackup(JSON.stringify({ format: FORMAT, version: 4 })), /newer version/);
   assert.equal(s.records[1].box, 1, 'a failed import leaves the existing data untouched');
 });
 
@@ -103,4 +104,34 @@ test('two apps keep separate data in the same storage, and a backup cannot be im
   const backup = JSON.stringify(fr.exportBackup());
   assert.throws(() => es.importBackup(backup), /different app/);
   assert.deepEqual(createStore(st, 'pasado.fr.v1').importBackup(backup), { attempts: 1, items: 1 });
+});
+
+test('v2 documents (before sync existed) migrate to v3 and keep their attempts and unknown fields', () => {
+  const v2 = { version: 2, challenge: 'x', base: {}, attempts: [[1, T, 1, 2]], extra: 1 };
+  const d = migrate(v2);
+  assert.equal(d.version, 3); assert.deepEqual(d.attempts, v2.attempts); assert.equal(d.extra, 1); assert.deepEqual(d.sync.outbox, {});
+  assert.equal(migrate({ ...v2, sync: { outbox: 'junk', future: 1 } }).sync.future, undefined, 'v2 never had sync state');
+  assert.deepEqual(migrate({ ...v2, version: 3, sync: { outbox: 'junk', future: 1 } }).sync.outbox, {}, 'bad outbox repaired, unknown sync fields kept');
+});
+
+test('every progress change is queued in the outbox with its edit time; challenge changes mark cDirty unless quiet', () => {
+  let clock = 100; const s = createStore(fake(), KEY, () => clock); s.track = true; let fired = 0; s.onChange = () => fired++;
+  s.addAttempt(4, T, RIGHT, 3); assert.deepEqual(s.data.sync.outbox, { [`4:${T}`]: 100 });
+  clock = 200; s.setResult(0, MISSPELLED); assert.equal(s.data.sync.outbox[`4:${T}`], 200);
+  clock = 300; s.remove(0); assert.equal(s.data.sync.outbox[`4:${T}`], 300, 'a delete is an edit too'); assert.equal(s.data.attempts.length, 0);
+  assert.equal(fired, 3);
+  s.setChallenge('a', true); assert.equal(s.data.sync.cDirty, false); assert.equal(fired, 3);
+  clock = 400; s.setChallenge('b'); assert.deepEqual([s.data.sync.cDirty, s.data.sync.cAt, fired], [true, 400, 4]);
+});
+
+test('import queues every imported attempt for upload and forces a re-read of the cloud', () => {
+  let clock = 500; const s = createStore(fake(), KEY, () => clock); s.track = true;
+  s.data.sync.uid = 'u1'; s.data.sync.since = 'x'; s.addAttempt(9, T, RIGHT, 1); s.data.sync.outbox = {};
+  s.importBackup(JSON.stringify({ format: FORMAT, app: KEY, version: 2, base: {}, attempts: [[1, T, 1, 2], [2, T + 1, 0, 3]], challenge: 'p' }));
+  assert.deepEqual(s.data.sync, { outbox: { [`1:${T}`]: 500, [`2:${T + 1}`]: 500 }, since: null, uid: 'u1', cAt: 500, cDirty: true });
+});
+
+test('without sync the outbox is not filled (no extra storage for people who never enable it)', () => {
+  const s = createStore(fake()); s.addAttempt(1, T, RIGHT, 1); s.setResult(0, WRONG); s.setChallenge('x');
+  assert.deepEqual(s.data.sync, { outbox: {}, since: null, uid: null, cAt: 0, cDirty: false });
 });

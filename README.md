@@ -22,7 +22,8 @@ The header menu (☰) links the apps. Ids are only unique inside one app's data 
 5. The service worker needs no change: it is registered as `sw.js?app=<id>` and caches that app's manifest and data files.
 
 ## Layout
-- `index.html`, `src/` – the app. `types.js` (item types), `srs.js` (scheduling), `store.js` (persistence), `app.js` (UI).
+- `index.html`, `src/` – the app. `types.js` (item types), `srs.js` (scheduling), `store.js` (persistence), `sync.js` (optional Supabase sync), `app.js` (UI).
+- `supabase/schema.sql` – database schema with Row Level Security for the optional cloud sync (off unless configured, see `docs/supabase.md`).
 - `data/` – **all content**, plain JSON. `challenges.json` is the manifest (id, title, type, file, allowed tense labels).
 - `tools/validate.mjs` – data validation. `tests/` – unit, data, coverage and end-to-end tests.
 - `docs/pedagogy.md` – what is in and out of scope for A2→B1 (sources in it are unverified).
@@ -41,5 +42,6 @@ A new item *shape* needs one adapter in `src/types.js`.
 * `docs/french.md` – the A1 French app: scope, choices, level, honest caveats
 * `docs/data-format.md` – storage and backup format, migration, future-proofing
 * `docs/scheduler.md` – review intervals and daily load for a 30-minute habit
+* `docs/supabase.md` – optional cross-device sync: setup, privacy, conflict rules (tested against a fake Supabase only)
 * `docs/pedagogy.md` – what to include at A2→B1
 * Tests: `npm test` (unit, data, coverage, ids, end-to-end in a browser); data check: `node tools/validate.mjs`

@@ -2,6 +2,7 @@ import { BLANK, normalize } from './types.js';
 import { pickNext, nextDue, isDue, isSeen, isMastered, formatWait, RECENT, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from './srs.js';
 import { RIGHT, WRONG, MISSPELLED, isRight, todayStats } from './history.js';
 import { createStore } from './store.js';
+import { createSync } from './sync.js';
 
 const $ = id => document.getElementById(id);
 const el = Object.fromEntries(['challenge', 'due-btn', 'card', 'source', 'tag', 'sentence', 'context', 'feedback', 'verdict', 'note', 'english',
@@ -11,8 +12,13 @@ const make = (tag, cls, text) => { const e = document.createElement(tag); if (cl
 
 const CFG = window.APP || {};                    // set by each app's index.html: { id, key }
 const store = createStore(window.localStorage, CFG.key);
+// Optional cloud sync (window.APP.supabase = { url, anonKey }); inert, with no network calls and no UI, when not configured.
+const sync = createSync({ store, storage: window.localStorage, config: CFG.supabase, onStatus: s => syncUI && syncUI.update(s),
+  onMerge: () => { if (!current) return; renderDue(); if (phase === 'idle') ask(); if (!el.history.hidden) renderHistory(); } });
+let syncUI = null;
 let challenges = [], byId = new Map();   // challenges: [{id, title, items:[normalized]}]; byId: itemId -> {item, challenge}
-let current, item, phase, selected, shuffled, askedAt, lastAttempt, learnMore = false;
+let current, item, phase, selected, shuffled, askedAt, lastKey, learnMore = false;
+const lastIdx = () => lastKey ? store.data.attempts.findIndex(a => a[0] === lastKey[0] && a[1] === lastKey[1]) : -1;   // a sync may have moved it
 const recent = [];
 
 // ---- loading ---------------------------------------------------------------
@@ -23,12 +29,12 @@ async function load() {
     return { id: c.id, title: c.title, items: raw.map(r => normalize(c.type, r)) };
   }));
   for (const c of challenges) { el.challenge.append(new Option(c.title, c.id)); for (const i of c.items) byId.set(i.id, { item: i, challenge: c }); }
-  select(challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id);
+  select(challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id, true);
 }
 
-function select(id) {
+function select(id, quiet) {
   current = challenges.find(c => c.id === id);
-  store.setChallenge(id);
+  store.setChallenge(id, quiet);
   el.challenge.value = id; recent.length = 0; learnMore = false;
   ask();
 }
@@ -98,7 +104,9 @@ function toggle(i, button) {
 }
 
 function renderVerdict() {
-  const attempt = store.data.attempts[lastAttempt], r = store.records[item.id], result = attempt[2];
+  const attempt = store.data.attempts[lastIdx()], r = store.records[item.id];
+  if (!attempt) { el.mark.hidden = true; return; }
+  const result = attempt[2];
   el.verdict.className = 'verdict ' + (result === RIGHT ? 'ok' : 'bad');
   el.verdict.textContent = result === RIGHT ? 'Correct · next review in ' + formatWait(r.due - Date.now())
     : result === MISSPELLED ? 'Marked for review (spelling) · coming back soon' : 'Not quite · coming back soon';
@@ -116,7 +124,7 @@ function grade() {
     else if (picked) { b.classList.add('bad'); box.textContent = '✕'; }
   });
   store.addAttempt(item.id, Date.now(), ok ? RIGHT : WRONG, Math.min(90, Math.round((Date.now() - askedAt) / 1000)));
-  lastAttempt = store.data.attempts.length - 1;
+  lastKey = store.data.attempts[store.data.attempts.length - 1].slice(0, 2);
   recent.push(item.id); if (recent.length > RECENT) recent.shift();
   renderText(true); renderDue(); renderVerdict();
   el.note.textContent = item.note; el.note.hidden = !item.note;
@@ -129,7 +137,7 @@ function grade() {
   el.action.textContent = 'Next';
 }
 
-el.mark.onclick = () => { store.setResult(lastAttempt, MISSPELLED); renderVerdict(); renderDue(); };
+el.mark.onclick = () => { const i = lastIdx(); if (i >= 0) store.setResult(i, MISSPELLED); renderVerdict(); renderDue(); };
 el.action.onclick = () => {
   if (phase === 'ask') choose();
   else if (phase === 'choose') grade();
@@ -155,22 +163,65 @@ function openSheet() {
   const att = store.data.attempts, right = att.filter(a => isRight(a[2])).length;
   body.append(row('Accuracy', att.length ? Math.round(100 * right / att.length) + '% of ' + att.length + ' answers' : '–'));
 
+  if (sync.enabled) syncSection(body);
   body.append(make('h3', '', 'Your data'));
   body.append(button('History', () => { el.sheet.hidden = true; openHistory(); }));
   const ta = make('textarea'); ta.placeholder = 'Paste a backup here, then tap Import'; ta.id = 'backup-text';
   body.append(button('Copy backup', async () => { const j = JSON.stringify(store.exportBackup()); ta.value = j; try { await navigator.clipboard.writeText(j); } catch { ta.select(); } }));
   body.append(button('Import backup', () => {
     if (!ta.value.trim() || !confirm('Replace ALL current progress with this backup?')) return;
-    try { const r = store.importBackup(ta.value); alert(`Imported ${r.attempts} answers.`); closeSheet(); select(store.data.challenge && challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id); }
-    catch (e) { alert('Could not import: ' + e.message); }
+    let r;
+    try { r = store.importBackup(ta.value); } catch (e) { alert('Could not import: ' + e.message); return; }
+    alert(`Imported ${r.attempts} answers.`); closeSheet(); select(store.data.challenge && challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id, true);
+    // Imported answers upload by themselves. Cloud answers that are not in the backup merge back unless the learner says to remove them.
+    if (sync.status().signedIn && confirm('Also remove the answers in your cloud copy that are not in this backup?\n\nOK: the cloud matches the backup exactly.\nCancel: keep them; they merge back into this device.'))
+      sync.replaceRemote().then(x => { if (!x.ok) alert('Could not reach the cloud. Import again while online to clean it up.'); else { renderDue(); alert(`Removed ${x.removed} cloud answers.`); } });
   }));
-  body.append(button('Reset all progress', () => { if (confirm('Erase all progress and history?')) { store.reset(); location.reload(); } }, 'danger'));
+  body.append(button('Reset all progress', async () => {
+    if (!confirm('Erase all progress and history?')) return;
+    const cloud = sync.status().signedIn && confirm('Also erase your cloud copy?\n\nOK: erased everywhere.\nCancel: only this device; the cloud copy syncs back.');
+    store.reset();
+    if (cloud && !(await sync.replaceRemote()).ok) alert('Could not reach the cloud, so its copy was kept and will sync back.');
+    location.reload();
+  }, 'danger'));
   body.lastChild.id = 'reset';
   body.append(ta);
   if (store.locked) body.append(row('⚠ Saved data comes from a newer version of the app', 'Nothing will be saved until you update.'));
   el.sheet.hidden = false;
 }
-const closeSheet = () => { el.sheet.hidden = true; renderDue(); };
+const closeSheet = () => { el.sheet.hidden = true; syncUI = null; renderDue(); };
+
+// ---- sync section (only when Supabase is configured) -------------------------
+function syncText(s) {
+  if (!s.signedIn) return ['Not signed in', 'Progress stays on this device.'];
+  const wait = s.pending ? `${s.pending} waiting` : '';
+  const detail = { syncing: 'Syncing…', offline: ['Offline', wait].filter(Boolean).join(' · ') + ' · will retry', error: 'Sync problem · will retry', signin: 'Signed out. Sign in again.' }[s.state] || wait || 'Up to date';
+  return ['Signed in as ' + s.email, detail];
+}
+function syncSection(body) {
+  body.append(make('h3', '', 'Sync'));
+  const box = make('div'); box.id = 'sync-box'; body.append(box);
+  const build = () => {
+    box.textContent = '';
+    const s = sync.status(), line = row('', ''); line.id = 'sync-status'; box.append(line);
+    const note = make('div', 'dim'); note.id = 'sync-note'; note.style.fontSize = '13px';
+    syncUI = { update: st => { const [a, b] = syncText(st); line.firstChild.textContent = a; line.lastChild.textContent = b; if (st.signedIn !== s.signedIn) build(); } };
+    syncUI.update(s);
+    if (s.signedIn) { box.append(button('Sync now', () => sync.sync()), button('Sign out', () => sync.signOut())); return; }
+    const email = make('input'); email.type = 'email'; email.id = 'sync-email'; email.placeholder = 'Email address'; email.autocomplete = 'email'; email.autocapitalize = 'none';
+    const code = make('input'); code.id = 'sync-code'; code.placeholder = '6-digit code from the email'; code.inputMode = 'numeric'; code.autocomplete = 'one-time-code'; code.hidden = true;
+    const signIn = button('Sign in', async () => { try { await sync.verifyCode(email.value, code.value); } catch (e) { note.textContent = e.message; } });
+    signIn.id = 'sync-verify'; signIn.hidden = true;
+    const send = button('Send code', async () => {
+      note.textContent = '';
+      try { await sync.requestCode(email.value); code.hidden = false; signIn.hidden = false; note.textContent = 'Code sent. Enter it below (check spam).'; code.focus(); }
+      catch (e) { note.textContent = e.message; }
+    });
+    send.id = 'sync-send';
+    box.append(email, send, code, signIn, note);
+  };
+  build();
+}
 el['due-btn'].onclick = openSheet; el['sheet-close'].onclick = closeSheet;
 el.sheet.onclick = e => { if (e.target === el.sheet) closeSheet(); };
 
@@ -206,4 +257,8 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) naviga
 
 el['menu-btn'].onclick = () => { el.menu.hidden = !el.menu.hidden; };
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-load();
+if (sync.enabled) {
+  addEventListener('online', () => sync.sync());
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync.schedule(); });
+}
+load().then(() => sync.start());
