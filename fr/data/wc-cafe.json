@@ -127,8 +127,8 @@
   "english": "A ham sandwich and an orange juice, please.",
   "options": [
    {
-    "term": "pied",
-    "en": "foot",
+    "term": "livre",
+    "en": "book",
     "correct": false
    },
    {
@@ -142,8 +142,8 @@
     "correct": true
    },
    {
-    "term": "genou",
-    "en": "knee",
+    "term": "pont",
+    "en": "bridge",
     "correct": false
    }
   ],
@@ -227,8 +227,8 @@
     "correct": false
    },
    {
-    "term": "prêt",
-    "en": "ready",
+    "term": "grand",
+    "en": "big",
     "correct": false
    },
    {
@@ -372,8 +372,8 @@
     "correct": true
    },
    {
-    "term": "pied",
-    "en": "foot",
+    "term": "livre",
+    "en": "book",
     "correct": false
    },
    {
@@ -382,8 +382,8 @@
     "correct": false
    },
    {
-    "term": "pansement",
-    "en": "plaster",
+    "term": "train",
+    "en": "train",
     "correct": false
    }
   ],
@@ -397,8 +397,8 @@
   "english": "I have a cheese allergy: no cheese, please.",
   "options": [
    {
-    "term": "arrivée",
-    "en": "arrival",
+    "term": "gare",
+    "en": "station",
     "correct": false
    },
    {
@@ -432,8 +432,8 @@
     "correct": true
    },
    {
-    "term": "pied",
-    "en": "foot",
+    "term": "train",
+    "en": "train",
     "correct": false
    },
    {
@@ -483,8 +483,8 @@
   "id": 22017,
   "target": "serveur",
   "source": "Restaurant",
-  "text": "Le ___ est très gentil : il apporte le menu et l'eau.",
-  "english": "The waiter is very kind: he brings the menu and the water.",
+  "text": "Le ___ apporte la carte et l'eau.",
+  "english": "The waiter brings the menu and the water.",
   "options": [
    {
     "term": "musée",
@@ -502,8 +502,8 @@
     "correct": true
    },
    {
-    "term": "médecin",
-    "en": "doctor",
+    "term": "train",
+    "en": "train",
     "correct": false
    }
   ],
@@ -527,8 +527,8 @@
     "correct": false
    },
    {
-    "term": "pieds",
-    "en": "feet",
+    "term": "portes",
+    "en": "doors",
     "correct": false
    },
    {
@@ -577,13 +577,13 @@
   "english": "I have my tea with lemon and a little sugar.",
   "options": [
    {
-    "term": "vol",
-    "en": "flight",
+    "term": "train",
+    "en": "train",
     "correct": false
    },
    {
-    "term": "genou",
-    "en": "knee",
+    "term": "livre",
+    "en": "book",
     "correct": false
    },
    {
@@ -667,8 +667,8 @@
   "english": "I would like to pay: where is the cash desk?",
   "options": [
    {
-    "term": "douleur",
-    "en": "pain",
+    "term": "gare",
+    "en": "station",
     "correct": false
    },
    {
@@ -723,8 +723,8 @@
   "id": 22025,
   "target": "petit-déjeuner",
   "source": "Hotel",
-  "text": "Pour le ___, je prends du pain et un café : il est huit heures du matin.",
-  "english": "For breakfast I have bread and a coffee: it is eight in the morning.",
+  "text": "Le matin, au ___, je prends un café.",
+  "english": "In the morning, at breakfast, I have a coffee.",
   "options": [
    {
     "term": "musée",
@@ -737,8 +737,8 @@
     "correct": false
    },
    {
-    "term": "vol",
-    "en": "flight",
+    "term": "train",
+    "en": "train",
     "correct": false
    },
    {
@@ -747,7 +747,7 @@
     "correct": true
    }
   ],
-  "explanation": "Eight in the morning → breakfast (desayuno)."
+  "explanation": "In the morning, the first meal is breakfast (desayuno)."
  },
  {
   "id": 22026,
@@ -767,8 +767,8 @@
     "correct": false
    },
    {
-    "term": "genou",
-    "en": "knee",
+    "term": "train",
+    "en": "train",
     "correct": false
    },
    {
@@ -852,18 +852,18 @@
     "correct": true
    },
    {
-    "term": "amie",
-    "en": "friend",
+    "term": "église",
+    "en": "church",
     "correct": false
    },
    {
-    "term": "allure",
-    "en": "pace",
+    "term": "avion",
+    "en": "plane",
     "correct": false
    },
    {
-    "term": "arrivée",
-    "en": "finish",
+    "term": "escalier",
+    "en": "stairs",
     "correct": false
    }
   ],
@@ -887,13 +887,13 @@
     "correct": true
    },
    {
-    "term": "valise",
-    "en": "suitcase",
+    "term": "porte",
+    "en": "door",
     "correct": false
    },
    {
-    "term": "douleur",
-    "en": "pain",
+    "term": "gare",
+    "en": "station",
     "correct": false
    }
   ],
@@ -937,8 +937,8 @@
   "english": "I would like to book a table for two people at eight o'clock.",
   "options": [
    {
-    "term": "jambe",
-    "en": "leg",
+    "term": "gare",
+    "en": "station",
     "correct": false
    },
    {
@@ -947,8 +947,8 @@
     "correct": false
    },
    {
-    "term": "main",
-    "en": "hand",
+    "term": "rue",
+    "en": "street",
     "correct": false
    },
    {
@@ -967,13 +967,13 @@
   "english": "I look at the menu: I choose the fish.",
   "options": [
    {
-    "term": "fièvre",
-    "en": "fever",
+    "term": "rue",
+    "en": "street",
     "correct": false
    },
    {
-    "term": "jambe",
-    "en": "leg",
+    "term": "porte",
+    "en": "door",
     "correct": false
    },
    {
@@ -1007,13 +1007,13 @@
     "correct": false
    },
    {
-    "term": "genou",
-    "en": "knee",
+    "term": "train",
+    "en": "train",
     "correct": false
    },
    {
-    "term": "pied",
-    "en": "foot",
+    "term": "soleil",
+    "en": "sun",
     "correct": false
    }
   ],
@@ -1027,18 +1027,18 @@
   "english": "In the morning I eat a croissant with my coffee.",
   "options": [
    {
-    "term": "genou",
-    "en": "knee",
+    "term": "musée",
+    "en": "museum",
     "correct": false
    },
    {
-    "term": "marathon",
-    "en": "marathon",
+    "term": "train",
+    "en": "train",
     "correct": false
    },
    {
-    "term": "passeport",
-    "en": "passport",
+    "term": "livre",
+    "en": "book",
     "correct": false
    },
    {
@@ -1057,13 +1057,13 @@
   "english": "I am going to the bakery to buy bread.",
   "options": [
    {
-    "term": "réception",
-    "en": "front desk",
+    "term": "gare",
+    "en": "station",
     "correct": false
    },
    {
-    "term": "librairie",
-    "en": "bookshop",
+    "term": "banque",
+    "en": "bank",
     "correct": false
    },
    {
@@ -1097,8 +1097,8 @@
     "correct": false
    },
    {
-    "term": "pendant",
-    "en": "during",
+    "term": "dans",
+    "en": "in",
     "correct": false
    },
    {
@@ -1122,8 +1122,8 @@
     "correct": false
    },
    {
-    "term": "pieds",
-    "en": "feet",
+    "term": "fenêtres",
+    "en": "windows",
     "correct": false
    },
    {
@@ -1147,8 +1147,8 @@
   "english": "A coffee and a croissant, please.",
   "options": [
    {
-    "term": "félicitations",
-    "en": "congratulations",
+    "term": "bonjour",
+    "en": "hello",
     "correct": false
    },
    {

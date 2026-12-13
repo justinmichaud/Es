@@ -2,17 +2,17 @@
  {
   "id": 21301,
   "book": "A1 · Café & restaurant",
-  "term": "je voudrais",
-  "pos": "phrase",
-  "en": "I would like",
+  "term": "Je voudrais un café.",
+  "pos": "sentence",
+  "en": "I would like a coffee.",
   "distractors": [
-   "I know",
-   "I have",
-   "I am"
+   "I have a coffee.",
+   "I am drinking a coffee.",
+   "I can make a coffee."
   ],
-  "example": "Je voudrais un café, s'il vous plaît.",
-  "example_en": "I would like a coffee, please.",
-  "note": "The polite way to order: ≈ quisiera / me gustaría. Je veux (I want) sounds too direct."
+  "example": "Je voudrais une bière, s'il vous plaît.",
+  "example_en": "I would like a beer, please.",
+  "note": "Key word: je voudrais = quisiera / me gustaría, the polite way to order. Je veux (I want) sounds too direct."
  },
  {
   "id": 21302,
@@ -332,32 +332,32 @@
  {
   "id": 21323,
   "book": "A1 · Café & restaurant",
-  "term": "à emporter",
-  "pos": "phrase",
-  "en": "to take away",
+  "term": "Un café à emporter, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "A coffee to take away, please.",
   "distractors": [
-   "to eat in",
-   "to pay",
-   "to reserve"
+   "A coffee to drink here, please.",
+   "A coffee with milk, please.",
+   "A coffee for two, please."
   ],
-  "example": "Un café à emporter, s'il vous plaît.",
-  "example_en": "A coffee to take away, please.",
-  "note": "≈ para llevar. Opposite: sur place."
+  "example": "Je prends un sandwich à emporter.",
+  "example_en": "I will have a sandwich to take away.",
+  "note": "Key words: à emporter = para llevar. Opposite: sur place."
  },
  {
   "id": 21324,
   "book": "A1 · Café & restaurant",
-  "term": "sur place",
-  "pos": "phrase",
-  "en": "to eat in / on the spot",
+  "term": "C'est pour manger sur place.",
+  "pos": "sentence",
+  "en": "It is to eat here.",
   "distractors": [
-   "to take away",
-   "to pay",
-   "to book"
+   "It is to take away.",
+   "It is to eat later.",
+   "It is for two people."
   ],
   "example": "Sur place ou à emporter ?",
   "example_en": "Eat in or take away?",
-  "note": "Typical question at a counter. ≈ para tomar aquí."
+  "note": "Key words: sur place = para tomar aquí. Typical question at a counter."
  },
  {
   "id": 21325,
@@ -388,21 +388,6 @@
   "example": "J'ai une allergie au lait.",
   "example_en": "I have an allergy to milk.",
   "note": "≈ alergia. Allergie à = alergia a."
- },
- {
-  "id": 21327,
-  "book": "A1 · Café & restaurant",
-  "term": "sans gluten",
-  "pos": "phrase",
-  "en": "gluten-free",
-  "distractors": [
-   "with gluten",
-   "without sugar",
-   "without milk"
-  ],
-  "example": "Avez-vous du pain sans gluten ?",
-  "example_en": "Do you have gluten-free bread?",
-  "note": "≈ sin gluten. Sans = without."
  },
  {
   "id": 21328,
@@ -437,137 +422,137 @@
  {
   "id": 21330,
   "book": "A1 · Café & restaurant",
-  "term": "en espèces",
-  "pos": "phrase",
-  "en": "in cash",
+  "term": "Je paie en espèces.",
+  "pos": "sentence",
+  "en": "I pay in cash.",
   "distractors": [
-   "by card",
-   "by cheque",
-   "for free"
+   "I pay by card.",
+   "I pay later.",
+   "I do not pay."
   ],
   "example": "Vous payez en espèces ?",
-  "example_en": "Are you paying in cash?",
-  "note": "≈ en efectivo. 'Espèces' = cash (not 'especies')."
+  "example_en": "Do you pay in cash?",
+  "note": "Key words: en espèces = en efectivo ('espèces' is cash, not 'especies')."
  },
  {
   "id": 21331,
   "book": "A1 · Café & restaurant",
-  "term": "ça fait",
-  "pos": "phrase",
-  "en": "that makes / that comes to",
+  "term": "Ça fait douze euros.",
+  "pos": "sentence",
+  "en": "That comes to twelve euros.",
   "distractors": [
-   "that costs nothing",
-   "that was",
-   "that is not"
+   "It is twelve degrees outside.",
+   "It is twelve minutes away.",
+   "There are twelve euros left."
   ],
-  "example": "Ça fait douze euros, madame.",
-  "example_en": "That comes to twelve euros, madam.",
-  "note": "What a waiter says for the total: ≈ son doce euros."
+  "example": "Ça fait combien ?",
+  "example_en": "How much does that come to?",
+  "note": "Key word: ça fait = what a waiter says for the total (≈ son doce euros). Not a word-for-word 'that makes'."
  },
  {
   "id": 21332,
   "book": "A1 · Café & restaurant",
-  "term": "encore",
-  "pos": "adverb",
-  "en": "more / again / still",
+  "term": "Encore un café, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "Another coffee, please.",
   "distractors": [
-   "never",
-   "already",
-   "always"
+   "No more coffee, please.",
+   "A big coffee, please.",
+   "A cold coffee, please."
   ],
-  "example": "Encore un café, s'il vous plaît.",
-  "example_en": "Another coffee, please.",
-  "note": "≈ otra vez / todavía. 'Encore un café' = otro café."
+  "example": "Je voudrais encore de l'eau.",
+  "example_en": "I would like some more water.",
+  "note": "Key word: encore = otro / más / otra vez. 'Encore un café' = otro café."
  },
  {
   "id": 21333,
   "book": "A1 · Café & restaurant",
-  "term": "c'est tout",
-  "pos": "phrase",
-  "en": "that is all",
+  "term": "Un café, c'est tout.",
+  "pos": "sentence",
+  "en": "One coffee, that is all.",
   "distractors": [
-   "that is good",
-   "that is far",
-   "that is new"
+   "One coffee, that is not all.",
+   "One coffee, it is very hot.",
+   "One coffee, that is expensive."
   ],
-  "example": "Un café, c'est tout, merci.",
-  "example_en": "One coffee, that is all, thank you.",
-  "note": "A polite way to end your order: ≈ nada más."
+  "example": "C'est tout, merci.",
+  "example_en": "That is all, thank you.",
+  "note": "Key words: c'est tout = nada más. A polite way to end your order."
  },
  {
   "id": 21334,
   "book": "A1 · Café & restaurant",
-  "term": "commander",
-  "pos": "verb",
-  "en": "to order",
+  "term": "Je voudrais commander.",
+  "pos": "sentence",
+  "en": "I would like to order.",
   "distractors": [
-   "to pay",
-   "to eat",
-   "to book"
+   "I would like to pay.",
+   "I would like to leave.",
+   "I would like to sit down."
   ],
-  "example": "Je voudrais commander, s'il vous plaît.",
-  "example_en": "I would like to order, please.",
-  "note": "≈ pedir (in a restaurant). 'Comandar' means to command."
+  "example": "Nous commandons un thé.",
+  "example_en": "We order a tea.",
+  "note": "Key word: commander = pedir (in a restaurant). 'Comandar' means to command."
  },
  {
   "id": 21335,
   "book": "A1 · Café & restaurant",
-  "term": "manger",
-  "pos": "verb",
-  "en": "to eat",
+  "term": "Nous mangeons au restaurant ce soir.",
+  "pos": "sentence",
+  "en": "We are eating at the restaurant tonight.",
   "distractors": [
-   "to drink",
-   "to buy",
-   "to cook"
+   "We are paying at the restaurant tonight.",
+   "We are working at the restaurant tonight.",
+   "We are waiting at the restaurant tonight."
   ],
-  "example": "Nous mangeons au restaurant ce soir.",
-  "example_en": "We are eating at the restaurant tonight.",
-  "note": "≈ comer. Nous mangeons (keep the e)."
+  "example": "Je mange une pomme.",
+  "example_en": "I eat an apple.",
+  "note": "Key word: manger = comer. Nous mangeons (keep the e)."
  },
  {
   "id": 21336,
   "book": "A1 · Café & restaurant",
-  "term": "boire",
-  "pos": "verb",
-  "en": "to drink",
+  "term": "Je bois un café le matin.",
+  "pos": "sentence",
+  "en": "I drink a coffee in the morning.",
   "distractors": [
-   "to eat",
-   "to pay",
-   "to pour"
+   "I buy a coffee in the morning.",
+   "I make a coffee in the morning.",
+   "I order a coffee in the morning."
   ],
-  "example": "Je bois un café le matin.",
-  "example_en": "I drink a coffee in the morning.",
-  "note": "≈ beber. Irregular: je bois, nous buvons, ils boivent."
+  "example": "Vous buvez du thé ?",
+  "example_en": "Do you drink tea?",
+  "note": "Key word: boire = beber. Irregular: je bois, vous buvez."
  },
  {
   "id": 21337,
   "book": "A1 · Café & restaurant",
-  "term": "payer",
-  "pos": "verb",
-  "en": "to pay",
+  "term": "Je paie par carte.",
+  "pos": "sentence",
+  "en": "I pay by card.",
   "distractors": [
-   "to buy",
-   "to cost",
-   "to sell"
+   "I pay in cash.",
+   "I have a card.",
+   "I lose my card."
   ],
-  "example": "Je paie par carte.",
-  "example_en": "I pay by card.",
-  "note": "≈ pagar."
+  "example": "Vous payez ici.",
+  "example_en": "You pay here.",
+  "note": "Key word: payer = pagar. Je paie / je paye are both written."
  },
  {
   "id": 21338,
   "book": "A1 · Café & restaurant",
-  "term": "acheter",
-  "pos": "verb",
-  "en": "to buy",
+  "term": "J'achète du pain.",
+  "pos": "sentence",
+  "en": "I buy some bread.",
   "distractors": [
-   "to sell",
-   "to pay",
-   "to cost"
+   "I eat some bread.",
+   "I sell some bread.",
+   "I make some bread."
   ],
-  "example": "J'achète du pain à la boulangerie.",
-  "example_en": "I buy bread at the bakery.",
-  "note": "≈ comprar. J'achète (è), nous achetons."
+  "example": "Nous achetons un billet.",
+  "example_en": "We buy a ticket.",
+  "note": "Key word: acheter = comprar. J'achète (è), nous achetons."
  },
  {
   "id": 21339,
@@ -647,17 +632,17 @@
  {
   "id": 21344,
   "book": "A1 · Café & restaurant",
-  "term": "la carte",
-  "pos": "noun",
-  "en": "menu (list of dishes) / map / card",
+  "term": "La carte, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "The menu, please.",
   "distractors": [
-   "ticket",
-   "bill",
-   "plate"
+   "The bill, please.",
+   "The table, please.",
+   "The water, please."
   ],
-  "example": "La carte, s'il vous plaît.",
-  "example_en": "The menu, please.",
-  "note": "≈ carta (restaurant) or tarjeta / mapa. Context decides: la carte du restaurant, la carte de France, la carte bancaire."
+  "example": "La carte est sur la table.",
+  "example_en": "The menu is on the table.",
+  "note": "Key word: la carte = la carta (restaurant menu list) or the card / map. Context decides. 'Le menu' is the fixed-price meal."
  },
  {
   "id": 21345,
@@ -882,7 +867,7 @@
   ],
   "example": "Je mange des pâtes avec du fromage.",
   "example_en": "I eat pasta with cheese.",
-  "note": "Always plural in French: les pâtes. Not 'pasta'. ≈ pasta."
+  "note": "Always plural in French: les pâtes. ≈ pasta."
  },
  {
   "id": 21360,
@@ -1028,7 +1013,7 @@
   "distractors": [
    "bill",
    "ticket",
-   "medal"
+   "tip"
   ],
   "example": "Quel est le prix du billet ?",
   "example_en": "What is the price of the ticket?",

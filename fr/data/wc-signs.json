@@ -17,8 +17,8 @@
     "correct": true
    },
    {
-    "term": "gagner",
-    "en": "to win",
+    "term": "manger",
+    "en": "to eat",
     "correct": false
    },
    {
@@ -187,8 +187,8 @@
   "english": "The lift does not work: on the door it says 'Out of order'.",
   "options": [
    {
-    "term": "retard",
-    "en": "delay",
+    "term": "porte",
+    "en": "door",
     "correct": false
    },
    {
@@ -377,8 +377,8 @@
     "correct": false
    },
    {
-    "term": "pied",
-    "en": "foot",
+    "term": "nom",
+    "en": "name",
     "correct": false
    },
    {
@@ -420,41 +420,11 @@
   "explanation": "'Aller-retour' = ida y vuelta; 'je reviens demain' gives the clue."
  },
  {
-  "id": 22115,
-  "target": "billet",
-  "source": "Signs",
-  "text": "Validez votre ___ avant de monter dans le train.",
-  "english": "Validate your ticket before getting on the train.",
-  "options": [
-   {
-    "term": "pain",
-    "en": "bread",
-    "correct": false
-   },
-   {
-    "term": "billet",
-    "en": "ticket",
-    "correct": true
-   },
-   {
-    "term": "pied",
-    "en": "foot",
-    "correct": false
-   },
-   {
-    "term": "dos",
-    "en": "back",
-    "correct": false
-   }
-  ],
-  "explanation": "You validate (valider) a ticket (billete) before boarding."
- },
- {
   "id": 22116,
   "target": "horaires",
   "source": "Signs",
-  "text": "Les ___ de la gare sont sur le mur : on voit les départs.",
-  "english": "The station timetables are on the wall: you can see the departures.",
+  "text": "Les ___ de la gare sont sur le mur.",
+  "english": "The station timetables are on the wall.",
   "options": [
    {
     "term": "frites",
@@ -462,8 +432,8 @@
     "correct": false
    },
    {
-    "term": "médecins",
-    "en": "doctors",
+    "term": "sacs",
+    "en": "bags",
     "correct": false
    },
    {
@@ -492,52 +462,22 @@
     "correct": true
    },
    {
-    "term": "pieds",
-    "en": "feet",
+    "term": "gares",
+    "en": "stations",
     "correct": false
    },
    {
-    "term": "pluies",
-    "en": "rains",
+    "term": "portes",
+    "en": "doors",
     "correct": false
    },
    {
-    "term": "vents",
-    "en": "winds",
+    "term": "trains",
+    "en": "trains",
     "correct": false
    }
   ],
   "explanation": "'Les soldes' = rebajas; 'moins cher' = cheaper."
- },
- {
-  "id": 22118,
-  "target": "tarif",
-  "source": "Signs",
-  "text": "Le ___ du billet est de dix euros.",
-  "english": "The fare of the ticket is ten euros.",
-  "options": [
-   {
-    "term": "tarif",
-    "en": "fare",
-    "correct": true
-   },
-   {
-    "term": "quai",
-    "en": "platform",
-    "correct": false
-   },
-   {
-    "term": "retard",
-    "en": "delay",
-    "correct": false
-   },
-   {
-    "term": "pied",
-    "en": "foot",
-    "correct": false
-   }
-  ],
-  "explanation": "'Le tarif' = the fare or the rate (tarifa)."
  },
  {
   "id": 22119,
@@ -570,41 +510,11 @@
   "explanation": "Trains leave from a numbered platform (le quai)."
  },
  {
-  "id": 22120,
-  "target": "fermeture",
-  "source": "Signs",
-  "text": "La boulangerie ouvre à sept heures : la ___ est à huit heures du soir.",
-  "english": "The bakery opens at seven: closing time is eight in the evening.",
-  "options": [
-   {
-    "term": "caisse",
-    "en": "cash desk",
-    "correct": false
-   },
-   {
-    "term": "douleur",
-    "en": "pain",
-    "correct": false
-   },
-   {
-    "term": "fermeture",
-    "en": "closing",
-    "correct": true
-   },
-   {
-    "term": "ouverture",
-    "en": "opening",
-    "correct": false
-   }
-  ],
-  "explanation": "Opening is already mentioned, so the blank is the closing (fermeture)."
- },
- {
   "id": 22121,
   "target": "renseignements",
   "source": "Signs",
-  "text": "Pour avoir des ___ sur les trains, allez à l'accueil.",
-  "english": "For information about the trains, go to the information desk.",
+  "text": "Pour avoir des ___ sur les trains, allez au guichet.",
+  "english": "To get information about the trains, go to the ticket office.",
   "options": [
    {
     "term": "soldes",
@@ -617,8 +527,8 @@
     "correct": true
    },
    {
-    "term": "pieds",
-    "en": "feet",
+    "term": "sacs",
+    "en": "bags",
     "correct": false
    },
    {
@@ -672,8 +582,8 @@
     "correct": false
    },
    {
-    "term": "pieds",
-    "en": "feet",
+    "term": "sacs",
+    "en": "bags",
     "correct": false
    },
    {
@@ -757,18 +667,18 @@
   "english": "The entrance is on the left: the restaurant is open, come in here.",
   "options": [
    {
-    "term": "allure",
-    "en": "pace",
+    "term": "église",
+    "en": "church",
     "correct": false
    },
    {
-    "term": "amie",
-    "en": "friend",
+    "term": "avion",
+    "en": "plane",
     "correct": false
    },
    {
-    "term": "assiette",
-    "en": "plate",
+    "term": "eau",
+    "en": "water",
     "correct": false
    },
    {
