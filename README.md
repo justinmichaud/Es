@@ -23,7 +23,8 @@ The header menu (☰) links the apps. Ids are only unique inside one app's data 
 
 ## Layout
 - `index.html`, `src/` – the app. `types.js` (item types), `srs.js` (scheduling), `store.js` (persistence), `sync.js` (optional Supabase sync), `app.js` (UI).
-- `supabase/migrations/20261213000000_pasado_sync.sql` – database schema with Row Level Security for the optional cloud sync (off unless configured, see `docs/supabase.md`).
+- `supabase/migrations/` – database schema with Row Level Security for the optional cloud sync (off unless configured, see `docs/supabase.md`). Two files, run in order; `20261214000000_pasado_guard_fix_and_history.sql` fixes the settings-update bug and adds the append-only history tables.
+- `tests/integration/` – opt-in tests of the real sync client against a real PostgreSQL and PostgREST (`PASADO_PG=1`, see its README; skipped by `npm test`).
 - `data/` – **all content**, plain JSON. `challenges.json` is the manifest (id, title, type, file, allowed tense labels).
 - `tools/validate.mjs` – data validation. `tests/` – unit, data, coverage and end-to-end tests.
 - `docs/pedagogy.md` – what is in and out of scope for A2→B1 (sources in it are unverified).
@@ -43,6 +44,6 @@ A new item *shape* needs one adapter in `src/types.js`.
 * `docs/data-format.md` – storage and backup format, migration, future-proofing
 * `docs/scheduler.md` – review intervals and daily load for a 30-minute habit
 * `docs/login-autofill.md` – password-manager (Bitwarden / iCloud Keychain) autofill on the sign-in form: research and what is unverified
-* `docs/supabase.md` – optional cross-device sync (Supabase email + password sign-in): setup, privacy, conflict rules (tested against a fake Supabase only)
+* `docs/supabase.md` – optional cross-device sync (Supabase email + password sign-in): setup, privacy, conflict rules, union merge, automatic sync (unit/e2e tests use a fake Supabase; `tests/integration/` uses real Postgres + PostgREST)
 * `docs/pedagogy.md` – what to include at A2→B1
 * Tests: `npm test` (unit, data, coverage, ids, end-to-end in a browser); data check: `node tools/validate.mjs`

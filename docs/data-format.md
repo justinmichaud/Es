@@ -8,13 +8,13 @@ Everything lives in one `localStorage` key, `pasado.v1` (the key name is histori
   "challenge": "past",
   "base": { "<itemId>": { "box": 2, "seen": 3, "right": 3, "wrong": 0, "due": 1700000000000, "first": 1690000000000 } },
   "attempts": [[itemId, timestampMs, result, seconds], ...],
-  "sync": { "outbox": { "<itemId>:<ts>": editedAtMs }, "since": "<iso>|null", "uid": "<user id>|null", "cAt": 0, "cDirty": false }
+  "sync": { "outbox": { "<itemId>:<ts>": editedAtMs }, "dels": { "<itemId>:<ts>": deletedAtMs }, "since": "<iso>|null", "uid": "<user id>|null", "fresh": false, "cAt": 0, "cDirty": false }
 }
 ```
 
 * `attempts` is the **source of truth**: an append-only log. `result` is `1` right, `0` wrong, `2` right-but-misspelled (scheduled like a miss).
 * Per-item schedules (box, due date, counts) are **derived** by replaying the attempts through the scheduler (`src/history.js` `derive`). Nothing derived is stored, so changing the intervals later re-computes every due date from real history, and deleting or re-marking an answer in the History page simply recomputes.
-* `sync` (added in version 3) is the optional cloud-sync state: the outbox of attempts to upload (new, edited or deleted, with their edit time), the pull cursor, the account it belongs to and the challenge-sync flags. It is local bookkeeping: **never part of a backup**, empty (and never filled) when sync is not configured, and a v2 document migrates by getting an empty one (the first sync uploads everything). See `docs/supabase.md`.
+* `sync` (added in version 3) is the optional cloud-sync state: the outbox of attempts to upload (new, edited or deleted, with their edit time), `dels` (the attempts the learner deleted: the only ones a sync may tombstone), `fresh` (the first sync of this account is not finished yet, so uploads are insert-only), the pull cursor, the account it belongs to and the challenge-sync flags. It is local bookkeeping: **never part of a backup**, empty (and never filled) when sync is not configured, and a v2 document migrates by getting an empty one (the first sync uploads everything). See `docs/supabase.md`.
 * `base` holds per-item records migrated from the original v1 app (which stored only snapshots, no history). New attempts replay on top of it. It is empty for anyone who started on v2.
 
 ## Backup
