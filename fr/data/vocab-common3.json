@@ -752,17 +752,17 @@
  {
   "id": 23805,
   "book": "A1 · Common words 3",
-  "term": "Il fait beau aujourd'hui.",
+  "term": "Il fait chaud ici.",
   "pos": "sentence",
-  "en": "The weather is nice today.",
+  "en": "It is hot here.",
   "distractors": [
-   "He is doing a nice job today.",
-   "It is raining today.",
-   "He is making a cake today."
+   "He is making something hot here.",
+   "It is raining here.",
+   "She is very warm here."
   ],
-  "example": "Il fait beau et chaud.",
-  "example_en": "The weather is nice and warm.",
-  "note": "≈ hace buen tiempo: Spanish also uses 'hacer' for weather. Key phrase: il fait beau."
+  "example": "Il fait chaud en été.",
+  "example_en": "The weather is hot in summer.",
+  "note": "≈ hace calor: Spanish also uses 'hacer' for weather. Key phrase: il fait chaud."
  },
  {
   "id": 23806,
@@ -782,16 +782,16 @@
  {
   "id": 23807,
   "book": "A1 · Common words 3",
-  "term": "Il y a un café près d'ici.",
+  "term": "Il y a un problème.",
   "pos": "sentence",
-  "en": "There is a café near here.",
+  "en": "There is a problem.",
   "distractors": [
-   "He has a café near here.",
-   "There was a café near here.",
-   "There is no café near here."
+   "He has a problem.",
+   "There was a problem.",
+   "I have a problem."
   ],
-  "example": "Il y a deux lits dans la chambre.",
-  "example_en": "There are two beds in the room.",
+  "example": "Il y a du monde ici.",
+  "example_en": "There are a lot of people here.",
   "note": "≈ hay. Key phrase: il y a (there is / there are)."
  },
  {
@@ -895,8 +895,8 @@
    "She is making her bed.",
    "She is making her lunch."
   ],
-  "example": "Je fais le café.",
-  "example_en": "I am making the coffee.",
+  "example": "Nous faisons les courses le samedi.",
+  "example_en": "We do the shopping on Saturdays.",
   "note": "'Faire les courses' = hacer la compra. Key phrase: faire les courses."
  },
  {
@@ -1052,17 +1052,17 @@
  {
   "id": 23825,
   "book": "A1 · Common words 3",
-  "term": "la porte",
+  "term": "la photo",
   "pos": "noun",
-  "en": "door",
+  "en": "photo",
   "distractors": [
-   "window",
-   "wall",
-   "key"
+   "painting",
+   "map",
+   "ticket"
   ],
-  "example": "Fermez la porte, s'il vous plaît.",
-  "example_en": "Close the door, please.",
-  "note": "≈ puerta."
+  "example": "Une photo de la tour Eiffel.",
+  "example_en": "A photo of the Eiffel Tower.",
+  "note": "≈ foto (feminine: la photo)."
  },
  {
   "id": 23826,
@@ -1202,17 +1202,17 @@
  {
   "id": 23835,
   "book": "A1 · Common words 3",
-  "term": "le téléphone",
+  "term": "la montre",
   "pos": "noun",
-  "en": "phone",
+  "en": "watch",
   "distractors": [
-   "watch",
-   "camera",
-   "computer"
+   "clock",
+   "ring",
+   "phone"
   ],
-  "example": "Mon téléphone est dans mon sac.",
-  "example_en": "My phone is in my bag.",
-  "note": "≈ teléfono. Often shortened to 'le portable' (mobile)."
+  "example": "Ma montre est sur la table.",
+  "example_en": "My watch is on the table.",
+  "note": "≈ reloj de pulsera."
  },
  {
   "id": 23836,

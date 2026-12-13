@@ -2,7 +2,7 @@
 // with its own scope; caches are per app so one app never evicts another's files.
 const APP = new URL(self.location).searchParams.get('app') || '';
 const BASE = APP ? APP + '/' : '';
-const CACHE = `pasado-${APP || 'es'}-v21`;
+const CACHE = `pasado-${APP || 'es'}-v22`;
 const CORE = [BASE || './', BASE + 'index.html', BASE + 'manifest.webmanifest', BASE + 'data/challenges.json',
   'src/style.css', 'src/app.js', 'src/types.js', 'src/srs.js', 'src/store.js', 'src/history.js', 'src/sync.js', 'src/version.js',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
