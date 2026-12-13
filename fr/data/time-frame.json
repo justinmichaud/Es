@@ -17,8 +17,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "marchais",
-    "tense": "imparfait"
+    "form": "marches",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vais marcher",
@@ -45,8 +45,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "voyiez",
-    "tense": "imparfait"
+    "form": "voyons",
+    "tense": "mauvaise personne"
    },
    {
     "form": "allez voir",
@@ -73,8 +73,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "avais",
-    "tense": "imparfait"
+    "form": "as",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vais avoir",
@@ -101,8 +101,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "buvait",
-    "tense": "imparfait"
+    "form": "boivent",
+    "tense": "mauvaise personne"
    },
    {
     "form": "va boire",
@@ -129,8 +129,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "faisait",
-    "tense": "imparfait"
+    "form": "font",
+    "tense": "mauvaise personne"
    },
    {
     "form": "va faire",
@@ -157,8 +157,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "habitais",
-    "tense": "imparfait"
+    "form": "habites",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vais habiter",
@@ -185,8 +185,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "disais",
-    "tense": "imparfait"
+    "form": "dit",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vas dire",
@@ -213,8 +213,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "attendions",
-    "tense": "imparfait"
+    "form": "attendez",
+    "tense": "mauvaise personne"
    },
    {
     "form": "allons attendre",
@@ -241,8 +241,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivions",
-    "tense": "imparfait"
+    "form": "avons arrivé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allons arriver",
@@ -269,8 +269,8 @@
     "tense": "présent"
    },
    {
-    "form": "mangeait",
-    "tense": "imparfait"
+    "form": "est mangé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va manger",
@@ -297,8 +297,8 @@
     "tense": "présent"
    },
    {
-    "form": "réservais",
-    "tense": "imparfait"
+    "form": "suis réservé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vais réserver",
@@ -325,8 +325,8 @@
     "tense": "présent"
    },
    {
-    "form": "partait",
-    "tense": "imparfait"
+    "form": "a parti",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va partir",
@@ -353,8 +353,8 @@
     "tense": "présent"
    },
    {
-    "form": "allait",
-    "tense": "imparfait"
+    "form": "a allé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va aller",
@@ -381,8 +381,8 @@
     "tense": "présent"
    },
    {
-    "form": "achetais",
-    "tense": "imparfait"
+    "form": "suis acheté",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vais acheter",
@@ -409,8 +409,8 @@
     "tense": "présent"
    },
    {
-    "form": "sortions",
-    "tense": "imparfait"
+    "form": "avons sorti",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allons sortir",
@@ -437,8 +437,8 @@
     "tense": "présent"
    },
    {
-    "form": "voyais",
-    "tense": "imparfait"
+    "form": "suis vu",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vais voir",
@@ -465,8 +465,8 @@
     "tense": "présent"
    },
    {
-    "form": "perdais",
-    "tense": "imparfait"
+    "form": "es perdu",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vas perdre",
@@ -493,8 +493,8 @@
     "tense": "présent"
    },
    {
-    "form": "achetions",
-    "tense": "imparfait"
+    "form": "sommes acheté",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allons acheter",
@@ -521,8 +521,8 @@
     "tense": "présent"
    },
    {
-    "form": "preniez",
-    "tense": "imparfait"
+    "form": "êtes pris",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allez prendre",
@@ -549,8 +549,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivaient",
-    "tense": "imparfait"
+    "form": "ont arrivé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vont arriver",
@@ -562,9 +562,9 @@
  {
   "id": 20621,
   "source": "Tourism",
-  "text": "L'année dernière, Léa ___ pour la première fois à Paris.",
+  "text": "L'année dernière, Léa ___ à Paris.",
   "infinitive": "venir",
-  "english": "Last year Léa came to Paris for the first time.",
+  "english": "Last year Léa came to Paris.",
   "answers": [
    {
     "form": "est venue",
@@ -577,8 +577,8 @@
     "tense": "présent"
    },
    {
-    "form": "venait",
-    "tense": "imparfait"
+    "form": "a venu",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va venir",
@@ -590,9 +590,9 @@
  {
   "id": 20622,
   "source": "Hotel",
-  "text": "La semaine dernière, nous ___ nos valises avec soin.",
+  "text": "La semaine dernière, nous ___ nos valises.",
   "infinitive": "faire",
-  "english": "Last week we packed our suitcases carefully.",
+  "english": "Last week we packed our suitcases.",
   "answers": [
    {
     "form": "avons fait",
@@ -605,8 +605,8 @@
     "tense": "présent"
    },
    {
-    "form": "faisions",
-    "tense": "imparfait"
+    "form": "sommes fait",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allons faire",
@@ -633,8 +633,8 @@
     "tense": "présent"
    },
    {
-    "form": "écrivais",
-    "tense": "imparfait"
+    "form": "suis écrit",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vais écrire",
@@ -661,8 +661,8 @@
     "tense": "présent"
    },
    {
-    "form": "prenais",
-    "tense": "imparfait"
+    "form": "es pris",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vas prendre",
@@ -670,398 +670,6 @@
    }
   ],
   "explanation": "'Hier matin' → passé composé: tu as pris."
- },
- {
-  "id": 20625,
-  "source": "Childhood",
-  "text": "Quand j'étais petit, j'___ tous les dimanches au parc.",
-  "infinitive": "aller",
-  "english": "When I was little, I went to the park every Sunday.",
-  "answers": [
-   {
-    "form": "allais",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "vais",
-    "tense": "présent"
-   },
-   {
-    "form": "suis allé",
-    "tense": "passé composé"
-   },
-   {
-    "form": "vais aller",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "'Quand j'étais petit' + 'tous les dimanches' → imparfait: j'allais."
- },
- {
-  "id": 20626,
-  "source": "Childhood",
-  "text": "Autrefois, nous ___ à Barcelone.",
-  "infinitive": "habiter",
-  "english": "In the past we lived in Barcelona.",
-  "answers": [
-   {
-    "form": "habitions",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "habitons",
-    "tense": "présent"
-   },
-   {
-    "form": "avons habité",
-    "tense": "passé composé"
-   },
-   {
-    "form": "allons habiter",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "'Autrefois' = antes → imparfait: nous habitions."
- },
- {
-  "id": 20627,
-  "source": "Childhood",
-  "text": "Quand elle était jeune, elle ___ très vite.",
-  "infinitive": "courir",
-  "english": "When she was young, she ran very fast.",
-  "answers": [
-   {
-    "form": "courait",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "court",
-    "tense": "présent"
-   },
-   {
-    "form": "a couru",
-    "tense": "passé composé"
-   },
-   {
-    "form": "va courir",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "elle courait. The 'quand elle était jeune' frame calls for the imparfait."
- },
- {
-  "id": 20628,
-  "source": "Childhood",
-  "text": "À l'époque, mes parents ___ en vélo au travail.",
-  "infinitive": "aller",
-  "english": "Back then, my parents went to work by bike.",
-  "answers": [
-   {
-    "form": "allaient",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "vont",
-    "tense": "présent"
-   },
-   {
-    "form": "sont allés",
-    "tense": "passé composé"
-   },
-   {
-    "form": "vont aller",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "ils allaient. 'À l'époque' = en aquel entonces."
- },
- {
-  "id": 20629,
-  "source": "Childhood",
-  "text": "Quand j'étais enfant, je ___ du lait tous les matins.",
-  "infinitive": "boire",
-  "english": "When I was a child, I drank milk every morning.",
-  "answers": [
-   {
-    "form": "buvais",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "bois",
-    "tense": "présent"
-   },
-   {
-    "form": "ai bu",
-    "tense": "passé composé"
-   },
-   {
-    "form": "vais boire",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "je buvais. Habit in the past → imparfait."
- },
- {
-  "id": 20630,
-  "source": "Childhood",
-  "text": "Autrefois, tu ___ souvent à Paris ?",
-  "infinitive": "venir",
-  "english": "In the past did you often come to Paris?",
-  "answers": [
-   {
-    "form": "venais",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "viens",
-    "tense": "présent"
-   },
-   {
-    "form": "es venu",
-    "tense": "passé composé"
-   },
-   {
-    "form": "vas venir",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "tu venais. 'Souvent' + 'autrefois' → imparfait."
- },
- {
-  "id": 20631,
-  "source": "Childhood",
-  "text": "Quand nous étions petits, nous ___ souvent des pâtes.",
-  "infinitive": "manger",
-  "english": "When we were little, we often ate pasta.",
-  "answers": [
-   {
-    "form": "mangions",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "mangeons",
-    "tense": "présent"
-   },
-   {
-    "form": "avons mangé",
-    "tense": "passé composé"
-   },
-   {
-    "form": "allons manger",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "nous mangions. Repeated action in the past."
- },
- {
-  "id": 20632,
-  "source": "Childhood",
-  "text": "Quand j'étais étudiant, je ___ dans un café.",
-  "infinitive": "travailler",
-  "english": "When I was a student, I worked in a café.",
-  "answers": [
-   {
-    "form": "travaillais",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "travaille",
-    "tense": "présent"
-   },
-   {
-    "form": "ai travaillé",
-    "tense": "passé composé"
-   },
-   {
-    "form": "vais travailler",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "je travaillais = trabajaba. Imparfait for a past period."
- },
- {
-  "id": 20633,
-  "source": "Childhood",
-  "text": "À l'époque, vous ___ courir le matin ?",
-  "infinitive": "aimer",
-  "english": "Back then, did you like running in the morning?",
-  "answers": [
-   {
-    "form": "aimiez",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "aimez",
-    "tense": "présent"
-   },
-   {
-    "form": "avez aimé",
-    "tense": "passé composé"
-   },
-   {
-    "form": "allez aimer",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "vous aimiez = les gustaba."
- },
- {
-  "id": 20634,
-  "source": "Childhood",
-  "text": "Quand il était petit, il ___ à la plage chaque été.",
-  "infinitive": "aller",
-  "english": "When he was little, he went to the beach every summer.",
-  "answers": [
-   {
-    "form": "allait",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "va",
-    "tense": "présent"
-   },
-   {
-    "form": "est allé",
-    "tense": "passé composé"
-   },
-   {
-    "form": "va aller",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "il allait. 'Chaque été' + past → imparfait."
- },
- {
-  "id": 20635,
-  "source": "Childhood",
-  "text": "Quand j'étais jeune, il y ___ moins de touristes ici.",
-  "infinitive": "avoir",
-  "english": "When I was young, there were fewer tourists here.",
-  "answers": [
-   {
-    "form": "avait",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "a",
-    "tense": "présent"
-   },
-   {
-    "form": "a eu",
-    "tense": "passé composé"
-   },
-   {
-    "form": "va avoir",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "il y avait = había. Description of the past → imparfait."
- },
- {
-  "id": 20636,
-  "source": "Childhood",
-  "text": "Quand nous étions enfants, nous ___ la télé le soir.",
-  "infinitive": "regarder",
-  "english": "When we were children, we watched TV in the evening.",
-  "answers": [
-   {
-    "form": "regardions",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "regardons",
-    "tense": "présent"
-   },
-   {
-    "form": "avons regardé",
-    "tense": "passé composé"
-   },
-   {
-    "form": "allons regarder",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "nous regardions. Habit → imparfait."
- },
- {
-  "id": 20637,
-  "source": "Childhood",
-  "text": "Quand j'étais petit, je ___ un petit pain chaque matin.",
-  "infinitive": "prendre",
-  "english": "When I was little, I had a bread roll every morning.",
-  "answers": [
-   {
-    "form": "prenais",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "prends",
-    "tense": "présent"
-   },
-   {
-    "form": "ai pris",
-    "tense": "passé composé"
-   },
-   {
-    "form": "vais prendre",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "je prenais. 'Chaque matin' + past → imparfait."
- },
- {
-  "id": 20638,
-  "source": "Childhood",
-  "text": "À l'époque, nous ___ à vélo.",
-  "infinitive": "aller",
-  "english": "Back then, we went by bike.",
-  "answers": [
-   {
-    "form": "allions",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "allons",
-    "tense": "présent"
-   },
-   {
-    "form": "sommes allés",
-    "tense": "passé composé"
-   },
-   {
-    "form": "allons aller",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "nous allions = íbamos. 'À l'époque' → imparfait."
  },
  {
   "id": 20639,
@@ -1079,10 +687,6 @@
    {
     "form": "avons mangé",
     "tense": "passé composé"
-   },
-   {
-    "form": "mangions",
-    "tense": "imparfait"
    },
    {
     "form": "allez manger",
@@ -1113,10 +717,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "partait",
-    "tense": "imparfait"
-   },
-   {
     "form": "allons partir",
     "tense": "mauvaise personne"
    },
@@ -1143,10 +743,6 @@
    {
     "form": "êtes arrivé",
     "tense": "passé composé"
-   },
-   {
-    "form": "arriviez",
-    "tense": "imparfait"
    },
    {
     "form": "vont arriver",
@@ -1177,10 +773,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "visitions",
-    "tense": "imparfait"
-   },
-   {
     "form": "allez visiter",
     "tense": "mauvaise personne"
    },
@@ -1207,10 +799,6 @@
    {
     "form": "suis rentré",
     "tense": "passé composé"
-   },
-   {
-    "form": "rentrais",
-    "tense": "imparfait"
    },
    {
     "form": "vas rentrer",
@@ -1241,10 +829,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "achetait",
-    "tense": "imparfait"
-   },
-   {
     "form": "allons acheter",
     "tense": "mauvaise personne"
    },
@@ -1271,10 +855,6 @@
    {
     "form": "avez fait",
     "tense": "passé composé"
-   },
-   {
-    "form": "faisiez",
-    "tense": "imparfait"
    },
    {
     "form": "vont faire",
@@ -1305,10 +885,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "faisait",
-    "tense": "imparfait"
-   },
-   {
     "form": "allons faire",
     "tense": "mauvaise personne"
    },
@@ -1335,10 +911,6 @@
    {
     "form": "sommes allés",
     "tense": "passé composé"
-   },
-   {
-    "form": "allions",
-    "tense": "imparfait"
    },
    {
     "form": "allez aller",
@@ -1369,10 +941,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "venaient",
-    "tense": "imparfait"
-   },
-   {
     "form": "vais venir",
     "tense": "mauvaise personne"
    },
@@ -1399,10 +967,6 @@
    {
     "form": "as choisi",
     "tense": "passé composé"
-   },
-   {
-    "form": "choisissais",
-    "tense": "imparfait"
    },
    {
     "form": "va choisir",
@@ -1433,10 +997,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "arrivaient",
-    "tense": "imparfait"
-   },
-   {
     "form": "vais arriver",
     "tense": "mauvaise personne"
    },
@@ -1465,8 +1025,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "buvais",
-    "tense": "imparfait"
+    "form": "boit",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vais boire",
@@ -1493,8 +1053,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "regardions",
-    "tense": "imparfait"
+    "form": "regardez",
+    "tense": "mauvaise personne"
    },
    {
     "form": "allons regarder",
@@ -1521,8 +1081,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "mangeait",
-    "tense": "imparfait"
+    "form": "mangent",
+    "tense": "mauvaise personne"
    },
    {
     "form": "va manger",
@@ -1549,8 +1109,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "buvais",
-    "tense": "imparfait"
+    "form": "boivent",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vas boire",
@@ -1577,8 +1137,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "restiez",
-    "tense": "imparfait"
+    "form": "restent",
+    "tense": "mauvaise personne"
    },
    {
     "form": "allez rester",
@@ -1589,10 +1149,10 @@
  },
  {
   "id": 20656,
-  "source": "Bakery",
-  "text": "En ce moment, la boulangerie ___ à midi.",
+  "source": "Café",
+  "text": "Maintenant, le serveur ___ la porte du café.",
   "infinitive": "fermer",
-  "english": "At the moment the bakery closes at noon.",
+  "english": "Now the waiter is closing the café door.",
   "answers": [
    {
     "form": "ferme",
@@ -1605,15 +1165,15 @@
     "tense": "passé composé"
    },
    {
-    "form": "fermait",
-    "tense": "imparfait"
+    "form": "ferment",
+    "tense": "mauvaise personne"
    },
    {
     "form": "va fermer",
     "tense": "futur proche"
    }
   ],
-  "explanation": "'En ce moment' → présent: elle ferme."
+  "explanation": "'Maintenant' → présent: il ferme."
  },
  {
   "id": 20657,
@@ -1633,8 +1193,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "achetaient",
-    "tense": "imparfait"
+    "form": "achète",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vont acheter",
@@ -1661,8 +1221,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "payions",
-    "tense": "imparfait"
+    "form": "payez",
+    "tense": "mauvaise personne"
    },
    {
     "form": "allons payer",
@@ -1689,8 +1249,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "lisais",
-    "tense": "imparfait"
+    "form": "lit",
+    "tense": "mauvaise personne"
    },
    {
     "form": "vais lire",
@@ -1717,8 +1277,8 @@
     "tense": "passé composé"
    },
    {
-    "form": "ouvrait",
-    "tense": "imparfait"
+    "form": "ouvrent",
+    "tense": "mauvaise personne"
    },
    {
     "form": "va ouvrir",
@@ -1745,8 +1305,8 @@
     "tense": "présent"
    },
    {
-    "form": "allions",
-    "tense": "imparfait"
+    "form": "avons allé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allons aller",
@@ -1773,8 +1333,8 @@
     "tense": "présent"
    },
    {
-    "form": "mangeais",
-    "tense": "imparfait"
+    "form": "suis mangé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vais manger",
@@ -1801,8 +1361,8 @@
     "tense": "présent"
    },
    {
-    "form": "buvais",
-    "tense": "imparfait"
+    "form": "es bu",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vas boire",
@@ -1829,8 +1389,8 @@
     "tense": "présent"
    },
    {
-    "form": "réservions",
-    "tense": "imparfait"
+    "form": "sommes réservé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allons réserver",
@@ -1857,8 +1417,8 @@
     "tense": "présent"
    },
    {
-    "form": "perdait",
-    "tense": "imparfait"
+    "form": "est perdu",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va perdre",
@@ -1885,8 +1445,8 @@
     "tense": "présent"
    },
    {
-    "form": "allait",
-    "tense": "imparfait"
+    "form": "a allé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va aller",
@@ -1913,8 +1473,8 @@
     "tense": "présent"
    },
    {
-    "form": "disait",
-    "tense": "imparfait"
+    "form": "est dit",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va dire",
@@ -1941,8 +1501,8 @@
     "tense": "présent"
    },
    {
-    "form": "payais",
-    "tense": "imparfait"
+    "form": "suis payé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "vais payer",
@@ -1969,8 +1529,8 @@
     "tense": "présent"
    },
    {
-    "form": "partait",
-    "tense": "imparfait"
+    "form": "a parti",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "va partir",
@@ -1997,8 +1557,8 @@
     "tense": "présent"
    },
    {
-    "form": "mangiez",
-    "tense": "imparfait"
+    "form": "êtes mangé",
+    "tense": "mauvais auxiliaire"
    },
    {
     "form": "allez manger",
@@ -2006,146 +1566,6 @@
    }
   ],
   "explanation": "vous avez mangé."
- },
- {
-  "id": 20671,
-  "source": "Café",
-  "text": "Quand j'étais petit, je ___ du chocolat chaud le matin.",
-  "infinitive": "boire",
-  "english": "When I was little, I drank hot chocolate in the morning.",
-  "answers": [
-   {
-    "form": "buvais",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "bois",
-    "tense": "présent"
-   },
-   {
-    "form": "ai bu",
-    "tense": "passé composé"
-   },
-   {
-    "form": "vais boire",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "je buvais. 'Quand j'étais petit' → imparfait."
- },
- {
-  "id": 20672,
-  "source": "Café",
-  "text": "Autrefois, ce café ___ moins cher.",
-  "infinitive": "être",
-  "english": "In the past this café was cheaper.",
-  "answers": [
-   {
-    "form": "était",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "est",
-    "tense": "présent"
-   },
-   {
-    "form": "a été",
-    "tense": "passé composé"
-   },
-   {
-    "form": "va être",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "il était."
- },
- {
-  "id": 20673,
-  "source": "Restaurant",
-  "text": "À l'époque, nous ___ au restaurant le samedi.",
-  "infinitive": "aller",
-  "english": "Back then, we went to the restaurant on Saturdays.",
-  "answers": [
-   {
-    "form": "allions",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "allons",
-    "tense": "présent"
-   },
-   {
-    "form": "sommes allés",
-    "tense": "passé composé"
-   },
-   {
-    "form": "allons aller",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "nous allions."
- },
- {
-  "id": 20674,
-  "source": "Café",
-  "text": "Quand elle était jeune, elle ___ le journal au café.",
-  "infinitive": "lire",
-  "english": "When she was young, she read the newspaper at the café.",
-  "answers": [
-   {
-    "form": "lisait",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "lit",
-    "tense": "présent"
-   },
-   {
-    "form": "a lu",
-    "tense": "passé composé"
-   },
-   {
-    "form": "va lire",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "elle lisait."
- },
- {
-  "id": 20675,
-  "source": "Bakery",
-  "text": "Autrefois, la boulangerie ___ à sept heures.",
-  "infinitive": "ouvrir",
-  "english": "In the past the bakery opened at seven o'clock.",
-  "answers": [
-   {
-    "form": "ouvrait",
-    "tense": "imparfait"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "ouvre",
-    "tense": "présent"
-   },
-   {
-    "form": "a ouvert",
-    "tense": "passé composé"
-   },
-   {
-    "form": "va ouvrir",
-    "tense": "futur proche"
-   }
-  ],
-  "explanation": "elle ouvrait."
  },
  {
   "id": 20676,
@@ -2163,10 +1583,6 @@
    {
     "form": "ai pris",
     "tense": "passé composé"
-   },
-   {
-    "form": "prenais",
-    "tense": "imparfait"
    },
    {
     "form": "vas prendre",
@@ -2197,10 +1613,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "mangions",
-    "tense": "imparfait"
-   },
-   {
     "form": "allez manger",
     "tense": "mauvaise personne"
    },
@@ -2227,10 +1639,6 @@
    {
     "form": "a apporté",
     "tense": "passé composé"
-   },
-   {
-    "form": "apportait",
-    "tense": "imparfait"
    },
    {
     "form": "allons apporter",
@@ -2261,10 +1669,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "allions",
-    "tense": "imparfait"
-   },
-   {
     "form": "allez aller",
     "tense": "mauvaise personne"
    },
@@ -2291,10 +1695,6 @@
    {
     "form": "a ouvert",
     "tense": "passé composé"
-   },
-   {
-    "form": "ouvrait",
-    "tense": "imparfait"
    },
    {
     "form": "allons ouvrir",
@@ -2325,10 +1725,6 @@
     "tense": "passé composé"
    },
    {
-    "form": "partait",
-    "tense": "imparfait"
-   },
-   {
     "form": "allons partir",
     "tense": "mauvaise personne"
    },
@@ -2355,10 +1751,6 @@
    {
     "form": "avez payé",
     "tense": "passé composé"
-   },
-   {
-    "form": "payiez",
-    "tense": "imparfait"
    },
    {
     "form": "vont payer",

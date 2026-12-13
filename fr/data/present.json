@@ -577,10 +577,10 @@
  },
  {
   "id": 20019,
-  "source": "Pharmacy",
-  "text": "Je ___ courir : j'ai mal au genou.",
+  "source": "Invitation",
+  "text": "Désolé, je ___ venir ce soir.",
   "infinitive": "pouvoir",
-  "english": "I cannot run: my knee hurts.",
+  "english": "Sorry, I cannot come tonight.",
   "answers": [
    {
     "form": "ne peux pas",
@@ -897,10 +897,10 @@
  },
  {
   "id": 20029,
-  "source": "Pasta dinner",
-  "text": "Tu ___ au dîner de pâtes ce soir ?",
+  "source": "Restaurant",
+  "text": "Tu ___ au restaurant avec nous ce soir ?",
   "infinitive": "venir",
-  "english": "Are you coming to the pasta dinner tonight?",
+  "english": "Are you coming to the restaurant with us tonight?",
   "answers": [
    {
     "form": "viens",
@@ -1278,38 +1278,6 @@
    }
   ],
   "explanation": "vous mettez. Verbs like mettre are also behind 'permettre' and 'promettre'."
- },
- {
-  "id": 20041,
-  "source": "Directions",
-  "text": "Ils ___ au bord de la Seine.",
-  "infinitive": "courir",
-  "english": "They run along the banks of the Seine.",
-  "answers": [
-   {
-    "form": "courent",
-    "tense": "présent"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "cours",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "court",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "courons",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "courez",
-    "tense": "mauvaise personne"
-   }
-  ],
-  "explanation": "ils courent = corren. A famous running route in Paris."
  },
  {
   "id": 20042,
@@ -4638,102 +4606,6 @@
    }
   ],
   "explanation": "nous nous levons."
- },
- {
-  "id": 20146,
-  "source": "Hotel",
-  "text": "Après le dîner, je ___ à l'hôtel.",
-  "infinitive": "se reposer",
-  "english": "After dinner I rest at the hotel.",
-  "answers": [
-   {
-    "form": "me repose",
-    "tense": "présent"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "te reposes",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "se repose",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "nous reposons",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "vous reposez",
-    "tense": "mauvaise personne"
-   }
-  ],
-  "explanation": "se reposer = descansar. je me repose."
- },
- {
-  "id": 20147,
-  "source": "Hotel",
-  "text": "Tu ___ un peu avant le dîner ?",
-  "infinitive": "se reposer",
-  "english": "Are you resting a bit before dinner?",
-  "answers": [
-   {
-    "form": "te reposes",
-    "tense": "présent"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "se repose",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "nous reposons",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "vous reposez",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "se reposent",
-    "tense": "mauvaise personne"
-   }
-  ],
-  "explanation": "tu te reposes."
- },
- {
-  "id": 20148,
-  "source": "Hotel",
-  "text": "Elle ___ sur le canapé.",
-  "infinitive": "se reposer",
-  "english": "She rests on the sofa.",
-  "answers": [
-   {
-    "form": "se repose",
-    "tense": "présent"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "nous reposons",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "vous reposez",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "se reposent",
-    "tense": "mauvaise personne"
-   },
-   {
-    "form": "me repose",
-    "tense": "mauvaise personne"
-   }
-  ],
-  "explanation": "elle se repose."
  },
  {
   "id": 20149,

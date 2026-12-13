@@ -10,8 +10,8 @@
    "he",
    "we"
   ],
-  "example": "Je suis espagnol et je cours demain.",
-  "example_en": "I am Spanish and I am running tomorrow.",
+  "example": "Je suis espagnol et j'habite à Madrid.",
+  "example_en": "I am Spanish and I live in Madrid.",
   "note": "≈ yo. It becomes j' before a vowel: j'ai, j'habite."
  },
  {
@@ -115,69 +115,69 @@
    "she",
    "we"
   ],
-  "example": "Elles courent ensemble.",
-  "example_en": "They run together.",
+  "example": "Elles mangent ensemble.",
+  "example_en": "They eat together.",
   "note": "≈ ellas, only for all-female groups."
  },
  {
   "id": 21009,
   "book": "A1 · Common words 1",
-  "term": "on",
-  "pos": "pronoun",
-  "en": "we / one / people (informal)",
+  "term": "On va au musée ?",
+  "pos": "sentence",
+  "en": "Shall we go to the museum?",
   "distractors": [
-   "they (feminine)",
-   "you (formal)",
-   "I"
+   "Is he going to the museum?",
+   "Are they going to the museum?",
+   "Are you going to the museum?"
   ],
-  "example": "On mange ici ou on rentre ?",
-  "example_en": "Shall we eat here or go home?",
-  "note": "Very common in speech for 'nous'. It takes the il/elle verb form: on va, on est."
+  "example": "On mange ici ?",
+  "example_en": "Shall we eat here?",
+  "note": "'on' is very common in speech for 'nous'. It takes the il/elle verb form: on va, on est. Key word: on."
  },
  {
   "id": 21010,
   "book": "A1 · Common words 1",
-  "term": "le / la",
-  "pos": "article",
-  "en": "the",
+  "term": "La boulangerie ouvre à sept heures.",
+  "pos": "sentence",
+  "en": "The bakery opens at seven o'clock.",
   "distractors": [
-   "a",
-   "some",
-   "this"
+   "A bakery opens at seven o'clock.",
+   "This bakery opens at seven o'clock.",
+   "My bakery opens at seven o'clock."
   ],
-  "example": "La boulangerie ouvre à sept heures.",
-  "example_en": "The bakery opens at seven o'clock.",
-  "note": "≈ el / la. Le = masculine, la = feminine; both become l' before a vowel."
+  "example": "Le train est en retard.",
+  "example_en": "The train is late.",
+  "note": "≈ el / la. Le = masculine, la = feminine; both become l' before a vowel. Key word: la."
  },
  {
   "id": 21011,
   "book": "A1 · Common words 1",
-  "term": "un / une",
-  "pos": "article",
-  "en": "a / an",
+  "term": "Je voudrais un café, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "I would like a coffee, please.",
   "distractors": [
-   "the",
-   "some",
-   "this"
+   "I would like the coffee, please.",
+   "I would like this coffee, please.",
+   "I would like my coffee, please."
   ],
-  "example": "Je voudrais un café, s'il vous plaît.",
-  "example_en": "I would like a coffee, please.",
-  "note": "≈ un / una. Also means 'one' when counting."
+  "example": "Elle a une sœur.",
+  "example_en": "She has a sister.",
+  "note": "≈ un / una. Un = masculine, une = feminine. Key word: un."
  },
  {
   "id": 21012,
   "book": "A1 · Common words 1",
-  "term": "des",
-  "pos": "article",
-  "en": "some (plural 'a')",
+  "term": "Nous mangeons des croissants.",
+  "pos": "sentence",
+  "en": "We are eating some croissants.",
   "distractors": [
-   "the (singular)",
-   "my",
-   "this"
+   "We are eating the croissants.",
+   "We are eating all the croissants.",
+   "We are eating no croissants."
   ],
   "example": "Il y a des pâtes ce soir.",
   "example_en": "There is pasta tonight.",
-  "note": "No Spanish equivalent: 'unos' is optional in Spanish but des is almost always required in French."
+  "note": "'des' = some, with plural nouns. English often leaves it out; Spanish too (comemos croissants). Key word: des."
  },
  {
   "id": 21013,
@@ -250,8 +250,8 @@
    "my",
    "their"
   ],
-  "example": "Votre chambre est au troisième étage.",
-  "example_en": "Your room is on the third floor.",
+  "example": "Votre café est sur la table.",
+  "example_en": "Your coffee is on the table.",
   "note": "≈ su (de usted) / vuestro. Plural: vos."
  },
  {
@@ -272,617 +272,617 @@
  {
   "id": 21019,
   "book": "A1 · Common words 1",
-  "term": "être",
-  "pos": "verb",
-  "en": "to be",
+  "term": "Nous sommes à Paris.",
+  "pos": "sentence",
+  "en": "We are in Paris.",
   "distractors": [
-   "to have",
-   "to go",
-   "to become"
+   "We are going to Paris.",
+   "We live in Paris.",
+   "We are leaving Paris."
   ],
-  "example": "Je suis prêt pour le dîner.",
-  "example_en": "I am ready for dinner.",
-  "note": "One verb for both ser and estar: je suis = soy / estoy."
+  "example": "Il est huit heures.",
+  "example_en": "It is eight o'clock.",
+  "note": "≈ ser / estar in one verb: je suis, tu es, il est, nous sommes. Key word: sommes (être)."
  },
  {
   "id": 21020,
   "book": "A1 · Common words 1",
-  "term": "avoir",
-  "pos": "verb",
-  "en": "to have",
+  "term": "J'ai une réservation à l'hôtel.",
+  "pos": "sentence",
+  "en": "I have a reservation at the hotel.",
   "distractors": [
-   "to be",
-   "to go",
-   "to do"
+   "I want a reservation at the hotel.",
+   "I make a reservation at the hotel.",
+   "I cancel my reservation at the hotel."
   ],
-  "example": "J'ai une réservation à l'hôtel.",
-  "example_en": "I have a reservation at the hotel.",
-  "note": "≈ haber / tener. Used for age and states: j'ai faim, j'ai vingt ans."
+  "example": "Nous avons deux enfants.",
+  "example_en": "We have two children.",
+  "note": "≈ tener. Also used for age: j'ai vingt ans. Key word: ai (avoir)."
  },
  {
   "id": 21021,
   "book": "A1 · Common words 1",
-  "term": "aller",
-  "pos": "verb",
-  "en": "to go",
+  "term": "Nous allons au restaurant.",
+  "pos": "sentence",
+  "en": "We are going to the restaurant.",
   "distractors": [
-   "to come",
-   "to stay",
-   "to leave"
+   "We are at the restaurant.",
+   "We are leaving the restaurant.",
+   "We work at the restaurant."
   ],
-  "example": "Nous allons au restaurant en métro.",
-  "example_en": "We go to the restaurant by metro.",
-  "note": "≈ ir. Used for the near future: je vais courir = voy a correr."
+  "example": "Je vais à la gare.",
+  "example_en": "I am going to the station.",
+  "note": "≈ ir: je vais, tu vas, il va, nous allons. Key word: allons (aller)."
  },
  {
   "id": 21022,
   "book": "A1 · Common words 1",
-  "term": "faire",
-  "pos": "verb",
-  "en": "to do / to make",
+  "term": "Il fait beau aujourd'hui.",
+  "pos": "sentence",
+  "en": "The weather is nice today.",
   "distractors": [
-   "to say",
-   "to take",
-   "to put"
+   "He is doing a nice job today.",
+   "He is making a nice cake today.",
+   "He is nice to me today."
   ],
-  "example": "Il fait beau aujourd'hui.",
-  "example_en": "The weather is nice today.",
-  "note": "≈ hacer. Weather uses faire: il fait froid."
+  "example": "Je fais un gâteau.",
+  "example_en": "I am making a cake.",
+  "note": "'faire' = to do / to make, but il fait beau / il fait froid are set phrases for the weather (≈ hace buen tiempo). Key word: fait."
  },
  {
   "id": 21023,
   "book": "A1 · Common words 1",
-  "term": "pouvoir",
-  "pos": "verb",
-  "en": "to be able to / can",
+  "term": "Je peux payer par carte ?",
+  "pos": "sentence",
+  "en": "Can I pay by card?",
   "distractors": [
-   "to want",
-   "to know",
-   "to have to"
+   "Do I have to pay by card?",
+   "Do I want to pay by card?",
+   "Do I know how to pay by card?"
   ],
-  "example": "Je peux payer par carte ?",
-  "example_en": "Can I pay by card?",
-  "note": "≈ poder."
+  "example": "Nous pouvons entrer ?",
+  "example_en": "Can we go in?",
+  "note": "≈ poder. Key word: peux (pouvoir)."
  },
  {
   "id": 21024,
   "book": "A1 · Common words 1",
-  "term": "vouloir",
-  "pos": "verb",
-  "en": "to want",
+  "term": "Vous voulez un café ?",
+  "pos": "sentence",
+  "en": "Do you want a coffee?",
   "distractors": [
-   "to be able to",
-   "to know",
-   "to give"
+   "Do you have a coffee?",
+   "Do you like coffee?",
+   "Can you make a coffee?"
   ],
-  "example": "Vous voulez un café ?",
-  "example_en": "Do you want a coffee?",
-  "note": "≈ querer, but 'querer' as love is 'aimer' in French. 'Je voudrais' = quisiera."
+  "example": "Je veux de l'eau.",
+  "example_en": "I want some water.",
+  "note": "≈ querer. 'Je voudrais' (I would like) is more polite. Key word: voulez (vouloir)."
  },
  {
   "id": 21025,
   "book": "A1 · Common words 1",
-  "term": "savoir",
-  "pos": "verb",
-  "en": "to know (a fact / how to)",
+  "term": "Je ne sais pas où est la gare.",
+  "pos": "sentence",
+  "en": "I do not know where the station is.",
   "distractors": [
-   "to see",
-   "to taste",
-   "to take"
+   "I am asking where the station is.",
+   "I do not see where the station is.",
+   "I do not say where the station is."
   ],
-  "example": "Je ne sais pas où est la gare.",
-  "example_en": "I do not know where the station is.",
-  "note": "≈ saber. For people and places French uses 'connaître'."
+  "example": "Tu sais parler français ?",
+  "example_en": "Can you speak French? (Do you know how to speak French?)",
+  "note": "≈ saber (a fact or a skill). For people and places use 'connaître'. Key word: sais (savoir)."
  },
  {
   "id": 21026,
   "book": "A1 · Common words 1",
-  "term": "voir",
-  "pos": "verb",
-  "en": "to see",
+  "term": "Tu vois la tour Eiffel ?",
+  "pos": "sentence",
+  "en": "Do you see the Eiffel Tower?",
   "distractors": [
-   "to want",
-   "to come",
-   "to say"
+   "Do you visit the Eiffel Tower?",
+   "Do you want the Eiffel Tower?",
+   "Do you know the Eiffel Tower?"
   ],
-  "example": "Tu vois la tour Eiffel ?",
-  "example_en": "Do you see the Eiffel Tower?",
-  "note": "≈ ver."
+  "example": "Je vois un taxi.",
+  "example_en": "I see a taxi.",
+  "note": "≈ ver. Key word: vois (voir)."
  },
  {
   "id": 21027,
   "book": "A1 · Common words 1",
-  "term": "prendre",
-  "pos": "verb",
-  "en": "to take / to have (food)",
+  "term": "Je prends le métro tous les jours.",
+  "pos": "sentence",
+  "en": "I take the metro every day.",
   "distractors": [
-   "to give",
-   "to put",
-   "to bring"
+   "I leave the metro every day.",
+   "I want the metro every day.",
+   "I find the metro every day."
   ],
-  "example": "Je prends le métro tous les jours.",
-  "example_en": "I take the metro every day.",
-  "note": "≈ tomar / coger. Also used for food and drink: je prends un café."
+  "example": "Je prends un café.",
+  "example_en": "I am having a coffee.",
+  "note": "≈ tomar / coger. Also used for food and drink (prendre un café). Key word: prends (prendre)."
  },
  {
   "id": 21028,
   "book": "A1 · Common words 1",
-  "term": "venir",
-  "pos": "verb",
-  "en": "to come",
+  "term": "Tu viens au dîner ce soir ?",
+  "pos": "sentence",
+  "en": "Are you coming to dinner tonight?",
   "distractors": [
-   "to go",
-   "to leave",
-   "to stay"
+   "Are you going to dinner tonight?",
+   "Are you making dinner tonight?",
+   "Are you paying for dinner tonight?"
   ],
-  "example": "Tu viens au dîner ce soir ?",
-  "example_en": "Are you coming to dinner tonight?",
-  "note": "≈ venir."
+  "example": "Elle vient de Londres.",
+  "example_en": "She comes from London.",
+  "note": "≈ venir. Key word: viens (venir)."
  },
  {
   "id": 21029,
   "book": "A1 · Common words 1",
-  "term": "dire",
-  "pos": "verb",
-  "en": "to say / to tell",
+  "term": "Je dis bonjour au serveur.",
+  "pos": "sentence",
+  "en": "I say hello to the waiter.",
   "distractors": [
-   "to do",
-   "to see",
-   "to eat"
+   "I wave to the waiter.",
+   "I call the waiter.",
+   "I thank the waiter."
   ],
-  "example": "Je dis bonjour au serveur.",
-  "example_en": "I say hello to the waiter.",
-  "note": "≈ decir."
+  "example": "Il dit non.",
+  "example_en": "He says no.",
+  "note": "≈ decir. Key word: dis (dire)."
  },
  {
   "id": 21030,
   "book": "A1 · Common words 1",
-  "term": "mettre",
-  "pos": "verb",
-  "en": "to put / to put on",
+  "term": "Je mets mon pull : il fait froid.",
+  "pos": "sentence",
+  "en": "I put on my sweater: it is cold.",
   "distractors": [
-   "to take",
-   "to see",
-   "to give"
+   "I take off my sweater: it is cold.",
+   "I buy my sweater: it is cold.",
+   "I forget my sweater: it is cold."
   ],
-  "example": "Je mets mon pull : il fait froid.",
-  "example_en": "I put on my sweater: it is cold.",
-  "note": "≈ poner / meter. Also 'to put on' clothes."
+  "example": "Je mets le sac sur la chaise.",
+  "example_en": "I put the bag on the chair.",
+  "note": "≈ poner / ponerse. Key word: mets (mettre)."
  },
  {
   "id": 21031,
   "book": "A1 · Common words 1",
-  "term": "donner",
-  "pos": "verb",
-  "en": "to give",
+  "term": "Je te donne mon numéro.",
+  "pos": "sentence",
+  "en": "I give you my number.",
   "distractors": [
-   "to take",
-   "to ask",
-   "to find"
+   "I ask you for my number.",
+   "I take your number.",
+   "I forget my number."
   ],
-  "example": "Je te donne mon numéro.",
-  "example_en": "I give you my number.",
-  "note": "≈ donar (but 'dar' in everyday Spanish)."
+  "example": "Elle donne le menu au client.",
+  "example_en": "She gives the menu to the customer.",
+  "note": "≈ dar. Key word: donne (donner)."
  },
  {
   "id": 21032,
   "book": "A1 · Common words 1",
-  "term": "parler",
-  "pos": "verb",
-  "en": "to speak / to talk",
+  "term": "Vous parlez anglais ?",
+  "pos": "sentence",
+  "en": "Do you speak English?",
   "distractors": [
-   "to eat",
-   "to listen",
-   "to ask"
+   "Do you learn English?",
+   "Do you understand English?",
+   "Do you write English?"
   ],
-  "example": "Vous parlez anglais ?",
-  "example_en": "Do you speak English?",
-  "note": "≈ hablar (parlar in Catalan / Italian)."
+  "example": "Je parle un peu espagnol.",
+  "example_en": "I speak a little Spanish.",
+  "note": "≈ hablar. Key word: parlez (parler)."
  },
  {
   "id": 21033,
   "book": "A1 · Common words 1",
-  "term": "aimer",
-  "pos": "verb",
-  "en": "to like / to love",
+  "term": "J'aime beaucoup Paris.",
+  "pos": "sentence",
+  "en": "I like Paris a lot.",
   "distractors": [
-   "to need",
-   "to want",
-   "to hate"
+   "I visit Paris a lot.",
+   "I leave Paris a lot.",
+   "I know Paris well."
   ],
-  "example": "J'aime beaucoup Paris.",
-  "example_en": "I like Paris a lot.",
-  "note": "≈ amar, but also 'gustar': j'aime le pain = me gusta el pan."
+  "example": "Il n'aime pas le thé.",
+  "example_en": "He does not like tea.",
+  "note": "≈ gustar / querer. J'aime = I like; je t'aime = I love you. Key word: aime (aimer)."
  },
  {
   "id": 21034,
   "book": "A1 · Common words 1",
-  "term": "et",
-  "pos": "conjunction",
-  "en": "and",
+  "term": "Du pain et du fromage, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "Some bread and cheese, please.",
   "distractors": [
-   "or",
-   "but",
-   "so"
+   "Some bread or cheese, please.",
+   "Some bread without cheese, please.",
+   "Some bread, but no cheese, please."
   ],
-  "example": "Du pain et du fromage, s'il vous plaît.",
-  "example_en": "Bread and cheese, please.",
-  "note": "≈ y. The t is silent."
+  "example": "Mon frère et ma sœur sont ici.",
+  "example_en": "My brother and my sister are here.",
+  "note": "≈ y. Key word: et."
  },
  {
   "id": 21035,
   "book": "A1 · Common words 1",
-  "term": "ou",
-  "pos": "conjunction",
-  "en": "or",
+  "term": "Tu veux du thé ou du café ?",
+  "pos": "sentence",
+  "en": "Do you want tea or coffee?",
   "distractors": [
-   "and",
-   "but",
-   "where"
+   "Do you want tea and coffee?",
+   "Do you want tea with coffee?",
+   "Do you want tea but not coffee?"
   ],
-  "example": "Tu veux du thé ou du café ?",
-  "example_en": "Do you want tea or coffee?",
-  "note": "≈ o. Do not confuse with 'où' (where), which has an accent."
+  "example": "Ici ou à emporter ?",
+  "example_en": "For here or to take away?",
+  "note": "≈ o. Key word: ou."
  },
  {
   "id": 21036,
   "book": "A1 · Common words 1",
-  "term": "mais",
-  "pos": "conjunction",
-  "en": "but",
+  "term": "Je suis fatigué, mais content.",
+  "pos": "sentence",
+  "en": "I am tired, but happy.",
   "distractors": [
-   "more",
-   "and",
-   "so"
+   "I am tired, so I am happy.",
+   "I am tired because I am happy.",
+   "I am tired, then happy."
   ],
-  "example": "Je suis fatigué, mais content.",
-  "example_en": "I am tired, but happy.",
-  "note": "≈ pero. FALSE FRIEND: mais is not 'más' (more = plus)."
+  "example": "Il est petit, mais très bon.",
+  "example_en": "It is small, but very good.",
+  "note": "≈ pero (not 'mais' = más). Key word: mais."
  },
  {
   "id": 21037,
   "book": "A1 · Common words 1",
-  "term": "donc",
-  "pos": "conjunction",
-  "en": "so / therefore",
+  "term": "Il pleut, donc je prends un taxi.",
+  "pos": "sentence",
+  "en": "It is raining, so I take a taxi.",
   "distractors": [
-   "but",
-   "because",
-   "or"
+   "It is raining, but I take a taxi.",
+   "It is raining because I take a taxi.",
+   "It is raining, or I take a taxi."
   ],
-  "example": "Il pleut, donc je prends un taxi.",
-  "example_en": "It is raining, so I take a taxi.",
-  "note": "≈ así que / luego."
+  "example": "Il est tard, donc on rentre.",
+  "example_en": "It is late, so we go home.",
+  "note": "≈ así que / por eso. Key word: donc."
  },
  {
   "id": 21038,
   "book": "A1 · Common words 1",
-  "term": "parce que",
-  "pos": "conjunction",
-  "en": "because",
+  "term": "Je reste ici parce que je suis fatigué.",
+  "pos": "sentence",
+  "en": "I stay here because I am tired.",
   "distractors": [
-   "so",
-   "although",
-   "but"
+   "I stay here, but I am tired.",
+   "I stay here when I am tired.",
+   "I stay here until I am tired."
   ],
-  "example": "Je reste ici parce que je suis fatigué.",
-  "example_en": "I stay here because I am tired.",
-  "note": "≈ porque. Answers 'pourquoi ?' (why)."
+  "example": "Je mange parce que j'ai faim.",
+  "example_en": "I eat because I am hungry.",
+  "note": "≈ porque (not 'por qué' = pourquoi). Key word: parce que."
  },
  {
   "id": 21039,
   "book": "A1 · Common words 1",
-  "term": "pour",
-  "pos": "preposition",
-  "en": "for / in order to",
+  "term": "Ce café est pour toi.",
+  "pos": "sentence",
+  "en": "This coffee is for you.",
   "distractors": [
-   "with",
-   "without",
-   "against"
+   "This coffee is from you.",
+   "This coffee is with you.",
+   "This coffee is without you."
   ],
-  "example": "Ce café est pour toi.",
-  "example_en": "This coffee is for you.",
-  "note": "≈ para / por."
+  "example": "Une table pour deux, s'il vous plaît.",
+  "example_en": "A table for two, please.",
+  "note": "≈ para / por. Key word: pour."
  },
  {
   "id": 21040,
   "book": "A1 · Common words 1",
-  "term": "avec",
-  "pos": "preposition",
-  "en": "with",
+  "term": "Je mange avec mes amis.",
+  "pos": "sentence",
+  "en": "I eat with my friends.",
   "distractors": [
-   "without",
-   "for",
-   "at"
+   "I eat without my friends.",
+   "I eat after my friends.",
+   "I eat like my friends."
   ],
-  "example": "Je mange avec mes amis.",
-  "example_en": "I eat with my friends.",
-  "note": "≈ con."
+  "example": "Un café avec du lait, s'il vous plaît.",
+  "example_en": "A coffee with milk, please.",
+  "note": "≈ con. Key word: avec."
  },
  {
   "id": 21041,
   "book": "A1 · Common words 1",
-  "term": "sans",
-  "pos": "preposition",
-  "en": "without",
+  "term": "Un café sans sucre, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "A coffee without sugar, please.",
   "distractors": [
-   "with",
-   "for",
-   "before"
+   "A coffee with sugar, please.",
+   "A coffee for sugar, please.",
+   "A coffee before sugar, please."
   ],
-  "example": "Un café sans sucre, s'il vous plaît.",
-  "example_en": "A coffee without sugar, please.",
-  "note": "≈ sin."
+  "example": "Un thé sans lait, s'il vous plaît.",
+  "example_en": "A tea without milk, please.",
+  "note": "≈ sin. Key word: sans."
  },
  {
   "id": 21042,
   "book": "A1 · Common words 1",
-  "term": "dans",
-  "pos": "preposition",
-  "en": "in / inside",
+  "term": "Mon passeport est dans le sac.",
+  "pos": "sentence",
+  "en": "My passport is in the bag.",
   "distractors": [
-   "on",
-   "under",
-   "behind"
+   "My passport is on the bag.",
+   "My passport is under the bag.",
+   "My passport is behind the bag."
   ],
-  "example": "Mon passeport est dans le sac.",
-  "example_en": "My passport is in the bag.",
-  "note": "≈ dentro de / en."
+  "example": "Nous sommes dans un petit hôtel.",
+  "example_en": "We are in a small hotel.",
+  "note": "≈ en / dentro de. Key word: dans."
  },
  {
   "id": 21043,
   "book": "A1 · Common words 1",
-  "term": "sur",
-  "pos": "preposition",
-  "en": "on / onto",
+  "term": "Le plan est sur la table.",
+  "pos": "sentence",
+  "en": "The map is on the table.",
   "distractors": [
-   "in",
-   "under",
-   "between"
+   "The map is under the table.",
+   "The map is in the table.",
+   "The map is behind the table."
   ],
-  "example": "Le plan est sur la table.",
-  "example_en": "The map is on the table.",
-  "note": "≈ sobre."
+  "example": "Mon sac est sur la chaise.",
+  "example_en": "My bag is on the chair.",
+  "note": "≈ sobre / en. Key word: sur."
  },
  {
   "id": 21044,
   "book": "A1 · Common words 1",
-  "term": "sous",
-  "pos": "preposition",
-  "en": "under",
+  "term": "Le sac est sous la chaise.",
+  "pos": "sentence",
+  "en": "The bag is under the chair.",
   "distractors": [
-   "on",
-   "behind",
-   "in front of"
+   "The bag is on the chair.",
+   "The bag is behind the chair.",
+   "The bag is in front of the chair."
   ],
-  "example": "Le sac est sous la chaise.",
-  "example_en": "The bag is under the chair.",
-  "note": "≈ bajo / debajo de."
+  "example": "Le chat est sous la table.",
+  "example_en": "The cat is under the table.",
+  "note": "≈ bajo / debajo de. Key word: sous."
  },
  {
   "id": 21045,
   "book": "A1 · Common words 1",
-  "term": "à",
-  "pos": "preposition",
-  "en": "to / at / in",
+  "term": "Je suis à Paris.",
+  "pos": "sentence",
+  "en": "I am in Paris.",
   "distractors": [
-   "from",
-   "with",
-   "for"
+   "I am from Paris.",
+   "I am near Paris.",
+   "I am outside Paris."
   ],
-  "example": "Je suis à Paris depuis dimanche.",
-  "example_en": "I have been in Paris since Sunday.",
-  "note": "≈ a / en. Contracts: à + le = au, à + les = aux."
+  "example": "Nous allons à la gare.",
+  "example_en": "We are going to the station.",
+  "note": "'à' covers in / at / to with places (à Paris, à la gare); ≈ en / a. Key word: à."
  },
  {
   "id": 21046,
   "book": "A1 · Common words 1",
-  "term": "de",
-  "pos": "preposition",
-  "en": "of / from",
+  "term": "Je viens de Madrid.",
+  "pos": "sentence",
+  "en": "I come from Madrid.",
   "distractors": [
-   "to",
-   "with",
-   "for"
+   "I am going to Madrid.",
+   "I live in Madrid.",
+   "I am arriving in Madrid."
   ],
-  "example": "Je viens de Madrid.",
-  "example_en": "I come from Madrid.",
-  "note": "≈ de. Contracts: de + le = du, de + les = des."
+  "example": "Le sac de Marie est ici.",
+  "example_en": "Marie's bag is here.",
+  "note": "≈ de. Also shows belonging: le sac de Marie. Key word: de."
  },
  {
   "id": 21047,
   "book": "A1 · Common words 1",
-  "term": "chez",
-  "pos": "preposition",
-  "en": "at the home of / at (someone's)",
+  "term": "Nous dînons chez Léa ce soir.",
+  "pos": "sentence",
+  "en": "We are having dinner at Léa's place tonight.",
   "distractors": [
-   "in front of",
-   "near",
-   "without"
+   "We are having dinner after Léa tonight.",
+   "We are having dinner for Léa tonight.",
+   "We are having dinner without Léa tonight."
   ],
-  "example": "Nous dînons chez Léa ce soir.",
-  "example_en": "We are having dinner at Léa's tonight.",
-  "note": "No single Spanish word; ≈ 'en casa de'. Chez moi = en mi casa."
+  "example": "Je rentre chez moi.",
+  "example_en": "I am going home.",
+  "note": "≈ en casa de. No single English or Spanish word. Key word: chez."
  },
  {
   "id": 21048,
   "book": "A1 · Common words 1",
-  "term": "devant",
-  "pos": "preposition",
-  "en": "in front of",
+  "term": "Rendez-vous devant la gare à midi.",
+  "pos": "sentence",
+  "en": "Let's meet in front of the station at noon.",
   "distractors": [
-   "behind",
-   "between",
-   "after"
+   "Let's meet behind the station at noon.",
+   "Let's meet inside the station at noon.",
+   "Let's meet far from the station at noon."
   ],
-  "example": "Rendez-vous devant la gare à midi.",
-  "example_en": "Meet in front of the station at noon.",
-  "note": "≈ delante de."
+  "example": "Le taxi est devant l'hôtel.",
+  "example_en": "The taxi is in front of the hotel.",
+  "note": "≈ delante de. Key word: devant."
  },
  {
   "id": 21049,
   "book": "A1 · Common words 1",
-  "term": "derrière",
-  "pos": "preposition",
-  "en": "behind",
+  "term": "Le café est derrière l'hôtel.",
+  "pos": "sentence",
+  "en": "The café is behind the hotel.",
   "distractors": [
-   "in front of",
-   "under",
-   "between"
+   "The café is in front of the hotel.",
+   "The café is inside the hotel.",
+   "The café is far from the hotel."
   ],
-  "example": "Le café est derrière l'hôtel.",
-  "example_en": "The café is behind the hotel.",
-  "note": "≈ detrás de."
+  "example": "Le sac est derrière la porte.",
+  "example_en": "The bag is behind the door.",
+  "note": "≈ detrás de. Key word: derrière."
  },
  {
   "id": 21050,
   "book": "A1 · Common words 1",
-  "term": "entre",
-  "pos": "preposition",
-  "en": "between",
+  "term": "Le café est entre la banque et la gare.",
+  "pos": "sentence",
+  "en": "The café is between the bank and the station.",
   "distractors": [
-   "behind",
-   "inside",
-   "during"
+   "The café is behind the bank and the station.",
+   "The café is in front of the bank and the station.",
+   "The café is far from the bank and the station."
   ],
-  "example": "Le café est entre la banque et la gare.",
-  "example_en": "The café is between the bank and the station.",
-  "note": "≈ entre."
+  "example": "La gare est entre l'hôtel et le parc.",
+  "example_en": "The station is between the hotel and the park.",
+  "note": "≈ entre. Key word: entre."
  },
  {
   "id": 21051,
   "book": "A1 · Common words 1",
-  "term": "après",
-  "pos": "preposition",
-  "en": "after",
+  "term": "Après le dîner, nous marchons.",
+  "pos": "sentence",
+  "en": "After dinner, we walk.",
   "distractors": [
-   "before",
-   "during",
-   "since"
+   "Before dinner, we walk.",
+   "During dinner, we walk.",
+   "Without dinner, we walk."
   ],
-  "example": "Après le dîner, je dors.",
-  "example_en": "After dinner I sleep.",
-  "note": "≈ después de."
+  "example": "Je mange après le film.",
+  "example_en": "I eat after the film.",
+  "note": "≈ después de. Key word: après."
  },
  {
   "id": 21052,
   "book": "A1 · Common words 1",
-  "term": "avant",
-  "pos": "preposition",
-  "en": "before",
+  "term": "Avant le dîner, je prends un café.",
+  "pos": "sentence",
+  "en": "Before dinner, I have a coffee.",
   "distractors": [
-   "after",
-   "during",
-   "until"
+   "After dinner, I have a coffee.",
+   "During dinner, I have a coffee.",
+   "Without dinner, I have a coffee."
   ],
-  "example": "Avant le dîner, je prends un café.",
-  "example_en": "Before dinner I have a coffee.",
-  "note": "≈ antes de."
+  "example": "Le musée ouvre avant dix heures.",
+  "example_en": "The museum opens before ten o'clock.",
+  "note": "≈ antes de. Key word: avant."
  },
  {
   "id": 21053,
   "book": "A1 · Common words 1",
-  "term": "où",
-  "pos": "question word",
-  "en": "where",
+  "term": "Où allez-vous ?",
+  "pos": "sentence",
+  "en": "Where are you going?",
   "distractors": [
-   "when",
-   "how",
-   "why"
+   "When are you going?",
+   "Why are you going?",
+   "How are you going?"
   ],
   "example": "Où est la station de métro ?",
   "example_en": "Where is the metro station?",
-  "note": "≈ dónde. Accent on où; 'ou' without accent = or."
+  "note": "≈ dónde / adónde (not 'o' = ou). Key word: où."
  },
  {
   "id": 21054,
   "book": "A1 · Common words 1",
-  "term": "quand",
-  "pos": "question word",
-  "en": "when",
+  "term": "Quand est-ce que le train part ?",
+  "pos": "sentence",
+  "en": "When does the train leave?",
   "distractors": [
-   "where",
-   "why",
-   "how"
+   "Where does the train leave?",
+   "Why does the train leave?",
+   "How does the train leave?"
   ],
-  "example": "Quand est-ce que le train part ?",
-  "example_en": "When does the train leave?",
-  "note": "≈ cuándo."
+  "example": "Quand ouvre le musée ?",
+  "example_en": "When does the museum open?",
+  "note": "≈ cuándo. Key word: quand."
  },
  {
   "id": 21055,
   "book": "A1 · Common words 1",
-  "term": "comment",
-  "pos": "question word",
-  "en": "how",
+  "term": "Comment allez-vous ?",
+  "pos": "sentence",
+  "en": "How are you?",
   "distractors": [
-   "why",
-   "when",
-   "who"
+   "Where are you going?",
+   "Who are you?",
+   "When are you leaving?"
   ],
-  "example": "Comment allez-vous ?",
-  "example_en": "How are you?",
-  "note": "≈ cómo. 'Comment ça va ?' = ¿qué tal?"
+  "example": "Comment vous appelez-vous ?",
+  "example_en": "What is your name? (literally: how do you call yourself?)",
+  "note": "≈ cómo. Key word: comment."
  },
  {
   "id": 21056,
   "book": "A1 · Common words 1",
-  "term": "pourquoi",
-  "pos": "question word",
-  "en": "why",
+  "term": "Pourquoi tu pars ?",
+  "pos": "sentence",
+  "en": "Why are you leaving?",
   "distractors": [
-   "how",
-   "when",
-   "where"
+   "When are you leaving?",
+   "Where are you going?",
+   "How are you leaving?"
   ],
-  "example": "Pourquoi tu cours ?",
-  "example_en": "Why are you running?",
-  "note": "≈ por qué. The answer starts with 'parce que' (porque)."
+  "example": "Pourquoi êtes-vous en retard ?",
+  "example_en": "Why are you late?",
+  "note": "≈ por qué. The answer starts with 'parce que'. Key word: pourquoi."
  },
  {
   "id": 21057,
   "book": "A1 · Common words 1",
-  "term": "qui",
-  "pos": "question word",
-  "en": "who",
+  "term": "Qui est cette femme ?",
+  "pos": "sentence",
+  "en": "Who is this woman?",
   "distractors": [
-   "what",
-   "where",
-   "which"
+   "Where is this woman?",
+   "When is this woman here?",
+   "Why is this woman here?"
   ],
-  "example": "Qui est là ?",
-  "example_en": "Who is there?",
-  "note": "≈ quién."
+  "example": "Qui parle anglais ?",
+  "example_en": "Who speaks English?",
+  "note": "≈ quién. Key word: qui."
  },
  {
   "id": 21058,
   "book": "A1 · Common words 1",
-  "term": "combien",
-  "pos": "question word",
-  "en": "how much / how many",
+  "term": "Ça coûte combien ?",
+  "pos": "sentence",
+  "en": "How much does it cost?",
   "distractors": [
-   "what",
-   "how",
-   "when"
+   "How long does it take?",
+   "How far is it?",
+   "Who pays for it?"
   ],
-  "example": "Ça coûte combien ?",
-  "example_en": "How much does it cost?",
-  "note": "≈ cuánto."
+  "example": "Il y a combien de personnes ?",
+  "example_en": "How many people are there?",
+  "note": "≈ cuánto / cuántos. Key word: combien."
  },
  {
   "id": 21059,
   "book": "A1 · Common words 1",
-  "term": "quel / quelle",
-  "pos": "question word",
-  "en": "which / what",
+  "term": "Quel train prenez-vous ?",
+  "pos": "sentence",
+  "en": "Which train are you taking?",
   "distractors": [
-   "who",
-   "where",
-   "how"
+   "Who takes the train?",
+   "When are you taking the train?",
+   "Why are you taking the train?"
   ],
-  "example": "Quelle heure est-il ?",
-  "example_en": "What time is it?",
-  "note": "≈ qué / cuál. Quelle heure est-il? = ¿qué hora es?"
+  "example": "Quelle ville aimez-vous ?",
+  "example_en": "Which city do you like?",
+  "note": "≈ qué / cuál. Quel (masc.), quelle (fem.). Key word: quel."
  },
  {
   "id": 21060,
@@ -917,287 +917,287 @@
  {
   "id": 21062,
   "book": "A1 · Common words 1",
-  "term": "pas",
-  "pos": "adverb",
-  "en": "not (with ne)",
+  "term": "Je ne parle pas anglais.",
+  "pos": "sentence",
+  "en": "I do not speak English.",
   "distractors": [
-   "yes",
-   "never",
-   "very"
+   "I speak English.",
+   "I speak a little English.",
+   "I speak only English."
   ],
-  "example": "Je ne parle pas bien français.",
-  "example_en": "I do not speak French well.",
-  "note": "No Spanish pair: 'no' = 'ne ... pas', a two-part negation."
+  "example": "Il n'est pas là.",
+  "example_en": "He is not here.",
+  "note": "≈ no. French negation is two parts around the verb: ne ... pas. Key word: pas."
  },
  {
   "id": 21063,
   "book": "A1 · Common words 1",
-  "term": "très",
-  "pos": "adverb",
-  "en": "very",
+  "term": "Le café est très chaud.",
+  "pos": "sentence",
+  "en": "The coffee is very hot.",
   "distractors": [
-   "little",
-   "too",
-   "more"
+   "The coffee is not hot.",
+   "The coffee is a little hot.",
+   "The coffee is almost cold."
   ],
-  "example": "Le café est très chaud.",
-  "example_en": "The coffee is very hot.",
-  "note": "≈ muy."
+  "example": "Il est très tard.",
+  "example_en": "It is very late.",
+  "note": "≈ muy. Key word: très."
  },
  {
   "id": 21064,
   "book": "A1 · Common words 1",
-  "term": "beaucoup",
-  "pos": "adverb",
-  "en": "a lot",
+  "term": "Je mange beaucoup de pain.",
+  "pos": "sentence",
+  "en": "I eat a lot of bread.",
   "distractors": [
-   "never",
-   "little",
-   "too"
+   "I eat a little bread.",
+   "I eat no bread.",
+   "I eat the bread."
   ],
-  "example": "Je cours beaucoup en avril.",
-  "example_en": "I run a lot in April.",
-  "note": "≈ mucho. Say 'beaucoup de pain', not 'très de pain'."
+  "example": "Il y a beaucoup de monde.",
+  "example_en": "There are a lot of people.",
+  "note": "≈ mucho. Use 'beaucoup de' + noun (no article). Key word: beaucoup."
  },
  {
   "id": 21065,
   "book": "A1 · Common words 1",
-  "term": "un peu",
-  "pos": "adverb",
-  "en": "a little",
+  "term": "Je parle un peu français.",
+  "pos": "sentence",
+  "en": "I speak a little French.",
   "distractors": [
-   "a lot",
-   "too much",
-   "never"
+   "I speak a lot of French.",
+   "I speak only French.",
+   "I speak no French."
   ],
-  "example": "Je parle un peu français.",
-  "example_en": "I speak a little French.",
-  "note": "≈ un poco."
+  "example": "Un peu de lait, s'il vous plaît.",
+  "example_en": "A little milk, please.",
+  "note": "≈ un poco. Key word: un peu."
  },
  {
   "id": 21066,
   "book": "A1 · Common words 1",
-  "term": "trop",
-  "pos": "adverb",
-  "en": "too / too much",
+  "term": "Il y a trop de monde dans le métro.",
+  "pos": "sentence",
+  "en": "There are too many people in the metro.",
   "distractors": [
-   "very",
-   "little",
-   "enough"
+   "There are very few people in the metro.",
+   "There are no people in the metro.",
+   "There are some people in the metro."
   ],
-  "example": "Il y a trop de monde dans le métro.",
-  "example_en": "There are too many people on the metro.",
-  "note": "≈ demasiado."
+  "example": "C'est trop cher.",
+  "example_en": "It is too expensive.",
+  "note": "≈ demasiado. Key word: trop."
  },
  {
   "id": 21067,
   "book": "A1 · Common words 1",
-  "term": "plus",
-  "pos": "adverb",
-  "en": "more",
+  "term": "Il y a plus de monde le soir.",
+  "pos": "sentence",
+  "en": "There are more people in the evening.",
   "distractors": [
-   "less",
-   "very",
-   "never"
+   "There are fewer people in the evening.",
+   "There are no people in the evening.",
+   "There are too many people in the evening."
   ],
-  "example": "Je veux plus d'eau.",
-  "example_en": "I want more water.",
-  "note": "≈ más. FALSE FRIEND: mais (but) is not más. The s is silent before consonants."
+  "example": "Je voudrais plus de pain.",
+  "example_en": "I would like more bread.",
+  "note": "≈ más. Key word: plus."
  },
  {
   "id": 21068,
   "book": "A1 · Common words 1",
-  "term": "moins",
-  "pos": "adverb",
-  "en": "less / fewer",
+  "term": "Il y a moins de monde le matin.",
+  "pos": "sentence",
+  "en": "There are fewer people in the morning.",
   "distractors": [
-   "more",
-   "very",
-   "never"
+   "There are more people in the morning.",
+   "There are no people in the morning.",
+   "There are too many people in the morning."
   ],
-  "example": "Il y a moins de monde le matin.",
-  "example_en": "There are fewer people in the morning.",
-  "note": "≈ menos."
+  "example": "Je mange moins de pain.",
+  "example_en": "I eat less bread.",
+  "note": "≈ menos. Key word: moins."
  },
  {
   "id": 21069,
   "book": "A1 · Common words 1",
-  "term": "bien",
-  "pos": "adverb",
-  "en": "well / good",
+  "term": "Je dors bien à l'hôtel.",
+  "pos": "sentence",
+  "en": "I sleep well at the hotel.",
   "distractors": [
-   "badly",
-   "also",
-   "never"
+   "I sleep badly at the hotel.",
+   "I sleep a lot at the hotel.",
+   "I sleep little at the hotel."
   ],
-  "example": "Je dors bien à l'hôtel.",
-  "example_en": "I sleep well at the hotel.",
-  "note": "≈ bien. Opposite: mal (badly)."
+  "example": "Ça va bien, merci.",
+  "example_en": "I am fine, thank you.",
+  "note": "≈ bien. Key word: bien."
  },
  {
   "id": 21070,
   "book": "A1 · Common words 1",
-  "term": "toujours",
-  "pos": "adverb",
-  "en": "always / still",
+  "term": "Je prends toujours un café.",
+  "pos": "sentence",
+  "en": "I always have a coffee.",
   "distractors": [
-   "never",
-   "often",
-   "already"
+   "I never have a coffee.",
+   "I sometimes have a coffee.",
+   "I already have a coffee."
   ],
-  "example": "Je prends toujours le même café.",
-  "example_en": "I always have the same coffee.",
-  "note": "≈ siempre. Also 'still'."
+  "example": "Il est toujours en retard.",
+  "example_en": "He is always late.",
+  "note": "≈ siempre. Key word: toujours."
  },
  {
   "id": 21071,
   "book": "A1 · Common words 1",
-  "term": "jamais",
-  "pos": "adverb",
-  "en": "never / ever",
+  "term": "Je ne bois jamais de café le soir.",
+  "pos": "sentence",
+  "en": "I never drink coffee in the evening.",
   "distractors": [
-   "always",
-   "often",
-   "sometimes"
+   "I always drink coffee in the evening.",
+   "I often drink coffee in the evening.",
+   "I only drink coffee in the evening."
   ],
-  "example": "Je ne bois jamais de café le soir.",
-  "example_en": "I never drink coffee in the evening.",
-  "note": "≈ nunca / jamás. With ne: ne ... jamais."
+  "example": "Elle ne mange jamais de viande.",
+  "example_en": "She never eats meat.",
+  "note": "≈ nunca. 'ne ... jamais' goes around the verb. Key word: jamais."
  },
  {
   "id": 21072,
   "book": "A1 · Common words 1",
-  "term": "souvent",
-  "pos": "adverb",
-  "en": "often",
+  "term": "Je mange souvent des pâtes.",
+  "pos": "sentence",
+  "en": "I often eat pasta.",
   "distractors": [
-   "never",
-   "sometimes",
-   "already"
+   "I never eat pasta.",
+   "I always eat pasta.",
+   "I eat pasta tomorrow."
   ],
-  "example": "Je mange souvent des pâtes.",
-  "example_en": "I often eat pasta.",
-  "note": "≈ a menudo / con frecuencia."
+  "example": "Nous allons souvent au parc.",
+  "example_en": "We often go to the park.",
+  "note": "≈ a menudo. Key word: souvent."
  },
  {
   "id": 21073,
   "book": "A1 · Common words 1",
-  "term": "aujourd'hui",
-  "pos": "adverb",
-  "en": "today",
+  "term": "Aujourd'hui, je travaille.",
+  "pos": "sentence",
+  "en": "Today, I am working.",
   "distractors": [
-   "tomorrow",
-   "yesterday",
-   "tonight"
+   "Tomorrow, I am working.",
+   "Yesterday, I worked.",
+   "Often, I am working."
   ],
-  "example": "Aujourd'hui, il fait beau.",
-  "example_en": "Today the weather is nice.",
-  "note": "≈ hoy."
+  "example": "Aujourd'hui, c'est lundi.",
+  "example_en": "Today is Monday.",
+  "note": "≈ hoy. Key word: aujourd'hui."
  },
  {
   "id": 21074,
   "book": "A1 · Common words 1",
-  "term": "demain",
-  "pos": "adverb",
-  "en": "tomorrow",
+  "term": "Demain, je prends le train pour Lyon.",
+  "pos": "sentence",
+  "en": "Tomorrow, I am taking the train to Lyon.",
   "distractors": [
-   "today",
-   "yesterday",
-   "soon"
+   "Today, I am taking the train to Lyon.",
+   "Yesterday, I took the train to Lyon.",
+   "Often, I take the train to Lyon."
   ],
-  "example": "Demain, je prends le train pour Lyon.",
-  "example_en": "Tomorrow I take the train to Lyon.",
-  "note": "≈ mañana (the day after today, not the morning)."
+  "example": "À demain !",
+  "example_en": "See you tomorrow!",
+  "note": "≈ mañana. Key word: demain."
  },
  {
   "id": 21075,
   "book": "A1 · Common words 1",
-  "term": "hier",
-  "pos": "adverb",
-  "en": "yesterday",
+  "term": "Hier, j'ai visité le Louvre.",
+  "pos": "sentence",
+  "en": "Yesterday, I visited the Louvre.",
   "distractors": [
-   "tomorrow",
-   "today",
-   "last week"
+   "Tomorrow, I will visit the Louvre.",
+   "Today, I am visiting the Louvre.",
+   "Soon, I will visit the Louvre."
   ],
-  "example": "Hier, j'ai visité le Louvre.",
-  "example_en": "Yesterday I visited the Louvre.",
-  "note": "≈ ayer."
+  "example": "Hier, nous avons mangé des pâtes.",
+  "example_en": "Yesterday, we ate pasta.",
+  "note": "≈ ayer. Passé composé: j'ai visité. Key word: hier."
  },
  {
   "id": 21076,
   "book": "A1 · Common words 1",
-  "term": "maintenant",
-  "pos": "adverb",
-  "en": "now",
+  "term": "Maintenant, je suis prêt.",
+  "pos": "sentence",
+  "en": "Now I am ready.",
   "distractors": [
-   "soon",
-   "later",
-   "never"
+   "Soon I am ready.",
+   "Yesterday I was ready.",
+   "Always I am ready."
   ],
-  "example": "Maintenant, je suis prêt.",
-  "example_en": "Now I am ready.",
-  "note": "≈ ahora. NOT 'mantener'."
+  "example": "Je pars maintenant.",
+  "example_en": "I am leaving now.",
+  "note": "≈ ahora. Key word: maintenant."
  },
  {
   "id": 21077,
   "book": "A1 · Common words 1",
-  "term": "bientôt",
-  "pos": "adverb",
-  "en": "soon",
+  "term": "À bientôt !",
+  "pos": "sentence",
+  "en": "See you soon!",
   "distractors": [
-   "late",
-   "never",
-   "today"
+   "See you tomorrow!",
+   "See you tonight!",
+   "See you on Monday!"
   ],
-  "example": "À bientôt !",
-  "example_en": "See you soon!",
-  "note": "≈ pronto; 'à bientôt' = hasta pronto."
+  "example": "Le train arrive bientôt.",
+  "example_en": "The train arrives soon.",
+  "note": "≈ hasta pronto. Key word: bientôt."
  },
  {
   "id": 21078,
   "book": "A1 · Common words 1",
-  "term": "tôt",
-  "pos": "adverb",
-  "en": "early",
+  "term": "Le musée ouvre tôt.",
+  "pos": "sentence",
+  "en": "The museum opens early.",
   "distractors": [
-   "late",
-   "soon",
-   "often"
+   "The museum opens late.",
+   "The museum opens soon.",
+   "The museum opens again."
   ],
   "example": "Je me lève tôt demain.",
-  "example_en": "I get up early tomorrow.",
-  "note": "≈ temprano."
+  "example_en": "I am getting up early tomorrow.",
+  "note": "≈ temprano. Key word: tôt."
  },
  {
   "id": 21079,
   "book": "A1 · Common words 1",
-  "term": "tard",
-  "pos": "adverb",
-  "en": "late",
+  "term": "Nous mangeons tard le soir.",
+  "pos": "sentence",
+  "en": "We eat late in the evening.",
   "distractors": [
-   "early",
-   "often",
-   "soon"
+   "We eat early in the evening.",
+   "We eat often in the evening.",
+   "We eat a lot in the evening."
   ],
-  "example": "Nous mangeons tard le soir.",
-  "example_en": "We eat late in the evening.",
-  "note": "≈ tarde (as an adverb)."
+  "example": "Il est tard !",
+  "example_en": "It is late!",
+  "note": "≈ tarde. Key word: tard."
  },
  {
   "id": 21080,
   "book": "A1 · Common words 1",
-  "term": "déjà",
-  "pos": "adverb",
-  "en": "already",
+  "term": "Tu as déjà ton billet ?",
+  "pos": "sentence",
+  "en": "Do you already have your ticket?",
   "distractors": [
-   "still",
-   "never",
-   "soon"
+   "Do you always have your ticket?",
+   "Do you also have your ticket?",
+   "Do you still have your ticket?"
   ],
-  "example": "Tu as déjà ton billet ?",
-  "example_en": "Do you already have your ticket?",
-  "note": "≈ ya."
+  "example": "J'ai déjà mangé.",
+  "example_en": "I have already eaten.",
+  "note": "≈ ya. Key word: déjà."
  },
  {
   "id": 21081,
@@ -1255,8 +1255,8 @@
    "fifteen",
    "six"
   ],
-  "example": "Cinq kilomètres, c'est facile.",
-  "example_en": "Five kilometres is easy.",
+  "example": "J'ai cinq euros.",
+  "example_en": "I have five euros.",
   "note": "≈ cinco."
  },
  {
@@ -1270,8 +1270,8 @@
    "seven",
    "five"
   ],
-  "example": "Le départ est à six heures.",
-  "example_en": "The start is at six o'clock.",
+  "example": "Il y a six chaises.",
+  "example_en": "There are six chairs.",
   "note": "≈ seis."
  },
  {
@@ -1300,8 +1300,8 @@
    "eighteen",
    "nine"
   ],
-  "example": "Nous avons huit kilomètres à faire.",
-  "example_en": "We have eight kilometres to do.",
+  "example": "Le musée ouvre à huit heures.",
+  "example_en": "The museum opens at eight o'clock.",
   "note": "≈ ocho."
  },
  {
@@ -1315,8 +1315,8 @@
    "eleven",
    "two"
   ],
-  "example": "Je cours dix kilomètres.",
-  "example_en": "I run ten kilometres.",
+  "example": "Dix euros, s'il vous plaît.",
+  "example_en": "Ten euros, please.",
   "note": "≈ diez."
  },
  {
@@ -1345,8 +1345,8 @@
    "ten",
    "fifty"
   ],
-  "example": "Cent mètres, c'est court.",
-  "example_en": "A hundred metres is short.",
+  "example": "Cent grammes de fromage, s'il vous plaît.",
+  "example_en": "A hundred grams of cheese, please.",
   "note": "≈ ciento / cien."
  },
  {
@@ -1375,8 +1375,8 @@
    "Friday",
    "Monday"
   ],
-  "example": "Samedi, nous allons à l'expo.",
-  "example_en": "On Saturday we go to the expo.",
+  "example": "Samedi, nous visitons le musée.",
+  "example_en": "On Saturday, we are visiting the museum.",
   "note": "≈ sábado."
  },
  {
@@ -1435,8 +1435,8 @@
    "week",
    "month"
   ],
-  "example": "Le grand jour, c'est dimanche.",
-  "example_en": "The big day is Sunday.",
+  "example": "Quel jour sommes-nous ? Lundi.",
+  "example_en": "What day is it? Monday.",
   "note": "≈ día (note: also 'la journée' = whole day)."
  },
  {
@@ -1450,8 +1450,8 @@
    "night",
    "noon"
   ],
-  "example": "Le matin, je cours un peu.",
-  "example_en": "In the morning I run a little.",
+  "example": "Le matin, je prends un café.",
+  "example_en": "In the morning, I have a coffee.",
   "note": "≈ mañana (time of day)."
  },
  {
@@ -1472,31 +1472,601 @@
  {
   "id": 21099,
   "book": "A1 · Common words 1",
-  "term": "l'heure",
-  "pos": "noun",
-  "en": "hour / time (of day)",
+  "term": "Quelle heure est-il ?",
+  "pos": "sentence",
+  "en": "What time is it?",
   "distractors": [
-   "minute",
-   "day",
-   "week"
+   "What day is it?",
+   "What is the weather like?",
+   "How long is it?"
   ],
-  "example": "Quelle heure est-il ?",
-  "example_en": "What time is it?",
-  "note": "≈ hora. Always feminine: une heure."
+  "example": "Il est trois heures.",
+  "example_en": "It is three o'clock.",
+  "note": "'l'heure' = hour / time of day (≈ la hora). 'le temps' = weather or time in general. Key word: heure."
  },
  {
   "id": 21100,
   "book": "A1 · Common words 1",
-  "term": "l'an",
-  "pos": "noun",
-  "en": "year",
+  "term": "J'ai vingt ans.",
+  "pos": "sentence",
+  "en": "I am twenty years old.",
   "distractors": [
-   "month",
-   "week",
-   "day"
+   "I have twenty euros.",
+   "I have twenty friends.",
+   "I have twenty days."
   ],
-  "example": "J'ai trente-quatre ans.",
-  "example_en": "I am thirty-four years old.",
-  "note": "≈ año. 'An' counts (ans), 'année' describes a period."
+  "example": "Il a trente ans.",
+  "example_en": "He is thirty years old.",
+  "note": "Age uses avoir: ≈ tengo veinte años. 'an' (year, as a count) vs 'année' (year as a period). Key word: ans."
+ },
+ {
+  "id": 23601,
+  "book": "A1 · Common words 1",
+  "term": "On y va ?",
+  "pos": "sentence",
+  "en": "Shall we go?",
+  "distractors": [
+   "Is he going home?",
+   "Are you coming back?",
+   "Are they leaving?"
+  ],
+  "example": "J'y vais à pied.",
+  "example_en": "I am going there on foot.",
+  "note": "'y' replaces a place already mentioned (≈ allí). 'On y va ?' is the everyday way to say 'shall we go?'. Key word: y."
+ },
+ {
+  "id": 23602,
+  "book": "A1 · Common words 1",
+  "term": "Nous habitons en France.",
+  "pos": "sentence",
+  "en": "We live in France.",
+  "distractors": [
+   "We come from France.",
+   "We go to France.",
+   "We live near France."
+  ],
+  "example": "Je voyage en train.",
+  "example_en": "I travel by train.",
+  "note": "'en' = in (with countries) or by (with transport): ≈ en. Key word: en."
+ },
+ {
+  "id": 23603,
+  "book": "A1 · Common words 1",
+  "term": "Qu'est-ce que c'est ?",
+  "pos": "sentence",
+  "en": "What is it?",
+  "distractors": [
+   "Who is it?",
+   "Where is it?",
+   "Why is it?"
+  ],
+  "example": "Qu'est-ce que tu veux ?",
+  "example_en": "What do you want?",
+  "note": "'qu'est-ce que' = what, in questions. Not the same as 'que' = que in Spanish. Key word: que."
+ },
+ {
+  "id": 23604,
+  "book": "A1 · Common words 1",
+  "term": "Elle ne boit pas de lait.",
+  "pos": "sentence",
+  "en": "She does not drink milk.",
+  "distractors": [
+   "She drinks milk.",
+   "She only drinks milk.",
+   "She does not like milk."
+  ],
+  "example": "Je ne mange pas de viande.",
+  "example_en": "I do not eat meat.",
+  "note": "'ne' + verb + 'pas' makes a negative; ne becomes n' before a vowel. ≈ no. Key word: ne."
+ },
+ {
+  "id": 23605,
+  "book": "A1 · Common words 1",
+  "term": "Ça va ?",
+  "pos": "sentence",
+  "en": "How are you?",
+  "distractors": [
+   "Where are you going?",
+   "How much is it?",
+   "What is that?"
+  ],
+  "example": "Ça va, merci.",
+  "example_en": "I am fine, thank you.",
+  "note": "Set phrase, ≈ ¿qué tal? Both a question and an answer. Do not translate word by word. Key words: ça va."
+ },
+ {
+  "id": 23606,
+  "book": "A1 · Common words 1",
+  "term": "C'est un croissant.",
+  "pos": "sentence",
+  "en": "It is a croissant.",
+  "distractors": [
+   "I want a croissant.",
+   "He has a croissant.",
+   "There was a croissant."
+  ],
+  "example": "C'est très bon !",
+  "example_en": "It is very good!",
+  "note": "'c'est' = it is / this is / that is. ≈ es. Key word: c'est."
+ },
+ {
+  "id": 23607,
+  "book": "A1 · Common words 1",
+  "term": "Il y a un café près d'ici.",
+  "pos": "sentence",
+  "en": "There is a café near here.",
+  "distractors": [
+   "He has a café near here.",
+   "I see a café near here.",
+   "She is at a café near here."
+  ],
+  "example": "Il y a deux lits dans la chambre.",
+  "example_en": "There are two beds in the room.",
+  "note": "Set phrase for 'there is / there are' (≈ hay). Never translate it word by word. Key words: il y a."
+ },
+ {
+  "id": 23608,
+  "book": "A1 · Common words 1",
+  "term": "Voilà votre café, monsieur.",
+  "pos": "sentence",
+  "en": "Here is your coffee, sir.",
+  "distractors": [
+   "Where is your coffee, sir?",
+   "Is this your coffee, sir?",
+   "Your coffee is coming, sir."
+  ],
+  "example": "Voilà la gare !",
+  "example_en": "There is the station!",
+  "note": "'voilà' = here is / there is (pointing or handing something over). ≈ he aquí / aquí tiene. Key word: voilà."
+ },
+ {
+  "id": 23609,
+  "book": "A1 · Common words 1",
+  "term": "Et moi, je voudrais un thé.",
+  "pos": "sentence",
+  "en": "And I would like a tea.",
+  "distractors": [
+   "And you would like a tea.",
+   "And she would like a tea.",
+   "And we would like a tea."
+  ],
+  "example": "C'est pour moi.",
+  "example_en": "It is for me.",
+  "note": "'moi' = me / I (stressed form). ≈ yo / mí. Key word: moi."
+ },
+ {
+  "id": 23610,
+  "book": "A1 · Common words 1",
+  "term": "L'hôtel est près de la gare.",
+  "pos": "sentence",
+  "en": "The hotel is near the station.",
+  "distractors": [
+   "The hotel is far from the station.",
+   "The hotel is behind the station.",
+   "The hotel is in front of the station."
+  ],
+  "example": "Le métro est près d'ici.",
+  "example_en": "The metro is near here.",
+  "note": "≈ cerca de. Key word: près."
+ },
+ {
+  "id": 23611,
+  "book": "A1 · Common words 1",
+  "term": "La gare est loin d'ici.",
+  "pos": "sentence",
+  "en": "The station is far from here.",
+  "distractors": [
+   "The station is near here.",
+   "The station is behind here.",
+   "The station is next to here."
+  ],
+  "example": "Ce n'est pas loin.",
+  "example_en": "It is not far.",
+  "note": "≈ lejos. Key word: loin."
+ },
+ {
+  "id": 23612,
+  "book": "A1 · Common words 1",
+  "term": "Je dors pendant le vol.",
+  "pos": "sentence",
+  "en": "I sleep during the flight.",
+  "distractors": [
+   "I sleep after the flight.",
+   "I sleep before the flight.",
+   "I sleep instead of the flight."
+  ],
+  "example": "Il pleut pendant la nuit.",
+  "example_en": "It rains during the night.",
+  "note": "≈ durante. Key word: pendant."
+ },
+ {
+  "id": 23613,
+  "book": "A1 · Common words 1",
+  "term": "Rendez-vous vers midi.",
+  "pos": "sentence",
+  "en": "Let's meet around noon.",
+  "distractors": [
+   "Let's meet after noon.",
+   "Let's meet before noon.",
+   "Let's meet at midnight."
+  ],
+  "example": "Il arrive vers huit heures.",
+  "example_en": "He arrives around eight o'clock.",
+  "note": "'vers' with a time = around / about. ≈ hacia / sobre las. Key word: vers."
+ },
+ {
+  "id": 23614,
+  "book": "A1 · Common words 1",
+  "term": "Peut-être demain.",
+  "pos": "sentence",
+  "en": "Maybe tomorrow.",
+  "distractors": [
+   "Not tomorrow.",
+   "Surely tomorrow.",
+   "Already tomorrow."
+  ],
+  "example": "Il est peut-être à la gare.",
+  "example_en": "He may be at the station.",
+  "note": "≈ quizás / tal vez. Key word: peut-être."
+ },
+ {
+  "id": 23615,
+  "book": "A1 · Common words 1",
+  "term": "Nous mangeons ensemble ce soir.",
+  "pos": "sentence",
+  "en": "We are eating together tonight.",
+  "distractors": [
+   "We are eating alone tonight.",
+   "We are eating quickly tonight.",
+   "We are eating outside tonight."
+  ],
+  "example": "Ils voyagent ensemble.",
+  "example_en": "They travel together.",
+  "note": "≈ juntos. Key word: ensemble."
+ },
+ {
+  "id": 23616,
+  "book": "A1 · Common words 1",
+  "term": "Quelqu'un est à la porte.",
+  "pos": "sentence",
+  "en": "Someone is at the door.",
+  "distractors": [
+   "No one is at the door.",
+   "Everyone is at the door.",
+   "Something is at the door."
+  ],
+  "example": "Il y a quelqu'un ?",
+  "example_en": "Is anyone there?",
+  "note": "≈ alguien. Key word: quelqu'un."
+ },
+ {
+  "id": 23617,
+  "book": "A1 · Common words 1",
+  "term": "mardi",
+  "pos": "noun",
+  "en": "Tuesday",
+  "distractors": [
+   "Thursday",
+   "Saturday",
+   "Monday"
+  ],
+  "example": "Mardi, le musée est fermé.",
+  "example_en": "On Tuesday, the museum is closed.",
+  "note": "≈ martes. Days are not capitalised in French and need no article for 'on'."
+ },
+ {
+  "id": 23618,
+  "book": "A1 · Common words 1",
+  "term": "mercredi",
+  "pos": "noun",
+  "en": "Wednesday",
+  "distractors": [
+   "Friday",
+   "Sunday",
+   "Tuesday"
+  ],
+  "example": "Mercredi, je visite le Louvre.",
+  "example_en": "On Wednesday, I am visiting the Louvre.",
+  "note": "≈ miércoles. Days are not capitalised in French and need no article for 'on'."
+ },
+ {
+  "id": 23619,
+  "book": "A1 · Common words 1",
+  "term": "jeudi",
+  "pos": "noun",
+  "en": "Thursday",
+  "distractors": [
+   "Saturday",
+   "Monday",
+   "Wednesday"
+  ],
+  "example": "Jeudi, nous partons à Lyon.",
+  "example_en": "On Thursday, we are leaving for Lyon.",
+  "note": "≈ jueves. Days are not capitalised in French and need no article for 'on'."
+ },
+ {
+  "id": 23620,
+  "book": "A1 · Common words 1",
+  "term": "vendredi",
+  "pos": "noun",
+  "en": "Friday",
+  "distractors": [
+   "Sunday",
+   "Tuesday",
+   "Thursday"
+  ],
+  "example": "Vendredi soir, on mange au restaurant.",
+  "example_en": "On Friday evening, we eat at a restaurant.",
+  "note": "≈ viernes. Days are not capitalised in French and need no article for 'on'."
+ },
+ {
+  "id": 23621,
+  "book": "A1 · Common words 1",
+  "term": "onze",
+  "pos": "number",
+  "en": "eleven",
+  "distractors": [
+   "ten",
+   "twelve",
+   "fifteen"
+  ],
+  "example": "Il est onze heures.",
+  "example_en": "It is eleven o'clock.",
+  "note": "≈ once."
+ },
+ {
+  "id": 23622,
+  "book": "A1 · Common words 1",
+  "term": "douze",
+  "pos": "number",
+  "en": "twelve",
+  "distractors": [
+   "eleven",
+   "two",
+   "twenty"
+  ],
+  "example": "Douze euros, s'il vous plaît.",
+  "example_en": "Twelve euros, please.",
+  "note": "≈ doce."
+ },
+ {
+  "id": 23623,
+  "book": "A1 · Common words 1",
+  "term": "trente",
+  "pos": "number",
+  "en": "thirty",
+  "distractors": [
+   "thirteen",
+   "twenty",
+   "forty"
+  ],
+  "example": "Il y a trente personnes ici.",
+  "example_en": "There are thirty people here.",
+  "note": "≈ treinta."
+ },
+ {
+  "id": 23624,
+  "book": "A1 · Common words 1",
+  "term": "mille",
+  "pos": "number",
+  "en": "a thousand",
+  "distractors": [
+   "a hundred",
+   "ten",
+   "a million"
+  ],
+  "example": "Il y a mille personnes ici.",
+  "example_en": "There are a thousand people here.",
+  "note": "≈ mil."
+ },
+ {
+  "id": 23625,
+  "book": "A1 · Common words 1",
+  "term": "janvier",
+  "pos": "noun",
+  "en": "January",
+  "distractors": [
+   "March",
+   "July",
+   "October"
+  ],
+  "example": "Il fait froid en janvier.",
+  "example_en": "It is cold in January.",
+  "note": "≈ enero. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23626,
+  "book": "A1 · Common words 1",
+  "term": "février",
+  "pos": "noun",
+  "en": "February",
+  "distractors": [
+   "May",
+   "August",
+   "November"
+  ],
+  "example": "Il neige en février.",
+  "example_en": "It snows in February.",
+  "note": "≈ febrero. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23627,
+  "book": "A1 · Common words 1",
+  "term": "mars",
+  "pos": "noun",
+  "en": "March",
+  "distractors": [
+   "June",
+   "September",
+   "December"
+  ],
+  "example": "Nous partons en mars.",
+  "example_en": "We are leaving in March.",
+  "note": "≈ marzo. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23628,
+  "book": "A1 · Common words 1",
+  "term": "mai",
+  "pos": "noun",
+  "en": "May",
+  "distractors": [
+   "July",
+   "October",
+   "April"
+  ],
+  "example": "En mai, il fait beau à Paris.",
+  "example_en": "In May, the weather is nice in Paris.",
+  "note": "≈ mayo. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23629,
+  "book": "A1 · Common words 1",
+  "term": "juin",
+  "pos": "noun",
+  "en": "June",
+  "distractors": [
+   "August",
+   "November",
+   "January"
+  ],
+  "example": "Mon voyage est en juin.",
+  "example_en": "My trip is in June.",
+  "note": "≈ junio. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23630,
+  "book": "A1 · Common words 1",
+  "term": "juillet",
+  "pos": "noun",
+  "en": "July",
+  "distractors": [
+   "September",
+   "December",
+   "February"
+  ],
+  "example": "Il fait chaud en juillet.",
+  "example_en": "It is hot in July.",
+  "note": "≈ julio. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23631,
+  "book": "A1 · Common words 1",
+  "term": "août",
+  "pos": "noun",
+  "en": "August",
+  "distractors": [
+   "October",
+   "April",
+   "March"
+  ],
+  "example": "Le magasin est fermé en août.",
+  "example_en": "The shop is closed in August.",
+  "note": "≈ agosto. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23632,
+  "book": "A1 · Common words 1",
+  "term": "septembre",
+  "pos": "noun",
+  "en": "September",
+  "distractors": [
+   "November",
+   "January",
+   "May"
+  ],
+  "example": "Les enfants rentrent en septembre.",
+  "example_en": "The children go back in September.",
+  "note": "≈ septiembre. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23633,
+  "book": "A1 · Common words 1",
+  "term": "octobre",
+  "pos": "noun",
+  "en": "October",
+  "distractors": [
+   "December",
+   "February",
+   "June"
+  ],
+  "example": "Nous visitons Paris en octobre.",
+  "example_en": "We are visiting Paris in October.",
+  "note": "≈ octubre. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23634,
+  "book": "A1 · Common words 1",
+  "term": "novembre",
+  "pos": "noun",
+  "en": "November",
+  "distractors": [
+   "April",
+   "March",
+   "July"
+  ],
+  "example": "Il pleut en novembre.",
+  "example_en": "It rains in November.",
+  "note": "≈ noviembre. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23635,
+  "book": "A1 · Common words 1",
+  "term": "décembre",
+  "pos": "noun",
+  "en": "December",
+  "distractors": [
+   "January",
+   "May",
+   "August"
+  ],
+  "example": "Noël est en décembre.",
+  "example_en": "Christmas is in December.",
+  "note": "≈ diciembre. Months are not capitalised in French. 'en ' + month = in that month."
+ },
+ {
+  "id": 23636,
+  "book": "A1 · Common words 1",
+  "term": "la chose",
+  "pos": "noun",
+  "en": "thing",
+  "distractors": [
+   "place",
+   "person",
+   "moment"
+  ],
+  "example": "Quelle est cette chose sur la table ?",
+  "example_en": "What is that thing on the table?",
+  "note": "≈ la cosa. Key word: chose."
+ },
+ {
+  "id": 23637,
+  "book": "A1 · Common words 1",
+  "term": "Je viens ici une fois par an.",
+  "pos": "sentence",
+  "en": "I come here once a year.",
+  "distractors": [
+   "I come here every year.",
+   "I come here twice a year.",
+   "I come here once a day."
+  ],
+  "example": "Je vais au café deux fois par jour.",
+  "example_en": "I go to the café twice a day.",
+  "note": "'fois' = time (as in once / twice): une fois, deux fois. ≈ vez. Not 'temps' or 'heure'. Key word: fois."
+ },
+ {
+  "id": 23638,
+  "book": "A1 · Common words 1",
+  "term": "la vie",
+  "pos": "noun",
+  "en": "life",
+  "distractors": [
+   "love",
+   "work",
+   "night"
+  ],
+  "example": "La vie est belle à Paris.",
+  "example_en": "Life is beautiful in Paris.",
+  "note": "≈ la vida. Key word: vie."
  }
 ]

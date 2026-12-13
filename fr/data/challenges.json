@@ -35,7 +35,6 @@
   "labels": [
    "présent",
    "passé composé",
-   "imparfait",
    "futur proche",
    "participe incorrect",
    "mauvais auxiliaire",
@@ -53,7 +52,6 @@
   "labels": [
    "présent",
    "passé composé",
-   "imparfait",
    "futur proche",
    "participe incorrect",
    "mauvais auxiliaire",
@@ -64,24 +62,6 @@
   "description": "Avoir or être + participle, irregular participles, agreement, negation (everyday situations)"
  },
  {
-  "id": "imparfait",
-  "title": "Imparfait (easy)",
-  "type": "cloze",
-  "file": "imparfait.json",
-  "labels": [
-   "présent",
-   "passé composé",
-   "imparfait",
-   "futur proche",
-   "participe incorrect",
-   "mauvais auxiliaire",
-   "mauvaise personne",
-   "accord incorrect",
-   "mauvais verbe"
-  ],
-  "description": "c'était, il y avait, il faisait, j'avais; imparfait vs passé composé at A1 level"
- },
- {
   "id": "time-frame",
   "title": "Present · past · future",
   "type": "cloze",
@@ -89,7 +69,6 @@
   "labels": [
    "présent",
    "passé composé",
-   "imparfait",
    "futur proche",
    "participe incorrect",
    "mauvais auxiliaire",
