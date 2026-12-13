@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Pasado</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pasado">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="brand">Pasado</div>
+    <div class="stats" aria-live="polite">
+      <span id="stat-streak" title="Racha">🔥 0</span>
+      <span id="stat-acc" title="Precisión">0%</span>
+    </div>
+  </header>
+
+  <main id="card" class="card" aria-live="polite">
+    <div class="meta"><span id="source" class="chip"></span><span id="remaining" class="dim"></span></div>
+    <p id="sentence" class="sentence"></p>
+    <p id="hint" class="hint" hidden></p>
+
+    <section id="options-wrap" hidden>
+      <p class="prompt">Select <b>all</b> correct options</p>
+      <ul id="options" class="options" role="group" aria-label="Opciones"></ul>
+    </section>
+
+    <section id="feedback" class="feedback" hidden>
+      <div id="verdict" class="verdict"></div>
+      <p id="explanation" class="explanation"></p>
+      <p id="english" class="english"></p>
+    </section>
+  </main>
+
+  <footer class="actions">
+    <button id="action" class="primary" type="button"></button>
+  </footer>
+</div>
+<script src="data/sentences.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
