@@ -1,0 +1,1262 @@
+[
+ {
+  "book": "Dune",
+  "es": "la cisterna",
+  "pos": "noun",
+  "en": "cistern",
+  "distractors": [
+   "fountain",
+   "dam",
+   "faucet"
+  ],
+  "example": "En el pueblo guardan el agua de lluvia en una cisterna.",
+  "example_en": "In the village they store rainwater in a cistern.",
+  "id": 5009
+ },
+ {
+  "book": "Dune",
+  "es": "el juramento",
+  "pos": "noun",
+  "en": "oath",
+  "distractors": [
+   "verdict",
+   "prayer",
+   "insult"
+  ],
+  "example": "El nuevo soldado hizo el juramento delante de toda la tropa.",
+  "example_en": "The new soldier took the oath in front of the whole troop.",
+  "id": 5020
+ },
+ {
+  "book": "Dune",
+  "es": "el puñal",
+  "pos": "noun",
+  "en": "dagger",
+  "distractors": [
+   "fist",
+   "arrow",
+   "sheath"
+  ],
+  "example": "En el museo vimos un puñal antiguo con el mango de plata.",
+  "example_en": "In the museum we saw an ancient dagger with a silver handle.",
+  "id": 5022
+ },
+ {
+  "book": "Dune",
+  "es": "la emboscada",
+  "pos": "noun",
+  "en": "ambush",
+  "distractors": [
+   "embassy",
+   "escape",
+   "blockade"
+  ],
+  "example": "Los ladrones prepararon una emboscada en el camino del bosque.",
+  "example_en": "The thieves set up an ambush on the forest road.",
+  "id": 5024
+ },
+ {
+  "book": "Dune",
+  "es": "el asedio",
+  "pos": "noun",
+  "en": "siege",
+  "distractors": [
+   "surrender",
+   "retreat",
+   "parade"
+  ],
+  "example": "Durante el asedio, la ciudad se quedó sin comida en pocas semanas.",
+  "example_en": "During the siege, the city ran out of food within a few weeks.",
+  "id": 5025
+ },
+ {
+  "book": "Dune",
+  "es": "el don",
+  "pos": "noun",
+  "en": "gift",
+  "distractors": [
+   "debt",
+   "fate",
+   "lesson"
+  ],
+  "example": "Mi tía tiene un don especial para la música.",
+  "example_en": "My aunt has a special gift for music.",
+  "id": 5029
+ },
+ {
+  "book": "Dune",
+  "es": "el manantial",
+  "pos": "noun",
+  "en": "spring",
+  "distractors": [
+   "river",
+   "swamp",
+   "lake"
+  ],
+  "example": "Bebimos agua fresca de un manantial en medio de la montaña.",
+  "example_en": "We drank fresh water from a spring in the middle of the mountain.",
+  "id": 5036
+ },
+ {
+  "book": "Dune",
+  "es": "el amanecer",
+  "pos": "noun",
+  "en": "dawn",
+  "distractors": [
+   "sunset",
+   "noon",
+   "midnight"
+  ],
+  "example": "Salimos de viaje al amanecer para evitar el calor.",
+  "example_en": "We set off on our trip at dawn to avoid the heat.",
+  "id": 5037
+ },
+ {
+  "book": "Dune",
+  "es": "el atardecer",
+  "pos": "noun",
+  "en": "dusk",
+  "distractors": [
+   "sunrise",
+   "moonlight",
+   "shadow"
+  ],
+  "example": "Me encanta pasear por la playa al atardecer.",
+  "example_en": "I love walking along the beach at dusk.",
+  "id": 5038
+ },
+ {
+  "book": "Dune",
+  "es": "la ráfaga",
+  "pos": "noun",
+  "en": "gust",
+  "distractors": [
+   "ripple",
+   "spark",
+   "echo"
+  ],
+  "example": "Una ráfaga de viento se llevó mi sombrero.",
+  "example_en": "A gust of wind carried off my hat.",
+  "id": 5039
+ },
+ {
+  "book": "Dune",
+  "es": "el desfiladero",
+  "pos": "noun",
+  "en": "gorge",
+  "distractors": [
+   "bridge",
+   "hill",
+   "summit"
+  ],
+  "example": "El tren cruza un desfiladero estrecho entre dos montañas altas.",
+  "example_en": "The train crosses a narrow gorge between two high mountains.",
+  "id": 5041
+ },
+ {
+  "book": "Dune",
+  "es": "la cresta",
+  "pos": "noun",
+  "en": "ridge",
+  "distractors": [
+   "trench",
+   "slope",
+   "terrace"
+  ],
+  "example": "Caminamos por la cresta de la montaña con mucho cuidado.",
+  "example_en": "We walked along the mountain ridge very carefully.",
+  "id": 5042
+ },
+ {
+  "book": "Dune",
+  "es": "el sirviente",
+  "pos": "noun",
+  "en": "servant",
+  "distractors": [
+   "soldier",
+   "chef",
+   "guest"
+  ],
+  "example": "El sirviente llevó el té a la sala sin hacer ruido.",
+  "example_en": "The servant brought the tea to the living room without making noise.",
+  "id": 5043
+ },
+ {
+  "book": "Dune",
+  "es": "el aliento",
+  "pos": "noun",
+  "en": "breath",
+  "distractors": [
+   "sigh",
+   "cough",
+   "scent"
+  ],
+  "example": "Subí corriendo la escalera y me quedé sin aliento.",
+  "example_en": "I ran up the stairs and ran out of breath.",
+  "id": 5052
+ },
+ {
+  "book": "Dune",
+  "es": "la cantimplora",
+  "pos": "noun",
+  "en": "canteen",
+  "distractors": [
+   "backpack",
+   "bucket",
+   "tent"
+  ],
+  "example": "Llevo siempre una cantimplora llena de agua cuando hago senderismo.",
+  "example_en": "I always carry a canteen full of water when I go hiking.",
+  "id": 5053
+ },
+ {
+  "book": "Dune",
+  "es": "el rastro",
+  "pos": "noun",
+  "en": "trail",
+  "distractors": [
+   "ruin",
+   "shadow",
+   "map"
+  ],
+  "example": "El perro siguió el rastro del zorro hasta el río.",
+  "example_en": "The dog followed the fox's trail to the river.",
+  "id": 5054
+ },
+ {
+  "book": "Dune",
+  "es": "la hambruna",
+  "pos": "noun",
+  "en": "famine",
+  "distractors": [
+   "feast",
+   "epidemic",
+   "war"
+  ],
+  "example": "La hambruna obligó a muchas familias a abandonar sus tierras.",
+  "example_en": "The famine forced many families to leave their lands.",
+  "id": 5056
+ },
+ {
+  "book": "Dune",
+  "es": "la venganza",
+  "pos": "noun",
+  "en": "revenge",
+  "distractors": [
+   "advantage",
+   "victory",
+   "bargain"
+  ],
+  "example": "Soñaba con la venganza, pero al final decidió perdonar.",
+  "example_en": "He dreamed of revenge, but in the end he decided to forgive.",
+  "id": 5057
+ },
+ {
+  "book": "Dune",
+  "es": "el botín",
+  "pos": "noun",
+  "en": "loot",
+  "distractors": [
+   "bottle",
+   "bonus",
+   "border"
+  ],
+  "example": "Los piratas repartieron el botín entre toda la tripulación.",
+  "example_en": "The pirates shared the loot among the entire crew.",
+  "id": 5058
+ },
+ {
+  "book": "Dune",
+  "es": "el escondite",
+  "pos": "noun",
+  "en": "hiding place",
+  "distractors": [
+   "attic",
+   "exit",
+   "corridor"
+  ],
+  "example": "El gato encontró un buen escondite detrás del sofá.",
+  "example_en": "The cat found a good hiding place behind the sofa.",
+  "id": 5059
+ },
+ {
+  "book": "Dune",
+  "es": "huir",
+  "pos": "verb",
+  "en": "to flee",
+  "distractors": [
+   "to hide",
+   "to follow",
+   "to fall"
+  ],
+  "example": "Los vecinos tuvieron que huir de la casa cuando empezó el incendio.",
+  "example_en": "The neighbors had to flee the house when the fire started.",
+  "id": 5061
+ },
+ {
+  "book": "Dune",
+  "es": "desterrar",
+  "pos": "verb",
+  "en": "to banish",
+  "distractors": [
+   "to tame",
+   "to arrive",
+   "to promote"
+  ],
+  "example": "El rey decidió desterrar al traidor de todo el reino.",
+  "example_en": "The king decided to banish the traitor from the whole kingdom.",
+  "id": 5062
+ },
+ {
+  "book": "Dune",
+  "es": "jurar",
+  "pos": "verb",
+  "en": "to swear",
+  "distractors": [
+   "to judge",
+   "to pray",
+   "to insult"
+  ],
+  "example": "Te juro que no le he contado a nadie tu secreto.",
+  "example_en": "I swear I haven't told anyone your secret.",
+  "id": 5064
+ },
+ {
+  "book": "Dune",
+  "es": "aliarse",
+  "pos": "verb",
+  "en": "to ally",
+  "distractors": [
+   "to argue",
+   "to line up",
+   "to marry"
+  ],
+  "example": "Las dos familias decidieron aliarse para ganar las elecciones del pueblo.",
+  "example_en": "The two families decided to ally in order to win the town election.",
+  "id": 5065
+ },
+ {
+  "book": "Dune",
+  "es": "adiestrar",
+  "pos": "verb",
+  "en": "to train",
+  "distractors": [
+   "to advise",
+   "to attend",
+   "to adopt"
+  ],
+  "example": "Mi tío sabe adiestrar perros para ayudar a personas ciegas.",
+  "example_en": "My uncle knows how to train dogs to help blind people.",
+  "id": 5066
+ },
+ {
+  "book": "Dune",
+  "es": "bendecir",
+  "pos": "verb",
+  "en": "to bless",
+  "distractors": [
+   "to curse",
+   "to forgive",
+   "to heal"
+  ],
+  "example": "El sacerdote vino a bendecir la casa nueva.",
+  "example_en": "The priest came to bless the new house.",
+  "id": 5068
+ },
+ {
+  "book": "Dune",
+  "es": "acechar",
+  "pos": "verb",
+  "en": "to stalk",
+  "distractors": [
+   "to arrange",
+   "to bet",
+   "to rescue"
+  ],
+  "example": "El gato se escondió entre las plantas para acechar al pájaro.",
+  "example_en": "The cat hid among the plants to stalk the bird.",
+  "id": 5073
+ },
+ {
+  "book": "Dune",
+  "es": "hundirse",
+  "pos": "verb",
+  "en": "to sink",
+  "distractors": [
+   "to shrink",
+   "to bounce",
+   "to float"
+  ],
+  "example": "El barco empezó a hundirse lentamente en el mar.",
+  "example_en": "The ship began to sink slowly into the sea.",
+  "id": 5076
+ },
+ {
+  "book": "Dune",
+  "es": "arrastrar",
+  "pos": "verb",
+  "en": "to drag",
+  "distractors": [
+   "to throw",
+   "to lift",
+   "to scratch"
+  ],
+  "example": "Tuve que arrastrar la maleta pesada por toda la estación.",
+  "example_en": "I had to drag the heavy suitcase all through the station.",
+  "id": 5077
+ },
+ {
+  "book": "Dune",
+  "es": "sacudir",
+  "pos": "verb",
+  "en": "to shake",
+  "distractors": [
+   "to sweep",
+   "to knock",
+   "to scream"
+  ],
+  "example": "Sacudió la alfombra en el balcón para quitarle el polvo.",
+  "example_en": "He shook the rug on the balcony to get the dust off.",
+  "id": 5078
+ },
+ {
+  "book": "Dune",
+  "es": "rugir",
+  "pos": "verb",
+  "en": "to roar",
+  "distractors": [
+   "to snore",
+   "to rust",
+   "to sneeze"
+  ],
+  "example": "El león empezó a rugir y todos los niños se asustaron.",
+  "example_en": "The lion started to roar and all the children got scared.",
+  "id": 5079
+ },
+ {
+  "book": "Dune",
+  "es": "vengarse",
+  "pos": "verb",
+  "en": "to take revenge",
+  "distractors": [
+   "to come back",
+   "to get dressed",
+   "to complain"
+  ],
+  "example": "Ella quería vengarse de quien le había robado el trabajo.",
+  "example_en": "She wanted to take revenge on whoever had stolen her job.",
+  "id": 5081
+ },
+ {
+  "book": "Dune",
+  "es": "rendirse",
+  "pos": "verb",
+  "en": "to surrender",
+  "distractors": [
+   "to rent",
+   "to repeat",
+   "to rebel"
+  ],
+  "example": "Después de dos días de lucha, los soldados decidieron rendirse.",
+  "example_en": "After two days of fighting, the soldiers decided to surrender.",
+  "id": 5082
+ },
+ {
+  "book": "Dune",
+  "es": "herir",
+  "pos": "verb",
+  "en": "to wound",
+  "distractors": [
+   "to heal",
+   "to boil",
+   "to hire"
+  ],
+  "example": "Cuidado con el cuchillo, puedes herir a alguien.",
+  "example_en": "Careful with the knife, you could wound someone.",
+  "id": 5083
+ },
+ {
+  "book": "Dune",
+  "es": "vigilar",
+  "pos": "verb",
+  "en": "to keep watch",
+  "distractors": [
+   "to travel",
+   "to wake up",
+   "to lie"
+  ],
+  "example": "Un guardia debe vigilar la entrada durante toda la noche.",
+  "example_en": "A guard must keep watch over the entrance all night.",
+  "id": 5084
+ },
+ {
+  "book": "Dune",
+  "es": "atravesar",
+  "pos": "verb",
+  "en": "to cross",
+  "distractors": [
+   "to swim",
+   "to rest",
+   "to weigh"
+  ],
+  "example": "Para llegar al pueblo hay que atravesar un puente muy viejo.",
+  "example_en": "To reach the village you have to cross a very old bridge.",
+  "id": 5085
+ },
+ {
+  "book": "Dune",
+  "es": "apuñalar",
+  "pos": "verb",
+  "en": "to stab",
+  "distractors": [
+   "to punch",
+   "to clap",
+   "to knit"
+  ],
+  "example": "En la película, el villano intenta apuñalar al héroe por la espalda.",
+  "example_en": "In the movie, the villain tries to stab the hero in the back.",
+  "id": 5086
+ },
+ {
+  "book": "Dune",
+  "es": "temer",
+  "pos": "verb",
+  "en": "to fear",
+  "distractors": [
+   "to tame",
+   "to tremble",
+   "to tempt"
+  ],
+  "example": "Mucha gente teme a las serpientes aunque no todas son peligrosas.",
+  "example_en": "Many people fear snakes even though not all of them are dangerous.",
+  "id": 5088
+ },
+ {
+  "book": "Dune",
+  "es": "presentir",
+  "pos": "verb",
+  "en": "to sense",
+  "distractors": [
+   "to resent",
+   "to represent",
+   "to resist"
+  ],
+  "example": "Presiento que esta noche va a llover mucho.",
+  "example_en": "I sense that it is going to rain a lot tonight.",
+  "id": 5090
+ },
+ {
+  "book": "Dune",
+  "es": "saquear",
+  "pos": "verb",
+  "en": "to loot",
+  "distractors": [
+   "to search",
+   "to tidy",
+   "to sow"
+  ],
+  "example": "Los ladrones entraron para saquear todas las tiendas del barrio.",
+  "example_en": "The thieves came in to loot all the shops in the neighborhood.",
+  "id": 5091
+ },
+ {
+  "book": "Dune",
+  "es": "reseco",
+  "pos": "adjective",
+  "en": "parched",
+  "distractors": [
+   "rough",
+   "stale",
+   "sticky"
+  ],
+  "example": "Tenía la garganta reseca después de caminar bajo el sol.",
+  "example_en": "My throat was parched after walking under the sun.",
+  "id": 5093
+ },
+ {
+  "book": "Dune",
+  "es": "traicionero/-a",
+  "pos": "adjective",
+  "en": "treacherous",
+  "distractors": [
+   "traditional",
+   "timid",
+   "tender"
+  ],
+  "example": "El camino de la montaña es traicionero cuando hay hielo.",
+  "example_en": "The mountain road is treacherous when there is ice.",
+  "id": 5098
+ },
+ {
+  "book": "Dune",
+  "es": "despiadado/-a",
+  "pos": "adjective",
+  "en": "ruthless",
+  "distractors": [
+   "unprepared",
+   "hopeless",
+   "careless"
+  ],
+  "example": "El jefe era despiadado y despedía a cualquiera sin pensarlo.",
+  "example_en": "The boss was ruthless and fired anyone without thinking.",
+  "id": 5099
+ },
+ {
+  "book": "Dune",
+  "es": "astuto/-a",
+  "pos": "adjective",
+  "en": "cunning",
+  "distractors": [
+   "clumsy",
+   "naive",
+   "stubborn"
+  ],
+  "example": "El zorro es un animal muy astuto en los cuentos.",
+  "example_en": "The fox is a very cunning animal in stories.",
+  "id": 5100
+ },
+ {
+  "book": "Dune",
+  "es": "sigiloso/-a",
+  "pos": "adjective",
+  "en": "stealthy",
+  "distractors": [
+   "noisy",
+   "lazy",
+   "jealous"
+  ],
+  "example": "Con pasos sigilosos, el ladrón se acercó a la ventana.",
+  "example_en": "With stealthy steps, the thief approached the window.",
+  "id": 5101
+ },
+ {
+  "book": "Dune",
+  "es": "abrasador/-a",
+  "pos": "adjective",
+  "en": "scorching",
+  "distractors": [
+   "abrasive",
+   "icy",
+   "damp"
+  ],
+  "example": "Hacía un calor abrasador y nadie quería salir de casa.",
+  "example_en": "It was scorching hot and nobody wanted to leave the house.",
+  "id": 5107
+ },
+ {
+  "book": "Dune",
+  "es": "indefenso/-a",
+  "pos": "adjective",
+  "en": "defenseless",
+  "distractors": [
+   "indifferent",
+   "infinite",
+   "indecent"
+  ],
+  "example": "El pequeño pájaro estaba solo e indefenso en el nido.",
+  "example_en": "The little bird was alone and defenseless in the nest.",
+  "id": 5109
+ },
+ {
+  "book": "Dune",
+  "es": "a salvo",
+  "pos": "phrase",
+  "en": "safe",
+  "distractors": [
+   "on sale",
+   "by hand",
+   "at risk"
+  ],
+  "example": "Cuando llegamos a casa, por fin estábamos a salvo.",
+  "example_en": "When we got home, we were finally safe.",
+  "id": 5113
+ },
+ {
+  "book": "Dune",
+  "es": "por poco",
+  "pos": "phrase",
+  "en": "almost",
+  "distractors": [
+   "not at all",
+   "for a while",
+   "too little"
+  ],
+  "example": "Por poco pierdo el tren, pero logré subir a tiempo.",
+  "example_en": "I almost missed the train, but I managed to get on in time.",
+  "id": 5115
+ },
+ {
+  "book": "Dune",
+  "es": "en vano",
+  "pos": "phrase",
+  "en": "in vain",
+  "distractors": [
+   "in turn",
+   "in fact",
+   "in danger"
+  ],
+  "example": "Buscamos las llaves por toda la casa, pero fue en vano.",
+  "example_en": "We looked for the keys all over the house, but it was in vain.",
+  "id": 5116
+ },
+ {
+  "book": "Dune",
+  "es": "a escondidas",
+  "pos": "phrase",
+  "en": "secretly",
+  "distractors": [
+   "by surprise",
+   "by turns",
+   "at random"
+  ],
+  "example": "Los niños comieron el pastel a escondidas de sus padres.",
+  "example_en": "The children ate the cake secretly, without their parents knowing.",
+  "id": 5117
+ },
+ {
+  "book": "Dune",
+  "es": "a duras penas",
+  "pos": "phrase",
+  "en": "barely",
+  "distractors": [
+   "with great pleasure",
+   "without effort",
+   "at all costs"
+  ],
+  "example": "A duras penas conseguimos llegar a la cima antes de la noche.",
+  "example_en": "We barely managed to reach the top before nightfall.",
+  "id": 5119
+ },
+ {
+  "book": "Dune",
+  "es": "a toda prisa",
+  "pos": "phrase",
+  "en": "in a rush",
+  "distractors": [
+   "all day long",
+   "at full price",
+   "with great care"
+  ],
+  "example": "Salió de casa a toda prisa porque llegaba tarde al trabajo.",
+  "example_en": "He left the house in a rush because he was late for work.",
+  "id": 5120
+ },
+ {
+  "book": "Dune",
+  "es": "sigilosamente",
+  "pos": "adverb",
+  "en": "stealthily",
+  "distractors": [
+   "loudly",
+   "gently",
+   "slowly"
+  ],
+  "example": "El gato entró sigilosamente en la cocina para robar un trozo de pescado.",
+  "example_en": "The cat entered the kitchen stealthily to steal a piece of fish.",
+  "id": 5121
+ },
+ {
+  "book": "Dune",
+  "es": "acatar",
+  "pos": "verb",
+  "en": "to obey (an order)",
+  "distractors": [
+   "to reject",
+   "to discuss",
+   "to postpone"
+  ],
+  "example": "Los soldados debían acatar las órdenes del duque sin hacer preguntas.",
+  "example_en": "The soldiers had to obey the duke's orders without asking questions.",
+  "id": 17001
+ },
+ {
+  "book": "Dune",
+  "es": "la escasez",
+  "pos": "noun",
+  "en": "shortage",
+  "distractors": [
+   "celebration",
+   "distance",
+   "rumor"
+  ],
+  "example": "La escasez de agua obligó a la gente a racionar cada gota.",
+  "example_en": "The water shortage forced people to ration every drop.",
+  "id": 17002
+ },
+ {
+  "book": "Dune",
+  "es": "el yacimiento",
+  "pos": "noun",
+  "en": "deposit (of minerals)",
+  "distractors": [
+   "village",
+   "tent",
+   "road"
+  ],
+  "example": "Descubrieron un nuevo yacimiento de especia al sur de las montañas.",
+  "example_en": "They discovered a new spice deposit south of the mountains.",
+  "id": 17003
+ },
+ {
+  "book": "Dune",
+  "es": "la estirpe",
+  "pos": "noun",
+  "en": "lineage",
+  "distractors": [
+   "weapon",
+   "journey",
+   "sentence"
+  ],
+  "example": "Era el último de una antigua estirpe de gobernantes.",
+  "example_en": "He was the last of an ancient lineage of rulers.",
+  "id": 17004
+ },
+ {
+  "book": "Dune",
+  "es": "la hazaña",
+  "pos": "noun",
+  "en": "feat, deed",
+  "distractors": [
+   "debt",
+   "landscape",
+   "disease"
+  ],
+  "example": "Su hazaña en la batalla se contó en todas las aldeas del desierto.",
+  "example_en": "His deed in the battle was told in every desert village.",
+  "id": 17005
+ },
+ {
+  "book": "Dune",
+  "es": "la rendición",
+  "pos": "noun",
+  "en": "surrender",
+  "distractors": [
+   "departure",
+   "reward",
+   "trial"
+  ],
+  "example": "El general aceptó la rendición para salvar a sus hombres.",
+  "example_en": "The general accepted the surrender to save his men.",
+  "id": 17006
+ },
+ {
+  "book": "Dune",
+  "es": "sobornar",
+  "pos": "verb",
+  "en": "to bribe",
+  "distractors": [
+   "to rescue",
+   "to interrogate",
+   "to greet"
+  ],
+  "example": "El traidor logró sobornar a uno de los guardias de la fortaleza.",
+  "example_en": "The traitor managed to bribe one of the fortress guards.",
+  "id": 17007
+ },
+ {
+  "book": "Dune",
+  "es": "desconfiar",
+  "pos": "verb",
+  "en": "to distrust",
+  "distractors": [
+   "to obey",
+   "to remember",
+   "to admire"
+  ],
+  "example": "Aprendió a desconfiar de cualquiera que sonriera demasiado.",
+  "example_en": "He learned to distrust anyone who smiled too much.",
+  "id": 17008
+ },
+ {
+  "book": "Dune",
+  "es": "el rencor",
+  "pos": "noun",
+  "en": "grudge",
+  "distractors": [
+   "bargain",
+   "courage",
+   "silence"
+  ],
+  "example": "Guardaba un viejo rencor contra la familia del duque.",
+  "example_en": "He held an old grudge against the duke's family.",
+  "id": 17009
+ },
+ {
+  "book": "Dune",
+  "es": "apoderarse de",
+  "pos": "phrase",
+  "en": "to seize, take control of",
+  "distractors": [
+   "to get rid of",
+   "to complain about",
+   "to run out of"
+  ],
+  "example": "Los invasores querían apoderarse de todas las reservas de agua.",
+  "example_en": "The invaders wanted to seize all the water reserves.",
+  "id": 17010
+ },
+ {
+  "book": "Dune",
+  "es": "el elegido",
+  "pos": "noun",
+  "en": "chosen one",
+  "distractors": [
+   "stranger",
+   "landlord",
+   "guide"
+  ],
+  "example": "Muchos creían que el joven duque era el elegido.",
+  "example_en": "Many believed the young duke was the chosen one.",
+  "id": 17011
+ },
+ {
+  "book": "Dune",
+  "es": "la desdicha",
+  "pos": "noun",
+  "en": "misfortune",
+  "distractors": [
+   "bargain",
+   "holiday",
+   "talent"
+  ],
+  "example": "La desdicha cayó sobre la familia el día que llegaron los invasores.",
+  "example_en": "Misfortune fell on the family the day the invaders arrived.",
+  "id": 17012
+ },
+ {
+  "book": "Dune",
+  "es": "el espejismo",
+  "pos": "noun",
+  "en": "mirage",
+  "distractors": [
+   "landslide",
+   "footprint",
+   "echo"
+  ],
+  "example": "Creyó ver un lago, pero era solo un espejismo.",
+  "example_en": "He thought he saw a lake, but it was only a mirage.",
+  "id": 17013
+ },
+ {
+  "book": "Dune",
+  "es": "darse cuenta",
+  "pos": "phrase",
+  "en": "to realize",
+  "distractors": [
+   "to give up",
+   "to pay back",
+   "to get lost"
+  ],
+  "example": "Al llegar a la cumbre, se dio cuenta de que los seguían.",
+  "example_en": "On reaching the summit, he realized they were being followed.",
+  "id": 17014
+ },
+ {
+  "book": "Dune",
+  "es": "la travesía",
+  "pos": "noun",
+  "en": "crossing, journey",
+  "distractors": [
+   "entrance",
+   "argument",
+   "tool"
+  ],
+  "example": "La travesía por las dunas duró tres días agotadores.",
+  "example_en": "The crossing through the dunes lasted three exhausting days.",
+  "id": 17015
+ },
+ {
+  "book": "Dune",
+  "es": "el rumbo",
+  "pos": "noun",
+  "en": "course, direction",
+  "distractors": [
+   "price",
+   "habit",
+   "ceiling"
+  ],
+  "example": "Perdieron el rumbo cuando el viento borró todas las huellas.",
+  "example_en": "They lost their course when the wind erased all the tracks.",
+  "id": 17016
+ },
+ {
+  "book": "Dune",
+  "es": "tambalearse",
+  "pos": "verb",
+  "en": "to stagger",
+  "distractors": [
+   "to whisper",
+   "to hide",
+   "to bargain"
+  ],
+  "example": "Herido y sediento, se tambaleaba entre las dunas.",
+  "example_en": "Wounded and thirsty, he staggered among the dunes.",
+  "id": 17017
+ },
+ {
+  "book": "Dune",
+  "es": "desfallecer",
+  "pos": "verb",
+  "en": "to faint, grow faint",
+  "distractors": [
+   "to argue",
+   "to celebrate",
+   "to depart"
+  ],
+  "example": "Estaba a punto de desfallecer por el calor y la sed.",
+  "example_en": "He was about to faint from the heat and thirst.",
+  "id": 17018
+ },
+ {
+  "book": "Dune",
+  "es": "el pavor",
+  "pos": "noun",
+  "en": "dread, terror",
+  "distractors": [
+   "relief",
+   "curiosity",
+   "hunger"
+  ],
+  "example": "Sintió pavor al oír el rugido bajo la arena.",
+  "example_en": "He felt dread on hearing the roar beneath the sand.",
+  "id": 17019
+ },
+ {
+  "book": "Dune",
+  "es": "estremecerse",
+  "pos": "verb",
+  "en": "to shudder",
+  "distractors": [
+   "to stretch",
+   "to refuse",
+   "to wake up"
+  ],
+  "example": "Se estremeció al ver la sombra del gusano acercarse.",
+  "example_en": "He shuddered on seeing the worm's shadow approach.",
+  "id": 17020
+ },
+ {
+  "book": "Dune",
+  "es": "el desamparo",
+  "pos": "noun",
+  "en": "helplessness, abandonment",
+  "distractors": [
+   "pride",
+   "wealth",
+   "fashion"
+  ],
+  "example": "Sintió el desamparo de quien no tiene a nadie en el mundo.",
+  "example_en": "He felt the helplessness of someone who has no one in the world.",
+  "id": 17021
+ },
+ {
+  "book": "Dune",
+  "es": "fiarse de",
+  "pos": "phrase",
+  "en": "to trust, rely on",
+  "distractors": [
+   "to dream of",
+   "to get tired of",
+   "to speak about"
+  ],
+  "example": "No te fíes de nadie que ofrezca agua gratis en esta ciudad.",
+  "example_en": "Don't trust anyone who offers free water in this city.",
+  "id": 17022
+ },
+ {
+  "book": "Dune",
+  "es": "hacer caso",
+  "pos": "phrase",
+  "en": "to pay attention, heed",
+  "distractors": [
+   "to make a mistake",
+   "to take a rest",
+   "to cause trouble"
+  ],
+  "example": "Debiste hacer caso a mi advertencia antes de salir.",
+  "example_en": "You should have heeded my warning before leaving.",
+  "id": 17023
+ },
+ {
+  "book": "Dune",
+  "es": "sin embargo",
+  "pos": "phrase",
+  "en": "however, nevertheless",
+  "distractors": [
+   "as a result",
+   "for example",
+   "at once"
+  ],
+  "example": "El camino era largo; sin embargo, decidieron continuar de noche.",
+  "example_en": "The road was long; nevertheless, they decided to continue at night.",
+  "id": 17024
+ },
+ {
+  "book": "Dune",
+  "es": "a pesar de",
+  "pos": "phrase",
+  "en": "despite, in spite of",
+  "distractors": [
+   "thanks to",
+   "instead of",
+   "because of"
+  ],
+  "example": "A pesar de la tormenta, la caravana siguió avanzando.",
+  "example_en": "Despite the storm, the caravan kept moving.",
+  "id": 17025
+ },
+ {
+  "book": "Dune",
+  "es": "el ejército",
+  "pos": "noun",
+  "en": "army",
+  "distractors": [
+   "council",
+   "caravan",
+   "audience"
+  ],
+  "example": "El ejército del emperador acampó junto a la fortaleza.",
+  "example_en": "The emperor's army camped beside the fortress.",
+  "id": 17026
+ },
+ {
+  "book": "Dune",
+  "es": "el estandarte",
+  "pos": "noun",
+  "en": "banner, standard",
+  "distractors": [
+   "barrel",
+   "blanket",
+   "ladder"
+  ],
+  "example": "El estandarte de la casa ondeaba sobre la torre más alta.",
+  "example_en": "The house's banner waved over the tallest tower.",
+  "id": 17027
+ },
+ {
+  "book": "Dune",
+  "es": "resguardar",
+  "pos": "verb",
+  "en": "to shelter, protect",
+  "distractors": [
+   "to measure",
+   "to forget",
+   "to sell"
+  ],
+  "example": "Se agachó para resguardar a su hijo del viento de arena.",
+  "example_en": "He crouched to shelter his son from the sandy wind.",
+  "id": 17028
+ },
+ {
+  "book": "Dune",
+  "es": "el aprendizaje",
+  "pos": "noun",
+  "en": "learning, apprenticeship",
+  "distractors": [
+   "punishment",
+   "journey",
+   "payment"
+  ],
+  "example": "El aprendizaje de las costumbres del desierto fue duro para el joven.",
+  "example_en": "Learning the desert customs was hard for the young man.",
+  "id": 17029
+ },
+ {
+  "book": "Dune",
+  "es": "la escarcha",
+  "pos": "noun",
+  "en": "frost",
+  "distractors": [
+   "fog",
+   "mud",
+   "lightning"
+  ],
+  "example": "Por la mañana, una fina escarcha cubría la roca.",
+  "example_en": "In the morning, a thin frost covered the rock.",
+  "id": 17030
+ },
+ {
+  "book": "Dune",
+  "es": "la tregua",
+  "pos": "noun",
+  "en": "truce",
+  "distractors": [
+   "victory",
+   "betrayal",
+   "ceremony"
+  ],
+  "example": "Ambos ejércitos aceptaron una tregua durante el invierno.",
+  "example_en": "Both armies accepted a truce during the winter.",
+  "id": 17031
+ },
+ {
+  "book": "Dune",
+  "es": "el agravio",
+  "pos": "noun",
+  "en": "affront, insult",
+  "distractors": [
+   "reward",
+   "guest",
+   "routine"
+  ],
+  "example": "No olvidó nunca el agravio que le hicieron en público.",
+  "example_en": "He never forgot the affront they made to him in public.",
+  "id": 17032
+ },
+ {
+  "book": "Dune",
+  "es": "el engaño",
+  "pos": "noun",
+  "en": "deception, trick",
+  "distractors": [
+   "dream",
+   "remedy",
+   "anniversary"
+  ],
+  "example": "Descubrió el engaño demasiado tarde para salvar a su familia.",
+  "example_en": "He discovered the deception too late to save his family.",
+  "id": 17033
+ },
+ {
+  "book": "Dune",
+  "es": "la grieta",
+  "pos": "noun",
+  "en": "crack, crevice",
+  "distractors": [
+   "stain",
+   "shadow",
+   "hinge"
+  ],
+  "example": "Una profunda grieta se abrió en la pared tras el temblor.",
+  "example_en": "A deep crack opened in the wall after the tremor.",
+  "id": 17034
+ },
+ {
+  "book": "Dune",
+  "es": "agotarse",
+  "pos": "verb",
+  "en": "to run out, to wear out",
+  "distractors": [
+   "to overflow",
+   "to freeze",
+   "to spoil"
+  ],
+  "example": "El agua se agotó antes de llegar al oasis.",
+  "example_en": "The water ran out before they reached the oasis.",
+  "id": 17035
+ },
+ {
+  "book": "Dune",
+  "es": "el bando",
+  "pos": "noun",
+  "en": "side, faction",
+  "distractors": [
+   "bridge",
+   "verdict",
+   "harbor"
+  ],
+  "example": "Cada bando acusaba al otro de romper la paz.",
+  "example_en": "Each side accused the other of breaking the peace.",
+  "id": 17036
+ }
+]

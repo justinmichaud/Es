@@ -125,7 +125,7 @@ test('cloze: with several correct answers, selecting only some of them is wrong'
 });
 
 test('vocab: single select (choosing another option replaces the first) and correct answer is graded', async t => {
-  const page = await open(t, { challenge: 'Dune: words' });
+  const page = await open(t, { challenge: 'Dune: words (easy)' });
   const s = await shown(page);
   assert.equal(await page.isVisible('#context'), true);
   await reveal(page);
@@ -287,9 +287,9 @@ test('daily new-item limit: a done-for-today screen, with an explicit override',
 });
 
 test('caught-up state: nothing due and nothing new shows the wait and disables the button', async t => {
-  const vocab = byTitle['Dune: words'];
+  const vocab = byTitle['Dune: words (easy)'];
   const items = Object.fromEntries(vocab.items.map(i => [i.id, { box: 2, seen: 1, right: 1, wrong: 0, due: Date.now() + 3 * 864e5 }]));
-  const page = await open(t, { seed: { items, challenge: 'vocab-dune' } });
+  const page = await open(t, { seed: { items, challenge: 'vocab-dune-easy' } });
   assert.match(await page.textContent('#sentence'), /Nothing due here\. Next review in \d+ (days|h)/);
   assert.equal(await page.isDisabled('#action'), true);
   assert.equal(await page.textContent('#due-btn'), '0 due');
