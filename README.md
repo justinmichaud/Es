@@ -42,6 +42,6 @@ A new item *shape* needs one adapter in `src/types.js`.
 * `docs/french.md` – the A1 French app: scope, choices, level, honest caveats
 * `docs/data-format.md` – storage and backup format, migration, future-proofing
 * `docs/scheduler.md` – review intervals and daily load for a 30-minute habit
-* `docs/supabase.md` – optional cross-device sync: setup, privacy, conflict rules (tested against a fake Supabase only)
+* `docs/supabase.md` – optional cross-device sync (Supabase email + password sign-in): setup, privacy, conflict rules (tested against a fake Supabase only)
 * `docs/pedagogy.md` – what to include at A2→B1
 * Tests: `npm test` (unit, data, coverage, ids, end-to-end in a browser); data check: `node tools/validate.mjs`

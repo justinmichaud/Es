@@ -8,19 +8,22 @@ Pasado works fully offline from `localStorage`. If you configure Supabase, your 
 
 1. **Create a project** at supabase.com (free tier is fine). Note the region and keep the database password somewhere safe (the app never needs it).
 2. **Run the schema.** Dashboard, SQL Editor, New query, paste all of `supabase/migrations/20261213000000_pasado_sync.sql`, Run. It is safe to re-run. Check Table Editor: `attempts` and `settings` should both show "RLS enabled".
-3. **Enable email one-time codes.** Authentication, Providers, Email: enabled; "Confirm email" on is fine. Then Authentication, Email Templates, **Magic Link** template: make sure the body contains the code, e.g. `<p>Your Pasado code: <b>{{ .Token }}</b></p>` (the app asks for the 6-digit code so that login never leaves the home-screen app; a link would open Safari instead). Also check the "Magic Link" template is the one used for existing users and the "Confirm signup" template includes `{{ .Token }}` too, since a first-time email gets that template.
-4. **URL settings.** Authentication, URL Configuration: set *Site URL* to where you host the app (e.g. `https://you.github.io/Es/`). No redirect URLs are needed for the code flow. The built-in email sender is rate limited (a few emails per hour); for heavier use add your own SMTP under Project Settings, Authentication.
+3. **Configure email + password sign-in.** Authentication, Providers, Email: keep **Email** enabled. Turn **off** "Confirm email" (this is a single-user personal app), so creating the account logs you in at once. Set the minimum password length to **8** or more (Authentication, Sign In / Providers, Password settings; the app also asks for 8+). No email templates are needed any more (the old one-time-code flow and its `{{ .Token }}` template are gone). If you leave "Confirm email" on, it still works: *Create account* says "Check your email to confirm, then sign in.", you click the link in the email, then tap *Sign in*.
+4. **URL settings.** Authentication, URL Configuration: set *Site URL* to where you host the app (e.g. `https://you.github.io/Es/`). With confirmation off no emails are sent at all, so there are no email rate limits to worry about.
 5. **Copy the project URL and anon key.** Project Settings, API: *Project URL* (`https://xxxx.supabase.co`) and the **anon / public** key (never the `service_role` key).
 6. **Put them in the page config.** In `index.html` (and `fr/index.html` for the French app):
    ```html
    <script>window.APP = { id: '', key: 'pasado.v1', supabase: { url: 'https://xxxx.supabase.co', anonKey: 'eyJ...' } };</script>
    ```
    Leave both empty to keep sync off. Commit and deploy. Both apps use the same project; rows carry an `app` column (the storage key) so they never mix.
-7. **Sign in.** Open the app, tap the due counter (progress sheet), Sync, enter your email, *Send code*, type the 6-digit code from the email, *Sign in*. Do the same on your other devices with the same email. Existing local progress uploads on the first sync.
+7. **Create your account once.** Open the app, tap the due counter (progress sheet), Sync, enter your email and a password (8+ characters), tap *Create account*. On iOS accept the "Save Password" offer so iCloud Keychain fills it on your other devices; there, enter the same email and tap *Sign in* (Keychain suggests the password). Existing local progress uploads on the first sync.
+8. **Close registration.** Back in the dashboard, Authentication, Sign In / Providers, turn **off** "Allow new users to sign up". Nobody else can then register (existing users can still sign in; Row Level Security below already isolates every user's rows regardless). To add a device or recover, you only ever *Sign in*; if you need another account later, switch signups back on temporarily.
+
+Passwords are sent only to your Supabase project over HTTPS (`/auth/v1/token?grant_type=password`, `/auth/v1/signup`); the app never stores or logs them, only the session tokens. **Passkeys** (the owner's preference) are not implemented: they depend on a Supabase Auth API that could not be verified when this was written. They can be added later as another sign-in method next to the password; nothing else in the sync design would change.
 
 ## What leaves the device
 
-Only the attempt log and the selected challenge, tied to your account: per attempt `item_id` (a number), `ts` (when), `result` (0 wrong, 1 right, 2 right-but-misspelled), `secs` (seconds taken), plus `deleted` and edit/sync timestamps; and per app the challenge id. **No sentences, answers, or other content.** Your email is held by Supabase Auth. Auth tokens are kept in `localStorage` under `<store key>.auth` and are not part of backups.
+Only the attempt log and the selected challenge, tied to your account: per attempt `item_id` (a number), `ts` (when), `result` (0 wrong, 1 right, 2 right-but-misspelled), `secs` (seconds taken), plus `deleted` and edit/sync timestamps; and per app the challenge id. **No sentences, answers, or other content.** Your email and (hashed) password are held by Supabase Auth. Auth tokens are kept in `localStorage` under `<store key>.auth` and are not part of backups.
 
 ## How it works
 
@@ -47,13 +50,13 @@ Anon key: Project Settings, API, JWT settings, regenerate/rotate the JWT secret 
 ## Limits
 
 * Free-tier projects **pause after about a week of inactivity**; while paused, sync fails silently and the app keeps working locally. Restore the project in the dashboard and the outbox uploads.
-* Built-in auth email is rate limited and codes expire (default 1 hour). A history of tens of thousands of attempts is fine (about 100 bytes a row; 1,000 per page, 500 per upload).
+* A history of tens of thousands of attempts is fine (about 100 bytes a row; 1,000 per page, 500 per upload).
 * Free tier: 500 MB database, plenty for this.
 * iOS: the first app launch after a long idle may refresh an expired token; the refresh token lives in `localStorage`, which iOS can evict if the app is unused for weeks (you would just sign in again; progress is in the cloud).
 
 ## If something fails
 
-The sync status in the progress sheet says "Offline", "Sync problem" or "Signed out". A "Sync problem" with a working internet connection usually means the schema was not applied (404 on `/rest/v1/attempts`), RLS blocked a write (check you used the anon key and ran the whole file), or the project is paused. The browser dev tools Network tab shows the exact Supabase response.
+The sync status in the progress sheet says "Offline", "Sync problem" or "Signed out". Sign-in errors ("Wrong email or password", "That password is too weak", "New accounts are turned off") appear under the form. A "Sync problem" with a working internet connection usually means the schema was not applied (404 on `/rest/v1/attempts`), RLS blocked a write (check you used the anon key and ran the whole file), or the project is paused. The browser dev tools Network tab shows the exact Supabase response.
 
 ## GitHub integration (optional)
 `supabase/config.toml` and `supabase/migrations/` follow the layout the Supabase CLI and the Supabase GitHub integration expect. In the dashboard (Project Settings > Integrations > GitHub) connect this repo, set the Supabase directory to `supabase`, and the production branch to the repo's default branch; pushes then apply new migration files. The migration is idempotent, so running it by hand in the SQL editor first is fine. Never edit a migration that has been applied: add a new file.
