@@ -126,6 +126,25 @@
   ]
  },
  {
+  "id": "pronouns",
+  "title": "Pronouns (se me, se lo…)",
+  "type": "cloze",
+  "file": "pronouns.json",
+  "description": "Accidental se, le→se, double pronouns, gustar-type verbs, reflexives, impersonal se",
+  "labels": [
+   "se accidental",
+   "objeto indirecto",
+   "objeto directo",
+   "se por le/les",
+   "doble pronombre",
+   "reflexivo",
+   "se impersonal",
+   "se pasivo",
+   "orden incorrecto",
+   "pronombre incorrecto"
+  ]
+ },
+ {
   "id": "core-vocab",
   "title": "Core vocabulary A2→B1",
   "type": "vocab",

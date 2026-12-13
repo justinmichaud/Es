@@ -1,0 +1,2446 @@
+[
+ {
+  "source": "dialogue",
+  "text": "Lo siento, a mí ___ olvidó tu cumpleaños ayer.",
+  "infinitive": "olvidar",
+  "english": "Sorry, I forgot your birthday yesterday.",
+  "answers": [
+   {
+    "form": "se me",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18001
+ },
+ {
+  "source": "story",
+  "text": "A los niños ___ cayeron los vasos en la cocina.",
+  "infinitive": "caer",
+  "english": "The kids dropped the glasses in the kitchen.",
+  "answers": [
+   {
+    "form": "se les",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18002
+ },
+ {
+  "source": "text message",
+  "text": "Esta mañana ___ acabó la harina y no hicimos pan.",
+  "infinitive": "acabar",
+  "english": "This morning we ran out of flour and didn't make bread.",
+  "answers": [
+   {
+    "form": "se nos",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se te",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18003
+ },
+ {
+  "source": "dialogue",
+  "text": "Ana, ¿a ti ___ ha perdido otra vez el paraguas?",
+  "infinitive": "perder",
+  "english": "Ana, did you lose your umbrella again?",
+  "answers": [
+   {
+    "form": "se te",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18004
+ },
+ {
+  "source": "story",
+  "text": "A Pedro y a mí ___ rompió el coche en la carretera.",
+  "infinitive": "romper",
+  "english": "Pedro and I had our car break down on the road.",
+  "answers": [
+   {
+    "form": "se nos",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18005
+ },
+ {
+  "source": "story",
+  "text": "A mi abuela ___ olvidaron las gafas en el autobús.",
+  "infinitive": "olvidar",
+  "english": "My grandmother left her glasses on the bus.",
+  "answers": [
+   {
+    "form": "se le",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se te",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18006
+ },
+ {
+  "source": "text message",
+  "text": "Perdona, a mí ___ acabó la batería y no pude llamarte.",
+  "infinitive": "acabar",
+  "english": "Sorry, my battery died and I couldn't call you.",
+  "answers": [
+   {
+    "form": "se me",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18007
+ },
+ {
+  "source": "dialogue",
+  "text": "A vosotros ___ ha caído el móvil, ¿verdad?",
+  "infinitive": "caer",
+  "english": "You dropped your phone, didn't you?",
+  "answers": [
+   {
+    "form": "se os",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18008
+ },
+ {
+  "source": "email",
+  "text": "Mi hermano llegó tarde porque a él ___ olvidó poner el despertador.",
+  "infinitive": "olvidar",
+  "english": "My brother was late because he forgot to set the alarm.",
+  "answers": [
+   {
+    "form": "se le",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18009
+ },
+ {
+  "source": "dialogue",
+  "text": "A los vecinos ___ ha estropeado la lavadora otra vez.",
+  "infinitive": "estropear",
+  "english": "The neighbors' washing machine has broken down again.",
+  "answers": [
+   {
+    "form": "se les",
+    "tense": "se accidental"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "id": 18010
+ },
+ {
+  "source": "email",
+  "text": "Mañana ___ escribo un correo a mi jefe.",
+  "infinitive": "escribir",
+  "english": "Tomorrow I'll write an email to my boss.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect object for one third-person person: le.",
+  "id": 18011
+ },
+ {
+  "source": "dialogue",
+  "text": "Los profesores ___ explican la lección a los estudiantes.",
+  "infinitive": "explicar",
+  "english": "The teachers explain the lesson to the students.",
+  "answers": [
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect object for several third-person people: les.",
+  "id": 18012
+ },
+ {
+  "source": "story",
+  "text": "Compré flores y ___ di un beso a mi madre.",
+  "infinitive": "dar",
+  "english": "I bought flowers and gave my mother a kiss.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect object for one person (a mi madre): le, not la.",
+  "id": 18013
+ },
+ {
+  "source": "text message",
+  "text": "Nosotros ___ mandamos un mensaje a nuestros abuelos.",
+  "infinitive": "mandar",
+  "english": "We send a message to our grandparents.",
+  "answers": [
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "se por le/les"
+   }
+  ],
+  "explanation": "Indirect object for several people (nuestros abuelos): les.",
+  "id": 18014
+ },
+ {
+  "source": "dialogue",
+  "text": "Mi tío ___ trajo un regalo a mí, no a mi hermana.",
+  "infinitive": "traer",
+  "english": "My uncle brought a gift for me, not for my sister.",
+  "answers": [
+   {
+    "form": "me",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "se por le/les"
+   }
+  ],
+  "explanation": "'A mí' is the indirect object, so the pronoun is me.",
+  "id": 18015
+ },
+ {
+  "source": "dialogue",
+  "text": "¿___ dijiste la verdad a tus padres?",
+  "infinitive": "decir",
+  "english": "Did you tell your parents the truth?",
+  "answers": [
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "te",
+    "tense": "reflexivo"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect object for several people (tus padres): les.",
+  "id": 18016
+ },
+ {
+  "source": "dialogue",
+  "text": "Ana quiere esa pulsera, así que ___ la compro hoy.",
+  "infinitive": "comprar",
+  "english": "Ana wants that bracelet, so I'm buying it for her today.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se por le/les"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Le/les becomes se before lo/la/los/las.",
+  "id": 18017
+ },
+ {
+  "source": "dialogue",
+  "text": "Mis hijos piden el postre y yo ___ lo traigo.",
+  "infinitive": "traer",
+  "english": "My kids ask for dessert and I bring it to them.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se por le/les"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Les becomes se before lo: se lo, never les lo.",
+  "id": 18018
+ },
+ {
+  "source": "story",
+  "text": "El libro era de Tomás, así que ayer ___ lo devolví.",
+  "infinitive": "devolver",
+  "english": "The book was Tomás's, so I returned it to him yesterday.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se por le/les"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Le becomes se before lo: se lo, never le lo.",
+  "id": 18019
+ },
+ {
+  "source": "dialogue",
+  "text": "¿Las llaves? ___ las di a tu hermana esta mañana.",
+  "infinitive": "dar",
+  "english": "The keys? I gave them to your sister this morning.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se por le/les"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   },
+   {
+    "form": "las",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Le becomes se before las: se las, never le las.",
+  "id": 18020
+ },
+ {
+  "source": "dialogue",
+  "text": "—¿Me prestas tus apuntes? —Claro, mañana ___ presto, tranquilo.",
+  "infinitive": "prestar",
+  "english": "Can you lend me your notes? Sure, I'll lend them to you tomorrow, don't worry.",
+  "answers": [
+   {
+    "form": "te los",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "los te",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se los",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "me los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te las",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect pronoun comes before direct: te + los.",
+  "id": 18021
+ },
+ {
+  "source": "dialogue",
+  "text": "Estos zapatos, ___ compró mi madre para mí en Madrid.",
+  "infinitive": "comprar",
+  "english": "These shoes, my mother bought them for me in Madrid.",
+  "answers": [
+   {
+    "form": "me los",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "los me",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "te los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se los",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "me las",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect before direct: me + los, matching zapatos.",
+  "id": 18022
+ },
+ {
+  "source": "dialogue",
+  "text": "¿Quieres mi dirección? Yo ___ voy a mandar ahora.",
+  "infinitive": "mandar",
+  "english": "Do you want my address? I'll send it to you now.",
+  "answers": [
+   {
+    "form": "te la",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "la te",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se la",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "me la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te lo",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect before direct: te + la, matching dirección.",
+  "id": 18023
+ },
+ {
+  "source": "story",
+  "text": "Mis padres adoran los libros, así que ___ regalo cada Navidad.",
+  "infinitive": "regalar",
+  "english": "My parents love books, so I give them some every Christmas.",
+  "answers": [
+   {
+    "form": "se los",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos los",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Les + los becomes se los, with the indirect pronoun first.",
+  "id": 18024
+ },
+ {
+  "source": "dialogue",
+  "text": "—Pásame el pan, por favor. —Claro, ya ___ paso.",
+  "infinitive": "pasar",
+  "english": "Pass me the bread, please. Sure, I'll pass it to you right now.",
+  "answers": [
+   {
+    "form": "te lo",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo te",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se lo",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "te la",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect before direct: te + lo, matching el pan.",
+  "id": 18025
+ },
+ {
+  "source": "text message",
+  "text": "Mis amigos quieren las entradas, así que ___ voy a dar hoy.",
+  "infinitive": "dar",
+  "english": "My friends want the tickets, so I'm going to give them to them today.",
+  "answers": [
+   {
+    "form": "se las",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "las se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos las",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Les + las becomes se las, with se first.",
+  "id": 18026
+ },
+ {
+  "source": "dialogue",
+  "text": "Nos encanta tu coche. ¿___ prestas el fin de semana?",
+  "infinitive": "prestar",
+  "english": "We love your car. Will you lend it to us this weekend?",
+  "answers": [
+   {
+    "form": "nos lo",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lo nos",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se lo",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "te lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos la",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect before direct: nos + lo, matching el coche.",
+  "id": 18027
+ },
+ {
+  "source": "dialogue",
+  "text": "—¿Quién te dio esas flores? —Mi novio ___ dio ayer.",
+  "infinitive": "dar",
+  "english": "Who gave you those flowers? My boyfriend gave them to me yesterday.",
+  "answers": [
+   {
+    "form": "me las",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "las me",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "te las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se las",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "me los",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect before direct: me + las, matching flores.",
+  "id": 18028
+ },
+ {
+  "source": "dialogue",
+  "text": "Pedimos unos zumos y el camarero ___ trae enseguida.",
+  "infinitive": "traer",
+  "english": "We ordered some juices and the waiter brings them to us right away.",
+  "answers": [
+   {
+    "form": "nos los",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "los nos",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se los",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "me los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos las",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect before direct: nos + los, matching zumos.",
+  "id": 18029
+ },
+ {
+  "source": "dialogue",
+  "text": "—Tengo tu cargador. —Genial, ¿___ puedes devolver mañana?",
+  "infinitive": "devolver",
+  "english": "I have your charger. Great, can you give it back to me tomorrow?",
+  "answers": [
+   {
+    "form": "me lo",
+    "tense": "doble pronombre"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lo me",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "te lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se lo",
+    "tense": "se por le/les"
+   },
+   {
+    "form": "me la",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Indirect before direct: me + lo, matching el cargador.",
+  "id": 18030
+ },
+ {
+  "source": "story",
+  "text": "A mi hermana ___ encantan los perros grandes.",
+  "infinitive": "encantar",
+  "english": "My sister loves big dogs.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18031
+ },
+ {
+  "source": "dialogue",
+  "text": "A nosotros ___ molesta el ruido de la calle.",
+  "infinitive": "molestar",
+  "english": "The street noise bothers us.",
+  "answers": [
+   {
+    "form": "nos",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18032
+ },
+ {
+  "source": "dialogue",
+  "text": "¿A ti ___ duele la cabeza? Pareces cansado.",
+  "infinitive": "doler",
+  "english": "Does your head hurt? You look tired.",
+  "answers": [
+   {
+    "form": "te",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18033
+ },
+ {
+  "source": "dialogue",
+  "text": "A Carlos no ___ parece buena idea cenar tan tarde.",
+  "infinitive": "parecer",
+  "english": "Carlos doesn't think it's a good idea to eat dinner so late.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18034
+ },
+ {
+  "source": "dialogue",
+  "text": "A mí ___ interesan mucho las clases de historia.",
+  "infinitive": "interesar",
+  "english": "History classes interest me a lot.",
+  "answers": [
+   {
+    "form": "me",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18035
+ },
+ {
+  "source": "dialogue",
+  "text": "A vosotros ___ queda muy bien ese color.",
+  "infinitive": "quedar",
+  "english": "That color looks great on you.",
+  "answers": [
+   {
+    "form": "os",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18036
+ },
+ {
+  "source": "dialogue",
+  "text": "A mis abuelos ___ gustaría vivir cerca del mar.",
+  "infinitive": "gustar",
+  "english": "My grandparents would like to live near the sea.",
+  "answers": [
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18037
+ },
+ {
+  "source": "story",
+  "text": "A la profesora ___ encanta cuando los alumnos leen en voz alta.",
+  "infinitive": "encantar",
+  "english": "The teacher loves it when the students read aloud.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18038
+ },
+ {
+  "source": "story",
+  "text": "A Julia ___ dolieron los pies después de caminar tanto ayer.",
+  "infinitive": "doler",
+  "english": "Julia's feet hurt after walking so much yesterday.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
+  "id": 18039
+ },
+ {
+  "source": "dialogue",
+  "text": "Yo ___ levanto a las siete y tú a las ocho.",
+  "infinitive": "levantarse",
+  "english": "I get up at seven and you at eight.",
+  "answers": [
+   {
+    "form": "me",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18040
+ },
+ {
+  "source": "story",
+  "text": "Nosotros ___ duchamos después del partido de fútbol.",
+  "infinitive": "ducharse",
+  "english": "We shower after the soccer game.",
+  "answers": [
+   {
+    "form": "nos",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18041
+ },
+ {
+  "source": "story",
+  "text": "Mi hijo ya ___ lava las manos solo.",
+  "infinitive": "lavarse",
+  "english": "My son already washes his hands by himself.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18042
+ },
+ {
+  "source": "dialogue",
+  "text": "Cuando llego a casa, ___ pongo las zapatillas y descanso.",
+  "infinitive": "ponerse",
+  "english": "When I get home, I put on my slippers and rest.",
+  "answers": [
+   {
+    "form": "me",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se me",
+    "tense": "se accidental"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18043
+ },
+ {
+  "source": "dialogue",
+  "text": "¿Por qué no ___ quedas a cenar con nosotros, Luis?",
+  "infinitive": "quedarse",
+  "english": "Why don't you stay for dinner with us, Luis?",
+  "answers": [
+   {
+    "form": "te",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18044
+ },
+ {
+  "source": "dialogue",
+  "text": "Mis amigos ___ van de la fiesta a las diez.",
+  "infinitive": "irse",
+  "english": "My friends leave the party at ten.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18045
+ },
+ {
+  "source": "dialogue",
+  "text": "Vosotros ___ sentáis siempre en la última fila.",
+  "infinitive": "sentarse",
+  "english": "You always sit in the back row.",
+  "answers": [
+   {
+    "form": "os",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os se",
+    "tense": "orden incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18046
+ },
+ {
+  "source": "text message",
+  "text": "Hoy ___ siento muy bien después de dormir ocho horas.",
+  "infinitive": "sentirse",
+  "english": "Today I feel great after sleeping eight hours.",
+  "answers": [
+   {
+    "form": "me",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me se",
+    "tense": "orden incorrecto"
+   },
+   {
+    "form": "se me",
+    "tense": "se accidental"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18047
+ },
+ {
+  "source": "story",
+  "text": "Mi padre ___ queja siempre del ruido de los vecinos.",
+  "infinitive": "quejarse",
+  "english": "My dad always complains about the neighbors' noise.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18048
+ },
+ {
+  "source": "story",
+  "text": "Julia ___ cepilla los dientes sola desde los cuatro años.",
+  "infinitive": "cepillarse",
+  "english": "Julia has brushed her teeth by herself since she was four.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "reflexivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
+  "id": 18049
+ },
+ {
+  "source": "dialogue",
+  "text": "—¿Ves a Pablo? —Sí, ___ veo en la última fila.",
+  "infinitive": "ver",
+  "english": "Do you see Pablo? Yes, I see him in the back row.",
+  "answers": [
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Use lo for a masculine singular person as a direct object.",
+  "id": 18050
+ },
+ {
+  "source": "story",
+  "text": "Compré unos tomates y ___ lavé en el fregadero.",
+  "infinitive": "lavar",
+  "english": "I bought some tomatoes and washed them in the sink.",
+  "answers": [
+   {
+    "form": "los",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18051
+ },
+ {
+  "source": "dialogue",
+  "text": "Busco a mis primos, pero no ___ encuentro en el parque.",
+  "infinitive": "encontrar",
+  "english": "I'm looking for my cousins, but I can't find them in the park.",
+  "answers": [
+   {
+    "form": "los",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18052
+ },
+ {
+  "source": "story",
+  "text": "El abuelo quiere mucho a sus nietas y ___ visita cada domingo.",
+  "infinitive": "visitar",
+  "english": "Grandpa loves his granddaughters and visits them every Sunday.",
+  "answers": [
+   {
+    "form": "las",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18053
+ },
+ {
+  "source": "dialogue",
+  "text": "Vi a Pablo en el cine y ___ dije hola.",
+  "infinitive": "decir",
+  "english": "I saw Pablo at the movies and said hi to him.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Decir takes an indirect object (decirle hola), so le, not lo.",
+  "id": 18054
+ },
+ {
+  "source": "dialogue",
+  "text": "Tengo una pregunta para la profesora, pero no ___ veo.",
+  "infinitive": "ver",
+  "english": "I have a question for the teacher, but I can't see her.",
+  "answers": [
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18055
+ },
+ {
+  "source": "dialogue",
+  "text": "—¿Dónde está mi mochila? —No ___ he visto, lo siento.",
+  "infinitive": "ver",
+  "english": "Where is my backpack? I haven't seen it, sorry.",
+  "answers": [
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18056
+ },
+ {
+  "source": "dialogue",
+  "text": "Mi jefe llegó tarde y yo ___ esperé una hora.",
+  "infinitive": "esperar",
+  "english": "My boss arrived late and I waited for him for an hour.",
+  "answers": [
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18057
+ },
+ {
+  "source": "story",
+  "text": "Tus hermanas son muy simpáticas; ayer ___ conocí en la fiesta.",
+  "infinitive": "conocer",
+  "english": "Your sisters are very nice; I met them at the party yesterday.",
+  "answers": [
+   {
+    "form": "las",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "lo",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18058
+ },
+ {
+  "source": "dialogue",
+  "text": "El examen fue difícil, pero ___ aprobé al final.",
+  "infinitive": "aprobar",
+  "english": "The exam was hard, but I passed it in the end.",
+  "answers": [
+   {
+    "form": "lo",
+    "tense": "objeto directo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "la",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "las",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Direct object pronouns match the gender and number of the thing or person.",
+  "id": 18059
+ },
+ {
+  "source": "dialogue",
+  "text": "En el campo ___ vive tranquilo y sin estrés.",
+  "infinitive": "vivir",
+  "english": "In the countryside one lives calmly and without stress.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se impersonal"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Impersonal se (one/people in general) is used with a singular verb.",
+  "id": 18060
+ },
+ {
+  "source": "dialogue",
+  "text": "En mi pueblo ___ cena muy temprano, a las seis.",
+  "infinitive": "cenar",
+  "english": "In my town people have dinner very early, at six.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se impersonal"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Impersonal se (one/people in general) is used with a singular verb.",
+  "id": 18061
+ },
+ {
+  "source": "dialogue",
+  "text": "En esta casa ___ duerme muy bien por la noche.",
+  "infinitive": "dormir",
+  "english": "In this house you sleep very well at night.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se impersonal"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Impersonal se (one/people in general) is used with a singular verb.",
+  "id": 18062
+ },
+ {
+  "source": "dialogue",
+  "text": "En este hotel ___ desayuna hasta las once.",
+  "infinitive": "desayunar",
+  "english": "In this hotel you can have breakfast until eleven.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se impersonal"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Impersonal se (one/people in general) is used with a singular verb.",
+  "id": 18063
+ },
+ {
+  "source": "story",
+  "text": "Cuando hace calor, ___ come menos en mi casa.",
+  "infinitive": "comer",
+  "english": "When it is hot, people eat less in my house.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se impersonal"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Impersonal se (one/people in general) is used with a singular verb.",
+  "id": 18064
+ },
+ {
+  "source": "dialogue",
+  "text": "Estas casas ___ venden muy rápido en esta zona.",
+  "infinitive": "vender",
+  "english": "These houses sell very quickly in this area.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se pasivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Passive se goes with the thing that is sold/said/done; the verb agrees with it.",
+  "id": 18065
+ },
+ {
+  "source": "dialogue",
+  "text": "El inglés ___ habla en muchos países del mundo.",
+  "infinitive": "hablar",
+  "english": "English is spoken in many countries around the world.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se pasivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Passive se goes with the thing that is sold/said/done; the verb agrees with it.",
+  "id": 18066
+ },
+ {
+  "source": "dialogue",
+  "text": "Los billetes ___ compran en la estación o en línea.",
+  "infinitive": "comprar",
+  "english": "Tickets are bought at the station or online.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se pasivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Passive se goes with the thing that is sold/said/done; the verb agrees with it.",
+  "id": 18067
+ },
+ {
+  "source": "dialogue",
+  "text": "Estas camisetas ___ lavan a mano, no en la lavadora.",
+  "infinitive": "lavar",
+  "english": "These T-shirts are washed by hand, not in the washing machine.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se pasivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Passive se goes with the thing that is sold/said/done; the verb agrees with it.",
+  "id": 18068
+ },
+ {
+  "source": "dialogue",
+  "text": "Las puertas ___ abren a las nueve de la mañana.",
+  "infinitive": "abrir",
+  "english": "The doors open at nine in the morning.",
+  "answers": [
+   {
+    "form": "se",
+    "tense": "se pasivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Passive se goes with the thing that is sold/said/done; the verb agrees with it.",
+  "id": 18069
+ },
+ {
+  "source": "dialogue",
+  "text": "—¿Vienes conmigo al cine? —Claro, a mí ___ encanta ir contigo.",
+  "infinitive": "encantar",
+  "english": "Are you coming to the movies with me? Sure, I love going with you.",
+  "answers": [
+   {
+    "form": "me",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Clitic doubling: a phrase like a mí / a ella still needs its indirect pronoun (me, le...).",
+  "id": 18070
+ },
+ {
+  "source": "dialogue",
+  "text": "A ella ___ encanta bailar, pero a él no.",
+  "infinitive": "encantar",
+  "english": "She loves dancing, but he doesn't.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "la",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Clitic doubling: a phrase like a mí / a ella still needs its indirect pronoun (me, le...).",
+  "id": 18071
+ },
+ {
+  "source": "dialogue",
+  "text": "Este regalo es para ti, y a ti ___ va a gustar mucho.",
+  "infinitive": "gustar",
+  "english": "This gift is for you, and you are going to like it a lot.",
+  "answers": [
+   {
+    "form": "te",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Clitic doubling: a phrase like a mí / a ella still needs its indirect pronoun (me, le...).",
+  "id": 18072
+ },
+ {
+  "source": "dialogue",
+  "text": "A ustedes ___ gusta mucho esta ciudad, ¿verdad?",
+  "infinitive": "gustar",
+  "english": "You like this city a lot, don't you?",
+  "answers": [
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "los",
+    "tense": "objeto directo"
+   }
+  ],
+  "explanation": "Clitic doubling: a phrase like a mí / a ella still needs its indirect pronoun (me, le...).",
+  "id": 18073
+ },
+ {
+  "source": "dialogue",
+  "text": "Pedro habla consigo mismo; a él ___ parece normal.",
+  "infinitive": "parecer",
+  "english": "Pedro talks to himself; to him it seems normal.",
+  "answers": [
+   {
+    "form": "le",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Clitic doubling: a phrase like a mí / a ella still needs its indirect pronoun (me, le...).",
+  "id": 18074
+ },
+ {
+  "source": "dialogue",
+  "text": "Para mí, la clase de ayer ___ pareció muy fácil.",
+  "infinitive": "parecer",
+  "english": "To me, yesterday's class seemed very easy.",
+  "answers": [
+   {
+    "form": "me",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Even after para mí, parecer takes an indirect pronoun that matches the person: me.",
+  "id": 18075
+ },
+ {
+  "source": "dialogue",
+  "text": "Para ellos, este libro ___ parece aburrido, pero a mí no.",
+  "infinitive": "parecer",
+  "english": "To them this book seems boring, but not to me.",
+  "answers": [
+   {
+    "form": "les",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "nos",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Even after para ellos, parecer takes an indirect pronoun for several people: les.",
+  "id": 18076
+ },
+ {
+  "source": "dialogue",
+  "text": "A mi hermana y a mí ___ gusta esquiar en invierno.",
+  "infinitive": "gustar",
+  "english": "My sister and I like skiing in winter.",
+  "answers": [
+   {
+    "form": "nos",
+    "tense": "objeto indirecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "les",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "me",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "le",
+    "tense": "pronombre incorrecto"
+   },
+   {
+    "form": "os",
+    "tense": "pronombre incorrecto"
+   }
+  ],
+  "explanation": "Clitic doubling: a phrase like a mí / a ella still needs its indirect pronoun (me, le...).",
+  "id": 18077
+ }
+]
