@@ -1,0 +1,4202 @@
+[
+ {
+  "target": "quejarse",
+  "source": "Core A2–B1",
+  "text": "Mi vecino siempre se ___ del ruido, pero nunca hace nada para resolverlo.",
+  "english": "My neighbour always complains about the noise, but never does anything to solve it.",
+  "options": [
+   {
+    "es": "burla",
+    "en": "he mocks",
+    "correct": false
+   },
+   {
+    "es": "queja",
+    "en": "he complains",
+    "correct": true
+   },
+   {
+    "es": "alegra",
+    "en": "he is glad",
+    "correct": false
+   },
+   {
+    "es": "despide",
+    "en": "he says goodbye",
+    "correct": false
+   }
+  ],
+  "explanation": "The 'but never does anything' frame points to someone who grumbles about a problem.",
+  "id": 16001
+ },
+ {
+  "target": "darse cuenta de",
+  "source": "Core A2–B1",
+  "text": "Al llegar a la puerta, me ___ cuenta de que no llevaba las llaves.",
+  "english": "Upon reaching the door, I realized I wasn't carrying my keys.",
+  "options": [
+   {
+    "es": "di",
+    "en": "I gave",
+    "correct": true
+   },
+   {
+    "es": "hice",
+    "en": "I made",
+    "correct": false
+   },
+   {
+    "es": "tuve",
+    "en": "I had",
+    "correct": false
+   },
+   {
+    "es": "puse",
+    "en": "I put",
+    "correct": false
+   }
+  ],
+  "explanation": "'Darse cuenta de' is the fixed expression for 'to realize'.",
+  "id": 16002
+ },
+ {
+  "target": "soportar",
+  "source": "Core A2–B1",
+  "text": "Mi hermana no puede ___ el olor a pescado, por eso nunca entra en la cocina.",
+  "english": "My sister can't stand the smell of fish, so she never goes into the kitchen.",
+  "options": [
+   {
+    "es": "cocinar",
+    "en": "to cook",
+    "correct": false
+   },
+   {
+    "es": "comprar",
+    "en": "to buy",
+    "correct": false
+   },
+   {
+    "es": "pagar",
+    "en": "to pay",
+    "correct": false
+   },
+   {
+    "es": "soportar",
+    "en": "to put up with",
+    "correct": true
+   }
+  ],
+  "explanation": "She avoids the kitchen because she cannot tolerate the smell, which is what 'soportar' means.",
+  "id": 16003
+ },
+ {
+  "target": "asistir a",
+  "source": "Core A2–B1",
+  "text": "Mi padre ___ a la conferencia y escuchó todas las charlas.",
+  "english": "My father attended the conference and listened to all the talks.",
+  "options": [
+   {
+    "es": "faltó",
+    "en": "he missed",
+    "correct": false
+   },
+   {
+    "es": "respondió",
+    "en": "he answered",
+    "correct": false
+   },
+   {
+    "es": "asistió",
+    "en": "he attended",
+    "correct": true
+   },
+   {
+    "es": "renunció",
+    "en": "he gave up",
+    "correct": false
+   }
+  ],
+  "explanation": "Listening to all the talks means he was present, so 'asistió a'.",
+  "id": 16004
+ },
+ {
+  "target": "pretender",
+  "source": "Core A2–B1",
+  "text": "¿Qué ___ conseguir con esa mentira tan absurda? Nadie te va a creer.",
+  "english": "What do you intend to achieve with that absurd lie? Nobody is going to believe you.",
+  "options": [
+   {
+    "es": "odias",
+    "en": "you hate",
+    "correct": false
+   },
+   {
+    "es": "pretendes",
+    "en": "you intend",
+    "correct": true
+   },
+   {
+    "es": "lamentas",
+    "en": "you regret",
+    "correct": false
+   },
+   {
+    "es": "evitas",
+    "en": "you avoid",
+    "correct": false
+   }
+  ],
+  "explanation": "Asking about the purpose of the lie calls for 'pretender' plus an infinitive.",
+  "id": 16005
+ },
+ {
+  "target": "realizar",
+  "source": "Core A2–B1",
+  "text": "La empresa ___ una encuesta entre sus clientes el año pasado.",
+  "english": "The company carried out a survey among its customers last year.",
+  "options": [
+   {
+    "es": "realizó",
+    "en": "it carried out",
+    "correct": true
+   },
+   {
+    "es": "cobró",
+    "en": "it charged",
+    "correct": false
+   },
+   {
+    "es": "ahorró",
+    "en": "it saved",
+    "correct": false
+   },
+   {
+    "es": "gastó",
+    "en": "it spent",
+    "correct": false
+   }
+  ],
+  "explanation": "A survey is something you carry out, not charge, save or spend.",
+  "id": 16006
+ },
+ {
+  "target": "molestar",
+  "source": "Core A2–B1",
+  "text": "¿Te ___ que abra la ventana? Hace mucho calor aquí dentro.",
+  "english": "Does it bother you if I open the window? It is very hot in here.",
+  "options": [
+   {
+    "es": "falta",
+    "en": "it is lacking",
+    "correct": false
+   },
+   {
+    "es": "sobra",
+    "en": "it is left over",
+    "correct": false
+   },
+   {
+    "es": "toca",
+    "en": "it is your turn",
+    "correct": false
+   },
+   {
+    "es": "molesta",
+    "en": "it bothers",
+    "correct": true
+   }
+  ],
+  "explanation": "Asking permission politely uses 'molestar que' + subjunctive.",
+  "id": 16007
+ },
+ {
+  "target": "mudarse",
+  "source": "Core A2–B1",
+  "text": "El mes que viene nos vamos a ___ a un piso más grande.",
+  "english": "Next month we are going to move to a bigger flat.",
+  "options": [
+   {
+    "es": "quejar",
+    "en": "to complain",
+    "correct": false
+   },
+   {
+    "es": "asomar",
+    "en": "to lean out",
+    "correct": false
+   },
+   {
+    "es": "mudar",
+    "en": "to move house",
+    "correct": true
+   },
+   {
+    "es": "despedir",
+    "en": "to say goodbye",
+    "correct": false
+   }
+  ],
+  "explanation": "'Nos vamos a mudar a' means moving to a new home.",
+  "id": 16008
+ },
+ {
+  "target": "aparcar",
+  "source": "Core A2–B1",
+  "text": "No encuentro sitio para ___ el coche; todas las calles están llenas.",
+  "english": "I can't find a place to park the car; all the streets are full.",
+  "options": [
+   {
+    "es": "arreglar",
+    "en": "to fix",
+    "correct": false
+   },
+   {
+    "es": "aparcar",
+    "en": "to park",
+    "correct": true
+   },
+   {
+    "es": "tirar",
+    "en": "to throw away",
+    "correct": false
+   },
+   {
+    "es": "cruzar",
+    "en": "to cross",
+    "correct": false
+   }
+  ],
+  "explanation": "Needing a 'sitio' (space) for the car points to parking it.",
+  "id": 16009
+ },
+ {
+  "target": "quedar",
+  "source": "Core A2–B1",
+  "text": "Hemos ___ con Marta para vernos a las ocho en la puerta del cine.",
+  "english": "We have arranged to meet Marta at eight at the cinema door.",
+  "options": [
+   {
+    "es": "quedado",
+    "en": "arranged to meet",
+    "correct": true
+   },
+   {
+    "es": "discutido",
+    "en": "argued",
+    "correct": false
+   },
+   {
+    "es": "estudiado",
+    "en": "studied",
+    "correct": false
+   },
+   {
+    "es": "ayudado",
+    "en": "helped",
+    "correct": false
+   }
+  ],
+  "explanation": "'Quedar con' plus 'para vernos' describes arranging a meeting.",
+  "id": 16010
+ },
+ {
+  "target": "funcionar",
+  "source": "Core A2–B1",
+  "text": "El ascensor no ___ desde ayer, así que subimos por la escalera.",
+  "english": "The lift hasn't worked since yesterday, so we take the stairs.",
+  "options": [
+   {
+    "es": "estudia",
+    "en": "it studies",
+    "correct": false
+   },
+   {
+    "es": "cobra",
+    "en": "it charges",
+    "correct": false
+   },
+   {
+    "es": "protesta",
+    "en": "it protests",
+    "correct": false
+   },
+   {
+    "es": "funciona",
+    "en": "it works",
+    "correct": true
+   }
+  ],
+  "explanation": "A machine that doesn't 'work' explains why they use the stairs.",
+  "id": 16011
+ },
+ {
+  "target": "estropearse",
+  "source": "Core A2–B1",
+  "text": "La lavadora se ___ ayer y tuvimos que llamar al técnico.",
+  "english": "The washing machine broke down yesterday and we had to call the technician.",
+  "options": [
+   {
+    "es": "lastimó",
+    "en": "it hurt itself",
+    "correct": false
+   },
+   {
+    "es": "desmayó",
+    "en": "it fainted",
+    "correct": false
+   },
+   {
+    "es": "estropeó",
+    "en": "it broke down",
+    "correct": true
+   },
+   {
+    "es": "enfadó",
+    "en": "it got angry",
+    "correct": false
+   }
+  ],
+  "explanation": "Only 'estropearse' applies to a machine, and calling a technician confirms it.",
+  "id": 16012
+ },
+ {
+  "target": "arreglar",
+  "source": "Core A2–B1",
+  "text": "Mi padre sabe ___ bicicletas viejas y las deja como nuevas.",
+  "english": "My father knows how to fix old bikes and leaves them like new.",
+  "options": [
+   {
+    "es": "tirar",
+    "en": "to throw away",
+    "correct": false
+   },
+   {
+    "es": "arreglar",
+    "en": "to fix",
+    "correct": true
+   },
+   {
+    "es": "alquilar",
+    "en": "to rent",
+    "correct": false
+   },
+   {
+    "es": "aparcar",
+    "en": "to park",
+    "correct": false
+   }
+  ],
+  "explanation": "Leaving them 'like new' means repairing them.",
+  "id": 16013
+ },
+ {
+  "target": "tirar",
+  "source": "Core A2–B1",
+  "text": "Hay que ___ la leche: lleva dos semanas abierta y huele mal.",
+  "english": "We have to throw the milk away: it has been open for two weeks and smells bad.",
+  "options": [
+   {
+    "es": "tirar",
+    "en": "to throw away",
+    "correct": true
+   },
+   {
+    "es": "beber",
+    "en": "to drink",
+    "correct": false
+   },
+   {
+    "es": "calentar",
+    "en": "to heat",
+    "correct": false
+   },
+   {
+    "es": "comprar",
+    "en": "to buy",
+    "correct": false
+   }
+  ],
+  "explanation": "Smelly, old milk gets thrown out.",
+  "id": 16014
+ },
+ {
+  "target": "sacar",
+  "source": "Core A2–B1",
+  "text": "Antes de cenar, voy a ___ al perro a pasear por el parque.",
+  "english": "Before dinner, I'm going to take the dog out for a walk in the park.",
+  "options": [
+   {
+    "es": "regañar",
+    "en": "to scold",
+    "correct": false
+   },
+   {
+    "es": "alquilar",
+    "en": "to rent",
+    "correct": false
+   },
+   {
+    "es": "devolver",
+    "en": "to give back",
+    "correct": false
+   },
+   {
+    "es": "sacar",
+    "en": "to take out",
+    "correct": true
+   }
+  ],
+  "explanation": "'Sacar al perro a pasear' is the usual phrase for taking a dog out.",
+  "id": 16015
+ },
+ {
+  "target": "pedir",
+  "source": "Core A2–B1",
+  "text": "En el restaurante, mi hermana siempre ___ pescado, pero yo prefiero la carne.",
+  "english": "At the restaurant, my sister always orders fish, but I prefer meat.",
+  "options": [
+   {
+    "es": "cobra",
+    "en": "she charges",
+    "correct": false
+   },
+   {
+    "es": "cocina",
+    "en": "she cooks",
+    "correct": false
+   },
+   {
+    "es": "pide",
+    "en": "she orders",
+    "correct": true
+   },
+   {
+    "es": "tira",
+    "en": "she throws away",
+    "correct": false
+   }
+  ],
+  "explanation": "In a restaurant a customer orders food, which is 'pedir'.",
+  "id": 16016
+ },
+ {
+  "target": "devolver",
+  "source": "Core A2–B1",
+  "text": "Esta camisa me queda pequeña; mañana la voy a ___ a la tienda.",
+  "english": "This shirt is too small for me; tomorrow I'm going to take it back to the shop.",
+  "options": [
+   {
+    "es": "rellenar",
+    "en": "to fill in",
+    "correct": false
+   },
+   {
+    "es": "devolver",
+    "en": "to return",
+    "correct": true
+   },
+   {
+    "es": "aparcar",
+    "en": "to park",
+    "correct": false
+   },
+   {
+    "es": "cruzar",
+    "en": "to cross",
+    "correct": false
+   }
+  ],
+  "explanation": "Taking a wrong-size item back to the shop is 'devolver'.",
+  "id": 16017
+ },
+ {
+  "target": "prestar",
+  "source": "Core A2–B1",
+  "text": "¿Me puedes ___ tu bolígrafo? Se me ha olvidado el mío en casa.",
+  "english": "Can you lend me your pen? I forgot mine at home.",
+  "options": [
+   {
+    "es": "prestar",
+    "en": "to lend",
+    "correct": true
+   },
+   {
+    "es": "cobrar",
+    "en": "to charge",
+    "correct": false
+   },
+   {
+    "es": "tirar",
+    "en": "to throw away",
+    "correct": false
+   },
+   {
+    "es": "gastar",
+    "en": "to spend",
+    "correct": false
+   }
+  ],
+  "explanation": "You borrow a pen temporarily, so the other person 'lends' it.",
+  "id": 16018
+ },
+ {
+  "target": "cobrar",
+  "source": "Core A2–B1",
+  "text": "En esa cafetería me ___ cinco euros por un simple té y me pareció carísimo.",
+  "english": "In that cafe they charged me five euros for a simple tea and it seemed very expensive.",
+  "options": [
+   {
+    "es": "pagaron",
+    "en": "they paid",
+    "correct": false
+   },
+   {
+    "es": "prestaron",
+    "en": "they lent",
+    "correct": false
+   },
+   {
+    "es": "devolvieron",
+    "en": "they gave back",
+    "correct": false
+   },
+   {
+    "es": "cobraron",
+    "en": "they charged",
+    "correct": true
+   }
+  ],
+  "explanation": "Being charged for a tea, which seemed very expensive, points to 'cobrar'.",
+  "id": 16019
+ },
+ {
+  "target": "ahorrar",
+  "source": "Core A2–B1",
+  "text": "Para comprarme una moto, cada mes ___ cien euros y los guardo en el banco.",
+  "english": "To buy a motorbike, each month I save a hundred euros and keep them in the bank.",
+  "options": [
+   {
+    "es": "gasto",
+    "en": "I spend",
+    "correct": false
+   },
+   {
+    "es": "presto",
+    "en": "I lend",
+    "correct": false
+   },
+   {
+    "es": "ahorro",
+    "en": "I save",
+    "correct": true
+   },
+   {
+    "es": "devuelvo",
+    "en": "I give back",
+    "correct": false
+   }
+  ],
+  "explanation": "Putting money aside in the bank for a goal is saving.",
+  "id": 16020
+ },
+ {
+  "target": "gastar",
+  "source": "Core A2–B1",
+  "text": "Mi hermano ___ todo su sueldo en videojuegos y a fin de mes no tiene nada.",
+  "english": "My brother spends all his pay on video games and has nothing left at the end of the month.",
+  "options": [
+   {
+    "es": "ahorra",
+    "en": "he saves",
+    "correct": false
+   },
+   {
+    "es": "gasta",
+    "en": "he spends",
+    "correct": true
+   },
+   {
+    "es": "cobra",
+    "en": "he earns",
+    "correct": false
+   },
+   {
+    "es": "ingresa",
+    "en": "he deposits",
+    "correct": false
+   }
+  ],
+  "explanation": "Having nothing left at month end shows the money is spent.",
+  "id": 16021
+ },
+ {
+  "target": "ingresar",
+  "source": "Core A2–B1",
+  "text": "Ayer ___ cien euros en mi cuenta del banco.",
+  "english": "Yesterday I deposited a hundred euros into my bank account.",
+  "options": [
+   {
+    "es": "ingresé",
+    "en": "I deposited",
+    "correct": true
+   },
+   {
+    "es": "gasté",
+    "en": "I spent",
+    "correct": false
+   },
+   {
+    "es": "tiré",
+    "en": "I threw away",
+    "correct": false
+   },
+   {
+    "es": "presté",
+    "en": "I lent",
+    "correct": false
+   }
+  ],
+  "explanation": "Money goes into an account by 'ingresar'.",
+  "id": 16022
+ },
+ {
+  "target": "rellenar",
+  "source": "Core A2–B1",
+  "text": "Antes de entrar, tienes que ___ este formulario con tus datos.",
+  "english": "Before going in, you have to fill in this form with your details.",
+  "options": [
+   {
+    "es": "aprobar",
+    "en": "to pass",
+    "correct": false
+   },
+   {
+    "es": "aparcar",
+    "en": "to park",
+    "correct": false
+   },
+   {
+    "es": "cruzar",
+    "en": "to cross",
+    "correct": false
+   },
+   {
+    "es": "rellenar",
+    "en": "to fill in",
+    "correct": true
+   }
+  ],
+  "explanation": "A form with your details is filled in.",
+  "id": 16023
+ },
+ {
+  "target": "apuntarse",
+  "source": "Core A2–B1",
+  "text": "Quiero ___ a un curso de cocina que empieza en octubre.",
+  "english": "I want to sign up for a cooking course that starts in October.",
+  "options": [
+   {
+    "es": "mudarme",
+    "en": "to move house",
+    "correct": false
+   },
+   {
+    "es": "quejarme",
+    "en": "to complain",
+    "correct": false
+   },
+   {
+    "es": "apuntarme",
+    "en": "to sign up",
+    "correct": true
+   },
+   {
+    "es": "despedirme",
+    "en": "to say goodbye",
+    "correct": false
+   }
+  ],
+  "explanation": "Joining a course that starts soon is 'apuntarse a'.",
+  "id": 16024
+ },
+ {
+  "target": "matricularse",
+  "source": "Core A2–B1",
+  "text": "Mi prima se ___ en la universidad para estudiar Medicina.",
+  "english": "My cousin enrolled at the university to study Medicine.",
+  "options": [
+   {
+    "es": "graduó",
+    "en": "she graduated",
+    "correct": false
+   },
+   {
+    "es": "matriculó",
+    "en": "she enrolled",
+    "correct": true
+   },
+   {
+    "es": "enfadó",
+    "en": "she got angry",
+    "correct": false
+   },
+   {
+    "es": "asustó",
+    "en": "she got scared",
+    "correct": false
+   }
+  ],
+  "explanation": "'Para estudiar' shows she is starting, so she enrolls rather than graduates.",
+  "id": 16025
+ },
+ {
+  "target": "aprobar",
+  "source": "Core A2–B1",
+  "text": "Estudié mucho y por fin ___ el examen: ¡ya tengo el carné de conducir!",
+  "english": "I studied hard and finally passed the exam: I now have my driving licence!",
+  "options": [
+   {
+    "es": "aprobé",
+    "en": "I passed",
+    "correct": true
+   },
+   {
+    "es": "suspendí",
+    "en": "I failed",
+    "correct": false
+   },
+   {
+    "es": "devolví",
+    "en": "I gave back",
+    "correct": false
+   },
+   {
+    "es": "tiré",
+    "en": "I threw away",
+    "correct": false
+   }
+  ],
+  "explanation": "Having the licence now means the exam was passed.",
+  "id": 16026
+ },
+ {
+  "target": "entregar",
+  "source": "Core A2–B1",
+  "text": "Los alumnos tienen que ___ el trabajo al profesor antes del viernes.",
+  "english": "The students have to hand the assignment in to the teacher before Friday.",
+  "options": [
+   {
+    "es": "aprobar",
+    "en": "to pass",
+    "correct": false
+   },
+   {
+    "es": "rellenar",
+    "en": "to fill in",
+    "correct": false
+   },
+   {
+    "es": "evitar",
+    "en": "to avoid",
+    "correct": false
+   },
+   {
+    "es": "entregar",
+    "en": "to hand in",
+    "correct": true
+   }
+  ],
+  "explanation": "Giving work to the teacher by a deadline is 'entregar'.",
+  "id": 16027
+ },
+ {
+  "target": "mejorar",
+  "source": "Core A2–B1",
+  "text": "Si practicas todos los días, tu español va a ___ mucho.",
+  "english": "If you practise every day, your Spanish is going to improve a lot.",
+  "options": [
+   {
+    "es": "empeorar",
+    "en": "to get worse",
+    "correct": false
+   },
+   {
+    "es": "adelgazar",
+    "en": "to lose weight",
+    "correct": false
+   },
+   {
+    "es": "mejorar",
+    "en": "to improve",
+    "correct": true
+   },
+   {
+    "es": "ahorrar",
+    "en": "to save",
+    "correct": false
+   }
+  ],
+  "explanation": "Daily practice leads to getting better.",
+  "id": 16028
+ },
+ {
+  "target": "evitar",
+  "source": "Core A2–B1",
+  "text": "Para ___ los atascos, mi padre sale de casa a las seis de la mañana.",
+  "english": "To avoid the traffic jams, my father leaves home at six in the morning.",
+  "options": [
+   {
+    "es": "provocar",
+    "en": "to cause",
+    "correct": false
+   },
+   {
+    "es": "evitar",
+    "en": "to avoid",
+    "correct": true
+   },
+   {
+    "es": "buscar",
+    "en": "to look for",
+    "correct": false
+   },
+   {
+    "es": "adelantar",
+    "en": "to overtake",
+    "correct": false
+   }
+  ],
+  "explanation": "Leaving very early is a way to avoid jams.",
+  "id": 16029
+ },
+ {
+  "target": "aprovechar",
+  "source": "Core A2–B1",
+  "text": "Voy a ___ las vacaciones para visitar a mis abuelos en el pueblo.",
+  "english": "I'm going to take advantage of the holidays to visit my grandparents in the village.",
+  "options": [
+   {
+    "es": "aprovechar",
+    "en": "to take advantage of",
+    "correct": true
+   },
+   {
+    "es": "gastar",
+    "en": "to spend",
+    "correct": false
+   },
+   {
+    "es": "perder",
+    "en": "to lose",
+    "correct": false
+   },
+   {
+    "es": "cobrar",
+    "en": "to charge",
+    "correct": false
+   }
+  ],
+  "explanation": "Using the free time for a purpose is 'aprovechar'.",
+  "id": 16030
+ },
+ {
+  "target": "conseguir",
+  "source": "Core A2–B1",
+  "text": "Después de tres entrevistas, por fin ___ un trabajo en una librería.",
+  "english": "After three interviews, I finally got a job in a bookshop.",
+  "options": [
+   {
+    "es": "alquilé",
+    "en": "I rented",
+    "correct": false
+   },
+   {
+    "es": "devolví",
+    "en": "I gave back",
+    "correct": false
+   },
+   {
+    "es": "tiré",
+    "en": "I threw away",
+    "correct": false
+   },
+   {
+    "es": "conseguí",
+    "en": "I managed to get",
+    "correct": true
+   }
+  ],
+  "explanation": "'Por fin' after interviews means succeeding in getting the job.",
+  "id": 16031
+ },
+ {
+  "target": "intentar",
+  "source": "Core A2–B1",
+  "text": "Ayer ___ arreglar el grifo yo solo, pero no lo conseguí y llamé al fontanero.",
+  "english": "Yesterday I tried to fix the tap myself, but I didn't manage and called the plumber.",
+  "options": [
+   {
+    "es": "logré",
+    "en": "I achieved",
+    "correct": false
+   },
+   {
+    "es": "pude",
+    "en": "I was able",
+    "correct": false
+   },
+   {
+    "es": "intenté",
+    "en": "I tried",
+    "correct": true
+   },
+   {
+    "es": "supe",
+    "en": "I knew how",
+    "correct": false
+   }
+  ],
+  "explanation": "'But I didn't manage it' shows an attempt that failed.",
+  "id": 16032
+ },
+ {
+  "target": "acordarse de",
+  "source": "Core A2–B1",
+  "text": "Siempre me ___ de mis abuelos cuando huelo pan recién hecho.",
+  "english": "I always remember my grandparents when I smell freshly baked bread.",
+  "options": [
+   {
+    "es": "despido",
+    "en": "I say goodbye",
+    "correct": false
+   },
+   {
+    "es": "acuerdo",
+    "en": "I remember",
+    "correct": true
+   },
+   {
+    "es": "quejo",
+    "en": "I complain",
+    "correct": false
+   },
+   {
+    "es": "asusto",
+    "en": "I get scared",
+    "correct": false
+   }
+  ],
+  "explanation": "A smell triggering a memory fits 'acordarse de'.",
+  "id": 16033
+ },
+ {
+  "target": "despedirse",
+  "source": "Core A2–B1",
+  "text": "Es muy tarde, así que voy a ___ de mis amigos y me voy a casa.",
+  "english": "It's very late, so I'm going to say goodbye to my friends and head home.",
+  "options": [
+   {
+    "es": "despedirme",
+    "en": "to say goodbye",
+    "correct": true
+   },
+   {
+    "es": "alegrarme",
+    "en": "to be glad",
+    "correct": false
+   },
+   {
+    "es": "asustarme",
+    "en": "to get scared",
+    "correct": false
+   },
+   {
+    "es": "enterarme",
+    "en": "to find out",
+    "correct": false
+   }
+  ],
+  "explanation": "Leaving for home is preceded by saying goodbye.",
+  "id": 16034
+ },
+ {
+  "target": "acostumbrarse a",
+  "source": "Core A2–B1",
+  "text": "Llevo un mes en Madrid y todavía no me he ___ al ruido de la ciudad.",
+  "english": "I've been in Madrid for a month and still haven't got used to the city noise.",
+  "options": [
+   {
+    "es": "apuntado",
+    "en": "signed up",
+    "correct": false
+   },
+   {
+    "es": "atrevido",
+    "en": "dared",
+    "correct": false
+   },
+   {
+    "es": "asomado",
+    "en": "leaned out",
+    "correct": false
+   },
+   {
+    "es": "acostumbrado",
+    "en": "got used to",
+    "correct": true
+   }
+  ],
+  "explanation": "'Todavía no' after a month fits 'acostumbrarse a'.",
+  "id": 16035
+ },
+ {
+  "target": "fijarse en",
+  "source": "Core A2–B1",
+  "text": "Mira bien la foto: ¿te has ___ en el hombre que está detrás?",
+  "english": "Look at the photo carefully: have you noticed the man standing behind?",
+  "options": [
+   {
+    "es": "convertido",
+    "en": "turned into",
+    "correct": false
+   },
+   {
+    "es": "sentado",
+    "en": "sat",
+    "correct": false
+   },
+   {
+    "es": "fijado",
+    "en": "noticed",
+    "correct": true
+   },
+   {
+    "es": "escondido",
+    "en": "hid",
+    "correct": false
+   }
+  ],
+  "explanation": "'Fijarse en' means to notice a detail.",
+  "id": 16036
+ },
+ {
+  "target": "preocuparse por",
+  "source": "Core A2–B1",
+  "text": "Mi madre se ___ por mí cada vez que viajo solo.",
+  "english": "My mother worries about me every time I travel alone.",
+  "options": [
+   {
+    "es": "queja",
+    "en": "she complains",
+    "correct": false
+   },
+   {
+    "es": "preocupa",
+    "en": "she worries",
+    "correct": true
+   },
+   {
+    "es": "atreve",
+    "en": "she dares",
+    "correct": false
+   },
+   {
+    "es": "apunta",
+    "en": "she signs up",
+    "correct": false
+   }
+  ],
+  "explanation": "A mother thinking of a child's safety worries.",
+  "id": 16037
+ },
+ {
+  "target": "enfadarse",
+  "source": "Core A2–B1",
+  "text": "Mi jefe se ___ muchísimo cuando llegamos tarde y empieza a gritar.",
+  "english": "My boss gets very angry when we arrive late and starts shouting.",
+  "options": [
+   {
+    "es": "enfada",
+    "en": "he gets angry",
+    "correct": true
+   },
+   {
+    "es": "alegra",
+    "en": "he is glad",
+    "correct": false
+   },
+   {
+    "es": "despide",
+    "en": "he says goodbye",
+    "correct": false
+   },
+   {
+    "es": "atreve",
+    "en": "he dares",
+    "correct": false
+   }
+  ],
+  "explanation": "Shouting shows anger.",
+  "id": 16038
+ },
+ {
+  "target": "alegrarse de",
+  "source": "Core A2–B1",
+  "text": "Me ___ de que hayas aprobado el examen; sabía que estudiabas mucho.",
+  "english": "I'm glad you passed the exam; I knew you were studying hard.",
+  "options": [
+   {
+    "es": "preocupo",
+    "en": "I worry",
+    "correct": false
+   },
+   {
+    "es": "quejo",
+    "en": "I complain",
+    "correct": false
+   },
+   {
+    "es": "asusto",
+    "en": "I get scared",
+    "correct": false
+   },
+   {
+    "es": "alegro",
+    "en": "I am glad",
+    "correct": true
+   }
+  ],
+  "explanation": "Positive news plus 'sabía que estudiabas' means gladness.",
+  "id": 16039
+ },
+ {
+  "target": "asustarse",
+  "source": "Core A2–B1",
+  "text": "El gato se ___ con el trueno y se escondió debajo de la cama.",
+  "english": "The cat got scared by the thunder and hid under the bed.",
+  "options": [
+   {
+    "es": "alegró",
+    "en": "it was glad",
+    "correct": false
+   },
+   {
+    "es": "mudó",
+    "en": "it moved house",
+    "correct": false
+   },
+   {
+    "es": "asustó",
+    "en": "it got scared",
+    "correct": true
+   },
+   {
+    "es": "despidió",
+    "en": "it said goodbye",
+    "correct": false
+   }
+  ],
+  "explanation": "Hiding from thunder shows fear.",
+  "id": 16040
+ },
+ {
+  "target": "atreverse a",
+  "source": "Core A2–B1",
+  "text": "Me dan miedo las alturas y no me ___ a subir a esa torre.",
+  "english": "I'm afraid of heights and I don't dare to climb that tower.",
+  "options": [
+   {
+    "es": "dedico",
+    "en": "I devote myself",
+    "correct": false
+   },
+   {
+    "es": "atrevo",
+    "en": "I dare",
+    "correct": true
+   },
+   {
+    "es": "niego",
+    "en": "I refuse",
+    "correct": false
+   },
+   {
+    "es": "acostumbro",
+    "en": "I get used to",
+    "correct": false
+   }
+  ],
+  "explanation": "Fear explains why I don't dare to do it.",
+  "id": 16041
+ },
+ {
+  "target": "doler",
+  "source": "Core A2–B1",
+  "text": "Me ___ mucho la cabeza; creo que necesito una pastilla.",
+  "english": "My head hurts a lot; I think I need a pill.",
+  "options": [
+   {
+    "es": "duele",
+    "en": "it hurts",
+    "correct": true
+   },
+   {
+    "es": "falta",
+    "en": "it is lacking",
+    "correct": false
+   },
+   {
+    "es": "gusta",
+    "en": "it pleases",
+    "correct": false
+   },
+   {
+    "es": "sobra",
+    "en": "it is left over",
+    "correct": false
+   }
+  ],
+  "explanation": "Needing a pill suggests pain, so 'doler'.",
+  "id": 16042
+ },
+ {
+  "target": "lastimarse",
+  "source": "Core A2–B1",
+  "text": "Se cayó de la bici y se ___ la rodilla derecha.",
+  "english": "He fell off his bike and hurt his right knee.",
+  "options": [
+   {
+    "es": "arregló",
+    "en": "he fixed",
+    "correct": false
+   },
+   {
+    "es": "vendió",
+    "en": "he sold",
+    "correct": false
+   },
+   {
+    "es": "compró",
+    "en": "he bought",
+    "correct": false
+   },
+   {
+    "es": "lastimó",
+    "en": "he hurt",
+    "correct": true
+   }
+  ],
+  "explanation": "After a fall you hurt a body part.",
+  "id": 16043
+ },
+ {
+  "target": "recetar",
+  "source": "Core A2–B1",
+  "text": "El médico me ___ unas pastillas para el dolor de espalda.",
+  "english": "The doctor prescribed me some pills for my back pain.",
+  "options": [
+   {
+    "es": "prestó",
+    "en": "he lent",
+    "correct": false
+   },
+   {
+    "es": "alquiló",
+    "en": "he rented",
+    "correct": false
+   },
+   {
+    "es": "recetó",
+    "en": "he prescribed",
+    "correct": true
+   },
+   {
+    "es": "tiró",
+    "en": "he threw away",
+    "correct": false
+   }
+  ],
+  "explanation": "Doctors prescribe medicine.",
+  "id": 16044
+ },
+ {
+  "target": "estornudar",
+  "source": "Core A2–B1",
+  "text": "Tengo alergia al polen y no paro de ___ en primavera.",
+  "english": "I'm allergic to pollen and I can't stop sneezing in spring.",
+  "options": [
+   {
+    "es": "aparcar",
+    "en": "to park",
+    "correct": false
+   },
+   {
+    "es": "estornudar",
+    "en": "to sneeze",
+    "correct": true
+   },
+   {
+    "es": "aterrizar",
+    "en": "to land",
+    "correct": false
+   },
+   {
+    "es": "cruzar",
+    "en": "to cross",
+    "correct": false
+   }
+  ],
+  "explanation": "Pollen allergy causes sneezing.",
+  "id": 16045
+ },
+ {
+  "target": "desmayarse",
+  "source": "Core A2–B1",
+  "text": "Hacía tanto calor en el autobús que una señora se ___ y todos la ayudamos.",
+  "english": "It was so hot on the bus that a lady fainted and we all helped her.",
+  "options": [
+   {
+    "es": "desmayó",
+    "en": "she fainted",
+    "correct": true
+   },
+   {
+    "es": "mudó",
+    "en": "she moved house",
+    "correct": false
+   },
+   {
+    "es": "despidió",
+    "en": "she said goodbye",
+    "correct": false
+   },
+   {
+    "es": "apuntó",
+    "en": "she signed up",
+    "correct": false
+   }
+  ],
+  "explanation": "Heat plus everybody helping shows she fainted.",
+  "id": 16046
+ },
+ {
+  "target": "adelgazar",
+  "source": "Core A2–B1",
+  "text": "Mi tío quiere ___ diez kilos, así que ahora come más verdura y camina.",
+  "english": "My uncle wants to lose ten kilos, so now he eats more vegetables and walks.",
+  "options": [
+   {
+    "es": "engordar",
+    "en": "to gain weight",
+    "correct": false
+   },
+   {
+    "es": "ahorrar",
+    "en": "to save",
+    "correct": false
+   },
+   {
+    "es": "aprobar",
+    "en": "to pass",
+    "correct": false
+   },
+   {
+    "es": "adelgazar",
+    "en": "to lose weight",
+    "correct": true
+   }
+  ],
+  "explanation": "Eating vegetables and walking aims to lose weight, not gain it.",
+  "id": 16047
+ },
+ {
+  "target": "facturar",
+  "source": "Core A2–B1",
+  "text": "En el aeropuerto, tuvimos que ___ las maletas antes de pasar el control.",
+  "english": "At the airport, we had to check in our suitcases before going through security.",
+  "options": [
+   {
+    "es": "alquilar",
+    "en": "to rent",
+    "correct": false
+   },
+   {
+    "es": "rellenar",
+    "en": "to fill",
+    "correct": false
+   },
+   {
+    "es": "facturar",
+    "en": "to check in",
+    "correct": true
+   },
+   {
+    "es": "cruzar",
+    "en": "to cross",
+    "correct": false
+   }
+  ],
+  "explanation": "Luggage is checked in at the airport.",
+  "id": 16048
+ },
+ {
+  "target": "aterrizar",
+  "source": "Core A2–B1",
+  "text": "Después de diez horas de vuelo, el avión ___ por fin en Buenos Aires.",
+  "english": "After a ten-hour flight, the plane finally landed in Buenos Aires.",
+  "options": [
+   {
+    "es": "despegó",
+    "en": "it took off",
+    "correct": false
+   },
+   {
+    "es": "aterrizó",
+    "en": "it landed",
+    "correct": true
+   },
+   {
+    "es": "aparcó",
+    "en": "it parked",
+    "correct": false
+   },
+   {
+    "es": "facturó",
+    "en": "it checked in",
+    "correct": false
+   }
+  ],
+  "explanation": "Arriving after the flight means landing.",
+  "id": 16049
+ },
+ {
+  "target": "alquilar",
+  "source": "Core A2–B1",
+  "text": "Como no tenemos coche, vamos a ___ uno por tres días para ir a la costa.",
+  "english": "As we have no car, we are going to rent one for three days to go to the coast.",
+  "options": [
+   {
+    "es": "alquilar",
+    "en": "to rent",
+    "correct": true
+   },
+   {
+    "es": "tirar",
+    "en": "to throw away",
+    "correct": false
+   },
+   {
+    "es": "arreglar",
+    "en": "to fix",
+    "correct": false
+   },
+   {
+    "es": "rellenar",
+    "en": "to fill in",
+    "correct": false
+   }
+  ],
+  "explanation": "Getting a car for only three days is renting.",
+  "id": 16050
+ },
+ {
+  "target": "cruzar",
+  "source": "Core A2–B1",
+  "text": "Para llegar al parque, hay que ___ la calle por el paso de peatones.",
+  "english": "To get to the park, you have to cross the street at the pedestrian crossing.",
+  "options": [
+   {
+    "es": "aparcar",
+    "en": "to park",
+    "correct": false
+   },
+   {
+    "es": "adelantar",
+    "en": "to overtake",
+    "correct": false
+   },
+   {
+    "es": "alquilar",
+    "en": "to rent",
+    "correct": false
+   },
+   {
+    "es": "cruzar",
+    "en": "to cross",
+    "correct": true
+   }
+  ],
+  "explanation": "A pedestrian crossing is where you cross the street.",
+  "id": 16051
+ },
+ {
+  "target": "adelantar",
+  "source": "Core A2–B1",
+  "text": "En la autopista, el camión ___ a un coche que iba muy despacio.",
+  "english": "On the motorway, the truck overtook a car that was going very slowly.",
+  "options": [
+   {
+    "es": "aparcó",
+    "en": "it parked",
+    "correct": false
+   },
+   {
+    "es": "atendió",
+    "en": "it served",
+    "correct": false
+   },
+   {
+    "es": "adelantó",
+    "en": "it overtook",
+    "correct": true
+   },
+   {
+    "es": "regañó",
+    "en": "it scolded",
+    "correct": false
+   }
+  ],
+  "explanation": "Passing a slow car on a motorway is overtaking.",
+  "id": 16052
+ },
+ {
+  "target": "asomarse",
+  "source": "Core A2–B1",
+  "text": "Hay mucho ruido en la calle; ¿puedes ___ a la ventana a ver qué pasa?",
+  "english": "There's a lot of noise in the street; can you lean out of the window to see what's going on?",
+  "options": [
+   {
+    "es": "mudarte",
+    "en": "to move house",
+    "correct": false
+   },
+   {
+    "es": "asomarte",
+    "en": "to lean out",
+    "correct": true
+   },
+   {
+    "es": "quejarte",
+    "en": "to complain",
+    "correct": false
+   },
+   {
+    "es": "apuntarte",
+    "en": "to sign up",
+    "correct": false
+   }
+  ],
+  "explanation": "Looking at the street from a window is 'asomarse'.",
+  "id": 16053
+ },
+ {
+  "target": "enterarse de",
+  "source": "Core A2–B1",
+  "text": "Mi madre no sabía del viaje; se ___ de él por casualidad al leer mi mensaje.",
+  "english": "My mother knew nothing about the trip; she found out about it by chance, reading my message.",
+  "options": [
+   {
+    "es": "enteró",
+    "en": "she found out",
+    "correct": true
+   },
+   {
+    "es": "despidió",
+    "en": "she said goodbye",
+    "correct": false
+   },
+   {
+    "es": "burló",
+    "en": "she mocked",
+    "correct": false
+   },
+   {
+    "es": "quejó",
+    "en": "she complained",
+    "correct": false
+   }
+  ],
+  "explanation": "Knowing nothing and learning it by chance means finding out.",
+  "id": 16054
+ },
+ {
+  "target": "comprobar",
+  "source": "Core A2–B1",
+  "text": "Antes de salir, voy a ___ las ventanas para ver si están bien cerradas.",
+  "english": "Before leaving, I'm going to check the windows to see if they are properly closed.",
+  "options": [
+   {
+    "es": "evitar",
+    "en": "to avoid",
+    "correct": false
+   },
+   {
+    "es": "soportar",
+    "en": "to put up with",
+    "correct": false
+   },
+   {
+    "es": "rechazar",
+    "en": "to reject",
+    "correct": false
+   },
+   {
+    "es": "comprobar",
+    "en": "to check",
+    "correct": true
+   }
+  ],
+  "explanation": "Making sure the windows are closed before leaving is checking.",
+  "id": 16055
+ },
+ {
+  "target": "denunciar",
+  "source": "Core A2–B1",
+  "text": "Mi vecina ___ el robo a la policía y dio la descripción del ladrón.",
+  "english": "My neighbour reported the robbery to the police and gave the thief's description.",
+  "options": [
+   {
+    "es": "aprobó",
+    "en": "she approved",
+    "correct": false
+   },
+   {
+    "es": "evitó",
+    "en": "she avoided",
+    "correct": false
+   },
+   {
+    "es": "denunció",
+    "en": "she reported",
+    "correct": true
+   },
+   {
+    "es": "rechazó",
+    "en": "she rejected",
+    "correct": false
+   }
+  ],
+  "explanation": "Telling the police about a crime is reporting it.",
+  "id": 16056
+ },
+ {
+  "target": "atender",
+  "source": "Core A2–B1",
+  "text": "En esa panadería, la dependienta me ___ enseguida y con una sonrisa.",
+  "english": "In that bakery, the shop assistant served me right away and with a smile.",
+  "options": [
+   {
+    "es": "regañó",
+    "en": "she scolded",
+    "correct": false
+   },
+   {
+    "es": "atendió",
+    "en": "she served",
+    "correct": true
+   },
+   {
+    "es": "denunció",
+    "en": "she reported",
+    "correct": false
+   },
+   {
+    "es": "alquiló",
+    "en": "she rented",
+    "correct": false
+   }
+  ],
+  "explanation": "A shop assistant serving a customer with a smile.",
+  "id": 16057
+ },
+ {
+  "target": "disfrutar",
+  "source": "Core A2–B1",
+  "text": "Los niños ___ muchísimo en la playa: nadaron y construyeron castillos.",
+  "english": "The children enjoyed themselves a lot at the beach: they swam and built castles.",
+  "options": [
+   {
+    "es": "disfrutaron",
+    "en": "they enjoyed",
+    "correct": true
+   },
+   {
+    "es": "sufrieron",
+    "en": "they suffered",
+    "correct": false
+   },
+   {
+    "es": "protestaron",
+    "en": "they protested",
+    "correct": false
+   },
+   {
+    "es": "trabajaron",
+    "en": "they worked",
+    "correct": false
+   }
+  ],
+  "explanation": "Swimming and building castles describe fun.",
+  "id": 16058
+ },
+ {
+  "target": "rechazar",
+  "source": "Core A2–B1",
+  "text": "Me ofrecieron un trabajo en otra ciudad, pero lo ___ porque no quiero mudarme.",
+  "english": "They offered me a job in another city, but I turned it down because I don't want to move.",
+  "options": [
+   {
+    "es": "acepté",
+    "en": "I accepted",
+    "correct": false
+   },
+   {
+    "es": "conseguí",
+    "en": "I got",
+    "correct": false
+   },
+   {
+    "es": "pedí",
+    "en": "I asked for",
+    "correct": false
+   },
+   {
+    "es": "rechacé",
+    "en": "I rejected",
+    "correct": true
+   }
+  ],
+  "explanation": "'But' and not wanting to move show I said no.",
+  "id": 16059
+ },
+ {
+  "target": "apetecer",
+  "source": "Core A2–B1",
+  "text": "Hoy no me ___ cocinar; ¿pedimos una pizza?",
+  "english": "I don't feel like cooking today; shall we order a pizza?",
+  "options": [
+   {
+    "es": "duele",
+    "en": "it hurts",
+    "correct": false
+   },
+   {
+    "es": "falta",
+    "en": "it is lacking",
+    "correct": false
+   },
+   {
+    "es": "apetece",
+    "en": "it appeals",
+    "correct": true
+   },
+   {
+    "es": "sobra",
+    "en": "it is left over",
+    "correct": false
+   }
+  ],
+  "explanation": "Suggesting pizza shows no desire to cook: 'apetecer'.",
+  "id": 16060
+ },
+ {
+  "target": "echar de menos",
+  "source": "Core A2–B1",
+  "text": "Vivo lejos de mi familia y la ___ de menos, sobre todo en Navidad.",
+  "english": "I live far from my family and I miss them, especially at Christmas.",
+  "options": [
+   {
+    "es": "tiro",
+    "en": "I throw away",
+    "correct": false
+   },
+   {
+    "es": "echo",
+    "en": "I miss",
+    "correct": true
+   },
+   {
+    "es": "saco",
+    "en": "I take out",
+    "correct": false
+   },
+   {
+    "es": "pido",
+    "en": "I ask for",
+    "correct": false
+   }
+  ],
+  "explanation": "'Echar de menos' is the fixed phrase for missing someone.",
+  "id": 16061
+ },
+ {
+  "target": "regañar",
+  "source": "Core A2–B1",
+  "text": "Mi madre me ___ porque llegué a casa a las tres de la mañana.",
+  "english": "My mother scolded me because I got home at three in the morning.",
+  "options": [
+   {
+    "es": "regañó",
+    "en": "she scolded",
+    "correct": true
+   },
+   {
+    "es": "felicitó",
+    "en": "she congratulated",
+    "correct": false
+   },
+   {
+    "es": "atendió",
+    "en": "she served",
+    "correct": false
+   },
+   {
+    "es": "prestó",
+    "en": "she lent",
+    "correct": false
+   }
+  ],
+  "explanation": "Arriving at 3 a.m. earns a telling-off.",
+  "id": 16062
+ },
+ {
+  "target": "colgar",
+  "source": "Core A2–B1",
+  "text": "No pude hablar más porque mi amigo ___ el teléfono de repente.",
+  "english": "I couldn't talk any more because my friend suddenly hung up the phone.",
+  "options": [
+   {
+    "es": "cobró",
+    "en": "he charged",
+    "correct": false
+   },
+   {
+    "es": "alquiló",
+    "en": "he rented",
+    "correct": false
+   },
+   {
+    "es": "rellenó",
+    "en": "he filled in",
+    "correct": false
+   },
+   {
+    "es": "colgó",
+    "en": "he hung up",
+    "correct": true
+   }
+  ],
+  "explanation": "Ending a call suddenly is hanging up.",
+  "id": 16063
+ },
+ {
+  "target": "tardar",
+  "source": "Core A2–B1",
+  "text": "El tren ___ dos horas desde Sevilla hasta Madrid.",
+  "english": "The train takes two hours from Seville to Madrid.",
+  "options": [
+   {
+    "es": "cuesta",
+    "en": "it costs",
+    "correct": false
+   },
+   {
+    "es": "mide",
+    "en": "it measures",
+    "correct": false
+   },
+   {
+    "es": "tarda",
+    "en": "it takes",
+    "correct": true
+   },
+   {
+    "es": "cobra",
+    "en": "it charges",
+    "correct": false
+   }
+  ],
+  "explanation": "'Tardar' plus an amount of time says how long a journey takes.",
+  "id": 16064
+ },
+ {
+  "target": "la carta",
+  "source": "Core A2–B1",
+  "text": "El camarero nos trajo la ___ para elegir el postre.",
+  "english": "The waiter brought us the menu so we could choose dessert.",
+  "options": [
+   {
+    "es": "cuenta",
+    "en": "bill",
+    "correct": false
+   },
+   {
+    "es": "carta",
+    "en": "menu",
+    "correct": true
+   },
+   {
+    "es": "propina",
+    "en": "tip",
+    "correct": false
+   },
+   {
+    "es": "receta",
+    "en": "recipe",
+    "correct": false
+   }
+  ],
+  "explanation": "Choosing dessert needs the menu, and 'la' fits a feminine noun.",
+  "id": 16065
+ },
+ {
+  "target": "el éxito",
+  "source": "Core A2–B1",
+  "text": "El concierto fue un gran ___: no quedó ninguna entrada libre.",
+  "english": "The concert was a great success: not a single ticket was left.",
+  "options": [
+   {
+    "es": "éxito",
+    "en": "success",
+    "correct": true
+   },
+   {
+    "es": "fracaso",
+    "en": "failure",
+    "correct": false
+   },
+   {
+    "es": "error",
+    "en": "mistake",
+    "correct": false
+   },
+   {
+    "es": "peligro",
+    "en": "danger",
+    "correct": false
+   }
+  ],
+  "explanation": "Sold-out tickets mean success.",
+  "id": 16066
+ },
+ {
+  "target": "la librería",
+  "source": "Core A2–B1",
+  "text": "Compré esta novela en la ___ que hay al lado de mi casa.",
+  "english": "I bought this novel at the bookshop next to my house.",
+  "options": [
+   {
+    "es": "panadería",
+    "en": "bakery",
+    "correct": false
+   },
+   {
+    "es": "carnicería",
+    "en": "butcher's",
+    "correct": false
+   },
+   {
+    "es": "farmacia",
+    "en": "pharmacy",
+    "correct": false
+   },
+   {
+    "es": "librería",
+    "en": "bookshop",
+    "correct": true
+   }
+  ],
+  "explanation": "Novels are sold in a bookshop.",
+  "id": 16067
+ },
+ {
+  "target": "el problema",
+  "source": "Core A2–B1",
+  "text": "Tengo un ___ con el coche: no arranca y no sé por qué.",
+  "english": "I have a problem with the car: it won't start and I don't know why.",
+  "options": [
+   {
+    "es": "regalo",
+    "en": "gift",
+    "correct": false
+   },
+   {
+    "es": "descuento",
+    "en": "discount",
+    "correct": false
+   },
+   {
+    "es": "problema",
+    "en": "problem",
+    "correct": true
+   },
+   {
+    "es": "premio",
+    "en": "prize",
+    "correct": false
+   }
+  ],
+  "explanation": "A car that won't start is a problem.",
+  "id": 16068
+ },
+ {
+  "target": "el tema",
+  "source": "Core A2–B1",
+  "text": "En clase hablamos de un ___ muy interesante: el cambio climático.",
+  "english": "In class we talked about a very interesting topic: climate change.",
+  "options": [
+   {
+    "es": "idioma",
+    "en": "language",
+    "correct": false
+   },
+   {
+    "es": "tema",
+    "en": "topic",
+    "correct": true
+   },
+   {
+    "es": "postre",
+    "en": "dessert",
+    "correct": false
+   },
+   {
+    "es": "camino",
+    "en": "path",
+    "correct": false
+   }
+  ],
+  "explanation": "Climate change is a topic of discussion.",
+  "id": 16069
+ },
+ {
+  "target": "el idioma",
+  "source": "Core A2–B1",
+  "text": "El portugués es un ___ muy parecido al español y no es difícil de aprender.",
+  "english": "Portuguese is a language very similar to Spanish and isn't hard to learn.",
+  "options": [
+   {
+    "es": "idioma",
+    "en": "language",
+    "correct": true
+   },
+   {
+    "es": "país",
+    "en": "country",
+    "correct": false
+   },
+   {
+    "es": "deporte",
+    "en": "sport",
+    "correct": false
+   },
+   {
+    "es": "edificio",
+    "en": "building",
+    "correct": false
+   }
+  ],
+  "explanation": "Something similar to Spanish that you learn is a language.",
+  "id": 16070
+ },
+ {
+  "target": "el programa",
+  "source": "Core A2–B1",
+  "text": "En la tele hay un ___ que dura una hora y enseña recetas cada semana.",
+  "english": "On TV there is a programme that lasts an hour and teaches recipes every week.",
+  "options": [
+   {
+    "es": "mando",
+    "en": "remote control",
+    "correct": false
+   },
+   {
+    "es": "programa",
+    "en": "programme",
+    "correct": true
+   },
+   {
+    "es": "anuncio",
+    "en": "advert",
+    "correct": false
+   },
+   {
+    "es": "canal",
+    "en": "channel",
+    "correct": false
+   }
+  ],
+  "explanation": "A show that lasts an hour and teaches recipes is a programme, not an advert or a remote.",
+  "id": 16071
+ },
+ {
+  "target": "el equipaje",
+  "source": "Core A2–B1",
+  "text": "Facturamos todo el ___ en el mostrador antes de pasar el control.",
+  "english": "We checked in all the luggage at the desk before going through security.",
+  "options": [
+   {
+    "es": "asiento",
+    "en": "seat",
+    "correct": false
+   },
+   {
+    "es": "billete",
+    "en": "ticket",
+    "correct": false
+   },
+   {
+    "es": "equipaje",
+    "en": "luggage",
+    "correct": true
+   },
+   {
+    "es": "pasaporte",
+    "en": "passport",
+    "correct": false
+   }
+  ],
+  "explanation": "You check in bags (luggage) at the desk, not a ticket, passport or seat.",
+  "id": 16072
+ },
+ {
+  "target": "el paisaje",
+  "source": "Core A2–B1",
+  "text": "Me encanta pintar el ___: montañas, ríos y campos verdes bajo el cielo.",
+  "english": "I love painting the landscape: mountains, rivers and green fields under the sky.",
+  "options": [
+   {
+    "es": "paisaje",
+    "en": "landscape",
+    "correct": true
+   },
+   {
+    "es": "edificio",
+    "en": "building",
+    "correct": false
+   },
+   {
+    "es": "retrato",
+    "en": "portrait",
+    "correct": false
+   },
+   {
+    "es": "animal",
+    "en": "animal",
+    "correct": false
+   }
+  ],
+  "explanation": "Mountains, rivers and fields make up a landscape, not a portrait or a building.",
+  "id": 16073
+ },
+ {
+  "target": "la labor",
+  "source": "Core A2–B1",
+  "text": "La ___ de los bomberos es salvar vidas y ayudar en las emergencias.",
+  "english": "The firefighters' job is to save lives and help in emergencies.",
+  "options": [
+   {
+    "es": "cita",
+    "en": "appointment",
+    "correct": false
+   },
+   {
+    "es": "queja",
+    "en": "complaint",
+    "correct": false
+   },
+   {
+    "es": "labor",
+    "en": "task, work",
+    "correct": true
+   },
+   {
+    "es": "huelga",
+    "en": "strike",
+    "correct": false
+   }
+  ],
+  "explanation": "Saving lives is the work (labor) of firefighters; a strike, an appointment or a complaint cannot be 'to save lives'.",
+  "id": 16074
+ },
+ {
+  "target": "el dolor",
+  "source": "Core A2–B1",
+  "text": "Tengo un fuerte ___ de cabeza y necesito tomar una pastilla.",
+  "english": "I have a strong headache and I need to take a pill.",
+  "options": [
+   {
+    "es": "calor",
+    "en": "heat",
+    "correct": false
+   },
+   {
+    "es": "miedo",
+    "en": "fear",
+    "correct": false
+   },
+   {
+    "es": "sueño",
+    "en": "sleepiness",
+    "correct": false
+   },
+   {
+    "es": "dolor",
+    "en": "pain",
+    "correct": true
+   }
+  ],
+  "explanation": "'Dolor de cabeza' is the fixed phrase for headache, and you take a pill for pain.",
+  "id": 16075
+ },
+ {
+  "target": "el resfriado",
+  "source": "Core A2–B1",
+  "text": "Con este ___ tengo mocos, tos y un poco de fiebre, pero nada grave.",
+  "english": "With this cold I have a runny nose, a cough and a slight fever, but nothing serious.",
+  "options": [
+   {
+    "es": "atasco",
+    "en": "traffic jam",
+    "correct": false
+   },
+   {
+    "es": "mareo",
+    "en": "dizzy spell",
+    "correct": false
+   },
+   {
+    "es": "accidente",
+    "en": "accident",
+    "correct": false
+   },
+   {
+    "es": "resfriado",
+    "en": "cold",
+    "correct": true
+   }
+  ],
+  "explanation": "A runny nose, cough and fever are the symptoms of a cold.",
+  "id": 16076
+ },
+ {
+  "target": "la cita",
+  "source": "Core A2–B1",
+  "text": "Pedí una ___ con el médico por teléfono para el jueves por la mañana.",
+  "english": "I booked an appointment with the doctor by phone for Thursday morning.",
+  "options": [
+   {
+    "es": "factura",
+    "en": "bill",
+    "correct": false
+   },
+   {
+    "es": "cita",
+    "en": "appointment",
+    "correct": true
+   },
+   {
+    "es": "beca",
+    "en": "scholarship",
+    "correct": false
+   },
+   {
+    "es": "queja",
+    "en": "complaint",
+    "correct": false
+   }
+  ],
+  "explanation": "You make an appointment with a doctor for a certain day and time.",
+  "id": 16077
+ },
+ {
+  "target": "el atasco",
+  "source": "Core A2–B1",
+  "text": "Estuvimos una hora parados en el ___ de la autopista, rodeados de coches.",
+  "english": "We were stuck for an hour in the traffic jam on the motorway, surrounded by cars.",
+  "options": [
+   {
+    "es": "retraso",
+    "en": "delay",
+    "correct": false
+   },
+   {
+    "es": "ascensor",
+    "en": "lift",
+    "correct": false
+   },
+   {
+    "es": "semáforo",
+    "en": "traffic light",
+    "correct": false
+   },
+   {
+    "es": "atasco",
+    "en": "traffic jam",
+    "correct": true
+   }
+  ],
+  "explanation": "Being stopped for an hour among many cars on a motorway means a traffic jam.",
+  "id": 16078
+ },
+ {
+  "target": "el retraso",
+  "source": "Core A2–B1",
+  "text": "El tren llegó con veinte minutos de ___ y perdí mi conexión.",
+  "english": "The train arrived twenty minutes late and I missed my connection.",
+  "options": [
+   {
+    "es": "descanso",
+    "en": "rest",
+    "correct": false
+   },
+   {
+    "es": "prisa",
+    "en": "hurry",
+    "correct": false
+   },
+   {
+    "es": "atasco",
+    "en": "traffic jam",
+    "correct": false
+   },
+   {
+    "es": "retraso",
+    "en": "delay",
+    "correct": true
+   }
+  ],
+  "explanation": "'Con veinte minutos de retraso' means twenty minutes late.",
+  "id": 16079
+ },
+ {
+  "target": "la huelga",
+  "source": "Core A2–B1",
+  "text": "Los trabajadores del metro hacen una ___ porque quieren cobrar más dinero.",
+  "english": "The metro workers are on strike because they want to earn more money.",
+  "options": [
+   {
+    "es": "mudanza",
+    "en": "house move",
+    "correct": false
+   },
+   {
+    "es": "huelga",
+    "en": "strike",
+    "correct": true
+   },
+   {
+    "es": "avería",
+    "en": "breakdown",
+    "correct": false
+   },
+   {
+    "es": "beca",
+    "en": "scholarship",
+    "correct": false
+   }
+  ],
+  "explanation": "Workers who want more pay go on strike ('hacer huelga').",
+  "id": 16080
+ },
+ {
+  "target": "el alquiler",
+  "source": "Core A2–B1",
+  "text": "Pago un ___ de seiscientos euros al mes por mi piso pequeño.",
+  "english": "I pay six hundred euros a month in rent for my small flat.",
+  "options": [
+   {
+    "es": "sueldo",
+    "en": "salary",
+    "correct": false
+   },
+   {
+    "es": "alquiler",
+    "en": "rent",
+    "correct": true
+   },
+   {
+    "es": "barrio",
+    "en": "neighbourhood",
+    "correct": false
+   },
+   {
+    "es": "ascensor",
+    "en": "lift",
+    "correct": false
+   }
+  ],
+  "explanation": "What you pay monthly for a flat is the rent; a salary is what you earn.",
+  "id": 16081
+ },
+ {
+  "target": "el vecino",
+  "source": "Core A2–B1",
+  "text": "Mi ___ vive en la puerta de al lado y me saluda cada mañana.",
+  "english": "My neighbour lives next door and says hello to me every morning.",
+  "options": [
+   {
+    "es": "vecino",
+    "en": "neighbour",
+    "correct": true
+   },
+   {
+    "es": "turista",
+    "en": "tourist",
+    "correct": false
+   },
+   {
+    "es": "pasajero",
+    "en": "passenger",
+    "correct": false
+   },
+   {
+    "es": "peatón",
+    "en": "pedestrian",
+    "correct": false
+   }
+  ],
+  "explanation": "Someone who lives next door in the same building is a neighbour.",
+  "id": 16082
+ },
+ {
+  "target": "el barrio",
+  "source": "Core A2–B1",
+  "text": "Hay un mercado en mi ___ y voy andando a comprar fruta cada día.",
+  "english": "There is a market in my neighbourhood and I walk there to buy fruit every day.",
+  "options": [
+   {
+    "es": "ascensor",
+    "en": "lift",
+    "correct": false
+   },
+   {
+    "es": "barrio",
+    "en": "neighbourhood",
+    "correct": true
+   },
+   {
+    "es": "semáforo",
+    "en": "traffic light",
+    "correct": false
+   },
+   {
+    "es": "piso",
+    "en": "flat",
+    "correct": false
+   }
+  ],
+  "explanation": "A market you can walk to is in your neighbourhood; a flat, lift or traffic light does not contain a market.",
+  "id": 16083
+ },
+ {
+  "target": "la avería",
+  "source": "Core A2–B1",
+  "text": "El coche no arranca por una ___ del motor y hay que llamar a la grúa.",
+  "english": "The car won't start because of a breakdown in the engine and we have to call the tow truck.",
+  "options": [
+   {
+    "es": "avería",
+    "en": "breakdown",
+    "correct": true
+   },
+   {
+    "es": "queja",
+    "en": "complaint",
+    "correct": false
+   },
+   {
+    "es": "cita",
+    "en": "appointment",
+    "correct": false
+   },
+   {
+    "es": "factura",
+    "en": "bill",
+    "correct": false
+   }
+  ],
+  "explanation": "An engine fault that needs a tow truck is a breakdown.",
+  "id": 16084
+ },
+ {
+  "target": "la factura",
+  "source": "Core A2–B1",
+  "text": "Este mes la ___ de la luz es muy alta porque usamos mucho la calefacción.",
+  "english": "This month the electricity bill is very high because we use the heating a lot.",
+  "options": [
+   {
+    "es": "parada",
+    "en": "stop",
+    "correct": false
+   },
+   {
+    "es": "queja",
+    "en": "complaint",
+    "correct": false
+   },
+   {
+    "es": "bombilla",
+    "en": "light bulb",
+    "correct": false
+   },
+   {
+    "es": "factura",
+    "en": "bill",
+    "correct": true
+   }
+  ],
+  "explanation": "Something that is 'high' because of heavy use is the bill.",
+  "id": 16085
+ },
+ {
+  "target": "la queja",
+  "source": "Core A2–B1",
+  "text": "Presenté una ___ en la tienda porque el móvil llegó roto.",
+  "english": "I made a complaint at the shop because the phone arrived broken.",
+  "options": [
+   {
+    "es": "queja",
+    "en": "complaint",
+    "correct": true
+   },
+   {
+    "es": "avería",
+    "en": "breakdown",
+    "correct": false
+   },
+   {
+    "es": "noticia",
+    "en": "piece of news",
+    "correct": false
+   },
+   {
+    "es": "cita",
+    "en": "appointment",
+    "correct": false
+   }
+  ],
+  "explanation": "You file a complaint when a product arrives broken.",
+  "id": 16086
+ },
+ {
+  "target": "el sueldo",
+  "source": "Core A2–B1",
+  "text": "Mi ___ de camarero es bajo: me pagan poco y no puedo ahorrar casi nada.",
+  "english": "My waiter's salary is low: they pay me little and I can hardly save anything.",
+  "options": [
+   {
+    "es": "turno",
+    "en": "shift",
+    "correct": false
+   },
+   {
+    "es": "horario",
+    "en": "schedule",
+    "correct": false
+   },
+   {
+    "es": "uniforme",
+    "en": "uniform",
+    "correct": false
+   },
+   {
+    "es": "sueldo",
+    "en": "salary",
+    "correct": true
+   }
+  ],
+  "explanation": "'Me pagan poco' and saving little point to a low salary.",
+  "id": 16087
+ },
+ {
+  "target": "el jefe",
+  "source": "Core A2–B1",
+  "text": "En la oficina, mi ___ decide quién trabaja el sábado y quién descansa.",
+  "english": "At the office, my boss decides who works on Saturday and who rests.",
+  "options": [
+   {
+    "es": "vecino",
+    "en": "neighbour",
+    "correct": false
+   },
+   {
+    "es": "jefe",
+    "en": "boss",
+    "correct": true
+   },
+   {
+    "es": "camarero",
+    "en": "waiter",
+    "correct": false
+   },
+   {
+    "es": "turista",
+    "en": "tourist",
+    "correct": false
+   }
+  ],
+  "explanation": "The person who decides who works at the office is the boss.",
+  "id": 16088
+ },
+ {
+  "target": "la reunión",
+  "source": "Core A2–B1",
+  "text": "La ___ de trabajo dura dos horas: el jefe habla y nosotros tomamos notas.",
+  "english": "The work meeting lasts two hours: the boss talks and we take notes.",
+  "options": [
+   {
+    "es": "reunión",
+    "en": "meeting",
+    "correct": true
+   },
+   {
+    "es": "mudanza",
+    "en": "house move",
+    "correct": false
+   },
+   {
+    "es": "huelga",
+    "en": "strike",
+    "correct": false
+   },
+   {
+    "es": "avería",
+    "en": "breakdown",
+    "correct": false
+   }
+  ],
+  "explanation": "A work session where the boss talks and others take notes is a meeting.",
+  "id": 16089
+ },
+ {
+  "target": "la asignatura",
+  "source": "Core A2–B1",
+  "text": "La historia es mi ___ favorita porque el profesor cuenta cosas muy interesantes.",
+  "english": "History is my favourite subject because the teacher tells very interesting things.",
+  "options": [
+   {
+    "es": "beca",
+    "en": "scholarship",
+    "correct": false
+   },
+   {
+    "es": "asignatura",
+    "en": "school subject",
+    "correct": true
+   },
+   {
+    "es": "mudanza",
+    "en": "house move",
+    "correct": false
+   },
+   {
+    "es": "noticia",
+    "en": "piece of news",
+    "correct": false
+   }
+  ],
+  "explanation": "A subject taught by a teacher is an asignatura.",
+  "id": 16090
+ },
+ {
+  "target": "los apuntes",
+  "source": "Core A2–B1",
+  "text": "Estudio con mis ___, que escribí a mano mientras el profesor explicaba.",
+  "english": "I study with my notes, which I wrote by hand while the teacher explained.",
+  "options": [
+   {
+    "es": "exámenes",
+    "en": "exams",
+    "correct": false
+   },
+   {
+    "es": "bolígrafos",
+    "en": "pens",
+    "correct": false
+   },
+   {
+    "es": "apuntes",
+    "en": "class notes",
+    "correct": true
+   },
+   {
+    "es": "libros",
+    "en": "books",
+    "correct": false
+   }
+  ],
+  "explanation": "Things you write by hand during the teacher's explanation are class notes.",
+  "id": 16091
+ },
+ {
+  "target": "la beca",
+  "source": "Core A2–B1",
+  "text": "Gané una ___ del gobierno y ahora no pago la universidad.",
+  "english": "I won a government scholarship and now I don't pay for university.",
+  "options": [
+   {
+    "es": "multa",
+    "en": "fine",
+    "correct": false
+   },
+   {
+    "es": "beca",
+    "en": "scholarship",
+    "correct": true
+   },
+   {
+    "es": "cita",
+    "en": "appointment",
+    "correct": false
+   },
+   {
+    "es": "factura",
+    "en": "bill",
+    "correct": false
+   }
+  ],
+  "explanation": "Something from the government that pays for university is a scholarship.",
+  "id": 16092
+ },
+ {
+  "target": "el titular",
+  "source": "Core A2–B1",
+  "text": "En el quiosco solo leí el ___ en letras grandes de la primera página.",
+  "english": "At the kiosk I only read the headline in big letters on the front page.",
+  "options": [
+   {
+    "es": "titular",
+    "en": "headline",
+    "correct": true
+   },
+   {
+    "es": "periodista",
+    "en": "journalist",
+    "correct": false
+   },
+   {
+    "es": "vendedor",
+    "en": "seller",
+    "correct": false
+   },
+   {
+    "es": "lector",
+    "en": "reader",
+    "correct": false
+   }
+  ],
+  "explanation": "Big letters on the front page are the headline, not a person.",
+  "id": 16093
+ },
+ {
+  "target": "la noticia",
+  "source": "Core A2–B1",
+  "text": "Tengo una buena ___: mi hermana ha encontrado trabajo en Madrid.",
+  "english": "I have good news: my sister has found a job in Madrid.",
+  "options": [
+   {
+    "es": "cita",
+    "en": "appointment",
+    "correct": false
+   },
+   {
+    "es": "avería",
+    "en": "breakdown",
+    "correct": false
+   },
+   {
+    "es": "queja",
+    "en": "complaint",
+    "correct": false
+   },
+   {
+    "es": "noticia",
+    "en": "piece of news",
+    "correct": true
+   }
+  ],
+  "explanation": "What follows the colon is something you announce, so it is news.",
+  "id": 16094
+ },
+ {
+  "target": "el suceso",
+  "source": "Core A2–B1",
+  "text": "La policía investiga el ___ ocurrido anoche en la calle: hubo una pelea y dos heridos.",
+  "english": "The police are investigating the incident that happened last night in the street: there was a fight and two injured.",
+  "options": [
+   {
+    "es": "suceso",
+    "en": "incident",
+    "correct": true
+   },
+   {
+    "es": "equipaje",
+    "en": "luggage",
+    "correct": false
+   },
+   {
+    "es": "alquiler",
+    "en": "rent",
+    "correct": false
+   },
+   {
+    "es": "programa",
+    "en": "programme",
+    "correct": false
+   }
+  ],
+  "explanation": "A fight with injured people that police investigate is an incident.",
+  "id": 16095
+ },
+ {
+  "target": "la pantalla",
+  "source": "Core A2–B1",
+  "text": "Me duelen los ojos porque paso muchas horas mirando la ___ del ordenador.",
+  "english": "My eyes hurt because I spend many hours looking at the computer screen.",
+  "options": [
+   {
+    "es": "factura",
+    "en": "bill",
+    "correct": false
+   },
+   {
+    "es": "pantalla",
+    "en": "screen",
+    "correct": true
+   },
+   {
+    "es": "bombilla",
+    "en": "light bulb",
+    "correct": false
+   },
+   {
+    "es": "basura",
+    "en": "rubbish",
+    "correct": false
+   }
+  ],
+  "explanation": "You look at a computer's screen for hours, which tires the eyes.",
+  "id": 16096
+ },
+ {
+  "target": "el ascensor",
+  "source": "Core A2–B1",
+  "text": "Vivo en un quinto piso y subo en el ___ porque las escaleras me cansan.",
+  "english": "I live on the fifth floor and take the lift because the stairs tire me out.",
+  "options": [
+   {
+    "es": "enchufe",
+    "en": "socket",
+    "correct": false
+   },
+   {
+    "es": "semáforo",
+    "en": "traffic light",
+    "correct": false
+   },
+   {
+    "es": "ascensor",
+    "en": "lift",
+    "correct": true
+   },
+   {
+    "es": "grifo",
+    "en": "tap",
+    "correct": false
+   }
+  ],
+  "explanation": "You go up to a fifth floor in a lift instead of the stairs.",
+  "id": 16097
+ },
+ {
+  "target": "la calefacción",
+  "source": "Core A2–B1",
+  "text": "En invierno encendemos la ___ porque en casa hace mucho frío.",
+  "english": "In winter we turn on the heating because it is very cold at home.",
+  "options": [
+   {
+    "es": "ventana",
+    "en": "window",
+    "correct": false
+   },
+   {
+    "es": "calefacción",
+    "en": "heating",
+    "correct": true
+   },
+   {
+    "es": "basura",
+    "en": "rubbish",
+    "correct": false
+   },
+   {
+    "es": "mudanza",
+    "en": "house move",
+    "correct": false
+   }
+  ],
+  "explanation": "You turn on the heating when the house is cold.",
+  "id": 16098
+ },
+ {
+  "target": "el grifo",
+  "source": "Core A2–B1",
+  "text": "Cierra bien el ___ del baño: gotea toda la noche y no me deja dormir.",
+  "english": "Turn the bathroom tap off properly: it drips all night and doesn't let me sleep.",
+  "options": [
+   {
+    "es": "techo",
+    "en": "ceiling",
+    "correct": false
+   },
+   {
+    "es": "grifo",
+    "en": "tap",
+    "correct": true
+   },
+   {
+    "es": "ascensor",
+    "en": "lift",
+    "correct": false
+   },
+   {
+    "es": "enchufe",
+    "en": "socket",
+    "correct": false
+   }
+  ],
+  "explanation": "Only a tap drips water in a bathroom.",
+  "id": 16099
+ },
+ {
+  "target": "la bombilla",
+  "source": "Core A2–B1",
+  "text": "Se ha fundido la ___ del salón y ahora la habitación está a oscuras.",
+  "english": "The living room light bulb has blown and now the room is dark.",
+  "options": [
+   {
+    "es": "ventana",
+    "en": "window",
+    "correct": false
+   },
+   {
+    "es": "basura",
+    "en": "rubbish",
+    "correct": false
+   },
+   {
+    "es": "parada",
+    "en": "stop",
+    "correct": false
+   },
+   {
+    "es": "bombilla",
+    "en": "light bulb",
+    "correct": true
+   }
+  ],
+  "explanation": "A bulb 'blows' (se funde) and leaves the room dark.",
+  "id": 16100
+ },
+ {
+  "target": "el enchufe",
+  "source": "Core A2–B1",
+  "text": "No encuentro un ___ libre para cargar el móvil en toda la habitación.",
+  "english": "I can't find a free socket to charge my phone anywhere in the room.",
+  "options": [
+   {
+    "es": "enchufe",
+    "en": "socket",
+    "correct": true
+   },
+   {
+    "es": "grifo",
+    "en": "tap",
+    "correct": false
+   },
+   {
+    "es": "espejo",
+    "en": "mirror",
+    "correct": false
+   },
+   {
+    "es": "armario",
+    "en": "wardrobe",
+    "correct": false
+   }
+  ],
+  "explanation": "You plug a charger into a socket; 'free' means not already used.",
+  "id": 16101
+ },
+ {
+  "target": "la basura",
+  "source": "Core A2–B1",
+  "text": "Por favor, saca la ___ antes de dormir; el cubo ya está lleno.",
+  "english": "Please take out the rubbish before going to bed; the bin is already full.",
+  "options": [
+   {
+    "es": "basura",
+    "en": "rubbish",
+    "correct": true
+   },
+   {
+    "es": "bombilla",
+    "en": "light bulb",
+    "correct": false
+   },
+   {
+    "es": "mudanza",
+    "en": "house move",
+    "correct": false
+   },
+   {
+    "es": "factura",
+    "en": "bill",
+    "correct": false
+   }
+  ],
+  "explanation": "A full bin means you take out the rubbish.",
+  "id": 16102
+ },
+ {
+  "target": "la mudanza",
+  "source": "Core A2–B1",
+  "text": "La ___ fue cansada: llevamos las cajas y los muebles al piso nuevo.",
+  "english": "The move was tiring: we carried the boxes and furniture to the new flat.",
+  "options": [
+   {
+    "es": "huelga",
+    "en": "strike",
+    "correct": false
+   },
+   {
+    "es": "cita",
+    "en": "appointment",
+    "correct": false
+   },
+   {
+    "es": "reunión",
+    "en": "meeting",
+    "correct": false
+   },
+   {
+    "es": "mudanza",
+    "en": "house move",
+    "correct": true
+   }
+  ],
+  "explanation": "Carrying boxes and furniture to a new flat is a house move.",
+  "id": 16103
+ },
+ {
+  "target": "la parada",
+  "source": "Core A2–B1",
+  "text": "Bajé del autobús en la ___ equivocada y volví a casa andando.",
+  "english": "I got off the bus at the wrong stop and walked home.",
+  "options": [
+   {
+    "es": "noticia",
+    "en": "piece of news",
+    "correct": false
+   },
+   {
+    "es": "parada",
+    "en": "stop",
+    "correct": true
+   },
+   {
+    "es": "mudanza",
+    "en": "house move",
+    "correct": false
+   },
+   {
+    "es": "factura",
+    "en": "bill",
+    "correct": false
+   }
+  ],
+  "explanation": "You get off a bus at a stop.",
+  "id": 16104
+ },
+ {
+  "target": "el semáforo",
+  "source": "Core A2–B1",
+  "text": "Frena, por favor: el ___ está en rojo y viene un camión.",
+  "english": "Brake, please: the traffic light is red and a lorry is coming.",
+  "options": [
+   {
+    "es": "enchufe",
+    "en": "socket",
+    "correct": false
+   },
+   {
+    "es": "semáforo",
+    "en": "traffic light",
+    "correct": true
+   },
+   {
+    "es": "ascensor",
+    "en": "lift",
+    "correct": false
+   },
+   {
+    "es": "grifo",
+    "en": "tap",
+    "correct": false
+   }
+  ],
+  "explanation": "Only a traffic light can be 'in red' on the road.",
+  "id": 16105
+ },
+ {
+  "target": "sensible",
+  "source": "Core A2–B1",
+  "text": "Mi hermano es muy ___ y llora cuando ve películas tristes.",
+  "english": "My brother is very sensitive and cries when he watches sad films.",
+  "options": [
+   {
+    "es": "sensible",
+    "en": "sensitive",
+    "correct": true
+   },
+   {
+    "es": "gracioso",
+    "en": "funny",
+    "correct": false
+   },
+   {
+    "es": "perezoso",
+    "en": "lazy",
+    "correct": false
+   },
+   {
+    "es": "soltero",
+    "en": "single",
+    "correct": false
+   }
+  ],
+  "explanation": "Crying at sad films shows he is sensitive.",
+  "id": 16106
+ },
+ {
+  "target": "embarazada",
+  "source": "Core A2–B1",
+  "text": "Mi prima está ___ de seis meses y espera un niño en primavera.",
+  "english": "My cousin is six months pregnant and is expecting a boy in spring.",
+  "options": [
+   {
+    "es": "mareada",
+    "en": "dizzy",
+    "correct": false
+   },
+   {
+    "es": "embarazada",
+    "en": "pregnant",
+    "correct": true
+   },
+   {
+    "es": "constipada",
+    "en": "having a cold",
+    "correct": false
+   },
+   {
+    "es": "herida",
+    "en": "injured",
+    "correct": false
+   }
+  ],
+  "explanation": "'Seis meses' and 'espera un niño' point to pregnancy.",
+  "id": 16107
+ },
+ {
+  "target": "constipado/-a",
+  "source": "Core A2–B1",
+  "text": "Mi madre está ___ y no deja de estornudar ni de sonarse la nariz.",
+  "english": "My mother has a cold and keeps sneezing and blowing her nose.",
+  "options": [
+   {
+    "es": "agotada",
+    "en": "exhausted",
+    "correct": false
+   },
+   {
+    "es": "constipada",
+    "en": "having a cold",
+    "correct": true
+   },
+   {
+    "es": "herida",
+    "en": "injured",
+    "correct": false
+   },
+   {
+    "es": "mareada",
+    "en": "dizzy",
+    "correct": false
+   }
+  ],
+  "explanation": "Sneezing and blowing your nose are signs of a cold.",
+  "id": 16108
+ },
+ {
+  "target": "actual",
+  "source": "Core A2–B1",
+  "text": "Con la situación ___ de la economía, hoy en día no podemos comprar casa.",
+  "english": "With the current state of the economy, these days we can't buy a house.",
+  "options": [
+   {
+    "es": "ancha",
+    "en": "wide",
+    "correct": false
+   },
+   {
+    "es": "actual",
+    "en": "current",
+    "correct": true
+   },
+   {
+    "es": "larga",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "es": "anterior",
+    "en": "previous",
+    "correct": false
+   }
+  ],
+  "explanation": "'Hoy en día' ties the situation to the present, so 'actual' means current.",
+  "id": 16109
+ },
+ {
+  "target": "simpático/-a",
+  "source": "Core A2–B1",
+  "text": "Mi nueva compañera es muy ___: siempre sonríe y saluda a todo el mundo.",
+  "english": "My new colleague is very nice: she always smiles and greets everyone.",
+  "options": [
+   {
+    "es": "agotada",
+    "en": "exhausted",
+    "correct": false
+   },
+   {
+    "es": "soltera",
+    "en": "single",
+    "correct": false
+   },
+   {
+    "es": "simpática",
+    "en": "nice, friendly",
+    "correct": true
+   },
+   {
+    "es": "perezosa",
+    "en": "lazy",
+    "correct": false
+   }
+  ],
+  "explanation": "Smiling and greeting everyone describes a friendly person.",
+  "id": 16110
+ },
+ {
+  "target": "largo/-a",
+  "source": "Core A2–B1",
+  "text": "El río es muy ___: mide más de mil kilómetros y atraviesa tres países.",
+  "english": "The river is very long: it is over a thousand kilometres and crosses three countries.",
+  "options": [
+   {
+    "es": "estrecho",
+    "en": "narrow",
+    "correct": false
+   },
+   {
+    "es": "agotado",
+    "en": "exhausted",
+    "correct": false
+   },
+   {
+    "es": "cómodo",
+    "en": "comfortable",
+    "correct": false
+   },
+   {
+    "es": "largo",
+    "en": "long",
+    "correct": true
+   }
+  ],
+  "explanation": "Measuring over a thousand kilometres means the river is long.",
+  "id": 16111
+ },
+ {
+  "target": "cómodo/-a",
+  "source": "Core A2–B1",
+  "text": "Este sofá es muy ___: puedo dormir la siesta en él durante horas.",
+  "english": "This sofa is very comfortable: I can nap on it for hours.",
+  "options": [
+   {
+    "es": "sensible",
+    "en": "sensitive",
+    "correct": false
+   },
+   {
+    "es": "estrecho",
+    "en": "narrow",
+    "correct": false
+   },
+   {
+    "es": "simpático",
+    "en": "nice, friendly",
+    "correct": false
+   },
+   {
+    "es": "cómodo",
+    "en": "comfortable",
+    "correct": true
+   }
+  ],
+  "explanation": "Napping for hours is possible on a comfortable sofa.",
+  "id": 16112
+ },
+ {
+  "target": "grave",
+  "source": "Core A2–B1",
+  "text": "El accidente fue muy ___: hubo tres heridos y varias personas llegaron al hospital.",
+  "english": "The accident was very serious: there were three injured and several people went to hospital.",
+  "options": [
+   {
+    "es": "ancho",
+    "en": "wide",
+    "correct": false
+   },
+   {
+    "es": "simpático",
+    "en": "nice, friendly",
+    "correct": false
+   },
+   {
+    "es": "largo",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "es": "grave",
+    "en": "serious",
+    "correct": true
+   }
+  ],
+  "explanation": "Injured people and hospital visits describe a serious accident.",
+  "id": 16113
+ },
+ {
+  "target": "mareado/-a",
+  "source": "Core A2–B1",
+  "text": "Mi padre se siente ___ en el barco porque las olas son enormes.",
+  "english": "My father feels dizzy on the boat because the waves are huge.",
+  "options": [
+   {
+    "es": "herido",
+    "en": "injured",
+    "correct": false
+   },
+   {
+    "es": "soltero",
+    "en": "single",
+    "correct": false
+   },
+   {
+    "es": "mareado",
+    "en": "dizzy",
+    "correct": true
+   },
+   {
+    "es": "constipado",
+    "en": "having a cold",
+    "correct": false
+   }
+  ],
+  "explanation": "Big waves on a boat make you dizzy.",
+  "id": 16114
+ },
+ {
+  "target": "herido/-a",
+  "source": "Core A2–B1",
+  "text": "El ciclista cayó al suelo y quedó ___ en la pierna, pero está consciente.",
+  "english": "The cyclist fell to the ground and was injured in the leg, but he is conscious.",
+  "options": [
+   {
+    "es": "perezoso",
+    "en": "lazy",
+    "correct": false
+   },
+   {
+    "es": "herido",
+    "en": "injured",
+    "correct": true
+   },
+   {
+    "es": "constipado",
+    "en": "having a cold",
+    "correct": false
+   },
+   {
+    "es": "cómodo",
+    "en": "comfortable",
+    "correct": false
+   }
+  ],
+  "explanation": "Falling and being hurt 'en la pierna' means injured.",
+  "id": 16115
+ },
+ {
+  "target": "anterior",
+  "source": "Core A2–B1",
+  "text": "Prefiero mi casa ___ porque tenía un jardín grande y vecinos amables.",
+  "english": "I prefer my previous house because it had a big garden and kind neighbours.",
+  "options": [
+   {
+    "es": "estrecha",
+    "en": "narrow",
+    "correct": false
+   },
+   {
+    "es": "graciosa",
+    "en": "funny",
+    "correct": false
+   },
+   {
+    "es": "anterior",
+    "en": "previous",
+    "correct": true
+   },
+   {
+    "es": "actual",
+    "en": "current",
+    "correct": false
+   }
+  ],
+  "explanation": "The past tense 'tenía' shows it is the house I lived in before.",
+  "id": 16116
+ },
+ {
+  "target": "diario/-a",
+  "source": "Core A2–B1",
+  "text": "Un paseo ___ es bueno para la salud: salgo cada mañana, de lunes a domingo.",
+  "english": "A daily walk is good for your health: I go out every morning, Monday to Sunday.",
+  "options": [
+   {
+    "es": "diario",
+    "en": "daily",
+    "correct": true
+   },
+   {
+    "es": "gracioso",
+    "en": "funny",
+    "correct": false
+   },
+   {
+    "es": "propio",
+    "en": "own",
+    "correct": false
+   },
+   {
+    "es": "estrecho",
+    "en": "narrow",
+    "correct": false
+   }
+  ],
+  "explanation": "Going out every morning, Monday to Sunday, makes it daily.",
+  "id": 16117
+ },
+ {
+  "target": "ancho/-a",
+  "source": "Core A2–B1",
+  "text": "Esta avenida tiene seis carriles: es muy ___ y cruzarla es difícil.",
+  "english": "This avenue has six lanes: it is very wide and crossing it is hard.",
+  "options": [
+   {
+    "es": "ancha",
+    "en": "wide",
+    "correct": true
+   },
+   {
+    "es": "propia",
+    "en": "own",
+    "correct": false
+   },
+   {
+    "es": "estrecha",
+    "en": "narrow",
+    "correct": false
+   },
+   {
+    "es": "tranquila",
+    "en": "quiet",
+    "correct": false
+   }
+  ],
+  "explanation": "Six lanes means a wide road, which is hard to cross.",
+  "id": 16118
+ },
+ {
+  "target": "soltero/-a",
+  "source": "Core A2–B1",
+  "text": "Mi tío no tiene esposa ni hijos: es ___ y vive solo en un piso pequeño.",
+  "english": "My uncle has no wife or children: he is single and lives alone in a small flat.",
+  "options": [
+   {
+    "es": "agotado",
+    "en": "exhausted",
+    "correct": false
+   },
+   {
+    "es": "soltero",
+    "en": "single",
+    "correct": true
+   },
+   {
+    "es": "perezoso",
+    "en": "lazy",
+    "correct": false
+   },
+   {
+    "es": "gracioso",
+    "en": "funny",
+    "correct": false
+   }
+  ],
+  "explanation": "No wife and living alone describes a single man.",
+  "id": 16119
+ },
+ {
+  "target": "emocionante",
+  "source": "Core A2–B1",
+  "text": "El partido fue muy ___: nadie sabía quién iba a ganar hasta el último minuto.",
+  "english": "The match was very exciting: nobody knew who would win until the last minute.",
+  "options": [
+   {
+    "es": "estrecho",
+    "en": "narrow",
+    "correct": false
+   },
+   {
+    "es": "cómodo",
+    "en": "comfortable",
+    "correct": false
+   },
+   {
+    "es": "aburrido",
+    "en": "boring",
+    "correct": false
+   },
+   {
+    "es": "emocionante",
+    "en": "exciting",
+    "correct": true
+   }
+  ],
+  "explanation": "Not knowing the winner until the end makes a match exciting.",
+  "id": 16120
+ },
+ {
+  "target": "decepcionado/-a",
+  "source": "Core A2–B1",
+  "text": "Ana salió ___ del cine porque esperaba una película mucho mejor.",
+  "english": "Ana left the cinema disappointed because she expected a much better film.",
+  "options": [
+   {
+    "es": "herida",
+    "en": "injured",
+    "correct": false
+   },
+   {
+    "es": "decepcionada",
+    "en": "disappointed",
+    "correct": true
+   },
+   {
+    "es": "agotada",
+    "en": "exhausted",
+    "correct": false
+   },
+   {
+    "es": "mareada",
+    "en": "dizzy",
+    "correct": false
+   }
+  ],
+  "explanation": "Expecting a better film explains being disappointed.",
+  "id": 16121
+ },
+ {
+  "target": "gracioso/-a",
+  "source": "Core A2–B1",
+  "text": "Mi abuelo es muy ___ y siempre nos hace reír con sus chistes.",
+  "english": "My grandfather is very funny and always makes us laugh with his jokes.",
+  "options": [
+   {
+    "es": "agotado",
+    "en": "exhausted",
+    "correct": false
+   },
+   {
+    "es": "perezoso",
+    "en": "lazy",
+    "correct": false
+   },
+   {
+    "es": "gracioso",
+    "en": "funny",
+    "correct": true
+   },
+   {
+    "es": "herido",
+    "en": "injured",
+    "correct": false
+   }
+  ],
+  "explanation": "Making people laugh with jokes means funny.",
+  "id": 16122
+ },
+ {
+  "target": "propio/-a",
+  "source": "Core A2–B1",
+  "text": "Quiero tener mi ___ habitación, porque no me gusta compartir con mi hermano.",
+  "english": "I want to have my own room, because I don't like sharing with my brother.",
+  "options": [
+   {
+    "es": "propia",
+    "en": "own",
+    "correct": true
+   },
+   {
+    "es": "estrecha",
+    "en": "narrow",
+    "correct": false
+   },
+   {
+    "es": "ancha",
+    "en": "wide",
+    "correct": false
+   },
+   {
+    "es": "larga",
+    "en": "long",
+    "correct": false
+   }
+  ],
+  "explanation": "Not wanting to share means a room of one's own.",
+  "id": 16123
+ },
+ {
+  "target": "agotado/-a",
+  "source": "Core A2–B1",
+  "text": "Después de correr el maratón, los atletas estaban ___ y se sentaron en el suelo.",
+  "english": "After running the marathon, the athletes were exhausted and sat on the ground.",
+  "options": [
+   {
+    "es": "graciosos",
+    "en": "funny",
+    "correct": false
+   },
+   {
+    "es": "solteros",
+    "en": "single",
+    "correct": false
+   },
+   {
+    "es": "simpáticos",
+    "en": "nice, friendly",
+    "correct": false
+   },
+   {
+    "es": "agotados",
+    "en": "exhausted",
+    "correct": true
+   }
+  ],
+  "explanation": "After a marathon, sitting on the ground shows they were exhausted.",
+  "id": 16124
+ },
+ {
+  "target": "estrecho/-a",
+  "source": "Core A2–B1",
+  "text": "El pasillo es muy ___ y dos personas no caben una al lado de la otra.",
+  "english": "The corridor is very narrow and two people can't fit side by side.",
+  "options": [
+   {
+    "es": "ancho",
+    "en": "wide",
+    "correct": false
+   },
+   {
+    "es": "largo",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "es": "estrecho",
+    "en": "narrow",
+    "correct": true
+   },
+   {
+    "es": "propio",
+    "en": "own",
+    "correct": false
+   }
+  ],
+  "explanation": "Two people not fitting side by side means narrow.",
+  "id": 16125
+ },
+ {
+  "target": "perezoso/-a",
+  "source": "Core A2–B1",
+  "text": "Mi hermana es tan ___ que nunca quiere ayudar en casa.",
+  "english": "My sister is so lazy that she never wants to help at home.",
+  "options": [
+   {
+    "es": "perezosa",
+    "en": "lazy",
+    "correct": true
+   },
+   {
+    "es": "graciosa",
+    "en": "funny",
+    "correct": false
+   },
+   {
+    "es": "alta",
+    "en": "tall",
+    "correct": false
+   },
+   {
+    "es": "simpática",
+    "en": "nice, friendly",
+    "correct": false
+   }
+  ],
+  "explanation": "Never wanting to help describes a lazy person.",
+  "id": 16126
+ },
+ {
+  "target": "sin embargo",
+  "source": "Core A2–B1",
+  "text": "Quería ir a la playa el sábado. ___, tuve que trabajar todo el fin de semana.",
+  "english": "I wanted to go to the beach on Saturday. However, I had to work all weekend.",
+  "options": [
+   {
+    "es": "Sin embargo",
+    "en": "however",
+    "correct": true
+   },
+   {
+    "es": "Por fin",
+    "en": "at last",
+    "correct": false
+   },
+   {
+    "es": "Por ejemplo",
+    "en": "for example",
+    "correct": false
+   },
+   {
+    "es": "Por eso",
+    "en": "that's why",
+    "correct": false
+   }
+  ],
+  "explanation": "The second sentence contrasts with the wish, so 'however'.",
+  "id": 16127
+ },
+ {
+  "target": "mientras tanto",
+  "source": "Core A2–B1",
+  "text": "Papá hace la cena. ___, los niños aprovechan para hacer los deberes.",
+  "english": "Dad makes dinner. In the meantime, the children take the chance to do their homework.",
+  "options": [
+   {
+    "es": "Por fin",
+    "en": "at last",
+    "correct": false
+   },
+   {
+    "es": "Mientras tanto",
+    "en": "in the meantime",
+    "correct": true
+   },
+   {
+    "es": "Sobre todo",
+    "en": "especially",
+    "correct": false
+   },
+   {
+    "es": "De repente",
+    "en": "suddenly",
+    "correct": false
+   }
+  ],
+  "explanation": "Two actions happen at the same time, so 'in the meantime'.",
+  "id": 16128
+ },
+ {
+  "target": "aunque",
+  "source": "Core A2–B1",
+  "text": "Hoy no estoy cansado, ___ ayer dormí solo cuatro horas.",
+  "english": "I'm not tired today, although I slept only four hours yesterday.",
+  "options": [
+   {
+    "es": "aunque",
+    "en": "although",
+    "correct": true
+   },
+   {
+    "es": "porque",
+    "en": "because",
+    "correct": false
+   },
+   {
+    "es": "así que",
+    "en": "so",
+    "correct": false
+   },
+   {
+    "es": "por eso",
+    "en": "that is why",
+    "correct": false
+   }
+  ],
+  "explanation": "The second part is surprising given the first, so 'although'.",
+  "id": 16129
+ },
+ {
+  "target": "por eso",
+  "source": "Core A2–B1",
+  "text": "Mi móvil no tiene batería, ___ no puedo llamarte ahora.",
+  "english": "My phone has no battery, that's why I can't call you now.",
+  "options": [
+   {
+    "es": "sin embargo",
+    "en": "however",
+    "correct": false
+   },
+   {
+    "es": "aunque",
+    "en": "although",
+    "correct": false
+   },
+   {
+    "es": "por eso",
+    "en": "that's why",
+    "correct": true
+   },
+   {
+    "es": "sobre todo",
+    "en": "especially",
+    "correct": false
+   }
+  ],
+  "explanation": "The empty battery is the reason I can't call, so 'por eso'.",
+  "id": 16130
+ },
+ {
+  "target": "de repente",
+  "source": "Core A2–B1",
+  "text": "Caminábamos tranquilos por el bosque cuando ___ se oyó un ruido enorme.",
+  "english": "We were walking calmly through the forest when suddenly a huge noise was heard.",
+  "options": [
+   {
+    "es": "actualmente",
+    "en": "currently",
+    "correct": false
+   },
+   {
+    "es": "enseguida",
+    "en": "right away",
+    "correct": false
+   },
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": true
+   },
+   {
+    "es": "a menudo",
+    "en": "often",
+    "correct": false
+   }
+  ],
+  "explanation": "A single unexpected event after 'cuando' is sudden.",
+  "id": 16131
+ },
+ {
+  "target": "a menudo",
+  "source": "Core A2–B1",
+  "text": "Mi abuela ___ me llama los domingos para preguntarme cómo estoy.",
+  "english": "My grandmother often calls me on Sundays to ask how I am.",
+  "options": [
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": false
+   },
+   {
+    "es": "enseguida",
+    "en": "right away",
+    "correct": false
+   },
+   {
+    "es": "a menudo",
+    "en": "often",
+    "correct": true
+   },
+   {
+    "es": "por fin",
+    "en": "at last",
+    "correct": false
+   }
+  ],
+  "explanation": "A repeated habit ('los domingos') is expressed with 'often'.",
+  "id": 16132
+ },
+ {
+  "target": "actualmente",
+  "source": "Core A2–B1",
+  "text": "Antes vivía en Lima, pero ___ vive en Sevilla con su familia.",
+  "english": "He used to live in Lima, but currently he lives in Seville with his family.",
+  "options": [
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": false
+   },
+   {
+    "es": "actualmente",
+    "en": "currently",
+    "correct": true
+   },
+   {
+    "es": "a menudo",
+    "en": "often",
+    "correct": false
+   },
+   {
+    "es": "enseguida",
+    "en": "right away",
+    "correct": false
+   }
+  ],
+  "explanation": "'Antes' contrasts with the present situation, so currently.",
+  "id": 16133
+ },
+ {
+  "target": "enseguida",
+  "source": "Core A2–B1",
+  "text": "Llama al médico y dile que venga ___, porque la niña tiene fiebre alta.",
+  "english": "Call the doctor and tell him to come right away, because the girl has a high fever.",
+  "options": [
+   {
+    "es": "enseguida",
+    "en": "right away",
+    "correct": true
+   },
+   {
+    "es": "a menudo",
+    "en": "often",
+    "correct": false
+   },
+   {
+    "es": "actualmente",
+    "en": "currently",
+    "correct": false
+   },
+   {
+    "es": "por fin",
+    "en": "at last",
+    "correct": false
+   }
+  ],
+  "explanation": "A high fever makes it urgent, so 'right away'.",
+  "id": 16134
+ },
+ {
+  "target": "por lo menos",
+  "source": "Core A2–B1",
+  "text": "Necesito ___ dos horas para terminar este trabajo; no puedo hacerlo antes.",
+  "english": "I need at least two hours to finish this work; I can't do it sooner.",
+  "options": [
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": false
+   },
+   {
+    "es": "por fin",
+    "en": "at last",
+    "correct": false
+   },
+   {
+    "es": "por lo menos",
+    "en": "at least",
+    "correct": true
+   },
+   {
+    "es": "sobre todo",
+    "en": "especially",
+    "correct": false
+   }
+  ],
+  "explanation": "It sets a minimum amount of time, so 'at least'.",
+  "id": 16135
+ },
+ {
+  "target": "de todas formas",
+  "source": "Core A2–B1",
+  "text": "Quizá llueva mañana, pero ___ iremos a la montaña con nuestras botas.",
+  "english": "Maybe it will rain tomorrow, but we will go to the mountain with our boots anyway.",
+  "options": [
+   {
+    "es": "de todas formas",
+    "en": "anyway",
+    "correct": true
+   },
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": false
+   },
+   {
+    "es": "actualmente",
+    "en": "currently",
+    "correct": false
+   },
+   {
+    "es": "a menudo",
+    "en": "often",
+    "correct": false
+   }
+  ],
+  "explanation": "'Pero' plus a plan that ignores the rain means 'anyway'.",
+  "id": 16136
+ },
+ {
+  "target": "sobre todo",
+  "source": "Core A2–B1",
+  "text": "Me gustan los deportes, ___ el fútbol y el tenis.",
+  "english": "I like sports, especially football and tennis.",
+  "options": [
+   {
+    "es": "por fin",
+    "en": "at last",
+    "correct": false
+   },
+   {
+    "es": "sobre todo",
+    "en": "especially",
+    "correct": true
+   },
+   {
+    "es": "mientras tanto",
+    "en": "in the meantime",
+    "correct": false
+   },
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": false
+   }
+  ],
+  "explanation": "It singles out football and tennis from sports in general.",
+  "id": 16137
+ },
+ {
+  "target": "por fin",
+  "source": "Core A2–B1",
+  "text": "Después de esperar dos horas, ___ llegó el autobús y pudimos salir.",
+  "english": "After waiting two hours, the bus finally arrived and we were able to leave.",
+  "options": [
+   {
+    "es": "en cambio",
+    "en": "on the other hand",
+    "correct": false
+   },
+   {
+    "es": "sobre todo",
+    "en": "especially",
+    "correct": false
+   },
+   {
+    "es": "por fin",
+    "en": "at last",
+    "correct": true
+   },
+   {
+    "es": "a menudo",
+    "en": "often",
+    "correct": false
+   }
+  ],
+  "explanation": "A long wait ending with the arrival calls for 'at last'.",
+  "id": 16138
+ },
+ {
+  "target": "en cambio",
+  "source": "Core A2–B1",
+  "text": "Mi hermano odia madrugar; ___, yo me levanto a las seis cada día.",
+  "english": "My brother hates getting up early; on the other hand, I get up at six every day.",
+  "options": [
+   {
+    "es": "sobre todo",
+    "en": "especially",
+    "correct": false
+   },
+   {
+    "es": "por eso",
+    "en": "that's why",
+    "correct": false
+   },
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": false
+   },
+   {
+    "es": "en cambio",
+    "en": "on the other hand",
+    "correct": true
+   }
+  ],
+  "explanation": "The two people are contrasted.",
+  "id": 16139
+ },
+ {
+  "target": "eventualmente",
+  "source": "Core A2–B1",
+  "text": "Mi padre toma ___ un café por la noche, pero casi nunca lo hace.",
+  "english": "My father occasionally has a coffee at night, but he almost never does.",
+  "options": [
+   {
+    "es": "enseguida",
+    "en": "right away",
+    "correct": false
+   },
+   {
+    "es": "eventualmente",
+    "en": "occasionally",
+    "correct": true
+   },
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": false
+   },
+   {
+    "es": "a menudo",
+    "en": "often",
+    "correct": false
+   }
+  ],
+  "explanation": "'Casi nunca' shows it is only occasional; it does not mean 'eventually'.",
+  "id": 16140
+ }
+]

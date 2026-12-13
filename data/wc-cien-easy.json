@@ -1,0 +1,1802 @@
+[
+ {
+  "target": "la aldea",
+  "source": "Cien años de soledad",
+  "text": "Mi abuelo nació en una ___ pequeña de solo veinte casas, lejos de la ciudad.",
+  "english": "My grandfather was born in a small village of only twenty houses, far from the city.",
+  "options": [
+   {
+    "es": "ciudad",
+    "en": "city",
+    "correct": false
+   },
+   {
+    "es": "iglesia",
+    "en": "church",
+    "correct": false
+   },
+   {
+    "es": "plaza",
+    "en": "square",
+    "correct": false
+   },
+   {
+    "es": "aldea",
+    "en": "village",
+    "correct": true
+   }
+  ],
+  "explanation": "Twenty houses far from the city describes a small village.",
+  "id": 16262
+ },
+ {
+  "target": "la plaza",
+  "source": "Cien años de soledad",
+  "text": "La banda toca los domingos al aire libre en la ___ central, entre árboles y fuentes.",
+  "english": "On Sundays the band plays outdoors in the central square, among trees and fountains.",
+  "options": [
+   {
+    "es": "escuela",
+    "en": "school",
+    "correct": false
+   },
+   {
+    "es": "tienda",
+    "en": "shop",
+    "correct": false
+   },
+   {
+    "es": "iglesia",
+    "en": "church",
+    "correct": false
+   },
+   {
+    "es": "plaza",
+    "en": "square",
+    "correct": true
+   }
+  ],
+  "explanation": "Outdoors among trees and fountains describes a town square.",
+  "id": 16263
+ },
+ {
+  "target": "el patio",
+  "source": "Cien años de soledad",
+  "text": "Tendimos la ropa en el ___, al aire libre, donde da el sol.",
+  "english": "We hung the clothes in the courtyard, outdoors, where the sun shines.",
+  "options": [
+   {
+    "es": "baño",
+    "en": "bathroom",
+    "correct": false
+   },
+   {
+    "es": "pasillo",
+    "en": "hallway",
+    "correct": false
+   },
+   {
+    "es": "patio",
+    "en": "courtyard",
+    "correct": true
+   },
+   {
+    "es": "sótano",
+    "en": "basement",
+    "correct": false
+   }
+  ],
+  "explanation": "Outdoors in the sun excludes indoor spaces like a basement, hallway or bathroom.",
+  "id": 16264
+ },
+ {
+  "target": "el castaño",
+  "source": "Cien años de soledad",
+  "text": "El niño recogió castañas debajo del ___ que había junto a la casa.",
+  "english": "The boy picked up chestnuts under the chestnut tree next to the house.",
+  "options": [
+   {
+    "es": "manzano",
+    "en": "apple tree",
+    "correct": false
+   },
+   {
+    "es": "almendro",
+    "en": "almond tree",
+    "correct": false
+   },
+   {
+    "es": "castaño",
+    "en": "chestnut tree",
+    "correct": true
+   },
+   {
+    "es": "naranjo",
+    "en": "orange tree",
+    "correct": false
+   }
+  ],
+  "explanation": "Chestnuts fall from a chestnut tree.",
+  "id": 16265
+ },
+ {
+  "target": "el jazmín",
+  "source": "Cien años de soledad",
+  "text": "El ___ trepaba por la pared y perfumaba el aire con flores blancas por la noche.",
+  "english": "The jasmine climbed the wall and perfumed the air with white flowers at night.",
+  "options": [
+   {
+    "es": "girasol",
+    "en": "sunflower",
+    "correct": false
+   },
+   {
+    "es": "tulipán",
+    "en": "tulip",
+    "correct": false
+   },
+   {
+    "es": "cactus",
+    "en": "cactus",
+    "correct": false
+   },
+   {
+    "es": "jazmín",
+    "en": "jasmine",
+    "correct": true
+   }
+  ],
+  "explanation": "A climbing plant with fragrant white flowers at night is jasmine.",
+  "id": 16266
+ },
+ {
+  "target": "la hamaca",
+  "source": "Cien años de soledad",
+  "text": "Colgó la ___ entre dos árboles y se echó a dormir la siesta.",
+  "english": "He hung the hammock between two trees and lay down for a nap.",
+  "options": [
+   {
+    "es": "hamaca",
+    "en": "hammock",
+    "correct": true
+   },
+   {
+    "es": "cama",
+    "en": "bed",
+    "correct": false
+   },
+   {
+    "es": "mesa",
+    "en": "table",
+    "correct": false
+   },
+   {
+    "es": "silla",
+    "en": "chair",
+    "correct": false
+   }
+  ],
+  "explanation": "Only a hammock can be hung between two trees to nap in.",
+  "id": 16267
+ },
+ {
+  "target": "el taller",
+  "source": "Cien años de soledad",
+  "text": "Mi tío arregla bicicletas y motos en el ___ que tiene cerca de la estación.",
+  "english": "My uncle repairs bicycles and motorbikes in the workshop he has near the station.",
+  "options": [
+   {
+    "es": "cine",
+    "en": "cinema",
+    "correct": false
+   },
+   {
+    "es": "taller",
+    "en": "workshop",
+    "correct": true
+   },
+   {
+    "es": "banco",
+    "en": "bank",
+    "correct": false
+   },
+   {
+    "es": "hospital",
+    "en": "hospital",
+    "correct": false
+   }
+  ],
+  "explanation": "Repairing bikes and motorbikes happens in a workshop.",
+  "id": 16268
+ },
+ {
+  "target": "la bisabuela",
+  "source": "Cien años de soledad",
+  "text": "Mi ___ tiene noventa y cinco años y es la madre de mi abuela.",
+  "english": "My great-grandmother is ninety-five and is my grandmother's mother.",
+  "options": [
+   {
+    "es": "nuera",
+    "en": "daughter-in-law",
+    "correct": false
+   },
+   {
+    "es": "tía",
+    "en": "aunt",
+    "correct": false
+   },
+   {
+    "es": "prima",
+    "en": "cousin",
+    "correct": false
+   },
+   {
+    "es": "bisabuela",
+    "en": "great-grandmother",
+    "correct": true
+   }
+  ],
+  "explanation": "The mother of your grandmother is your great-grandmother.",
+  "id": 16269
+ },
+ {
+  "target": "la viuda",
+  "source": "Cien años de soledad",
+  "text": "Tras morir su esposo, la ___ vistió de negro y no volvió a casarse.",
+  "english": "After her husband died, the widow dressed in black and never married again.",
+  "options": [
+   {
+    "es": "novia",
+    "en": "bride",
+    "correct": false
+   },
+   {
+    "es": "viuda",
+    "en": "widow",
+    "correct": true
+   },
+   {
+    "es": "huérfana",
+    "en": "orphan girl",
+    "correct": false
+   },
+   {
+    "es": "soltera",
+    "en": "single woman",
+    "correct": false
+   }
+  ],
+  "explanation": "A woman whose husband has died is a widow.",
+  "id": 16270
+ },
+ {
+  "target": "el linaje",
+  "source": "Cien años de soledad",
+  "text": "Presumía de su ___ porque su familia venía de reyes desde hacía siglos.",
+  "english": "He boasted about his lineage because his family had descended from kings for centuries.",
+  "options": [
+   {
+    "es": "lenguaje",
+    "en": "language",
+    "correct": false
+   },
+   {
+    "es": "viaje",
+    "en": "trip",
+    "correct": false
+   },
+   {
+    "es": "paisaje",
+    "en": "landscape",
+    "correct": false
+   },
+   {
+    "es": "linaje",
+    "en": "lineage",
+    "correct": true
+   }
+  ],
+  "explanation": "A family descended from kings for centuries gives you a lineage to boast about.",
+  "id": 16271
+ },
+ {
+  "target": "el imán",
+  "source": "Cien años de soledad",
+  "text": "El ___ atrajo todos los clavos de hierro que había sobre la mesa.",
+  "english": "The magnet attracted all the iron nails that were on the table.",
+  "options": [
+   {
+    "es": "cuchillo",
+    "en": "knife",
+    "correct": false
+   },
+   {
+    "es": "imán",
+    "en": "magnet",
+    "correct": true
+   },
+   {
+    "es": "espejo",
+    "en": "mirror",
+    "correct": false
+   },
+   {
+    "es": "martillo",
+    "en": "hammer",
+    "correct": false
+   }
+  ],
+  "explanation": "Only a magnet attracts iron nails.",
+  "id": 16272
+ },
+ {
+  "target": "la lupa",
+  "source": "Cien años de soledad",
+  "text": "Con la ___, los detalles más pequeños del mapa se veían mucho más grandes.",
+  "english": "With the magnifying glass, the smallest details of the map looked much bigger.",
+  "options": [
+   {
+    "es": "balanza",
+    "en": "scale",
+    "correct": false
+   },
+   {
+    "es": "lupa",
+    "en": "magnifying glass",
+    "correct": true
+   },
+   {
+    "es": "brújula",
+    "en": "compass",
+    "correct": false
+   },
+   {
+    "es": "regla",
+    "en": "ruler",
+    "correct": false
+   }
+  ],
+  "explanation": "Making small details look bigger is what a magnifying glass does.",
+  "id": 16273
+ },
+ {
+  "target": "la alquimia",
+  "source": "Cien años de soledad",
+  "text": "Pasó años estudiando la ___ con la esperanza de convertir el plomo en oro.",
+  "english": "He spent years studying alchemy in the hope of turning lead into gold.",
+  "options": [
+   {
+    "es": "música",
+    "en": "music",
+    "correct": false
+   },
+   {
+    "es": "geografía",
+    "en": "geography",
+    "correct": false
+   },
+   {
+    "es": "gramática",
+    "en": "grammar",
+    "correct": false
+   },
+   {
+    "es": "alquimia",
+    "en": "alchemy",
+    "correct": true
+   }
+  ],
+  "explanation": "Turning lead into gold is the aim of alchemy.",
+  "id": 16274
+ },
+ {
+  "target": "el laboratorio",
+  "source": "Cien años de soledad",
+  "text": "Los científicos hacen sus pruebas con tubos y microscopios en el ___ de la universidad.",
+  "english": "The scientists do their tests with tubes and microscopes in the university laboratory.",
+  "options": [
+   {
+    "es": "laboratorio",
+    "en": "laboratory",
+    "correct": true
+   },
+   {
+    "es": "comedor",
+    "en": "dining hall",
+    "correct": false
+   },
+   {
+    "es": "mercado",
+    "en": "market",
+    "correct": false
+   },
+   {
+    "es": "estadio",
+    "en": "stadium",
+    "correct": false
+   }
+  ],
+  "explanation": "Tubes and microscopes belong in a laboratory.",
+  "id": 16275
+ },
+ {
+  "target": "el daguerrotipo",
+  "source": "Cien años de soledad",
+  "text": "En el museo vimos un ___, una de las primeras fotografías de la historia.",
+  "english": "At the museum we saw a daguerreotype, one of the first photographs in history.",
+  "options": [
+   {
+    "es": "daguerrotipo",
+    "en": "daguerreotype",
+    "correct": true
+   },
+   {
+    "es": "telescopio",
+    "en": "telescope",
+    "correct": false
+   },
+   {
+    "es": "termómetro",
+    "en": "thermometer",
+    "correct": false
+   },
+   {
+    "es": "microscopio",
+    "en": "microscope",
+    "correct": false
+   }
+  ],
+  "explanation": "Only a daguerreotype is an early photograph.",
+  "id": 16276
+ },
+ {
+  "target": "el hielo",
+  "source": "Cien años de soledad",
+  "text": "Puso el ___ en la limonada para que estuviera muy fría.",
+  "english": "He put the ice in the lemonade so that it would be very cold.",
+  "options": [
+   {
+    "es": "humo",
+    "en": "smoke",
+    "correct": false
+   },
+   {
+    "es": "fuego",
+    "en": "fire",
+    "correct": false
+   },
+   {
+    "es": "polvo",
+    "en": "dust",
+    "correct": false
+   },
+   {
+    "es": "hielo",
+    "en": "ice",
+    "correct": true
+   }
+  ],
+  "explanation": "Something that makes a drink cold is ice.",
+  "id": 16277
+ },
+ {
+  "target": "el invento",
+  "source": "Cien años de soledad",
+  "text": "El ___ de mi vecino es una máquina que pela naranjas sola.",
+  "english": "My neighbor's invention is a machine that peels oranges by itself.",
+  "options": [
+   {
+    "es": "intento",
+    "en": "attempt",
+    "correct": false
+   },
+   {
+    "es": "invento",
+    "en": "invention",
+    "correct": true
+   },
+   {
+    "es": "invierno",
+    "en": "winter",
+    "correct": false
+   },
+   {
+    "es": "instinto",
+    "en": "instinct",
+    "correct": false
+   }
+  ],
+  "explanation": "A new machine that peels oranges is an invention.",
+  "id": 16278
+ },
+ {
+  "target": "el experimento",
+  "source": "Cien años de soledad",
+  "text": "Los alumnos hicieron un ___ con agua y sal para ver qué pasaba al calentarla.",
+  "english": "The students did an experiment with water and salt to see what happened when heating it.",
+  "options": [
+   {
+    "es": "documento",
+    "en": "document",
+    "correct": false
+   },
+   {
+    "es": "argumento",
+    "en": "argument",
+    "correct": false
+   },
+   {
+    "es": "instrumento",
+    "en": "instrument",
+    "correct": false
+   },
+   {
+    "es": "experimento",
+    "en": "experiment",
+    "correct": true
+   }
+  ],
+  "explanation": "Testing what happens when you heat water and salt is an experiment.",
+  "id": 16279
+ },
+ {
+  "target": "el fantasma",
+  "source": "Cien años de soledad",
+  "text": "Dicen que el ___ de la casa es transparente y atraviesa las paredes sin abrir.",
+  "english": "They say the ghost of the house is transparent and goes through walls without opening doors.",
+  "options": [
+   {
+    "es": "fantasma",
+    "en": "ghost",
+    "correct": true
+   },
+   {
+    "es": "vecino",
+    "en": "neighbor",
+    "correct": false
+   },
+   {
+    "es": "ladrón",
+    "en": "thief",
+    "correct": false
+   },
+   {
+    "es": "perro",
+    "en": "dog",
+    "correct": false
+   }
+  ],
+  "explanation": "Being transparent and passing through walls describes a ghost.",
+  "id": 16280
+ },
+ {
+  "target": "la profecía",
+  "source": "Cien años de soledad",
+  "text": "Según la ___ del anciano, el río se secaría cuando nacieran gemelos.",
+  "english": "According to the old man's prophecy, the river would dry up when twins were born.",
+  "options": [
+   {
+    "es": "lección",
+    "en": "lesson",
+    "correct": false
+   },
+   {
+    "es": "receta",
+    "en": "recipe",
+    "correct": false
+   },
+   {
+    "es": "profecía",
+    "en": "prophecy",
+    "correct": true
+   },
+   {
+    "es": "tarea",
+    "en": "task",
+    "correct": false
+   }
+  ],
+  "explanation": "Saying what will happen in the future when something occurs is a prophecy.",
+  "id": 16281
+ },
+ {
+  "target": "el insomnio",
+  "source": "Cien años de soledad",
+  "text": "El ___ me tiene despierto toda la noche, aunque estoy muy cansado.",
+  "english": "Insomnia keeps me awake all night, even though I am very tired.",
+  "options": [
+   {
+    "es": "sueño",
+    "en": "sleepiness",
+    "correct": false
+   },
+   {
+    "es": "pijama",
+    "en": "pajamas",
+    "correct": false
+   },
+   {
+    "es": "insomnio",
+    "en": "insomnia",
+    "correct": true
+   },
+   {
+    "es": "descanso",
+    "en": "rest",
+    "correct": false
+   }
+  ],
+  "explanation": "Being awake all night despite being tired is insomnia.",
+  "id": 16282
+ },
+ {
+  "target": "el coronel",
+  "source": "Cien años de soledad",
+  "text": "El ___, que mandaba a doscientos soldados, dio la orden de salir al amanecer.",
+  "english": "The colonel, who commanded two hundred soldiers, gave the order to leave at dawn.",
+  "options": [
+   {
+    "es": "médico",
+    "en": "doctor",
+    "correct": false
+   },
+   {
+    "es": "pintor",
+    "en": "painter",
+    "correct": false
+   },
+   {
+    "es": "panadero",
+    "en": "baker",
+    "correct": false
+   },
+   {
+    "es": "coronel",
+    "en": "colonel",
+    "correct": true
+   }
+  ],
+  "explanation": "Someone who commands soldiers and gives orders is a colonel.",
+  "id": 16283
+ },
+ {
+  "target": "el batallón",
+  "source": "Cien años de soledad",
+  "text": "Un ___ de quinientos soldados marchó por el camino hacia la frontera.",
+  "english": "A battalion of five hundred soldiers marched along the road toward the border.",
+  "options": [
+   {
+    "es": "batallón",
+    "en": "battalion",
+    "correct": true
+   },
+   {
+    "es": "salón",
+    "en": "hall",
+    "correct": false
+   },
+   {
+    "es": "ratón",
+    "en": "mouse",
+    "correct": false
+   },
+   {
+    "es": "cañón",
+    "en": "cannon",
+    "correct": false
+   }
+  ],
+  "explanation": "A group of five hundred soldiers marching is a battalion.",
+  "id": 16284
+ },
+ {
+  "target": "el liberal",
+  "source": "Cien años de soledad",
+  "text": "Mi tío es un ___: vota por el cambio, la libertad y las ideas nuevas.",
+  "english": "My uncle is a liberal: he votes for change, freedom and new ideas.",
+  "options": [
+   {
+    "es": "liberal",
+    "en": "liberal",
+    "correct": true
+   },
+   {
+    "es": "cobarde",
+    "en": "coward",
+    "correct": false
+   },
+   {
+    "es": "conservador",
+    "en": "conservative",
+    "correct": false
+   },
+   {
+    "es": "ladrón",
+    "en": "thief",
+    "correct": false
+   }
+  ],
+  "explanation": "Voting for change and new ideas fits a liberal, not a conservative.",
+  "id": 16285
+ },
+ {
+  "target": "el conservador",
+  "source": "Cien años de soledad",
+  "text": "En el pueblo, el partido del ___ defendía la tradición y rechazaba las reformas.",
+  "english": "In the town, the conservative's party defended tradition and rejected reforms.",
+  "options": [
+   {
+    "es": "cartero",
+    "en": "mail carrier",
+    "correct": false
+   },
+   {
+    "es": "soldado",
+    "en": "soldier",
+    "correct": false
+   },
+   {
+    "es": "conservador",
+    "en": "conservative",
+    "correct": true
+   },
+   {
+    "es": "liberal",
+    "en": "liberal",
+    "correct": false
+   }
+  ],
+  "explanation": "Defending tradition and rejecting reforms is conservative.",
+  "id": 16286
+ },
+ {
+  "target": "la plantación",
+  "source": "Cien años de soledad",
+  "text": "Trabaja en una ___ de café, donde hay miles de plantas en filas, bajo el sol.",
+  "english": "He works on a coffee plantation, where there are thousands of plants in rows, under the sun.",
+  "options": [
+   {
+    "es": "plantación",
+    "en": "plantation",
+    "correct": true
+   },
+   {
+    "es": "canción",
+    "en": "song",
+    "correct": false
+   },
+   {
+    "es": "lección",
+    "en": "lesson",
+    "correct": false
+   },
+   {
+    "es": "estación",
+    "en": "station",
+    "correct": false
+   }
+  ],
+  "explanation": "Thousands of coffee plants in rows make up a plantation.",
+  "id": 16287
+ },
+ {
+  "target": "el banano",
+  "source": "Cien años de soledad",
+  "text": "El ___ da racimos de frutas amarillas y alargadas, que se pelan antes de comer.",
+  "english": "The banana tree gives bunches of long yellow fruits that are peeled before eating.",
+  "options": [
+   {
+    "es": "limonero",
+    "en": "lemon tree",
+    "correct": false
+   },
+   {
+    "es": "manzano",
+    "en": "apple tree",
+    "correct": false
+   },
+   {
+    "es": "olivo",
+    "en": "olive tree",
+    "correct": false
+   },
+   {
+    "es": "banano",
+    "en": "banana tree",
+    "correct": true
+   }
+  ],
+  "explanation": "Bunches of long yellow fruits that are peeled come from the banana tree.",
+  "id": 16288
+ },
+ {
+  "target": "la compañía",
+  "source": "Cien años de soledad",
+  "text": "La ___ de teléfonos me llamó para ofrecerme un contrato nuevo.",
+  "english": "The phone company called me to offer me a new contract.",
+  "options": [
+   {
+    "es": "compañía",
+    "en": "company",
+    "correct": true
+   },
+   {
+    "es": "compra",
+    "en": "purchase",
+    "correct": false
+   },
+   {
+    "es": "cuenta",
+    "en": "bill",
+    "correct": false
+   },
+   {
+    "es": "comida",
+    "en": "meal",
+    "correct": false
+   }
+  ],
+  "explanation": "A business that offers contracts is a company.",
+  "id": 16289
+ },
+ {
+  "target": "el comerciante",
+  "source": "Cien años de soledad",
+  "text": "El ___ vende telas y especias en su tienda del mercado desde hace veinte años.",
+  "english": "The merchant has been selling fabrics and spices in his market shop for twenty years.",
+  "options": [
+   {
+    "es": "caminante",
+    "en": "walker",
+    "correct": false
+   },
+   {
+    "es": "comerciante",
+    "en": "merchant",
+    "correct": true
+   },
+   {
+    "es": "estudiante",
+    "en": "student",
+    "correct": false
+   },
+   {
+    "es": "cantante",
+    "en": "singer",
+    "correct": false
+   }
+  ],
+  "explanation": "Someone who sells goods in a shop is a merchant.",
+  "id": 16290
+ },
+ {
+  "target": "el diluvio",
+  "source": "Cien años de soledad",
+  "text": "Llovió sin parar durante semanas y el ___ inundó todas las calles del pueblo.",
+  "english": "It rained nonstop for weeks and the deluge flooded all the streets of the town.",
+  "options": [
+   {
+    "es": "diluvio",
+    "en": "deluge",
+    "correct": true
+   },
+   {
+    "es": "incendio",
+    "en": "fire",
+    "correct": false
+   },
+   {
+    "es": "desierto",
+    "en": "desert",
+    "correct": false
+   },
+   {
+    "es": "terremoto",
+    "en": "earthquake",
+    "correct": false
+   }
+  ],
+  "explanation": "Endless rain that floods the streets is a deluge.",
+  "id": 16291
+ },
+ {
+  "target": "la hormiga",
+  "source": "Cien años de soledad",
+  "text": "En el jardín, una larga fila de ___ llevaba migas a su nido bajo tierra.",
+  "english": "In the garden, a long line of ants carried bread crumbs to their nest underground.",
+  "options": [
+   {
+    "es": "abejas",
+    "en": "bees",
+    "correct": false
+   },
+   {
+    "es": "moscas",
+    "en": "flies",
+    "correct": false
+   },
+   {
+    "es": "arañas",
+    "en": "spiders",
+    "correct": false
+   },
+   {
+    "es": "hormigas",
+    "en": "ants",
+    "correct": true
+   }
+  ],
+  "explanation": "A line of insects carrying crumbs to a nest underground are ants.",
+  "id": 16292
+ },
+ {
+  "target": "la mariposa",
+  "source": "Cien años de soledad",
+  "text": "La oruga se transformó en una hermosa ___ de grandes alas de colores.",
+  "english": "The caterpillar turned into a beautiful butterfly with big colorful wings.",
+  "options": [
+   {
+    "es": "mosca",
+    "en": "fly",
+    "correct": false
+   },
+   {
+    "es": "mariposa",
+    "en": "butterfly",
+    "correct": true
+   },
+   {
+    "es": "hormiga",
+    "en": "ant",
+    "correct": false
+   },
+   {
+    "es": "abeja",
+    "en": "bee",
+    "correct": false
+   }
+  ],
+  "explanation": "A caterpillar turns into a butterfly.",
+  "id": 16293
+ },
+ {
+  "target": "la hierba",
+  "source": "Cien años de soledad",
+  "text": "Los niños se echaron sobre la ___ verde del parque y miraron las nubes.",
+  "english": "The children lay down on the green grass of the park and watched the clouds.",
+  "options": [
+   {
+    "es": "nieve",
+    "en": "snow",
+    "correct": false
+   },
+   {
+    "es": "piedra",
+    "en": "stone",
+    "correct": false
+   },
+   {
+    "es": "arena",
+    "en": "sand",
+    "correct": false
+   },
+   {
+    "es": "hierba",
+    "en": "grass",
+    "correct": true
+   }
+  ],
+  "explanation": "Green ground in a park is grass.",
+  "id": 16294
+ },
+ {
+  "target": "la soledad",
+  "source": "Cien años de soledad",
+  "text": "Vivía tan lejos de la gente que sentía una gran ___ cada tarde.",
+  "english": "He lived so far from people that he felt great loneliness every afternoon.",
+  "options": [
+   {
+    "es": "verdad",
+    "en": "truth",
+    "correct": false
+   },
+   {
+    "es": "ciudad",
+    "en": "city",
+    "correct": false
+   },
+   {
+    "es": "edad",
+    "en": "age",
+    "correct": false
+   },
+   {
+    "es": "soledad",
+    "en": "loneliness",
+    "correct": true
+   }
+  ],
+  "explanation": "Living far from people leads to a feeling of loneliness.",
+  "id": 16295
+ },
+ {
+  "target": "la nostalgia",
+  "source": "Cien años de soledad",
+  "text": "Mirando las fotos viejas, sintió una profunda ___ de los días felices de su infancia.",
+  "english": "Looking at the old photos, he felt a deep nostalgia for the happy days of his childhood.",
+  "options": [
+   {
+    "es": "vergüenza",
+    "en": "shame",
+    "correct": false
+   },
+   {
+    "es": "sorpresa",
+    "en": "surprise",
+    "correct": false
+   },
+   {
+    "es": "envidia",
+    "en": "envy",
+    "correct": false
+   },
+   {
+    "es": "nostalgia",
+    "en": "nostalgia",
+    "correct": true
+   }
+  ],
+  "explanation": "Missing happy days of childhood while looking at old photos is nostalgia.",
+  "id": 16296
+ },
+ {
+  "target": "el desdén",
+  "source": "Cien años de soledad",
+  "text": "Ella lo saludó con ___ y siguió caminando sin mirarlo ni una vez.",
+  "english": "She greeted him with disdain and kept walking without looking at him once.",
+  "options": [
+   {
+    "es": "ternura",
+    "en": "tenderness",
+    "correct": false
+   },
+   {
+    "es": "desdén",
+    "en": "disdain",
+    "correct": true
+   },
+   {
+    "es": "cariño",
+    "en": "affection",
+    "correct": false
+   },
+   {
+    "es": "alegría",
+    "en": "joy",
+    "correct": false
+   }
+  ],
+  "explanation": "Not looking at him at all shows contempt, not warmth.",
+  "id": 16297
+ },
+ {
+  "target": "la melancolía",
+  "source": "Cien años de soledad",
+  "text": "Cada tarde de lluvia, una profunda ___ llenaba la casa vacía y silenciosa.",
+  "english": "Every rainy afternoon, a deep melancholy filled the empty, silent house.",
+  "options": [
+   {
+    "es": "curiosidad",
+    "en": "curiosity",
+    "correct": false
+   },
+   {
+    "es": "vergüenza",
+    "en": "shame",
+    "correct": false
+   },
+   {
+    "es": "melancolía",
+    "en": "melancholy",
+    "correct": true
+   },
+   {
+    "es": "alegría",
+    "en": "joy",
+    "correct": false
+   }
+  ],
+  "explanation": "A rainy afternoon in an empty, silent house suggests a sad, wistful mood.",
+  "id": 16298
+ },
+ {
+  "target": "el pueblo",
+  "source": "Cien años de soledad",
+  "text": "En ese ___ solo viven doscientas personas y todos se conocen por su nombre.",
+  "english": "Only two hundred people live in that village and everyone knows each other by name.",
+  "options": [
+   {
+    "es": "país",
+    "en": "country",
+    "correct": false
+   },
+   {
+    "es": "continente",
+    "en": "continent",
+    "correct": false
+   },
+   {
+    "es": "mundo",
+    "en": "world",
+    "correct": false
+   },
+   {
+    "es": "pueblo",
+    "en": "village",
+    "correct": true
+   }
+  ],
+  "explanation": "Only two hundred inhabitants who all know each other describes a small village.",
+  "id": 16299
+ },
+ {
+  "target": "el fusil",
+  "source": "Cien años de soledad",
+  "text": "El soldado limpió el ___ y puso las balas dentro antes de empezar la guardia.",
+  "english": "The soldier cleaned the rifle and put the bullets inside before starting his guard duty.",
+  "options": [
+   {
+    "es": "tenedor",
+    "en": "fork",
+    "correct": false
+   },
+   {
+    "es": "fusil",
+    "en": "rifle",
+    "correct": true
+   },
+   {
+    "es": "martillo",
+    "en": "hammer",
+    "correct": false
+   },
+   {
+    "es": "cuchillo",
+    "en": "knife",
+    "correct": false
+   }
+  ],
+  "explanation": "Only a firearm holds bullets.",
+  "id": 16300
+ },
+ {
+  "target": "el alcalde",
+  "source": "Cien años de soledad",
+  "text": "El ___ del pueblo dirige el ayuntamiento y decide dónde construir la nueva escuela.",
+  "english": "The town's mayor runs the town hall and decides where to build the new school.",
+  "options": [
+   {
+    "es": "panadero",
+    "en": "baker",
+    "correct": false
+   },
+   {
+    "es": "médico",
+    "en": "doctor",
+    "correct": false
+   },
+   {
+    "es": "alcalde",
+    "en": "mayor",
+    "correct": true
+   },
+   {
+    "es": "carpintero",
+    "en": "carpenter",
+    "correct": false
+   }
+  ],
+  "explanation": "The person who runs the town hall is the mayor.",
+  "id": 16301
+ },
+ {
+  "target": "el cementerio",
+  "source": "Cien años de soledad",
+  "text": "Llevamos flores blancas al ___ para visitar la tumba de mi abuelo.",
+  "english": "We took white flowers to the cemetery to visit my grandfather's grave.",
+  "options": [
+   {
+    "es": "museo",
+    "en": "museum",
+    "correct": false
+   },
+   {
+    "es": "hospital",
+    "en": "hospital",
+    "correct": false
+   },
+   {
+    "es": "mercado",
+    "en": "market",
+    "correct": false
+   },
+   {
+    "es": "cementerio",
+    "en": "cemetery",
+    "correct": true
+   }
+  ],
+  "explanation": "Graves are found in a cemetery.",
+  "id": 16302
+ },
+ {
+  "target": "casarse",
+  "source": "Cien años de soledad",
+  "text": "Mis primos se ___ el sábado en la iglesia, con anillos y cien invitados.",
+  "english": "My cousins are getting married on Saturday at church, with rings and a hundred guests.",
+  "options": [
+   {
+    "es": "divorcian",
+    "en": "get divorced",
+    "correct": false
+   },
+   {
+    "es": "peinan",
+    "en": "comb their hair",
+    "correct": false
+   },
+   {
+    "es": "despiden",
+    "en": "say goodbye",
+    "correct": false
+   },
+   {
+    "es": "casan",
+    "en": "get married",
+    "correct": true
+   }
+  ],
+  "explanation": "Rings, church and guests describe a wedding.",
+  "id": 16303
+ },
+ {
+  "target": "enamorarse",
+  "source": "Cien años de soledad",
+  "text": "Ana se ___ perdidamente de un pintor y desde entonces solo pensaba en él.",
+  "english": "Ana fell madly in love with a painter and from then on thought only of him.",
+  "options": [
+   {
+    "es": "enamoró",
+    "en": "fell in love",
+    "correct": true
+   },
+   {
+    "es": "burló",
+    "en": "made fun",
+    "correct": false
+   },
+   {
+    "es": "olvidó",
+    "en": "forgot",
+    "correct": false
+   },
+   {
+    "es": "quejó",
+    "en": "complained",
+    "correct": false
+   }
+  ],
+  "explanation": "Madly, plus thinking only of him afterwards, points to falling in love, not mocking, forgetting or complaining.",
+  "id": 16304
+ },
+ {
+  "target": "levitar",
+  "source": "Cien años de soledad",
+  "text": "El mago cerró los ojos y empezó a ___: su cuerpo subió despacio, sin tocar nada.",
+  "english": "The magician closed his eyes and began to levitate: his body rose slowly, touching nothing.",
+  "options": [
+   {
+    "es": "nadar",
+    "en": "swim",
+    "correct": false
+   },
+   {
+    "es": "levitar",
+    "en": "levitate",
+    "correct": true
+   },
+   {
+    "es": "correr",
+    "en": "run",
+    "correct": false
+   },
+   {
+    "es": "bajar",
+    "en": "go down",
+    "correct": false
+   }
+  ],
+  "explanation": "A body rising without touching anything is levitating.",
+  "id": 16305
+ },
+ {
+  "target": "agonizar",
+  "source": "Cien años de soledad",
+  "text": "El viejo ___ en su cama y el médico ya no puede hacer nada.",
+  "english": "The old man is dying in his bed and the doctor can do nothing more.",
+  "options": [
+   {
+    "es": "cena",
+    "en": "has dinner",
+    "correct": false
+   },
+   {
+    "es": "agoniza",
+    "en": "is dying",
+    "correct": true
+   },
+   {
+    "es": "canta",
+    "en": "sings",
+    "correct": false
+   },
+   {
+    "es": "baila",
+    "en": "dances",
+    "correct": false
+   }
+  ],
+  "explanation": "Being beyond a doctor's help in bed means he is dying.",
+  "id": 16306
+ },
+ {
+  "target": "soñar",
+  "source": "Cien años de soledad",
+  "text": "Anoche ___ con un desierto enorme donde la arena era roja.",
+  "english": "Last night I dreamed of a huge desert where the sand was red.",
+  "options": [
+   {
+    "es": "soñé",
+    "en": "I dreamed",
+    "correct": true
+   },
+   {
+    "es": "hablé",
+    "en": "I spoke",
+    "correct": false
+   },
+   {
+    "es": "jugué",
+    "en": "I played",
+    "correct": false
+   },
+   {
+    "es": "comí",
+    "en": "I ate",
+    "correct": false
+   }
+  ],
+  "explanation": "'Anoche' plus 'con' and a scene that cannot be real points to dreaming.",
+  "id": 16307
+ },
+ {
+  "target": "recordar",
+  "source": "Cien años de soledad",
+  "text": "Cuando veo ese árbol, siempre ___ las tardes de mi infancia en el pueblo.",
+  "english": "When I see that tree, I always remember the afternoons of my childhood in the village.",
+  "options": [
+   {
+    "es": "riego",
+    "en": "I water",
+    "correct": false
+   },
+   {
+    "es": "lavo",
+    "en": "I wash",
+    "correct": false
+   },
+   {
+    "es": "cruzo",
+    "en": "I cross",
+    "correct": false
+   },
+   {
+    "es": "recuerdo",
+    "en": "I remember",
+    "correct": true
+   }
+  ],
+  "explanation": "Seeing the tree brings back past afternoons, so it is remembering.",
+  "id": 16308
+ },
+ {
+  "target": "lamentar",
+  "source": "Cien años de soledad",
+  "text": "Mi hermano ___ haber perdido el tren y se disculpó con todos por llegar tarde.",
+  "english": "My brother regretted missing the train and apologized to everyone for arriving late.",
+  "options": [
+   {
+    "es": "celebró",
+    "en": "celebrated",
+    "correct": false
+   },
+   {
+    "es": "negó",
+    "en": "denied",
+    "correct": false
+   },
+   {
+    "es": "lamentó",
+    "en": "regretted",
+    "correct": true
+   },
+   {
+    "es": "agradeció",
+    "en": "thanked for",
+    "correct": false
+   }
+  ],
+  "explanation": "Apologizing shows he felt sorry about it.",
+  "id": 16309
+ },
+ {
+  "target": "rezar",
+  "source": "Cien años de soledad",
+  "text": "Todas las noches, la abuela se arrodilla y ___ delante de la imagen de la Virgen.",
+  "english": "Every night, the grandmother kneels and prays in front of the image of the Virgin.",
+  "options": [
+   {
+    "es": "baila",
+    "en": "dances",
+    "correct": false
+   },
+   {
+    "es": "grita",
+    "en": "shouts",
+    "correct": false
+   },
+   {
+    "es": "reza",
+    "en": "prays",
+    "correct": true
+   },
+   {
+    "es": "cocina",
+    "en": "cooks",
+    "correct": false
+   }
+  ],
+  "explanation": "Kneeling before a religious image is for praying.",
+  "id": 16310
+ },
+ {
+  "target": "insomne",
+  "source": "Cien años de soledad",
+  "text": "Pasó la noche ___, sin poder cerrar los ojos ni un minuto.",
+  "english": "She spent the night sleepless, unable to close her eyes for even a minute.",
+  "options": [
+   {
+    "es": "soñoliento",
+    "en": "drowsy",
+    "correct": false
+   },
+   {
+    "es": "dormido",
+    "en": "asleep",
+    "correct": false
+   },
+   {
+    "es": "perezoso",
+    "en": "lazy",
+    "correct": false
+   },
+   {
+    "es": "insomne",
+    "en": "sleepless",
+    "correct": true
+   }
+  ],
+  "explanation": "Not closing her eyes all night describes someone sleepless.",
+  "id": 16311
+ },
+ {
+  "target": "solitario/-a",
+  "source": "Cien años de soledad",
+  "text": "Era un hombre ___ que vivía lejos del pueblo y casi nunca hablaba con nadie.",
+  "english": "He was a solitary man who lived far from the town and almost never talked to anyone.",
+  "options": [
+   {
+    "es": "solitario",
+    "en": "solitary",
+    "correct": true
+   },
+   {
+    "es": "sociable",
+    "en": "sociable",
+    "correct": false
+   },
+   {
+    "es": "hablador",
+    "en": "talkative",
+    "correct": false
+   },
+   {
+    "es": "popular",
+    "en": "popular",
+    "correct": false
+   }
+  ],
+  "explanation": "Living far away and almost never talking to anyone is solitary.",
+  "id": 16312
+ },
+ {
+  "target": "nostálgico/-a",
+  "source": "Cien años de soledad",
+  "text": "Al ver las fotos de su infancia, se puso ___ y deseó volver a aquellos años.",
+  "english": "Seeing the photos of his childhood, he became nostalgic and wished to return to those years.",
+  "options": [
+   {
+    "es": "nostálgico",
+    "en": "nostalgic",
+    "correct": true
+   },
+   {
+    "es": "asustado",
+    "en": "frightened",
+    "correct": false
+   },
+   {
+    "es": "hambriento",
+    "en": "hungry",
+    "correct": false
+   },
+   {
+    "es": "furioso",
+    "en": "furious",
+    "correct": false
+   }
+  ],
+  "explanation": "Longing to return to childhood years is nostalgia.",
+  "id": 16313
+ },
+ {
+  "target": "polvoriento/-a",
+  "source": "Cien años de soledad",
+  "text": "Nadie había abierto el sótano en años, y los muebles estaban ___ y llenos de telarañas.",
+  "english": "Nobody had opened the basement in years, and the furniture was dusty and full of cobwebs.",
+  "options": [
+   {
+    "es": "polvorientos",
+    "en": "dusty",
+    "correct": true
+   },
+   {
+    "es": "brillantes",
+    "en": "shiny",
+    "correct": false
+   },
+   {
+    "es": "limpios",
+    "en": "clean",
+    "correct": false
+   },
+   {
+    "es": "nuevos",
+    "en": "new",
+    "correct": false
+   }
+  ],
+  "explanation": "Years of neglect and cobwebs mean the furniture is covered in dust.",
+  "id": 16314
+ },
+ {
+  "target": "húmedo/-a",
+  "source": "Cien años de soledad",
+  "text": "Tras tres semanas de lluvia, la ropa colgada seguía ___ y la pared olía a moho.",
+  "english": "After three weeks of rain, the hanging laundry was still damp and the wall smelled of mold.",
+  "options": [
+   {
+    "es": "nueva",
+    "en": "new",
+    "correct": false
+   },
+   {
+    "es": "ligera",
+    "en": "light",
+    "correct": false
+   },
+   {
+    "es": "húmeda",
+    "en": "damp",
+    "correct": true
+   },
+   {
+    "es": "seca",
+    "en": "dry",
+    "correct": false
+   }
+  ],
+  "explanation": "Weeks of rain and mold mean the clothes are still damp.",
+  "id": 16315
+ },
+ {
+  "target": "sofocante",
+  "source": "Cien años de soledad",
+  "text": "A mediodía hacía un calor tan ___ que todos buscaban sombra y les costaba respirar.",
+  "english": "At noon the heat was so stifling that everyone looked for shade and found it hard to breathe.",
+  "options": [
+   {
+    "es": "ligero",
+    "en": "light",
+    "correct": false
+   },
+   {
+    "es": "suave",
+    "en": "mild",
+    "correct": false
+   },
+   {
+    "es": "sofocante",
+    "en": "stifling",
+    "correct": true
+   },
+   {
+    "es": "agradable",
+    "en": "pleasant",
+    "correct": false
+   }
+  ],
+  "explanation": "Everyone seeking shade and struggling to breathe means oppressive heat.",
+  "id": 16316
+ },
+ {
+  "target": "lluvioso/-a",
+  "source": "Cien años de soledad",
+  "text": "Octubre fue un mes muy ___: llovió casi todos los días y no vimos el sol.",
+  "english": "October was a very rainy month: it rained almost every day and we did not see the sun.",
+  "options": [
+   {
+    "es": "seco",
+    "en": "dry",
+    "correct": false
+   },
+   {
+    "es": "nevado",
+    "en": "snowy",
+    "correct": false
+   },
+   {
+    "es": "lluvioso",
+    "en": "rainy",
+    "correct": true
+   },
+   {
+    "es": "soleado",
+    "en": "sunny",
+    "correct": false
+   }
+  ],
+  "explanation": "It rained almost every day, so the month was rainy.",
+  "id": 16317
+ },
+ {
+  "target": "lúgubre",
+  "source": "Cien años de soledad",
+  "text": "La casa vacía, con cortinas negras y silencio, tenía un aspecto ___ que daba miedo.",
+  "english": "The empty house, with black curtains and silence, had a gloomy look that was frightening.",
+  "options": [
+   {
+    "es": "lúgubre",
+    "en": "gloomy",
+    "correct": true
+   },
+   {
+    "es": "alegre",
+    "en": "cheerful",
+    "correct": false
+   },
+   {
+    "es": "luminoso",
+    "en": "bright",
+    "correct": false
+   },
+   {
+    "es": "acogedor",
+    "en": "cozy",
+    "correct": false
+   }
+  ],
+  "explanation": "Black curtains, silence and fear suggest a dark, gloomy look.",
+  "id": 16318
+ },
+ {
+  "target": "rebelde",
+  "source": "Cien años de soledad",
+  "text": "La hija, muy ___, siempre hacía lo contrario de lo que le mandaban sus padres.",
+  "english": "The daughter, very rebellious, always did the opposite of what her parents told her.",
+  "options": [
+   {
+    "es": "rebelde",
+    "en": "rebellious",
+    "correct": true
+   },
+   {
+    "es": "dócil",
+    "en": "docile",
+    "correct": false
+   },
+   {
+    "es": "obediente",
+    "en": "obedient",
+    "correct": false
+   },
+   {
+    "es": "paciente",
+    "en": "patient",
+    "correct": false
+   }
+  ],
+  "explanation": "Doing the opposite of what she is told is rebellious.",
+  "id": 16319
+ },
+ {
+  "target": "incansable",
+  "source": "Cien años de soledad",
+  "text": "Aunque llevaba doce horas trabajando, seguía fuerte y sin quejarse: era una trabajadora ___.",
+  "english": "Although she had been working for twelve hours, she was still strong and not complaining: she was a tireless worker.",
+  "options": [
+   {
+    "es": "perezosa",
+    "en": "lazy",
+    "correct": false
+   },
+   {
+    "es": "aburrida",
+    "en": "bored",
+    "correct": false
+   },
+   {
+    "es": "enferma",
+    "en": "sick",
+    "correct": false
+   },
+   {
+    "es": "incansable",
+    "en": "tireless",
+    "correct": true
+   }
+  ],
+  "explanation": "Twelve hours of work without tiring or complaining means tireless.",
+  "id": 16320
+ },
+ {
+  "target": "aún",
+  "source": "Cien años de soledad",
+  "text": "Son las diez y media y ___ no ha llegado nadie a la reunión.",
+  "english": "It is ten thirty and nobody has arrived at the meeting yet.",
+  "options": [
+   {
+    "es": "antes",
+    "en": "before",
+    "correct": false
+   },
+   {
+    "es": "mucho",
+    "en": "a lot",
+    "correct": false
+   },
+   {
+    "es": "además",
+    "en": "besides",
+    "correct": false
+   },
+   {
+    "es": "aún",
+    "en": "yet",
+    "correct": true
+   }
+  ],
+  "explanation": "'Aún no' means 'not yet'.",
+  "id": 16321
+ }
+]

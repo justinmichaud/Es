@@ -47,7 +47,7 @@ function renderText(solved) {
   if (!item.text.includes(BLANK)) { s.className = 'sentence word'; s.textContent = item.text + (solved ? ' = ' + item.answer : ''); return; }
   s.className = 'sentence';
   const [a, b] = item.text.split(BLANK);
-  s.append(a, make('span', 'gap' + (solved ? ' filled' : ''), solved ? item.answer : '(' + item.cue + ')'), b);
+  s.append(a, make('span', 'gap' + (solved ? ' filled' : ''), solved ? item.answer : item.cue ? '(' + item.cue + ')' : BLANK), b);
 }
 
 function ask() {

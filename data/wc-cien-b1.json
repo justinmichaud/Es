@@ -1,0 +1,1292 @@
+[
+ {
+  "target": "el caserío",
+  "source": "Cien años de soledad",
+  "text": "El ___ era apenas un grupo de cinco casas de barro cerca del río.",
+  "english": "The hamlet was barely a group of five mud houses near the river.",
+  "options": [
+   {
+    "es": "mercado",
+    "en": "market",
+    "correct": false
+   },
+   {
+    "es": "caserío",
+    "en": "hamlet",
+    "correct": true
+   },
+   {
+    "es": "castillo",
+    "en": "castle",
+    "correct": false
+   },
+   {
+    "es": "puerto",
+    "en": "port",
+    "correct": false
+   }
+  ],
+  "explanation": "A group of five houses is a hamlet, not a castle, port or market.",
+  "id": 16322
+ },
+ {
+  "target": "el almendro",
+  "source": "Cien años de soledad",
+  "text": "Mi tía plantó un ___ en el jardín y espera recoger almendras el año próximo.",
+  "english": "My aunt planted an almond tree in the garden and hopes to pick almonds next year.",
+  "options": [
+   {
+    "es": "almendro",
+    "en": "almond tree",
+    "correct": true
+   },
+   {
+    "es": "olivo",
+    "en": "olive tree",
+    "correct": false
+   },
+   {
+    "es": "manzano",
+    "en": "apple tree",
+    "correct": false
+   },
+   {
+    "es": "limonero",
+    "en": "lemon tree",
+    "correct": false
+   }
+  ],
+  "explanation": "Almonds grow on an almond tree.",
+  "id": 16323
+ },
+ {
+  "target": "la mecedora",
+  "source": "Cien años de soledad",
+  "text": "Mi abuela se sentaba en la ___ y se movía suavemente hacia adelante y atrás.",
+  "english": "My grandmother sat in the rocking chair and moved gently back and forth.",
+  "options": [
+   {
+    "es": "cocina",
+    "en": "kitchen",
+    "correct": false
+   },
+   {
+    "es": "mecedora",
+    "en": "rocking chair",
+    "correct": true
+   },
+   {
+    "es": "mesa",
+    "en": "table",
+    "correct": false
+   },
+   {
+    "es": "escalera",
+    "en": "staircase",
+    "correct": false
+   }
+  ],
+  "explanation": "Moving back and forth while seated describes a rocking chair.",
+  "id": 16324
+ },
+ {
+  "target": "el tatarabuelo",
+  "source": "Cien años de soledad",
+  "text": "Mi ___ fue el padre de mi bisabuelo y nació hace más de ciento cincuenta años.",
+  "english": "My great-great-grandfather was my great-grandfather's father and was born over a hundred and fifty years ago.",
+  "options": [
+   {
+    "es": "tatarabuelo",
+    "en": "great-great-grandfather",
+    "correct": true
+   },
+   {
+    "es": "bisabuelo",
+    "en": "great-grandfather",
+    "correct": false
+   },
+   {
+    "es": "abuelo",
+    "en": "grandfather",
+    "correct": false
+   },
+   {
+    "es": "tío",
+    "en": "uncle",
+    "correct": false
+   }
+  ],
+  "explanation": "The father of your great-grandfather is one generation further back: tatarabuelo.",
+  "id": 16325
+ },
+ {
+  "target": "el pergamino",
+  "source": "Cien años de soledad",
+  "text": "El mago escribió su mensaje secreto en un ___ de piel de animal.",
+  "english": "The wizard wrote his secret message on a parchment made of animal skin.",
+  "options": [
+   {
+    "es": "papel",
+    "en": "paper",
+    "correct": false
+   },
+   {
+    "es": "sobre",
+    "en": "envelope",
+    "correct": false
+   },
+   {
+    "es": "pergamino",
+    "en": "parchment",
+    "correct": true
+   },
+   {
+    "es": "cuaderno",
+    "en": "notebook",
+    "correct": false
+   }
+  ],
+  "explanation": "Writing material made of animal skin is parchment.",
+  "id": 16326
+ },
+ {
+  "target": "el hechizo",
+  "source": "Cien años de soledad",
+  "text": "La bruja le lanzó un ___ y el príncipe se convirtió en sapo.",
+  "english": "The witch cast a spell on him and the prince turned into a toad.",
+  "options": [
+   {
+    "es": "regalo",
+    "en": "gift",
+    "correct": false
+   },
+   {
+    "es": "castigo",
+    "en": "punishment",
+    "correct": false
+   },
+   {
+    "es": "hechizo",
+    "en": "spell",
+    "correct": true
+   },
+   {
+    "es": "secreto",
+    "en": "secret",
+    "correct": false
+   }
+  ],
+  "explanation": "A witch turning a prince into a toad casts a spell.",
+  "id": 16327
+ },
+ {
+  "target": "el olvido",
+  "source": "Cien años de soledad",
+  "text": "Con los años, el ___ borró de su memoria hasta el nombre de sus hijos.",
+  "english": "With the years, forgetfulness wiped even his children's names from his memory.",
+  "options": [
+   {
+    "es": "olvido",
+    "en": "forgetfulness",
+    "correct": true
+   },
+   {
+    "es": "perdón",
+    "en": "forgiveness",
+    "correct": false
+   },
+   {
+    "es": "recuerdo",
+    "en": "memory",
+    "correct": false
+   },
+   {
+    "es": "premio",
+    "en": "prize",
+    "correct": false
+   }
+  ],
+  "explanation": "Something that erases names from memory is forgetfulness, the opposite of a memory.",
+  "id": 16328
+ },
+ {
+  "target": "el alzamiento",
+  "source": "Cien años de soledad",
+  "text": "El ___ contra el gobierno empezó una madrugada, cuando los soldados tomaron la plaza.",
+  "english": "The uprising against the government began one early morning, when the soldiers took the square.",
+  "options": [
+   {
+    "es": "alzamiento",
+    "en": "uprising",
+    "correct": true
+   },
+   {
+    "es": "nacimiento",
+    "en": "birth",
+    "correct": false
+   },
+   {
+    "es": "casamiento",
+    "en": "wedding",
+    "correct": false
+   },
+   {
+    "es": "sentimiento",
+    "en": "feeling",
+    "correct": false
+   }
+  ],
+  "explanation": "Soldiers taking the square against the government describes an uprising.",
+  "id": 16329
+ },
+ {
+  "target": "la huelga",
+  "source": "Cien años de soledad",
+  "text": "Los obreros pararon el trabajo y hicieron una ___ para pedir mejores salarios.",
+  "english": "The workers stopped work and held a strike to ask for better wages.",
+  "options": [
+   {
+    "es": "excursión",
+    "en": "trip",
+    "correct": false
+   },
+   {
+    "es": "siesta",
+    "en": "nap",
+    "correct": false
+   },
+   {
+    "es": "huelga",
+    "en": "strike",
+    "correct": true
+   },
+   {
+    "es": "fiesta",
+    "en": "party",
+    "correct": false
+   }
+  ],
+  "explanation": "Stopping work to demand better wages is a strike.",
+  "id": 16330
+ },
+ {
+  "target": "el cuartel",
+  "source": "Cien años de soledad",
+  "text": "Los soldados duermen en el ___, un edificio grande del ejército con camas en fila.",
+  "english": "The soldiers sleep in the barracks, a large army building with beds in rows.",
+  "options": [
+   {
+    "es": "cuento",
+    "en": "story",
+    "correct": false
+   },
+   {
+    "es": "cuerpo",
+    "en": "body",
+    "correct": false
+   },
+   {
+    "es": "cuartel",
+    "en": "barracks",
+    "correct": true
+   },
+   {
+    "es": "cuarto",
+    "en": "room",
+    "correct": false
+   }
+  ],
+  "explanation": "A large army building with rows of beds is barracks.",
+  "id": 16331
+ },
+ {
+  "target": "la quiebra",
+  "source": "Cien años de soledad",
+  "text": "Sin clientes, la tienda cayó en la ___ y tuvo que cerrar para siempre.",
+  "english": "After losing all its customers, the shop went bankrupt and had to close.",
+  "options": [
+   {
+    "es": "quiebra",
+    "en": "bankruptcy",
+    "correct": true
+   },
+   {
+    "es": "riqueza",
+    "en": "wealth",
+    "correct": false
+   },
+   {
+    "es": "ganancia",
+    "en": "profit",
+    "correct": false
+   },
+   {
+    "es": "herencia",
+    "en": "inheritance",
+    "correct": false
+   }
+  ],
+  "explanation": "A shop that loses its customers and must close falls into bankruptcy.",
+  "id": 16332
+ },
+ {
+  "target": "el moho",
+  "source": "Cien años de soledad",
+  "text": "El pan viejo estaba cubierto de un ___ verde y blando, y no pude comerlo.",
+  "english": "The old bread was covered in a soft green mold, and I could not eat it.",
+  "options": [
+   {
+    "es": "barro",
+    "en": "mud",
+    "correct": false
+   },
+   {
+    "es": "humo",
+    "en": "smoke",
+    "correct": false
+   },
+   {
+    "es": "polvo",
+    "en": "dust",
+    "correct": false
+   },
+   {
+    "es": "moho",
+    "en": "mold",
+    "correct": true
+   }
+  ],
+  "explanation": "Green and soft growth on old bread is mold.",
+  "id": 16333
+ },
+ {
+  "target": "el rencor",
+  "source": "Cien años de soledad",
+  "text": "Después de veinte años, el coronel todavía guardaba ___ contra los soldados que lo humillaron.",
+  "english": "After twenty years, the colonel still held resentment against the soldiers who humiliated him.",
+  "options": [
+   {
+    "es": "paciencia",
+    "en": "patience",
+    "correct": false
+   },
+   {
+    "es": "cariño",
+    "en": "affection",
+    "correct": false
+   },
+   {
+    "es": "rencor",
+    "en": "resentment",
+    "correct": true
+   },
+   {
+    "es": "gratitud",
+    "en": "gratitude",
+    "correct": false
+   }
+  ],
+  "explanation": "He kept it 'against' those who humiliated him, so it is a bitter feeling.",
+  "id": 16334
+ },
+ {
+  "target": "la ternura",
+  "source": "Cien años de soledad",
+  "text": "El soldado, tan duro, miró al gatito mojado con ___ y lo envolvió en su chaqueta.",
+  "english": "The hard soldier looked at the wet kitten with tenderness and wrapped it in his jacket.",
+  "options": [
+   {
+    "es": "rabia",
+    "en": "rage",
+    "correct": false
+   },
+   {
+    "es": "desdén",
+    "en": "disdain",
+    "correct": false
+   },
+   {
+    "es": "miedo",
+    "en": "fear",
+    "correct": false
+   },
+   {
+    "es": "ternura",
+    "en": "tenderness",
+    "correct": true
+   }
+  ],
+  "explanation": "Wrapping the kitten in his jacket shows a gentle, caring feeling.",
+  "id": 16335
+ },
+ {
+  "target": "el desvelo",
+  "source": "Cien años de soledad",
+  "text": "Por la enfermedad de su hijo, pasó semanas de ___ y llegó agotada al trabajo.",
+  "english": "Because of her son's illness, she spent weeks of sleeplessness and arrived exhausted at work.",
+  "options": [
+   {
+    "es": "calma",
+    "en": "calm",
+    "correct": false
+   },
+   {
+    "es": "desvelo",
+    "en": "sleeplessness",
+    "correct": true
+   },
+   {
+    "es": "descanso",
+    "en": "rest",
+    "correct": false
+   },
+   {
+    "es": "silencio",
+    "en": "silence",
+    "correct": false
+   }
+  ],
+  "explanation": "Arriving exhausted points to weeks of not sleeping.",
+  "id": 16336
+ },
+ {
+  "target": "la lujuria",
+  "source": "Cien años de soledad",
+  "text": "El predicador condenó la ___, el deseo excesivo por el cuerpo de otra persona.",
+  "english": "The preacher condemned lust, the excessive desire for another person's body.",
+  "options": [
+   {
+    "es": "pereza",
+    "en": "laziness",
+    "correct": false
+   },
+   {
+    "es": "gula",
+    "en": "gluttony",
+    "correct": false
+   },
+   {
+    "es": "lujuria",
+    "en": "lust",
+    "correct": true
+   },
+   {
+    "es": "avaricia",
+    "en": "greed",
+    "correct": false
+   }
+  ],
+  "explanation": "The sentence defines it as excessive desire for another's body.",
+  "id": 16337
+ },
+ {
+  "target": "la ciénaga",
+  "source": "Cien años de soledad",
+  "text": "Los viajeros se hundieron en la ___ y tardaron horas en salir del barro.",
+  "english": "The travelers sank into the swamp and took hours to get out of the mud.",
+  "options": [
+   {
+    "es": "montaña",
+    "en": "mountain",
+    "correct": false
+   },
+   {
+    "es": "plaza",
+    "en": "square",
+    "correct": false
+   },
+   {
+    "es": "cueva",
+    "en": "cave",
+    "correct": false
+   },
+   {
+    "es": "ciénaga",
+    "en": "swamp",
+    "correct": true
+   }
+  ],
+  "explanation": "Sinking into mud points to a swamp.",
+  "id": 16338
+ },
+ {
+  "target": "el gitano",
+  "source": "Cien años de soledad",
+  "text": "El ___ viajaba de pueblo en pueblo en su carreta de colores y vendía inventos.",
+  "english": "The Romani man traveled from town to town in his colorful wagon and sold inventions.",
+  "options": [
+   {
+    "es": "notario",
+    "en": "notary",
+    "correct": false
+   },
+   {
+    "es": "gitano",
+    "en": "Romani man",
+    "correct": true
+   },
+   {
+    "es": "alcalde",
+    "en": "mayor",
+    "correct": false
+   },
+   {
+    "es": "marinero",
+    "en": "sailor",
+    "correct": false
+   }
+  ],
+  "explanation": "Traveling from town to town in a colorful wagon selling inventions fits a Romani traveler, not a notary, mayor or sailor.",
+  "id": 16339
+ },
+ {
+  "target": "fundar",
+  "source": "Cien años de soledad",
+  "text": "Hace doscientos años, varias familias ___ un pueblo donde no había nada y construyeron casas.",
+  "english": "Two hundred years ago, several families founded a town where there was nothing and built houses.",
+  "options": [
+   {
+    "es": "visitaron",
+    "en": "visited",
+    "correct": false
+   },
+   {
+    "es": "abandonaron",
+    "en": "abandoned",
+    "correct": false
+   },
+   {
+    "es": "fundaron",
+    "en": "founded",
+    "correct": true
+   },
+   {
+    "es": "destruyeron",
+    "en": "destroyed",
+    "correct": false
+   }
+  ],
+  "explanation": "A place where there was nothing, followed by building houses, is founded.",
+  "id": 16340
+ },
+ {
+  "target": "heredar",
+  "source": "Cien años de soledad",
+  "text": "Lucía no compró la casa: la ___ de su abuela cuando esta murió.",
+  "english": "Lucía did not buy the house: she inherited it from her grandmother when she died.",
+  "options": [
+   {
+    "es": "vendió",
+    "en": "sold",
+    "correct": false
+   },
+   {
+    "es": "perdió",
+    "en": "lost",
+    "correct": false
+   },
+   {
+    "es": "heredó",
+    "en": "inherited",
+    "correct": true
+   },
+   {
+    "es": "alquiló",
+    "en": "rented",
+    "correct": false
+   }
+  ],
+  "explanation": "Receiving something from a person who died is inheriting.",
+  "id": 16341
+ },
+ {
+  "target": "desposar",
+  "source": "Cien años de soledad",
+  "text": "Los novios llevaban anillos cuando el cura los ___ en la iglesia.",
+  "english": "The couple wore rings when the priest married them in the church.",
+  "options": [
+   {
+    "es": "desposó",
+    "en": "wed",
+    "correct": true
+   },
+   {
+    "es": "regañó",
+    "en": "scolded",
+    "correct": false
+   },
+   {
+    "es": "persiguió",
+    "en": "chased",
+    "correct": false
+   },
+   {
+    "es": "enterró",
+    "en": "buried",
+    "correct": false
+   }
+  ],
+  "explanation": "A priest marrying a couple who wear rings is a wedding ceremony.",
+  "id": 16342
+ },
+ {
+  "target": "fusilar",
+  "source": "Cien años de soledad",
+  "text": "Al amanecer, los soldados ___ al traidor contra la pared y dispararon hasta que cayó.",
+  "english": "At dawn, the soldiers executed the traitor against the wall and fired until he fell.",
+  "options": [
+   {
+    "es": "saludaron",
+    "en": "greeted",
+    "correct": false
+   },
+   {
+    "es": "fusilaron",
+    "en": "executed by firing squad",
+    "correct": true
+   },
+   {
+    "es": "abrazaron",
+    "en": "hugged",
+    "correct": false
+   },
+   {
+    "es": "curaron",
+    "en": "healed",
+    "correct": false
+   }
+  ],
+  "explanation": "Rifles fired against a wall until he fell describe an execution.",
+  "id": 16343
+ },
+ {
+  "target": "alzarse",
+  "source": "Cien años de soledad",
+  "text": "Los campesinos se ___ contra el gobierno y exigieron tierras y justicia.",
+  "english": "The peasants rose up against the government and demanded land and justice.",
+  "options": [
+   {
+    "es": "despertaron",
+    "en": "woke up",
+    "correct": false
+   },
+   {
+    "es": "sentaron",
+    "en": "sat down",
+    "correct": false
+   },
+   {
+    "es": "escondieron",
+    "en": "hid",
+    "correct": false
+   },
+   {
+    "es": "alzaron",
+    "en": "rose up",
+    "correct": true
+   }
+  ],
+  "explanation": "Rising up 'against the government' and making demands is a rebellion.",
+  "id": 16344
+ },
+ {
+  "target": "fundir",
+  "source": "Cien años de soledad",
+  "text": "El herrero ___ las viejas campanas en el horno para hacer herramientas nuevas.",
+  "english": "The blacksmith melts down the old bells in the furnace to make new tools.",
+  "options": [
+   {
+    "es": "funde",
+    "en": "melts down",
+    "correct": true
+   },
+   {
+    "es": "limpia",
+    "en": "cleans",
+    "correct": false
+   },
+   {
+    "es": "cuelga",
+    "en": "hangs",
+    "correct": false
+   },
+   {
+    "es": "toca",
+    "en": "rings",
+    "correct": false
+   }
+  ],
+  "explanation": "Putting metal bells in a furnace to make tools means melting them.",
+  "id": 16345
+ },
+ {
+  "target": "desenterrar",
+  "source": "Cien años de soledad",
+  "text": "El cofre llevaba cien años bajo tierra cuando los niños lo ___ con una pala.",
+  "english": "The chest had been underground for a hundred years when the children dug it up with a shovel.",
+  "options": [
+   {
+    "es": "enterraron",
+    "en": "buried",
+    "correct": false
+   },
+   {
+    "es": "desenterraron",
+    "en": "dug up",
+    "correct": true
+   },
+   {
+    "es": "vendieron",
+    "en": "sold",
+    "correct": false
+   },
+   {
+    "es": "pintaron",
+    "en": "painted",
+    "correct": false
+   }
+  ],
+  "explanation": "It had already been underground for a hundred years, so they took it out.",
+  "id": 16346
+ },
+ {
+  "target": "vagar",
+  "source": "Cien años de soledad",
+  "text": "Sin casa ni trabajo, el anciano ___ por las calles del pueblo todo el día.",
+  "english": "With no home or job, the old man wanders the town's streets all day.",
+  "options": [
+   {
+    "es": "cocina",
+    "en": "cooks",
+    "correct": false
+   },
+   {
+    "es": "trabaja",
+    "en": "works",
+    "correct": false
+   },
+   {
+    "es": "estudia",
+    "en": "studies",
+    "correct": false
+   },
+   {
+    "es": "vaga",
+    "en": "wanders",
+    "correct": true
+   }
+  ],
+  "explanation": "Without a home or job, he drifts aimlessly through the streets.",
+  "id": 16347
+ },
+ {
+  "target": "pudrirse",
+  "source": "Cien años de soledad",
+  "text": "Si dejas las manzanas demasiado tiempo fuera del frigorífico, se ___ y huelen mal.",
+  "english": "If you leave apples out of the fridge too long, they rot and smell bad.",
+  "options": [
+   {
+    "es": "congelan",
+    "en": "freeze",
+    "correct": false
+   },
+   {
+    "es": "pudren",
+    "en": "rot",
+    "correct": true
+   },
+   {
+    "es": "lavan",
+    "en": "wash themselves",
+    "correct": false
+   },
+   {
+    "es": "maduran",
+    "en": "ripen",
+    "correct": false
+   }
+  ],
+  "explanation": "Smelling bad after too long points to rotting, not ripening.",
+  "id": 16348
+ },
+ {
+  "target": "deshacer",
+  "source": "Cien años de soledad",
+  "text": "Cada noche, la tejedora ___ lo tejido, hilo por hilo, hasta que no queda nada.",
+  "english": "Every night, the weaver undoes what she has woven, thread by thread, until nothing is left.",
+  "options": [
+   {
+    "es": "regala",
+    "en": "gives away",
+    "correct": false
+   },
+   {
+    "es": "termina",
+    "en": "finishes",
+    "correct": false
+   },
+   {
+    "es": "guarda",
+    "en": "stores",
+    "correct": false
+   },
+   {
+    "es": "deshace",
+    "en": "undoes",
+    "correct": true
+   }
+  ],
+  "explanation": "Taking the work apart thread by thread until nothing is left is undoing.",
+  "id": 16349
+ },
+ {
+  "target": "tejer",
+  "source": "Cien años de soledad",
+  "text": "Mientras habla, mi abuela ___ un jersey de lana con dos agujas.",
+  "english": "While she talks, my grandmother knits a wool sweater with two needles.",
+  "options": [
+   {
+    "es": "teje",
+    "en": "knits",
+    "correct": true
+   },
+   {
+    "es": "lava",
+    "en": "washes",
+    "correct": false
+   },
+   {
+    "es": "pierde",
+    "en": "loses",
+    "correct": false
+   },
+   {
+    "es": "compra",
+    "en": "buys",
+    "correct": false
+   }
+  ],
+  "explanation": "Making a wool sweater with two needles is knitting.",
+  "id": 16350
+ },
+ {
+  "target": "marchitarse",
+  "source": "Cien años de soledad",
+  "text": "Sin agua ni sol, las flores del jardín se ___ en pocos días.",
+  "english": "Without water or sun, the garden flowers withered in a few days.",
+  "options": [
+   {
+    "es": "abrieron",
+    "en": "opened",
+    "correct": false
+   },
+   {
+    "es": "marchitaron",
+    "en": "withered",
+    "correct": true
+   },
+   {
+    "es": "multiplicaron",
+    "en": "multiplied",
+    "correct": false
+   },
+   {
+    "es": "perfumaron",
+    "en": "scented themselves",
+    "correct": false
+   }
+  ],
+  "explanation": "Without water or sun, flowers wither.",
+  "id": 16351
+ },
+ {
+  "target": "asomarse",
+  "source": "Cien años de soledad",
+  "text": "El niño se ___ por la ventana sin salir de casa y miró la calle.",
+  "english": "The boy leaned out of the window without leaving the house and looked at the street.",
+  "options": [
+   {
+    "es": "tiró",
+    "en": "threw himself",
+    "correct": false
+   },
+   {
+    "es": "escapó",
+    "en": "escaped",
+    "correct": false
+   },
+   {
+    "es": "cayó",
+    "en": "fell",
+    "correct": false
+   },
+   {
+    "es": "asomó",
+    "en": "leaned out",
+    "correct": true
+   }
+  ],
+  "explanation": "Looking at the street without leaving the house is leaning out, not throwing himself, escaping or falling.",
+  "id": 16352
+ },
+ {
+  "target": "estallar",
+  "source": "Cien años de soledad",
+  "text": "Cuando ___ la guerra, los hombres del pueblo se fueron a luchar.",
+  "english": "When the war broke out, the men of the town went off to fight.",
+  "options": [
+   {
+    "es": "estalló",
+    "en": "broke out",
+    "correct": true
+   },
+   {
+    "es": "cantó",
+    "en": "sang",
+    "correct": false
+   },
+   {
+    "es": "terminó",
+    "en": "ended",
+    "correct": false
+   },
+   {
+    "es": "llovió",
+    "en": "rained",
+    "correct": false
+   }
+  ],
+  "explanation": "Men leave to fight when a war begins, not when it ends.",
+  "id": 16353
+ },
+ {
+  "target": "sembrar",
+  "source": "Cien años de soledad",
+  "text": "En primavera, los campesinos ___ maíz y esperan que la lluvia lo haga crecer.",
+  "english": "In spring, the farmers sow corn and hope the rain makes it grow.",
+  "options": [
+   {
+    "es": "muelen",
+    "en": "grind",
+    "correct": false
+   },
+   {
+    "es": "cosechan",
+    "en": "harvest",
+    "correct": false
+   },
+   {
+    "es": "siembran",
+    "en": "sow",
+    "correct": true
+   },
+   {
+    "es": "venden",
+    "en": "sell",
+    "correct": false
+   }
+  ],
+  "explanation": "Waiting for rain to make it grow means planting seeds, not harvesting.",
+  "id": 16354
+ },
+ {
+  "target": "ahogarse",
+  "source": "Cien años de soledad",
+  "text": "El niño casi se ___ en el río porque no sabía nadar.",
+  "english": "The boy almost drowned in the river because he could not swim.",
+  "options": [
+   {
+    "es": "aburrió",
+    "en": "got bored",
+    "correct": false
+   },
+   {
+    "es": "bañó",
+    "en": "bathed",
+    "correct": false
+   },
+   {
+    "es": "ahogó",
+    "en": "drowned",
+    "correct": true
+   },
+   {
+    "es": "durmió",
+    "en": "fell asleep",
+    "correct": false
+   }
+  ],
+  "explanation": "Not knowing how to swim in a river leads to nearly drowning.",
+  "id": 16355
+ },
+ {
+  "target": "desvelarse",
+  "source": "Cien años de soledad",
+  "text": "Con tanto café, me ___ y estuve despierto hasta las cinco de la mañana.",
+  "english": "With so much coffee, I couldn't sleep and was awake until five in the morning.",
+  "options": [
+   {
+    "es": "desvelé",
+    "en": "stayed awake",
+    "correct": true
+   },
+   {
+    "es": "afeité",
+    "en": "I shaved",
+    "correct": false
+   },
+   {
+    "es": "dormí",
+    "en": "slept",
+    "correct": false
+   },
+   {
+    "es": "lavé",
+    "en": "I washed myself",
+    "correct": false
+   }
+  ],
+  "explanation": "Coffee and being awake until five means he could not sleep.",
+  "id": 16356
+ },
+ {
+  "target": "anciano/-a",
+  "source": "Cien años de soledad",
+  "text": "Una mujer ___ cruzó la calle despacio, apoyada en su bastón y con el pelo blanco.",
+  "english": "An elderly woman crossed the street slowly, leaning on her cane, with white hair.",
+  "options": [
+   {
+    "es": "anciana",
+    "en": "elderly",
+    "correct": true
+   },
+   {
+    "es": "nueva",
+    "en": "new",
+    "correct": false
+   },
+   {
+    "es": "moderna",
+    "en": "modern",
+    "correct": false
+   },
+   {
+    "es": "joven",
+    "en": "young",
+    "correct": false
+   }
+  ],
+  "explanation": "A cane and white hair describe an elderly woman.",
+  "id": 16357
+ },
+ {
+  "target": "terco/-a",
+  "source": "Cien años de soledad",
+  "text": "Mi padre es tan ___ que nunca cambia de opinión, aunque se equivoque.",
+  "english": "My father is so stubborn that he never changes his mind, even when he is wrong.",
+  "options": [
+   {
+    "es": "simpático",
+    "en": "friendly",
+    "correct": false
+   },
+   {
+    "es": "flexible",
+    "en": "flexible",
+    "correct": false
+   },
+   {
+    "es": "generoso",
+    "en": "generous",
+    "correct": false
+   },
+   {
+    "es": "terco",
+    "en": "stubborn",
+    "correct": true
+   }
+  ],
+  "explanation": "Never changing his mind even when proven wrong is stubbornness.",
+  "id": 16358
+ },
+ {
+  "target": "desmesurado/-a",
+  "source": "Cien años de soledad",
+  "text": "Tenía un apetito ___: se comía cinco platos de arroz y todavía pedía postre.",
+  "english": "He had an excessive appetite: he ate five plates of rice and still asked for dessert.",
+  "options": [
+   {
+    "es": "desmesurado",
+    "en": "excessive",
+    "correct": true
+   },
+   {
+    "es": "escaso",
+    "en": "scarce",
+    "correct": false
+   },
+   {
+    "es": "ligero",
+    "en": "light",
+    "correct": false
+   },
+   {
+    "es": "pequeño",
+    "en": "small",
+    "correct": false
+   }
+  ],
+  "explanation": "Five plates plus dessert shows a hugely exaggerated appetite.",
+  "id": 16359
+ },
+ {
+  "target": "tibio/-a",
+  "source": "Cien años de soledad",
+  "text": "El café ya estaba ___ cuando por fin lo probé: ni frío ni caliente.",
+  "english": "The coffee was already lukewarm when I finally tried it: neither cold nor hot.",
+  "options": [
+   {
+    "es": "congelado",
+    "en": "frozen",
+    "correct": false
+   },
+   {
+    "es": "tibio",
+    "en": "lukewarm",
+    "correct": true
+   },
+   {
+    "es": "hirviendo",
+    "en": "boiling",
+    "correct": false
+   },
+   {
+    "es": "helado",
+    "en": "ice-cold",
+    "correct": false
+   }
+  ],
+  "explanation": "Neither cold nor hot defines lukewarm.",
+  "id": 16360
+ },
+ {
+  "target": "fugaz",
+  "source": "Cien años de soledad",
+  "text": "Fue un encuentro ___: solo nos vimos un minuto y nunca volvimos a hablar.",
+  "english": "It was a fleeting encounter: we only saw each other for a minute and never spoke again.",
+  "options": [
+   {
+    "es": "duradero",
+    "en": "lasting",
+    "correct": false
+   },
+   {
+    "es": "largo",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "es": "eterno",
+    "en": "eternal",
+    "correct": false
+   },
+   {
+    "es": "fugaz",
+    "en": "fleeting",
+    "correct": true
+   }
+  ],
+  "explanation": "Only one minute and never again means it was very brief.",
+  "id": 16361
+ },
+ {
+  "target": "hacía años",
+  "source": "Cien años de soledad",
+  "text": "Al verlo, ___ que no veía a su hermano; casi no lo reconoció con tanta barba.",
+  "english": "On seeing him, it had been years since she had seen her brother; she barely recognized him with so much beard.",
+  "options": [
+   {
+    "es": "hacía horas",
+    "en": "it had been hours",
+    "correct": false
+   },
+   {
+    "es": "hacía años",
+    "en": "it had been years",
+    "correct": true
+   },
+   {
+    "es": "hacía segundos",
+    "en": "it had been seconds",
+    "correct": false
+   },
+   {
+    "es": "hacía minutos",
+    "en": "it had been minutes",
+    "correct": false
+   }
+  ],
+  "explanation": "Barely recognizing him under so much beard means a very long time had passed.",
+  "id": 16362
+ },
+ {
+  "target": "sin cesar",
+  "source": "Cien años de soledad",
+  "text": "Llovió ___ durante tres días, y el río empezó a desbordarse.",
+  "english": "It rained without stopping for three days, and the river began to overflow.",
+  "options": [
+   {
+    "es": "con cuidado",
+    "en": "carefully",
+    "correct": false
+   },
+   {
+    "es": "con calma",
+    "en": "calmly",
+    "correct": false
+   },
+   {
+    "es": "sin querer",
+    "en": "unintentionally",
+    "correct": false
+   },
+   {
+    "es": "sin cesar",
+    "en": "without stopping",
+    "correct": true
+   }
+  ],
+  "explanation": "Rain lasting three days and flooding the river is continuous; the other phrases do not describe rain.",
+  "id": 16363
+ },
+ {
+  "target": "apenas",
+  "source": "Cien años de soledad",
+  "text": "Estaba tan cansado que ___ podía mantener los ojos abiertos.",
+  "english": "He was so tired that he could hardly keep his eyes open.",
+  "options": [
+   {
+    "es": "siempre",
+    "en": "always",
+    "correct": false
+   },
+   {
+    "es": "también",
+    "en": "also",
+    "correct": false
+   },
+   {
+    "es": "todavía",
+    "en": "still",
+    "correct": false
+   },
+   {
+    "es": "apenas",
+    "en": "hardly",
+    "correct": true
+   }
+  ],
+  "explanation": "So tired that it was almost impossible, hence 'hardly'.",
+  "id": 16364
+ }
+]

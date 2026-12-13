@@ -35,9 +35,10 @@ async function shown(page) {
   const text = await page.textContent('#sentence');
   const title = await page.$eval('#challenge', s => s.selectedOptions[0].textContent);
   const c = byTitle[title];
-  const it = c.items.find(i => c.type === 'cloze' ? i.text.replace('___', `(${i.infinitive})`) === text : i.es === text);
+  const label = { cloze: i => i.text.replace('___', `(${i.infinitive})`), wordcloze: i => i.text, vocab: i => i.es }[c.type];
+  const it = c.items.find(i => label(i) === text);
   assert.ok(it, `item for "${text}" not found in ${title}`);
-  return { c, it, correct: c.type === 'cloze' ? it.answers.map(a => a.form) : [it.en] };
+  return { c, it, correct: { cloze: i => i.answers.map(a => a.form), wordcloze: i => [i.options.find(o => o.correct).es], vocab: i => [i.en] }[c.type](it) };
 }
 const optionTexts = page => page.$$eval('#options .form', es => es.map(e => e.textContent));
 const store = page => page.evaluate(k => JSON.parse(localStorage.getItem(k) || 'null'), KEY);
@@ -186,6 +187,34 @@ test('the Mark button is not offered after a wrong answer', async t => {
   const page = await open(t, { challenge: 'Past tenses' });
   await answer(page, false);
   assert.equal(await page.isVisible('#mark'), false);
+});
+
+test('words in context: Spanish-only options appear after "I know the answer"; translations appear only after grading', async t => {
+  const page = await open(t, { challenge: 'Core words in context' });
+  assert.equal(await page.textContent('#action'), 'I know the answer');
+  assert.equal(await page.isVisible('#options-wrap'), false, 'no options before the learner commits');
+  const s = await shown(page); await reveal(page);
+  const texts = await optionTexts(page);
+  assert.equal(texts.length, 4);
+  assert.equal(await page.$$eval('#options .label', e => e.map(x => x.textContent).join('')), '', 'no translations yet');
+  assert.equal(await page.isVisible('#feedback'), false, 'no feedback/translation before grading');
+  const gaps = await page.textContent('#sentence'); assert.ok(gaps.includes('___'));
+  await pick(page, [s.it.options.find(o => o.correct).es]); await page.click('#action');
+  await page.waitForSelector('#feedback:not([hidden])');
+  assert.match(await page.textContent('#verdict'), /^Correct/);
+  const glosses = await page.$$eval('#options .opt', bs => bs.map(b => [b.querySelector('.form').textContent, b.querySelector('.label').textContent]));
+  for (const [es, en] of glosses) assert.equal(en, s.it.options.find(o => o.es === es).en, `gloss for ${es}`);
+  assert.equal(await page.textContent('#english'), s.it.english);
+  assert.equal(await page.$$eval('#options .opt.ok', e => e.length), 1);
+});
+
+test('words in context: choosing a wrong word marks it, still reveals all translations, and schedules a repeat', async t => {
+  const page = await open(t, { challenge: 'Core words in context' });
+  const s = await shown(page); await reveal(page);
+  await pick(page, [s.it.options.find(o => !o.correct).es]); await page.click('#action');
+  assert.match(await page.textContent('#verdict'), /^Not quite/);
+  assert.equal(await page.$$eval('#options .label', e => e.every(x => x.textContent.length > 0)), true);
+  assert.equal(await page.textContent('#due-btn'), '1 due');
 });
 
 test('history page: lists answers, filters to mistakes, marks/unmarks and deletes (schedule follows)', async t => {

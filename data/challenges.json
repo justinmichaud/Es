@@ -133,6 +133,13 @@
   "description": "High-value A2→B1 words, false friends and gender traps"
  },
  {
+  "id": "wc-core",
+  "title": "Core words in context",
+  "type": "wordcloze",
+  "file": "wc-core.json",
+  "description": "Pick the Spanish word that fits the sentence; translations appear afterwards"
+ },
+ {
   "id": "books",
   "title": "Books: past tenses",
   "type": "cloze",
@@ -180,5 +187,33 @@
   "type": "vocab",
   "file": "cien-b1.json",
   "description": "Macondo, the Buendías, magic and memory – harder B1+ words"
+ },
+ {
+  "id": "wc-dune-easy",
+  "title": "Dune: in context (easy)",
+  "type": "wordcloze",
+  "file": "wc-dune-easy.json",
+  "description": "Pick the Spanish word that fits; translations appear afterwards"
+ },
+ {
+  "id": "wc-dune-b1",
+  "title": "Dune: in context (B1)",
+  "type": "wordcloze",
+  "file": "wc-dune-b1.json",
+  "description": "Pick the Spanish word that fits; translations appear afterwards"
+ },
+ {
+  "id": "wc-cien-easy",
+  "title": "Cien años: in context (easy)",
+  "type": "wordcloze",
+  "file": "wc-cien-easy.json",
+  "description": "Pick the Spanish word that fits; translations appear afterwards"
+ },
+ {
+  "id": "wc-cien-b1",
+  "title": "Cien años: in context (B1)",
+  "type": "wordcloze",
+  "file": "wc-cien-b1.json",
+  "description": "Pick the Spanish word that fits; translations appear afterwards"
  }
 ]

@@ -1,0 +1,2012 @@
+[
+ {
+  "target": "la duna",
+  "source": "Dune",
+  "text": "El viento movía la ___ cada noche, y por la mañana tenía otra forma.",
+  "english": "The wind moved the dune every night, and in the morning it had a different shape.",
+  "options": [
+   {
+    "es": "cueva",
+    "en": "the cave",
+    "correct": false
+   },
+   {
+    "es": "nave",
+    "en": "the spaceship",
+    "correct": false
+   },
+   {
+    "es": "cosecha",
+    "en": "the harvest",
+    "correct": false
+   },
+   {
+    "es": "duna",
+    "en": "the dune",
+    "correct": true
+   }
+  ],
+  "explanation": "Only a dune of sand changes shape when the wind moves it.",
+  "id": 16141
+ },
+ {
+  "target": "la arena",
+  "source": "Dune",
+  "text": "Los zapatos se me llenaron de ___ cuando caminé por la playa.",
+  "english": "My shoes filled with sand when I walked along the beach.",
+  "options": [
+   {
+    "es": "sequía",
+    "en": "drought",
+    "correct": false
+   },
+   {
+    "es": "hambruna",
+    "en": "famine",
+    "correct": false
+   },
+   {
+    "es": "arena",
+    "en": "sand",
+    "correct": true
+   },
+   {
+    "es": "traición",
+    "en": "betrayal",
+    "correct": false
+   }
+  ],
+  "explanation": "Shoes on a beach fill with sand.",
+  "id": 16142
+ },
+ {
+  "target": "el desierto",
+  "source": "Dune",
+  "text": "Durante el día el ___ es muy caliente y casi no hay agua.",
+  "english": "During the day the desert is very hot and there is almost no water.",
+  "options": [
+   {
+    "es": "manantial",
+    "en": "the spring",
+    "correct": false
+   },
+   {
+    "es": "desierto",
+    "en": "the desert",
+    "correct": true
+   },
+   {
+    "es": "amanecer",
+    "en": "the dawn",
+    "correct": false
+   },
+   {
+    "es": "juramento",
+    "en": "the oath",
+    "correct": false
+   }
+  ],
+  "explanation": "A hot place with almost no water is a desert.",
+  "id": 16143
+ },
+ {
+  "target": "la sed",
+  "source": "Dune",
+  "text": "Después de caminar todo el día sin agua, sentí mucha ___.",
+  "english": "After walking all day without water, I felt very thirsty.",
+  "options": [
+   {
+    "es": "sed",
+    "en": "thirst",
+    "correct": true
+   },
+   {
+    "es": "cisterna",
+    "en": "cistern",
+    "correct": false
+   },
+   {
+    "es": "ráfaga",
+    "en": "gust",
+    "correct": false
+   },
+   {
+    "es": "cueva",
+    "en": "cave",
+    "correct": false
+   }
+  ],
+  "explanation": "Lack of water makes you feel thirst.",
+  "id": 16144
+ },
+ {
+  "target": "la sequía",
+  "source": "Dune",
+  "text": "Por la ___ no llovió en todo el año y los campos se secaron.",
+  "english": "Because of the drought it did not rain all year and the fields dried up.",
+  "options": [
+   {
+    "es": "tormenta",
+    "en": "storm",
+    "correct": false
+   },
+   {
+    "es": "matanza",
+    "en": "slaughter",
+    "correct": false
+   },
+   {
+    "es": "ráfaga",
+    "en": "gust",
+    "correct": false
+   },
+   {
+    "es": "sequía",
+    "en": "drought",
+    "correct": true
+   }
+  ],
+  "explanation": "No rain and dry fields describe a drought.",
+  "id": 16145
+ },
+ {
+  "target": "la tormenta",
+  "source": "Dune",
+  "text": "Con la ___ llegaron los truenos y empezó a llover muy fuerte.",
+  "english": "With the storm came thunder and it started to rain very hard.",
+  "options": [
+   {
+    "es": "sequía",
+    "en": "drought",
+    "correct": false
+   },
+   {
+    "es": "cosecha",
+    "en": "harvest",
+    "correct": false
+   },
+   {
+    "es": "tormenta",
+    "en": "storm",
+    "correct": true
+   },
+   {
+    "es": "hambruna",
+    "en": "famine",
+    "correct": false
+   }
+  ],
+  "explanation": "Thunder and heavy rain come with a storm.",
+  "id": 16146
+ },
+ {
+  "target": "el sudor",
+  "source": "Dune",
+  "text": "El ___ me corría por la frente mientras cavaba bajo el sol.",
+  "english": "Sweat ran down my forehead while I dug under the sun.",
+  "options": [
+   {
+    "es": "rocío",
+    "en": "dew",
+    "correct": false
+   },
+   {
+    "es": "sudor",
+    "en": "sweat",
+    "correct": true
+   },
+   {
+    "es": "polvo",
+    "en": "dust",
+    "correct": false
+   },
+   {
+    "es": "aliento",
+    "en": "breath",
+    "correct": false
+   }
+  ],
+  "explanation": "Sweat runs down your forehead when you work in the sun.",
+  "id": 16147
+ },
+ {
+  "target": "el rocío",
+  "source": "Dune",
+  "text": "Por la mañana, el ___ cubría las hojas de pequeñas gotas de agua.",
+  "english": "In the morning, dew covered the leaves with tiny drops of water.",
+  "options": [
+   {
+    "es": "rocío",
+    "en": "dew",
+    "correct": true
+   },
+   {
+    "es": "sudor",
+    "en": "sweat",
+    "correct": false
+   },
+   {
+    "es": "polvo",
+    "en": "dust",
+    "correct": false
+   },
+   {
+    "es": "puñal",
+    "en": "dagger",
+    "correct": false
+   }
+  ],
+  "explanation": "Dew is the water that forms on leaves overnight.",
+  "id": 16148
+ },
+ {
+  "target": "la especia",
+  "source": "Dune",
+  "text": "Mi abuela le pone una ___ roja y picante al guiso.",
+  "english": "My grandmother puts a red, hot spice in the stew.",
+  "options": [
+   {
+    "es": "cosecha",
+    "en": "harvest",
+    "correct": false
+   },
+   {
+    "es": "cisterna",
+    "en": "cistern",
+    "correct": false
+   },
+   {
+    "es": "especia",
+    "en": "spice",
+    "correct": true
+   },
+   {
+    "es": "ráfaga",
+    "en": "gust",
+    "correct": false
+   }
+  ],
+  "explanation": "Something red and hot added to a stew is a spice.",
+  "id": 16149
+ },
+ {
+  "target": "el gusano",
+  "source": "Dune",
+  "text": "Encontré un ___ largo y blando dentro de la manzana.",
+  "english": "I found a long, soft worm inside the apple.",
+  "options": [
+   {
+    "es": "veneno",
+    "en": "poison",
+    "correct": false
+   },
+   {
+    "es": "gusano",
+    "en": "worm",
+    "correct": true
+   },
+   {
+    "es": "puñal",
+    "en": "dagger",
+    "correct": false
+   },
+   {
+    "es": "escudo",
+    "en": "shield",
+    "correct": false
+   }
+  ],
+  "explanation": "A long soft creature inside an apple is a worm.",
+  "id": 16150
+ },
+ {
+  "target": "el imperio",
+  "source": "Dune",
+  "text": "El emperador gobierna un ___ enorme con millones de habitantes.",
+  "english": "The emperor rules a huge empire with millions of inhabitants.",
+  "options": [
+   {
+    "es": "imperio",
+    "en": "empire",
+    "correct": true
+   },
+   {
+    "es": "campamento",
+    "en": "camp",
+    "correct": false
+   },
+   {
+    "es": "desfiladero",
+    "en": "gorge",
+    "correct": false
+   },
+   {
+    "es": "juramento",
+    "en": "oath",
+    "correct": false
+   }
+  ],
+  "explanation": "An emperor rules an empire.",
+  "id": 16151
+ },
+ {
+  "target": "la casa noble",
+  "source": "Dune",
+  "text": "La familia Alvar es una ___ muy antigua que manda en tres planetas.",
+  "english": "The Alvar family is a very old noble house that rules three planets.",
+  "options": [
+   {
+    "es": "nave espacial",
+    "en": "spaceship",
+    "correct": false
+   },
+   {
+    "es": "cantimplora",
+    "en": "canteen",
+    "correct": false
+   },
+   {
+    "es": "cueva",
+    "en": "cave",
+    "correct": false
+   },
+   {
+    "es": "casa noble",
+    "en": "noble house",
+    "correct": true
+   }
+  ],
+  "explanation": "A family that rules planets is a noble house.",
+  "id": 16152
+ },
+ {
+  "target": "el duque",
+  "source": "Dune",
+  "text": "En la corte, el ___ es un noble con muchas tierras y un título muy alto.",
+  "english": "At court, the duke is a noble with a lot of land and a very high title.",
+  "options": [
+   {
+    "es": "sirviente",
+    "en": "servant",
+    "correct": false
+   },
+   {
+    "es": "espía",
+    "en": "spy",
+    "correct": false
+   },
+   {
+    "es": "duque",
+    "en": "duke",
+    "correct": true
+   },
+   {
+    "es": "traidor",
+    "en": "traitor",
+    "correct": false
+   }
+  ],
+  "explanation": "A noble with lots of land and a very high title is a duke.",
+  "id": 16153
+ },
+ {
+  "target": "el vasallo",
+  "source": "Dune",
+  "text": "Como ___ del duque, debía pagarle impuestos y obedecer todas sus órdenes.",
+  "english": "As the duke's vassal, he had to pay him taxes and obey all his orders.",
+  "options": [
+   {
+    "es": "enemigo",
+    "en": "enemy",
+    "correct": false
+   },
+   {
+    "es": "vasallo",
+    "en": "vassal",
+    "correct": true
+   },
+   {
+    "es": "aliado",
+    "en": "ally",
+    "correct": false
+   },
+   {
+    "es": "heredero",
+    "en": "heir",
+    "correct": false
+   }
+  ],
+  "explanation": "Paying taxes and obeying a lord describes a vassal.",
+  "id": 16154
+ },
+ {
+  "target": "la traición",
+  "source": "Dune",
+  "text": "Descubrir que su mejor amigo lo vendió al enemigo fue una terrible ___.",
+  "english": "Discovering that his best friend sold him to the enemy was a terrible betrayal.",
+  "options": [
+   {
+    "es": "traición",
+    "en": "betrayal",
+    "correct": true
+   },
+   {
+    "es": "lealtad",
+    "en": "loyalty",
+    "correct": false
+   },
+   {
+    "es": "alianza",
+    "en": "alliance",
+    "correct": false
+   },
+   {
+    "es": "hambruna",
+    "en": "famine",
+    "correct": false
+   }
+  ],
+  "explanation": "A friend selling you out is a betrayal.",
+  "id": 16155
+ },
+ {
+  "target": "el complot",
+  "source": "Dune",
+  "text": "La policía descubrió un ___ para matar al duque durante la fiesta.",
+  "english": "The police uncovered a plot to kill the duke during the party.",
+  "options": [
+   {
+    "es": "presagio",
+    "en": "omen",
+    "correct": false
+   },
+   {
+    "es": "asedio",
+    "en": "siege",
+    "correct": false
+   },
+   {
+    "es": "aterrizaje",
+    "en": "landing",
+    "correct": false
+   },
+   {
+    "es": "complot",
+    "en": "plot",
+    "correct": true
+   }
+  ],
+  "explanation": "A secret plan to kill someone is a plot.",
+  "id": 16156
+ },
+ {
+  "target": "la alianza",
+  "source": "Dune",
+  "text": "Los dos reinos firmaron una ___ para defenderse juntos del imperio.",
+  "english": "The two kingdoms signed an alliance to defend themselves together from the empire.",
+  "options": [
+   {
+    "es": "traición",
+    "en": "betrayal",
+    "correct": false
+   },
+   {
+    "es": "emboscada",
+    "en": "ambush",
+    "correct": false
+   },
+   {
+    "es": "alianza",
+    "en": "alliance",
+    "correct": true
+   },
+   {
+    "es": "matanza",
+    "en": "slaughter",
+    "correct": false
+   }
+  ],
+  "explanation": "Kingdoms that sign to defend each other make an alliance.",
+  "id": 16157
+ },
+ {
+  "target": "la lealtad",
+  "source": "Dune",
+  "text": "Su ___ al duque era tan grande que nunca pensó en abandonarlo.",
+  "english": "His loyalty to the duke was so great that he never thought of leaving him.",
+  "options": [
+   {
+    "es": "traición",
+    "en": "betrayal",
+    "correct": false
+   },
+   {
+    "es": "lealtad",
+    "en": "loyalty",
+    "correct": true
+   },
+   {
+    "es": "emboscada",
+    "en": "ambush",
+    "correct": false
+   },
+   {
+    "es": "sed",
+    "en": "thirst",
+    "correct": false
+   }
+  ],
+  "explanation": "Never thinking of leaving someone shows loyalty.",
+  "id": 16158
+ },
+ {
+  "target": "el heredero",
+  "source": "Dune",
+  "text": "Como único ___ del duque, recibirá todas sus tierras cuando él muera.",
+  "english": "As the duke's only heir, he will receive all his lands when he dies.",
+  "options": [
+   {
+    "es": "sirviente",
+    "en": "servant",
+    "correct": false
+   },
+   {
+    "es": "espía",
+    "en": "spy",
+    "correct": false
+   },
+   {
+    "es": "guerrero",
+    "en": "warrior",
+    "correct": false
+   },
+   {
+    "es": "heredero",
+    "en": "heir",
+    "correct": true
+   }
+  ],
+  "explanation": "The person who receives lands after a death is the heir.",
+  "id": 16159
+ },
+ {
+  "target": "el veneno",
+  "source": "Dune",
+  "text": "Alguien puso un ___ en su copa de vino y el rey murió en minutos.",
+  "english": "Someone put poison in his glass of wine and the king died in minutes.",
+  "options": [
+   {
+    "es": "puñal",
+    "en": "dagger",
+    "correct": false
+   },
+   {
+    "es": "veneno",
+    "en": "poison",
+    "correct": true
+   },
+   {
+    "es": "escudo",
+    "en": "shield",
+    "correct": false
+   },
+   {
+    "es": "cetro",
+    "en": "scepter",
+    "correct": false
+   }
+  ],
+  "explanation": "Something put in a drink that kills is poison.",
+  "id": 16160
+ },
+ {
+  "target": "la matanza",
+  "source": "Dune",
+  "text": "Después de la ___ en el pueblo, solo quedaron casas vacías y miles de muertos.",
+  "english": "After the slaughter in the village, only empty houses and thousands of dead remained.",
+  "options": [
+   {
+    "es": "cosecha",
+    "en": "harvest",
+    "correct": false
+   },
+   {
+    "es": "alianza",
+    "en": "alliance",
+    "correct": false
+   },
+   {
+    "es": "matanza",
+    "en": "slaughter",
+    "correct": true
+   },
+   {
+    "es": "lealtad",
+    "en": "loyalty",
+    "correct": false
+   }
+  ],
+  "explanation": "Thousands of dead point to a slaughter.",
+  "id": 16161
+ },
+ {
+  "target": "el presagio",
+  "source": "Dune",
+  "text": "Los ancianos vieron un cuervo negro y lo tomaron como un mal ___.",
+  "english": "The elders saw a black crow and took it as a bad omen.",
+  "options": [
+   {
+    "es": "rastro",
+    "en": "trail",
+    "correct": false
+   },
+   {
+    "es": "presagio",
+    "en": "omen",
+    "correct": true
+   },
+   {
+    "es": "escudo",
+    "en": "shield",
+    "correct": false
+   },
+   {
+    "es": "don",
+    "en": "gift",
+    "correct": false
+   }
+  ],
+  "explanation": "A sign interpreted as foretelling bad luck is an omen.",
+  "id": 16162
+ },
+ {
+  "target": "el presentimiento",
+  "source": "Dune",
+  "text": "Tengo el ___ de que algo malo va a pasar, pero no sé por qué.",
+  "english": "I have a hunch that something bad is going to happen, but I don't know why.",
+  "options": [
+   {
+    "es": "presentimiento",
+    "en": "hunch",
+    "correct": true
+   },
+   {
+    "es": "aterrizaje",
+    "en": "landing",
+    "correct": false
+   },
+   {
+    "es": "despegue",
+    "en": "takeoff",
+    "correct": false
+   },
+   {
+    "es": "rastro",
+    "en": "trail",
+    "correct": false
+   }
+  ],
+  "explanation": "A feeling without a known reason is a hunch.",
+  "id": 16163
+ },
+ {
+  "target": "la cueva",
+  "source": "Dune",
+  "text": "Nos refugiamos de la lluvia dentro de una ___ oscura y fría.",
+  "english": "We took shelter from the rain inside a dark, cold cave.",
+  "options": [
+   {
+    "es": "cresta",
+    "en": "ridge",
+    "correct": false
+   },
+   {
+    "es": "ráfaga",
+    "en": "gust",
+    "correct": false
+   },
+   {
+    "es": "cueva",
+    "en": "cave",
+    "correct": true
+   },
+   {
+    "es": "cosecha",
+    "en": "harvest",
+    "correct": false
+   }
+  ],
+  "explanation": "You shelter inside a cave, not on a ridge or in a gust.",
+  "id": 16164
+ },
+ {
+  "target": "la cosecha",
+  "source": "Dune",
+  "text": "Este año la ___ de trigo fue enorme y los campesinos están felices.",
+  "english": "This year the wheat harvest was huge and the farmers are happy.",
+  "options": [
+   {
+    "es": "sequía",
+    "en": "drought",
+    "correct": false
+   },
+   {
+    "es": "cosecha",
+    "en": "harvest",
+    "correct": true
+   },
+   {
+    "es": "hambruna",
+    "en": "famine",
+    "correct": false
+   },
+   {
+    "es": "tormenta",
+    "en": "storm",
+    "correct": false
+   }
+  ],
+  "explanation": "Farmers are happy about a big harvest.",
+  "id": 16165
+ },
+ {
+  "target": "la nave",
+  "source": "Dune",
+  "text": "La ___ despegó de la Tierra y viajó entre las estrellas durante años.",
+  "english": "The spaceship took off from Earth and traveled among the stars for years.",
+  "options": [
+   {
+    "es": "nave",
+    "en": "spaceship",
+    "correct": true
+   },
+   {
+    "es": "cueva",
+    "en": "cave",
+    "correct": false
+   },
+   {
+    "es": "fortaleza",
+    "en": "fortress",
+    "correct": false
+   },
+   {
+    "es": "cisterna",
+    "en": "cistern",
+    "correct": false
+   }
+  ],
+  "explanation": "Only a spaceship travels among the stars.",
+  "id": 16166
+ },
+ {
+  "target": "el escudo",
+  "source": "Dune",
+  "text": "El guerrero levantó el ___ para protegerse de las flechas enemigas.",
+  "english": "The warrior raised the shield to protect himself from the enemy arrows.",
+  "options": [
+   {
+    "es": "cetro",
+    "en": "scepter",
+    "correct": false
+   },
+   {
+    "es": "veneno",
+    "en": "poison",
+    "correct": false
+   },
+   {
+    "es": "polvo",
+    "en": "dust",
+    "correct": false
+   },
+   {
+    "es": "escudo",
+    "en": "shield",
+    "correct": true
+   }
+  ],
+  "explanation": "A shield is what protects you from arrows.",
+  "id": 16167
+ },
+ {
+  "target": "el aterrizaje",
+  "source": "Dune",
+  "text": "Tras un largo viaje, el ___ fue difícil y la nave tocó el suelo con fuerza.",
+  "english": "After a long trip, the landing was hard and the ship hit the ground with force.",
+  "options": [
+   {
+    "es": "despegue",
+    "en": "takeoff",
+    "correct": false
+   },
+   {
+    "es": "amanecer",
+    "en": "dawn",
+    "correct": false
+   },
+   {
+    "es": "aterrizaje",
+    "en": "landing",
+    "correct": true
+   },
+   {
+    "es": "asedio",
+    "en": "siege",
+    "correct": false
+   }
+  ],
+  "explanation": "Touching the ground describes a landing.",
+  "id": 16168
+ },
+ {
+  "target": "el despegue",
+  "source": "Dune",
+  "text": "En el ___, la nave dejó el suelo y subió rápido hacia el cielo.",
+  "english": "At takeoff, the ship left the ground and rose quickly into the sky.",
+  "options": [
+   {
+    "es": "aterrizaje",
+    "en": "landing",
+    "correct": false
+   },
+   {
+    "es": "despegue",
+    "en": "takeoff",
+    "correct": true
+   },
+   {
+    "es": "atardecer",
+    "en": "dusk",
+    "correct": false
+   },
+   {
+    "es": "juramento",
+    "en": "oath",
+    "correct": false
+   }
+  ],
+  "explanation": "Leaving the ground and rising is takeoff.",
+  "id": 16169
+ },
+ {
+  "target": "el polvo",
+  "source": "Dune",
+  "text": "Limpié los muebles porque estaban cubiertos de una capa gruesa de ___.",
+  "english": "I cleaned the furniture because it was covered in a thick layer of dust.",
+  "options": [
+   {
+    "es": "polvo",
+    "en": "dust",
+    "correct": true
+   },
+   {
+    "es": "rocío",
+    "en": "dew",
+    "correct": false
+   },
+   {
+    "es": "sudor",
+    "en": "sweat",
+    "correct": false
+   },
+   {
+    "es": "puñal",
+    "en": "dagger",
+    "correct": false
+   }
+  ],
+  "explanation": "A thick layer on neglected furniture is dust.",
+  "id": 16170
+ },
+ {
+  "target": "el guerrero",
+  "source": "Dune",
+  "text": "El ___ pasó su vida entrenando con la espada y luchando en grandes batallas.",
+  "english": "The warrior spent his life training with the sword and fighting in great battles.",
+  "options": [
+   {
+    "es": "guerrero",
+    "en": "warrior",
+    "correct": true
+   },
+   {
+    "es": "sirviente",
+    "en": "servant",
+    "correct": false
+   },
+   {
+    "es": "espía",
+    "en": "spy",
+    "correct": false
+   },
+   {
+    "es": "heredero",
+    "en": "heir",
+    "correct": false
+   }
+  ],
+  "explanation": "Training with a sword and fighting battles describes a warrior.",
+  "id": 16171
+ },
+ {
+  "target": "el espía",
+  "source": "Dune",
+  "text": "El ___ escuchaba en secreto las conversaciones del enemigo y enviaba cartas.",
+  "english": "The spy secretly listened to the enemy's conversations and sent letters.",
+  "options": [
+   {
+    "es": "guerrero",
+    "en": "warrior",
+    "correct": false
+   },
+   {
+    "es": "heredero",
+    "en": "heir",
+    "correct": false
+   },
+   {
+    "es": "duque",
+    "en": "duke",
+    "correct": false
+   },
+   {
+    "es": "espía",
+    "en": "spy",
+    "correct": true
+   }
+  ],
+  "explanation": "Listening in secret and reporting is what a spy does.",
+  "id": 16172
+ },
+ {
+  "target": "el traidor",
+  "source": "Dune",
+  "text": "Nadie perdonó al ___ que abrió las puertas del castillo al enemigo.",
+  "english": "No one forgave the traitor who opened the castle gates to the enemy.",
+  "options": [
+   {
+    "es": "aliado",
+    "en": "ally",
+    "correct": false
+   },
+   {
+    "es": "heredero",
+    "en": "heir",
+    "correct": false
+   },
+   {
+    "es": "traidor",
+    "en": "traitor",
+    "correct": true
+   },
+   {
+    "es": "duque",
+    "en": "duke",
+    "correct": false
+   }
+  ],
+  "explanation": "Opening the gates to the enemy makes him a traitor.",
+  "id": 16173
+ },
+ {
+  "target": "el aliado",
+  "source": "Dune",
+  "text": "Nuestro mejor ___ en la guerra es el reino vecino, que siempre nos ayuda.",
+  "english": "Our best ally in the war is the neighboring kingdom, which always helps us.",
+  "options": [
+   {
+    "es": "traidor",
+    "en": "traitor",
+    "correct": false
+   },
+   {
+    "es": "aliado",
+    "en": "ally",
+    "correct": true
+   },
+   {
+    "es": "espía",
+    "en": "spy",
+    "correct": false
+   },
+   {
+    "es": "sirviente",
+    "en": "servant",
+    "correct": false
+   }
+  ],
+  "explanation": "Someone who always helps you in war is an ally.",
+  "id": 16174
+ },
+ {
+  "target": "el cetro",
+  "source": "Dune",
+  "text": "El rey levantó el ___ de oro, símbolo de su poder, ante el pueblo.",
+  "english": "The king raised the golden scepter, a symbol of his power, before the people.",
+  "options": [
+   {
+    "es": "cetro",
+    "en": "scepter",
+    "correct": true
+   },
+   {
+    "es": "aliento",
+    "en": "breath",
+    "correct": false
+   },
+   {
+    "es": "veneno",
+    "en": "poison",
+    "correct": false
+   },
+   {
+    "es": "gusano",
+    "en": "worm",
+    "correct": false
+   }
+  ],
+  "explanation": "A golden rod symbolizing a king's power is a scepter.",
+  "id": 16175
+ },
+ {
+  "target": "el campamento",
+  "source": "Dune",
+  "text": "Armamos las tiendas y encendimos fuego para pasar la noche en el ___.",
+  "english": "We put up the tents and lit a fire to spend the night in the camp.",
+  "options": [
+   {
+    "es": "imperio",
+    "en": "empire",
+    "correct": false
+   },
+   {
+    "es": "aterrizaje",
+    "en": "landing",
+    "correct": false
+   },
+   {
+    "es": "asedio",
+    "en": "siege",
+    "correct": false
+   },
+   {
+    "es": "campamento",
+    "en": "camp",
+    "correct": true
+   }
+  ],
+  "explanation": "Putting up tents to sleep makes a camp.",
+  "id": 16176
+ },
+ {
+  "target": "la fortaleza",
+  "source": "Dune",
+  "text": "Construyeron una ___ con muros altos para defender la ciudad de los ataques.",
+  "english": "They built a fortress with high walls to defend the city from attacks.",
+  "options": [
+   {
+    "es": "cueva",
+    "en": "cave",
+    "correct": false
+   },
+   {
+    "es": "cisterna",
+    "en": "cistern",
+    "correct": false
+   },
+   {
+    "es": "fortaleza",
+    "en": "fortress",
+    "correct": true
+   },
+   {
+    "es": "nave",
+    "en": "spaceship",
+    "correct": false
+   }
+  ],
+  "explanation": "A building with high walls for defense is a fortress.",
+  "id": 16177
+ },
+ {
+  "target": "el traje",
+  "source": "Dune",
+  "text": "Para cruzar el desierto, llevaba un ___ especial que guardaba el agua del cuerpo.",
+  "english": "To cross the desert, he wore a special suit that kept the body's water.",
+  "options": [
+   {
+    "es": "escudo",
+    "en": "shield",
+    "correct": false
+   },
+   {
+    "es": "traje",
+    "en": "suit",
+    "correct": true
+   },
+   {
+    "es": "cetro",
+    "en": "scepter",
+    "correct": false
+   },
+   {
+    "es": "puñal",
+    "en": "dagger",
+    "correct": false
+   }
+  ],
+  "explanation": "Something worn that protects the body is a suit.",
+  "id": 16178
+ },
+ {
+  "target": "la herida",
+  "source": "Dune",
+  "text": "Me hice una ___ profunda en la pierna y tuve que ir al médico.",
+  "english": "I got a deep wound on my leg and had to go to the doctor.",
+  "options": [
+   {
+    "es": "cresta",
+    "en": "ridge",
+    "correct": false
+   },
+   {
+    "es": "herida",
+    "en": "wound",
+    "correct": true
+   },
+   {
+    "es": "cueva",
+    "en": "cave",
+    "correct": false
+   },
+   {
+    "es": "cisterna",
+    "en": "cistern",
+    "correct": false
+   }
+  ],
+  "explanation": "Going to the doctor for a deep injury means a wound.",
+  "id": 16179
+ },
+ {
+  "target": "el mensajero",
+  "source": "Dune",
+  "text": "El ___ corrió toda la noche porque su trabajo era llevar las cartas al rey.",
+  "english": "The messenger ran all night because his job was to take the letters to the king.",
+  "options": [
+   {
+    "es": "mercader",
+    "en": "merchant",
+    "correct": false
+   },
+   {
+    "es": "mensaje",
+    "en": "message",
+    "correct": false
+   },
+   {
+    "es": "mensajero",
+    "en": "messenger",
+    "correct": true
+   },
+   {
+    "es": "pasajero",
+    "en": "passenger",
+    "correct": false
+   }
+  ],
+  "explanation": "A job of carrying letters to the king is a messenger's job.",
+  "id": 16180
+ },
+ {
+  "target": "traicionar",
+  "source": "Dune",
+  "text": "Prefiero perder mi trabajo antes que ___ a mis amigos y contar su secreto.",
+  "english": "I'd rather lose my job than betray my friends and tell their secret.",
+  "options": [
+   {
+    "es": "traducir",
+    "en": "to translate",
+    "correct": false
+   },
+   {
+    "es": "tratar",
+    "en": "to treat",
+    "correct": false
+   },
+   {
+    "es": "traer",
+    "en": "to bring",
+    "correct": false
+   },
+   {
+    "es": "traicionar",
+    "en": "to betray",
+    "correct": true
+   }
+  ],
+  "explanation": "Telling your friends' secret would be betraying them.",
+  "id": 16181
+ },
+ {
+  "target": "concentrarse",
+  "source": "Dune",
+  "text": "Con tanto ruido en la calle, es imposible ___ en la tarea.",
+  "english": "With so much noise in the street, it is impossible to concentrate on the homework.",
+  "options": [
+   {
+    "es": "enfadarse",
+    "en": "to get angry",
+    "correct": false
+   },
+   {
+    "es": "concentrarse",
+    "en": "to focus",
+    "correct": true
+   },
+   {
+    "es": "equivocarse",
+    "en": "to make a mistake",
+    "correct": false
+   },
+   {
+    "es": "acostarse",
+    "en": "to lie down",
+    "correct": false
+   }
+  ],
+  "explanation": "Noise makes it hard to focus on the task.",
+  "id": 16182
+ },
+ {
+  "target": "extraer",
+  "source": "Dune",
+  "text": "Los obreros usan máquinas para ___ la especia de la arena y llevarla a la fábrica.",
+  "english": "The workers use machines to extract the spice from the sand and take it to the factory.",
+  "options": [
+   {
+    "es": "contraer",
+    "en": "to contract",
+    "correct": false
+   },
+   {
+    "es": "distraer",
+    "en": "to distract",
+    "correct": false
+   },
+   {
+    "es": "extraer",
+    "en": "to extract",
+    "correct": true
+   },
+   {
+    "es": "atraer",
+    "en": "to attract",
+    "correct": false
+   }
+  ],
+  "explanation": "Taking the spice out of the sand is extracting it.",
+  "id": 16183
+ },
+ {
+  "target": "aterrizar",
+  "source": "Dune",
+  "text": "La nave bajó lentamente y ___ en la arena, junto a una roca enorme.",
+  "english": "The ship came down slowly and landed on the sand, next to a huge rock.",
+  "options": [
+   {
+    "es": "aterrorizó",
+    "en": "it terrified",
+    "correct": false
+   },
+   {
+    "es": "atrapó",
+    "en": "it caught",
+    "correct": false
+   },
+   {
+    "es": "aterrizó",
+    "en": "it landed",
+    "correct": true
+   },
+   {
+    "es": "atravesó",
+    "en": "it crossed",
+    "correct": false
+   }
+  ],
+  "explanation": "A ship coming down onto the sand lands.",
+  "id": 16184
+ },
+ {
+  "target": "despegar",
+  "source": "Dune",
+  "text": "La nave ___ con mucho ruido y desapareció entre las nubes.",
+  "english": "The ship took off with a lot of noise and disappeared among the clouds.",
+  "options": [
+   {
+    "es": "aterrizó",
+    "en": "it landed",
+    "correct": false
+   },
+   {
+    "es": "despidió",
+    "en": "it fired",
+    "correct": false
+   },
+   {
+    "es": "despertó",
+    "en": "it woke up",
+    "correct": false
+   },
+   {
+    "es": "despegó",
+    "en": "it took off",
+    "correct": true
+   }
+  ],
+  "explanation": "Disappearing into the clouds means it left the ground.",
+  "id": 16185
+ },
+ {
+  "target": "sudar",
+  "source": "Dune",
+  "text": "Hace tanto calor que los viajeros ___ mucho bajo el sol.",
+  "english": "It is so hot that the travelers sweat a lot under the sun.",
+  "options": [
+   {
+    "es": "sudan",
+    "en": "they sweat",
+    "correct": true
+   },
+   {
+    "es": "sueñan",
+    "en": "they dream",
+    "correct": false
+   },
+   {
+    "es": "suben",
+    "en": "they climb",
+    "correct": false
+   },
+   {
+    "es": "suenan",
+    "en": "they sound",
+    "correct": false
+   }
+  ],
+  "explanation": "Extreme heat makes people sweat.",
+  "id": 16186
+ },
+ {
+  "target": "enterrar",
+  "source": "Dune",
+  "text": "Los soldados cavaron un hoyo profundo para ___ a su capitán caído.",
+  "english": "The soldiers dug a deep hole to bury their fallen captain.",
+  "options": [
+   {
+    "es": "entender",
+    "en": "to understand",
+    "correct": false
+   },
+   {
+    "es": "enterrar",
+    "en": "to bury",
+    "correct": true
+   },
+   {
+    "es": "entrenar",
+    "en": "to train",
+    "correct": false
+   },
+   {
+    "es": "entregar",
+    "en": "to hand over",
+    "correct": false
+   }
+  ],
+  "explanation": "A deep hole for a fallen captain means burying him.",
+  "id": 16187
+ },
+ {
+  "target": "cavar",
+  "source": "Dune",
+  "text": "Con una pala pequeña, el niño empezó a ___ un pozo en el patio.",
+  "english": "With a small shovel, the boy started to dig a well in the yard.",
+  "options": [
+   {
+    "es": "colgar",
+    "en": "to hang",
+    "correct": false
+   },
+   {
+    "es": "cavar",
+    "en": "to dig",
+    "correct": true
+   },
+   {
+    "es": "cortar",
+    "en": "to cut",
+    "correct": false
+   },
+   {
+    "es": "clavar",
+    "en": "to nail",
+    "correct": false
+   }
+  ],
+  "explanation": "A shovel is used to dig a well.",
+  "id": 16188
+ },
+ {
+  "target": "amenazar",
+  "source": "Dune",
+  "text": "El jefe ___ con castigar a todos si no le entregaban el dinero.",
+  "english": "The boss threatened to punish everyone if they did not hand over the money.",
+  "options": [
+   {
+    "es": "animó",
+    "en": "he encouraged",
+    "correct": false
+   },
+   {
+    "es": "amenazó",
+    "en": "he threatened",
+    "correct": true
+   },
+   {
+    "es": "amó",
+    "en": "he loved",
+    "correct": false
+   },
+   {
+    "es": "avisó",
+    "en": "he warned",
+    "correct": false
+   }
+  ],
+  "explanation": "The structure 'amenazar con' means threatening to do something bad.",
+  "id": 16189
+ },
+ {
+  "target": "envenenar",
+  "source": "Dune",
+  "text": "Alguien ___ al rey con un líquido peligroso que puso en su copa.",
+  "english": "Someone poisoned the king with a dangerous liquid that they put in his cup.",
+  "options": [
+   {
+    "es": "envejeció",
+    "en": "he aged",
+    "correct": false
+   },
+   {
+    "es": "envió",
+    "en": "he sent",
+    "correct": false
+   },
+   {
+    "es": "envolvió",
+    "en": "he wrapped",
+    "correct": false
+   },
+   {
+    "es": "envenenó",
+    "en": "he poisoned",
+    "correct": true
+   }
+  ],
+  "explanation": "A dangerous liquid in a cup means poison.",
+  "id": 16190
+ },
+ {
+  "target": "predecir",
+  "source": "Dune",
+  "text": "La señora del mercado dice que puede ___ el futuro leyendo las cartas.",
+  "english": "The woman at the market says she can predict the future by reading cards.",
+  "options": [
+   {
+    "es": "prender",
+    "en": "to light",
+    "correct": false
+   },
+   {
+    "es": "prevenir",
+    "en": "to prevent",
+    "correct": false
+   },
+   {
+    "es": "predecir",
+    "en": "to predict",
+    "correct": true
+   },
+   {
+    "es": "perder",
+    "en": "to lose",
+    "correct": false
+   }
+  ],
+  "explanation": "Reading cards to know the future is predicting it.",
+  "id": 16191
+ },
+ {
+  "target": "cosechar",
+  "source": "Dune",
+  "text": "En otoño, los campesinos salen al campo para ___ el trigo y el maíz.",
+  "english": "In autumn, the farmers go out to the field to harvest the wheat and the corn.",
+  "options": [
+   {
+    "es": "coser",
+    "en": "to sew",
+    "correct": false
+   },
+   {
+    "es": "comprar",
+    "en": "to buy",
+    "correct": false
+   },
+   {
+    "es": "cosechar",
+    "en": "to harvest",
+    "correct": true
+   },
+   {
+    "es": "cobrar",
+    "en": "to charge",
+    "correct": false
+   }
+  ],
+  "explanation": "Farmers go out to the field in autumn to harvest crops.",
+  "id": 16192
+ },
+ {
+  "target": "ardiente",
+  "source": "Dune",
+  "text": "El viento ___ del desierto nos quemaba la cara al mediodía.",
+  "english": "The burning wind of the desert scorched our faces at noon.",
+  "options": [
+   {
+    "es": "silencioso",
+    "en": "silent",
+    "correct": false
+   },
+   {
+    "es": "húmedo",
+    "en": "humid",
+    "correct": false
+   },
+   {
+    "es": "tranquilo",
+    "en": "calm",
+    "correct": false
+   },
+   {
+    "es": "ardiente",
+    "en": "burning",
+    "correct": true
+   }
+  ],
+  "explanation": "A wind that burns the face is burning hot.",
+  "id": 16193
+ },
+ {
+  "target": "sediento/-a",
+  "source": "Dune",
+  "text": "Los viajeros, ___ tras caminar un día sin agua, bebieron mucho en el pozo.",
+  "english": "The travelers, thirsty after walking a day without water, drank a lot at the well.",
+  "options": [
+   {
+    "es": "sedientos",
+    "en": "thirsty",
+    "correct": true
+   },
+   {
+    "es": "hambrientos",
+    "en": "hungry",
+    "correct": false
+   },
+   {
+    "es": "dormidos",
+    "en": "asleep",
+    "correct": false
+   },
+   {
+    "es": "enfadados",
+    "en": "angry",
+    "correct": false
+   }
+  ],
+  "explanation": "Walking without water and then drinking a lot points to thirst.",
+  "id": 16194
+ },
+ {
+  "target": "agotado/-a",
+  "source": "Dune",
+  "text": "Terminó la carrera completamente ___ y no podía dar un paso más.",
+  "english": "He finished the race completely exhausted and could not take another step.",
+  "options": [
+   {
+    "es": "agotado",
+    "en": "exhausted",
+    "correct": true
+   },
+   {
+    "es": "aburrido",
+    "en": "bored",
+    "correct": false
+   },
+   {
+    "es": "emocionado",
+    "en": "excited",
+    "correct": false
+   },
+   {
+    "es": "enfadado",
+    "en": "angry",
+    "correct": false
+   }
+  ],
+  "explanation": "Not being able to take another step means exhaustion.",
+  "id": 16195
+ },
+ {
+  "target": "leal",
+  "source": "Dune",
+  "text": "Mi perro es muy ___: siempre me espera en la puerta y nunca me abandona.",
+  "english": "My dog is very loyal: he always waits for me at the door and never abandons me.",
+  "options": [
+   {
+    "es": "leal",
+    "en": "loyal",
+    "correct": true
+   },
+   {
+    "es": "tímido",
+    "en": "shy",
+    "correct": false
+   },
+   {
+    "es": "malo",
+    "en": "bad",
+    "correct": false
+   },
+   {
+    "es": "ruidoso",
+    "en": "noisy",
+    "correct": false
+   }
+  ],
+  "explanation": "Never abandoning you is what loyalty means.",
+  "id": 16196
+ },
+ {
+  "target": "sagrado/-a",
+  "source": "Dune",
+  "text": "Para ellos, el agua del manantial es ___ y solo se usa en las ceremonias religiosas.",
+  "english": "For them, the spring water is sacred and is only used in religious ceremonies.",
+  "options": [
+   {
+    "es": "sucia",
+    "en": "dirty",
+    "correct": false
+   },
+   {
+    "es": "salada",
+    "en": "salty",
+    "correct": false
+   },
+   {
+    "es": "fría",
+    "en": "cold",
+    "correct": false
+   },
+   {
+    "es": "sagrada",
+    "en": "sacred",
+    "correct": true
+   }
+  ],
+  "explanation": "Use only in religious ceremonies means it is sacred.",
+  "id": 16197
+ },
+ {
+  "target": "poderoso/-a",
+  "source": "Dune",
+  "text": "El rey era tan ___ que nadie en el reino se atrevía a desobedecerlo.",
+  "english": "The king was so powerful that nobody in the kingdom dared to disobey him.",
+  "options": [
+   {
+    "es": "poderoso",
+    "en": "powerful",
+    "correct": true
+   },
+   {
+    "es": "pobre",
+    "en": "poor",
+    "correct": false
+   },
+   {
+    "es": "pequeño",
+    "en": "small",
+    "correct": false
+   },
+   {
+    "es": "débil",
+    "en": "weak",
+    "correct": false
+   }
+  ],
+  "explanation": "Nobody daring to disobey shows great power.",
+  "id": 16198
+ },
+ {
+  "target": "temible",
+  "source": "Dune",
+  "text": "El enemigo más ___ de la región tenía un ejército enorme y ninguna piedad.",
+  "english": "The most fearsome enemy in the region had a huge army and no mercy.",
+  "options": [
+   {
+    "es": "posible",
+    "en": "possible",
+    "correct": false
+   },
+   {
+    "es": "temible",
+    "en": "fearsome",
+    "correct": true
+   },
+   {
+    "es": "estable",
+    "en": "stable",
+    "correct": false
+   },
+   {
+    "es": "amable",
+    "en": "kind",
+    "correct": false
+   }
+  ],
+  "explanation": "A huge army and no mercy make an enemy fearsome.",
+  "id": 16199
+ },
+ {
+  "target": "cauteloso/-a",
+  "source": "Dune",
+  "text": "Anduvo ___ por el puente viejo, probando cada tabla antes de pisarla.",
+  "english": "He walked cautiously across the old bridge, testing each plank before stepping on it.",
+  "options": [
+   {
+    "es": "cauteloso",
+    "en": "cautious",
+    "correct": true
+   },
+   {
+    "es": "apresurado",
+    "en": "hurried",
+    "correct": false
+   },
+   {
+    "es": "distraído",
+    "en": "distracted",
+    "correct": false
+   },
+   {
+    "es": "imprudente",
+    "en": "reckless",
+    "correct": false
+   }
+  ],
+  "explanation": "Testing each plank first shows caution.",
+  "id": 16200
+ },
+ {
+  "target": "ciego/-a",
+  "source": "Dune",
+  "text": "Un anciano ___ tocó la cara de su nieto para saber cómo era.",
+  "english": "A blind old man touched his grandson's face to find out what he looked like.",
+  "options": [
+   {
+    "es": "ciego",
+    "en": "blind",
+    "correct": true
+   },
+   {
+    "es": "mudo",
+    "en": "mute",
+    "correct": false
+   },
+   {
+    "es": "sordo",
+    "en": "deaf",
+    "correct": false
+   },
+   {
+    "es": "cojo",
+    "en": "lame",
+    "correct": false
+   }
+  ],
+  "explanation": "Touching a face to know how it looks implies he cannot see.",
+  "id": 16201
+ },
+ {
+  "target": "arenoso/-a",
+  "source": "Dune",
+  "text": "El camino ___ era tan difícil que los pies se hundían a cada paso.",
+  "english": "The sandy path was so hard that your feet sank with every step.",
+  "options": [
+   {
+    "es": "rocoso",
+    "en": "rocky",
+    "correct": false
+   },
+   {
+    "es": "empinado",
+    "en": "steep",
+    "correct": false
+   },
+   {
+    "es": "estrecho",
+    "en": "narrow",
+    "correct": false
+   },
+   {
+    "es": "arenoso",
+    "en": "sandy",
+    "correct": true
+   }
+  ],
+  "explanation": "Feet sinking in at every step means sand.",
+  "id": 16202
+ },
+ {
+  "target": "valiente",
+  "source": "Dune",
+  "text": "Fue muy ___ al entrar en la casa en llamas para salvar al niño.",
+  "english": "He was very brave to go into the burning house to save the child.",
+  "options": [
+   {
+    "es": "perezoso",
+    "en": "lazy",
+    "correct": false
+   },
+   {
+    "es": "tacaño",
+    "en": "stingy",
+    "correct": false
+   },
+   {
+    "es": "cobarde",
+    "en": "cowardly",
+    "correct": false
+   },
+   {
+    "es": "valiente",
+    "en": "brave",
+    "correct": true
+   }
+  ],
+  "explanation": "Entering a burning house to save a child takes bravery.",
+  "id": 16203
+ },
+ {
+  "target": "de repente",
+  "source": "Dune",
+  "text": "Todo estaba en silencio y, ___, una explosión nos hizo caer al suelo.",
+  "english": "Everything was silent and, suddenly, an explosion knocked us to the ground.",
+  "options": [
+   {
+    "es": "por fin",
+    "en": "finally",
+    "correct": false
+   },
+   {
+    "es": "a veces",
+    "en": "sometimes",
+    "correct": false
+   },
+   {
+    "es": "poco a poco",
+    "en": "little by little",
+    "correct": false
+   },
+   {
+    "es": "de repente",
+    "en": "suddenly",
+    "correct": true
+   }
+  ],
+  "explanation": "A single unexpected explosion after silence is sudden.",
+  "id": 16204
+ },
+ {
+  "target": "a lo lejos",
+  "source": "Dune",
+  "text": "Mira, ___ se ve una tienda entre las dunas, ¿vamos hacia allí?",
+  "english": "Look, in the distance you can see a tent among the dunes, shall we go there?",
+  "options": [
+   {
+    "es": "a lo ancho",
+    "en": "widthwise",
+    "correct": false
+   },
+   {
+    "es": "a lo loco",
+    "en": "wildly",
+    "correct": false
+   },
+   {
+    "es": "a lo largo",
+    "en": "along",
+    "correct": false
+   },
+   {
+    "es": "a lo lejos",
+    "en": "in the distance",
+    "correct": true
+   }
+  ],
+  "explanation": "Seeing a tent far away among the dunes is 'in the distance'.",
+  "id": 16205
+ },
+ {
+  "target": "poco a poco",
+  "source": "Dune",
+  "text": "Al principio caminaba mal, pero ___ se acostumbró a la arena, día tras día.",
+  "english": "At first he walked badly, but little by little he got used to the sand, day after day.",
+  "options": [
+   {
+    "es": "por poco",
+    "en": "almost",
+    "correct": false
+   },
+   {
+    "es": "a toda prisa",
+    "en": "in a rush",
+    "correct": false
+   },
+   {
+    "es": "en vano",
+    "en": "in vain",
+    "correct": false
+   },
+   {
+    "es": "poco a poco",
+    "en": "little by little",
+    "correct": true
+   }
+  ],
+  "explanation": "Day after day shows a gradual change, so little by little fits.",
+  "id": 16206
+ },
+ {
+  "target": "tarde o temprano",
+  "source": "Dune",
+  "text": "Nadie puede esconder la verdad para siempre; ___ todos la sabrán.",
+  "english": "Nobody can hide the truth forever; sooner or later everyone will know it.",
+  "options": [
+   {
+    "es": "a escondidas",
+    "en": "secretly",
+    "correct": false
+   },
+   {
+    "es": "en vano",
+    "en": "in vain",
+    "correct": false
+   },
+   {
+    "es": "tarde o temprano",
+    "en": "sooner or later",
+    "correct": true
+   },
+   {
+    "es": "por poco",
+    "en": "almost",
+    "correct": false
+   }
+  ],
+  "explanation": "Nobody can hide the truth forever, so everyone will know it eventually.",
+  "id": 16207
+ }
+]
