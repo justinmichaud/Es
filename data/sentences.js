@@ -16,8 +16,8 @@ window.SENTENCES = [
 "tense": "pretérito imperfecto"
 },
 {
-"form": "he acostado",
-"tense": "pretérito perfecto"
+"form": "había acostado",
+"tense": "pretérito pluscuamperfecto"
 },
 {
 "form": "acostaste",
@@ -76,7 +76,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "probé",
+"form": "probaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -180,7 +180,7 @@ window.SENTENCES = [
 "tense": "pretérito imperfecto"
 },
 {
-"form": "vio",
+"form": "viste",
 "tense": "pretérito indefinido"
 },
 {
@@ -312,7 +312,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "pasé",
+"form": "pasaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -324,7 +324,7 @@ window.SENTENCES = [
 "tense": "pretérito pluscuamperfecto"
 },
 {
-"form": "pasábamos",
+"form": "pasaban",
 "tense": "pretérito imperfecto"
 }
 ],
@@ -1280,8 +1280,8 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "jugaron",
-"tense": "pretérito indefinido"
+"form": "juegan",
+"tense": "presente"
 },
 {
 "form": "han jugado",
@@ -1320,8 +1320,8 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "podía",
-"tense": "pretérito imperfecto"
+"form": "podría",
+"tense": "condicional"
 },
 {
 "form": "había podido",
@@ -1700,7 +1700,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "trabajó",
+"form": "trabajaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -2228,7 +2228,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "visité",
+"form": "visitaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -2360,7 +2360,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "hice",
+"form": "hiciste",
 "tense": "pretérito indefinido"
 },
 {
@@ -2378,38 +2378,6 @@ window.SENTENCES = [
 ],
 "explanation": "'Cuando era joven' sets a habitual past situation → imperfecto.",
 "id": 70
-},
-{
-"source": "family dinner",
-"text": "Mientras mi padre ___ la cena, mi madre ponía la mesa.",
-"infinitive": "preparar",
-"english": "While my father was preparing dinner, my mother was setting the table.",
-"answers": [
-{
-"form": "preparaba",
-"tense": "pretérito imperfecto"
-}
-],
-"distractors": [
-{
-"form": "preparó",
-"tense": "pretérito indefinido"
-},
-{
-"form": "ha preparado",
-"tense": "pretérito perfecto"
-},
-{
-"form": "había preparado",
-"tense": "pretérito pluscuamperfecto"
-},
-{
-"form": "preparaban",
-"tense": "pretérito imperfecto"
-}
-],
-"explanation": "'Mientras' with a parallel action → imperfecto.",
-"id": 71
 },
 {
 "source": "radio",
@@ -2441,7 +2409,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Weather description as background to another event → imperfecto.",
-"id": 72
+"id": 71
 },
 {
 "source": "shop assistant",
@@ -2473,39 +2441,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Antes' and 'siempre' show a habitual past action → imperfecto.",
-"id": 73
-},
-{
-"source": "phone call",
-"text": "—¿Por qué no contestabas? —Porque ___ en la ducha cuando llamaste.",
-"infinitive": "estar",
-"english": "\"Why weren't you answering?\" \"Because I was in the shower when you called.\"",
-"answers": [
-{
-"form": "estaba",
-"tense": "pretérito imperfecto"
-}
-],
-"distractors": [
-{
-"form": "estuve",
-"tense": "pretérito indefinido"
-},
-{
-"form": "he estado",
-"tense": "pretérito perfecto"
-},
-{
-"form": "estabas",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "estoy",
-"tense": "presente"
-}
-],
-"explanation": "An ongoing situation in the background when another action happened → imperfecto.",
-"id": 74
+"id": 72
 },
 {
 "source": "voicemail",
@@ -2537,7 +2473,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cuando éramos novios' and 'siempre' → habitual past action → imperfecto.",
-"id": 75
+"id": 73
 },
 {
 "source": "interview",
@@ -2569,7 +2505,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Entonces' plus a description of a past situation → imperfecto.",
-"id": 76
+"id": 74
 },
 {
 "source": "dialogue",
@@ -2601,7 +2537,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Age in the past as background → imperfecto.",
-"id": 77
+"id": 75
 },
 {
 "source": "podcast",
@@ -2633,7 +2569,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cuando éramos pequeños' sets a habitual past situation → imperfecto.",
-"id": 78
+"id": 76
 },
 {
 "source": "doctor visit",
@@ -2665,7 +2601,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "After 'pensaba que', the description of what I believed at that time → imperfecto.",
-"id": 79
+"id": 77
 },
 {
 "source": "family dinner",
@@ -2697,7 +2633,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Los domingos' describes a repeated habit in the past → imperfecto.",
-"id": 80
+"id": 78
 },
 {
 "source": "phone call",
@@ -2729,7 +2665,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta semana' (unfinished period) and 'estoy agotada' → perfecto.",
-"id": 81
+"id": 79
 },
 {
 "source": "doctor visit",
@@ -2761,7 +2697,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Últimamente' links the past to the present → perfecto.",
-"id": 82
+"id": 80
 },
 {
 "source": "dialogue",
@@ -2793,7 +2729,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hoy ya' refers to an unfinished period → perfecto.",
-"id": 83
+"id": 81
 },
 {
 "source": "voicemail",
@@ -2825,7 +2761,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta mañana' (today) with a result that still matters → perfecto.",
-"id": 84
+"id": 82
 },
 {
 "source": "podcast",
@@ -2857,7 +2793,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' with a present connection ('hoy') → perfecto.",
-"id": 85
+"id": 83
 },
 {
 "source": "interview",
@@ -2889,7 +2825,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En mi vida' refers to a life experience that is not finished → perfecto.",
-"id": 86
+"id": 84
 },
 {
 "source": "family dinner",
@@ -2921,7 +2857,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' → perfecto; the subject is vosotros ('chicos').",
-"id": 87
+"id": 85
 },
 {
 "source": "shop assistant",
@@ -2953,7 +2889,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' → perfecto.",
-"id": 88
+"id": 86
 },
 {
 "source": "phone call",
@@ -2985,7 +2921,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hoy' with a present result → perfecto.",
-"id": 89
+"id": 87
 },
 {
 "source": "radio",
@@ -3017,7 +2953,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta semana' (unfinished period) → perfecto.",
-"id": 90
+"id": 88
 },
 {
 "source": "dialogue",
@@ -3049,7 +2985,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Este año' (unfinished) with a present result ('están encantados') → perfecto.",
-"id": 91
+"id": 89
 },
 {
 "source": "interview",
@@ -3081,39 +3017,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Nunca' refers to experience up to now → perfecto.",
-"id": 92
-},
-{
-"source": "dialogue",
-"text": "Cuando llegué a la estación, el tren ya ___ y tuve que esperar una hora.",
-"infinitive": "salir",
-"english": "When I got to the station, the train had already left and I had to wait an hour.",
-"answers": [
-{
-"form": "había salido",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"distractors": [
-{
-"form": "ha salido",
-"tense": "pretérito perfecto"
-},
-{
-"form": "saldrá",
-"tense": "futuro"
-},
-{
-"form": "saldría",
-"tense": "condicional"
-},
-{
-"form": "habían salido",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"explanation": "'Ya' with an action completed before another past action → pluscuamperfecto.",
-"id": 93
+"id": 90
 },
 {
 "source": "phone call",
@@ -3145,7 +3049,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' and an earlier action before another past event → pluscuamperfecto.",
-"id": 94
+"id": 91
 },
 {
 "source": "dialogue",
@@ -3177,7 +3081,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' before another past event → pluscuamperfecto.",
-"id": 95
+"id": 92
 },
 {
 "source": "interview",
@@ -3209,7 +3113,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "An action completed before another past action ('ofrecieron') → pluscuamperfecto.",
-"id": 96
+"id": 93
 },
 {
 "source": "voicemail",
@@ -3241,7 +3145,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' before a past moment → pluscuamperfecto.",
-"id": 97
+"id": 94
 },
 {
 "source": "podcast",
@@ -3273,7 +3177,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' before another past event → pluscuamperfecto.",
-"id": 98
+"id": 95
 },
 {
 "source": "family dinner",
@@ -3305,7 +3209,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' with an action finished before arriving → pluscuamperfecto.",
-"id": 99
+"id": 96
 },
 {
 "source": "shop assistant",
@@ -3337,7 +3241,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' marks an action finished before another past event → pluscuamperfecto.",
-"id": 100
+"id": 97
 },
 {
 "source": "news report",
@@ -3369,7 +3273,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ayer por la tarde' marks a finished action at a specific time → indefinido.",
-"id": 101
+"id": 98
 },
 {
 "source": "sports report",
@@ -3405,7 +3309,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El domingo' is a finished past day → indefinido; 'el equipo' is singular.",
-"id": 102
+"id": 99
 },
 {
 "source": "biography",
@@ -3437,7 +3341,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En 1950' is a specific past year → indefinido.",
-"id": 103
+"id": 100
 },
 {
 "source": "history text",
@@ -3469,45 +3373,45 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En 1492' is a specific year → indefinido.",
-"id": 104
+"id": 101
 },
 {
 "source": "news report",
 "text": "Anoche, un fuerte viento ___ varios árboles en la ciudad de Valparaíso.",
-"infinitive": "romper",
-"english": "Last night, a strong wind broke several trees in the city of Valparaíso.",
+"infinitive": "derribar",
+"english": "Last night, a strong wind knocked down several trees in the city of Valparaíso.",
 "answers": [
 {
-"form": "rompió",
+"form": "derribó",
 "tense": "pretérito indefinido"
 }
 ],
 "distractors": [
 {
-"form": "rompía",
+"form": "derribaba",
 "tense": "pretérito imperfecto"
 },
 {
-"form": "ha roto",
+"form": "ha derribado",
 "tense": "pretérito perfecto"
 },
 {
-"form": "rompieron",
+"form": "derribaron",
 "tense": "pretérito indefinido"
 },
 {
-"form": "había roto",
+"form": "había derribado",
 "tense": "pretérito pluscuamperfecto"
 }
 ],
 "explanation": "'Anoche' is a finished past moment; the subject 'un viento' is singular → indefinido.",
-"id": 105
+"id": 102
 },
 {
 "source": "weather report",
-"text": "El martes pasado ___ mucho en Bogotá y las calles se llenaron de agua.",
+"text": "El martes pasado ___ durante tres horas en Bogotá y las calles se llenaron de agua.",
 "infinitive": "llover",
-"english": "Last Tuesday it rained a lot in Bogotá and the streets filled with water.",
+"english": "Last Tuesday it rained for three hours in Bogotá and the streets filled with water.",
 "answers": [
 {
 "form": "llovió",
@@ -3532,8 +3436,8 @@ window.SENTENCES = [
 "tense": "futuro"
 }
 ],
-"explanation": "'El martes pasado' is a finished time and the action ended → indefinido.",
-"id": 106
+"explanation": "'El martes pasado' and 'durante tres horas' mark a completed, bounded event → indefinido.",
+"id": 103
 },
 {
 "source": "science article",
@@ -3565,7 +3469,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En 1928' is a specific year → indefinido.",
-"id": 107
+"id": 104
 },
 {
 "source": "museum placard",
@@ -3597,7 +3501,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En 1920' is a specific past year → indefinido.",
-"id": 108
+"id": 105
 },
 {
 "source": "biography",
@@ -3629,7 +3533,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En 1985' is a specific year → indefinido; 'la familia' is singular.",
-"id": 109
+"id": 106
 },
 {
 "source": "news report",
@@ -3661,7 +3565,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El sábado pasado' marks a finished event → indefinido.",
-"id": 110
+"id": 107
 },
 {
 "source": "sports report",
@@ -3693,7 +3597,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ayer' marks a finished action → indefinido, second person singular.",
-"id": 111
+"id": 108
 },
 {
 "source": "history text",
@@ -3725,7 +3629,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En el año 106' is a specific year → indefinido.",
-"id": 112
+"id": 109
 },
 {
 "source": "news report",
@@ -3757,7 +3661,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ayer, a las tres' is a specific finished moment → indefinido.",
-"id": 113
+"id": 110
 },
 {
 "source": "news report",
@@ -3789,7 +3693,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A specific date in the past → indefinido.",
-"id": 114
+"id": 111
 },
 {
 "source": "weather report",
@@ -3821,7 +3725,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El año pasado' is a finished time → indefinido.",
-"id": 115
+"id": 112
 },
 {
 "source": "history text",
@@ -3853,7 +3757,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El viernes pasado' is a finished time → indefinido, vosotros form.",
-"id": 116
+"id": 113
 },
 {
 "source": "news report",
@@ -3885,7 +3789,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Anoche' marks a finished action → indefinido.",
-"id": 117
+"id": 114
 },
 {
 "source": "history text",
@@ -3917,7 +3821,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todos los días' shows a habitual action in the past → imperfecto.",
-"id": 118
+"id": 115
 },
 {
 "source": "biography",
@@ -3949,7 +3853,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'De niña' and 'siempre' describe a habit in the past → imperfecto.",
-"id": 119
+"id": 116
 },
 {
 "source": "news report",
@@ -3981,7 +3885,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A description of the background situation when something happened → imperfecto.",
-"id": 120
+"id": 117
 },
 {
 "source": "weather report",
@@ -4013,7 +3917,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Mientras' with a parallel ongoing action → imperfecto.",
-"id": 121
+"id": 118
 },
 {
 "source": "sports report",
@@ -4045,7 +3949,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cuando era joven' and 'todos los fines de semana' → habitual past → imperfecto.",
-"id": 122
+"id": 119
 },
 {
 "source": "museum placard",
@@ -4077,7 +3981,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cada día' describes a habit in the past → imperfecto.",
-"id": 123
+"id": 120
 },
 {
 "source": "history text",
@@ -4109,7 +4013,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A description of how life was in a period of the past → imperfecto.",
-"id": 124
+"id": 121
 },
 {
 "source": "news report",
@@ -4141,7 +4045,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Mientras' marks an ongoing action interrupted by another → imperfecto.",
-"id": 125
+"id": 122
 },
 {
 "source": "history text",
@@ -4173,7 +4077,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A general habit 'before the train' → imperfecto.",
-"id": 126
+"id": 123
 },
 {
 "source": "weather report",
@@ -4205,7 +4109,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Weather description as background, next to 'nevaba' → imperfecto.",
-"id": 127
+"id": 124
 },
 {
 "source": "biography",
@@ -4237,7 +4141,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cuando era pequeño' and 'cada semana' → habitual past → imperfecto.",
-"id": 128
+"id": 125
 },
 {
 "source": "sports report",
@@ -4269,7 +4173,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Ongoing situation at a moment in the past, with 'cantaban' → imperfecto.",
-"id": 129
+"id": 126
 },
 {
 "source": "news report",
@@ -4301,7 +4205,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cada verano' shows a repeated habit in the past → imperfecto.",
-"id": 130
+"id": 127
 },
 {
 "source": "biography",
@@ -4333,7 +4237,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Mientras estudiaba' with 'por las tardes' → habitual action → imperfecto.",
-"id": 131
+"id": 128
 },
 {
 "source": "science article",
@@ -4365,13 +4269,13 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A description of what people believed at that time → imperfecto.",
-"id": 132
+"id": 129
 },
 {
 "source": "news report",
-"text": "Esta semana, el ayuntamiento ___ tres nuevos parques en la ciudad.",
+"text": "Hasta ahora, el ayuntamiento ___ tres nuevos parques en la ciudad.",
 "infinitive": "abrir",
-"english": "This week the city council has opened three new parks in the city.",
+"english": "So far the city council has opened three new parks in the city.",
 "answers": [
 {
 "form": "ha abierto",
@@ -4396,14 +4300,14 @@ window.SENTENCES = [
 "tense": "pretérito perfecto"
 }
 ],
-"explanation": "'Esta semana' is an unfinished period → perfecto; 'el ayuntamiento' is singular.",
-"id": 133
+"explanation": "'Hasta ahora' links the past to the present → perfecto; 'el ayuntamiento' is singular.",
+"id": 130
 },
 {
 "source": "weather report",
-"text": "Hoy ___ en toda la región y las montañas están blancas.",
+"text": "Últimamente ___ mucho en toda la región y las montañas están blancas.",
 "infinitive": "nevar",
-"english": "Today it has snowed all over the region and the mountains are white.",
+"english": "Lately it has snowed a lot all over the region and the mountains are white.",
 "answers": [
 {
 "form": "ha nevado",
@@ -4428,8 +4332,8 @@ window.SENTENCES = [
 "tense": "futuro"
 }
 ],
-"explanation": "'Hoy' is an unfinished period linked to the present → perfecto.",
-"id": 134
+"explanation": "'Últimamente' with a present result ('están blancas') → perfecto.",
+"id": 131
 },
 {
 "source": "sports report",
@@ -4444,8 +4348,8 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "perdió",
-"tense": "pretérito indefinido"
+"form": "perderá",
+"tense": "futuro"
 },
 {
 "form": "perdía",
@@ -4461,7 +4365,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En lo que va de temporada' is a period still open → perfecto.",
-"id": 135
+"id": 132
 },
 {
 "source": "biography",
@@ -4493,7 +4397,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta ahora' links the past to the present → perfecto.",
-"id": 136
+"id": 133
 },
 {
 "source": "news report",
@@ -4508,7 +4412,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "vieron",
+"form": "vimos",
 "tense": "pretérito indefinido"
 },
 {
@@ -4525,7 +4429,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Alguna vez' asks about life experience up to now → perfecto.",
-"id": 137
+"id": 134
 },
 {
 "source": "museum placard",
@@ -4557,7 +4461,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta hoy' links the past to the present → perfecto.",
-"id": 138
+"id": 135
 },
 {
 "source": "news report",
@@ -4593,13 +4497,13 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta mañana' can use perfecto or indefinido; the other tenses do not fit.",
-"id": 139
+"id": 136
 },
 {
 "source": "science article",
-"text": "Los científicos ya ___ que el hielo del Polo Norte se derrite más rápido.",
+"text": "Hasta ahora, los científicos ___ que el hielo del Polo Norte se derrite cada año más rápido.",
 "infinitive": "comprobar",
-"english": "Scientists have already confirmed that the ice at the North Pole melts faster.",
+"english": "So far scientists have confirmed that the ice at the North Pole melts faster each year.",
 "answers": [
 {
 "form": "han comprobado",
@@ -4624,8 +4528,8 @@ window.SENTENCES = [
 "tense": "pretérito perfecto"
 }
 ],
-"explanation": "'Ya' with a recent result still relevant now → perfecto.",
-"id": 140
+"explanation": "'Hasta ahora' links the past to the present → perfecto.",
+"id": 137
 },
 {
 "source": "weather report",
@@ -4657,7 +4561,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta ahora' and 'este invierno' (still going) → perfecto.",
-"id": 141
+"id": 138
 },
 {
 "source": "news report",
@@ -4672,7 +4576,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "publicaron",
+"form": "publicaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -4689,7 +4593,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' is a classic perfecto cue.",
-"id": 142
+"id": 139
 },
 {
 "source": "encyclopedia",
@@ -4704,7 +4608,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "fuimos",
+"form": "fuiste",
 "tense": "pretérito indefinido"
 },
 {
@@ -4721,7 +4625,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta semana' is an unfinished period; the subject is nosotros → perfecto.",
-"id": 143
+"id": 140
 },
 {
 "source": "biography",
@@ -4753,7 +4657,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta hoy' links the past to the present → perfecto.",
-"id": 144
+"id": 141
 },
 {
 "source": "encyclopedia",
@@ -4768,7 +4672,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "visitasteis",
+"form": "visitaron",
 "tense": "pretérito indefinido"
 },
 {
@@ -4785,7 +4689,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' in a question about now → perfecto, vosotros form.",
-"id": 145
+"id": 142
 },
 {
 "source": "news report",
@@ -4800,7 +4704,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "limpiaron",
+"form": "limpiaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -4817,7 +4721,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hoy' and 'todavía no' → perfecto.",
-"id": 146
+"id": 143
 },
 {
 "source": "encyclopedia",
@@ -4853,39 +4757,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta mañana' allows indefinido or perfecto; 'me' requires the yo form.",
-"id": 147
-},
-{
-"source": "sports report",
-"text": "Cuando llegamos al estadio, el partido ya ___.",
-"infinitive": "empezar",
-"english": "When we arrived at the stadium, the match had already started.",
-"answers": [
-{
-"form": "había empezado",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"distractors": [
-{
-"form": "empezó",
-"tense": "pretérito indefinido"
-},
-{
-"form": "empezaba",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "ha empezado",
-"tense": "pretérito perfecto"
-},
-{
-"form": "habían empezado",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"explanation": "'Ya' before another past action ('llegamos') → pluscuamperfecto.",
-"id": 148
+"id": 144
 },
 {
 "source": "history text",
@@ -4917,7 +4789,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Antes de 1990' and 'nunca' → action before another past point → pluscuamperfecto.",
-"id": 149
+"id": 145
 },
 {
 "source": "news report",
@@ -4949,7 +4821,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' before 'llegó' → pluscuamperfecto; 'los ladrones' is plural.",
-"id": 150
+"id": 146
 },
 {
 "source": "biography",
@@ -4981,7 +4853,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Antes de venir' and 'nunca' → earlier past action → pluscuamperfecto.",
-"id": 151
+"id": 147
 },
 {
 "source": "news report",
@@ -5013,7 +4885,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' before 'abrimos' → pluscuamperfecto; the subject is 'el gato'.",
-"id": 152
+"id": 148
 },
 {
 "source": "museum placard",
@@ -5045,7 +4917,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' before the death in 1960 → pluscuamperfecto.",
-"id": 153
+"id": 149
 },
 {
 "source": "encyclopedia",
@@ -5077,7 +4949,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' before 'entró' → pluscuamperfecto; 'los alumnos' is plural.",
-"id": 154
+"id": 150
 },
 {
 "source": "biography",
@@ -5092,7 +4964,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "viajé",
+"form": "viajaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -5109,7 +4981,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta aquel día' and 'nunca' → pluscuamperfecto.",
-"id": 155
+"id": 151
 },
 {
 "source": "biography",
@@ -5141,7 +5013,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' before 'recibió' → pluscuamperfecto.",
-"id": 156
+"id": 152
 },
 {
 "source": "short story",
@@ -5173,7 +5045,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'De repente' marks a sudden, completed event → indefinido.",
-"id": 157
+"id": 153
 },
 {
 "source": "fairy tale",
@@ -5205,7 +5077,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Un día' introduces a single completed event → indefinido.",
-"id": 158
+"id": 154
 },
 {
 "source": "legend",
@@ -5237,7 +5109,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A specific year marks a finished event → indefinido.",
-"id": 159
+"id": 155
 },
 {
 "source": "joke",
@@ -5269,7 +5141,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Anoche' plus a following completed event → indefinido.",
-"id": 160
+"id": 156
 },
 {
 "source": "mystery",
@@ -5301,7 +5173,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A chain of completed actions in sequence → indefinido.",
-"id": 161
+"id": 157
 },
 {
 "source": "memoir",
@@ -5333,7 +5205,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A specific summer in the past → completed action → indefinido.",
-"id": 162
+"id": 158
 },
 {
 "source": "fairy tale",
@@ -5365,7 +5237,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "One completed action followed by another (cayó) → indefinido.",
-"id": 163
+"id": 159
 },
 {
 "source": "mystery",
@@ -5397,7 +5269,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Anoche' marks a finished event in the past → indefinido.",
-"id": 164
+"id": 160
 },
 {
 "source": "legend",
@@ -5429,7 +5301,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Una noche' plus a consequence (nadie volvió) → indefinido.",
-"id": 165
+"id": 161
 },
 {
 "source": "memoir",
@@ -5461,7 +5333,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A specific day with a completed duration → indefinido.",
-"id": 166
+"id": 162
 },
 {
 "source": "short story",
@@ -5493,7 +5365,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ayer por la mañana' marks a finished action → indefinido.",
-"id": 167
+"id": 163
 },
 {
 "source": "joke",
@@ -5525,7 +5397,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Sequence of completed actions (entró, pidió, bebió) → indefinido.",
-"id": 168
+"id": 164
 },
 {
 "source": "memoir",
@@ -5557,7 +5429,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En 2010' is a specific past time → indefinido.",
-"id": 169
+"id": 165
 },
 {
 "source": "fairy tale",
@@ -5589,7 +5461,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Two completed actions in sequence (tiró, se puso a llorar) → indefinido.",
-"id": 170
+"id": 166
 },
 {
 "source": "mystery",
@@ -5621,7 +5493,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A specific past night and sequence of actions → indefinido.",
-"id": 171
+"id": 167
 },
 {
 "source": "memoir",
@@ -5653,7 +5525,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'De niña' and 'siempre' show a habit in the past → imperfecto.",
-"id": 172
+"id": 168
 },
 {
 "source": "fairy tale",
@@ -5685,71 +5557,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Había una vez' sets a background description → imperfecto.",
-"id": 173
-},
-{
-"source": "mystery",
-"text": "Mientras el cocinero ___ la cena, alguien entró por la puerta trasera.",
-"infinitive": "preparar",
-"english": "While the cook was preparing dinner, someone came in through the back door.",
-"answers": [
-{
-"form": "preparaba",
-"tense": "pretérito imperfecto"
-}
-],
-"distractors": [
-{
-"form": "preparó",
-"tense": "pretérito indefinido"
-},
-{
-"form": "ha preparado",
-"tense": "pretérito perfecto"
-},
-{
-"form": "preparaban",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "había preparado",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"explanation": "'Mientras' marks an action in progress interrupted by another → imperfecto.",
-"id": 174
-},
-{
-"source": "memoir",
-"text": "Cuando era pequeño, mi abuelo me ___ cuentos de piratas todas las noches.",
-"infinitive": "contar",
-"english": "When I was little, my grandfather told me pirate stories every night.",
-"answers": [
-{
-"form": "contaba",
-"tense": "pretérito imperfecto"
-}
-],
-"distractors": [
-{
-"form": "contó",
-"tense": "pretérito indefinido"
-},
-{
-"form": "ha contado",
-"tense": "pretérito perfecto"
-},
-{
-"form": "contaban",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "había contado",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"explanation": "'Todas las noches' shows a repeated past habit → imperfecto.",
-"id": 175
+"id": 169
 },
 {
 "source": "short story",
@@ -5781,7 +5589,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Describing the background scene → imperfecto.",
-"id": 176
+"id": 170
 },
 {
 "source": "legend",
@@ -5813,7 +5621,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cada primavera' shows a repeated habit in the past → imperfecto.",
-"id": 177
+"id": 171
 },
 {
 "source": "joke",
@@ -5845,7 +5653,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Siempre' marks a repeated past situation → imperfecto.",
-"id": 178
+"id": 172
 },
 {
 "source": "memoir",
@@ -5877,7 +5685,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todas las tardes' shows a repeated habit → imperfecto.",
-"id": 179
+"id": 173
 },
 {
 "source": "fairy tale",
@@ -5909,7 +5717,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Physical description of a character → imperfecto.",
-"id": 180
+"id": 174
 },
 {
 "source": "mystery",
@@ -5941,7 +5749,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Describing the state of things at that moment → imperfecto.",
-"id": 181
+"id": 175
 },
 {
 "source": "memoir",
@@ -5973,7 +5781,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cada tarde' shows a routine in the past → imperfecto.",
-"id": 182
+"id": 176
 },
 {
 "source": "short story",
@@ -6005,7 +5813,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "An action in progress interrupted by 'oí un grito' → imperfecto.",
-"id": 183
+"id": 177
 },
 {
 "source": "joke",
@@ -6037,7 +5845,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Describing a past period of life (when he was a boy) → imperfecto.",
-"id": 184
+"id": 178
 },
 {
 "source": "legend",
@@ -6069,7 +5877,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Los días de niebla' indicates a habitual past situation → imperfecto.",
-"id": 185
+"id": 179
 },
 {
 "source": "memoir",
@@ -6101,7 +5909,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'De pequeño' describes a past habit/state → imperfecto.",
-"id": 186
+"id": 180
 },
 {
 "source": "joke",
@@ -6116,7 +5924,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "puse",
+"form": "pusiste",
 "tense": "pretérito indefinido"
 },
 {
@@ -6133,7 +5941,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta semana' is an unfinished period → perfecto.",
-"id": 187
+"id": 181
 },
 {
 "source": "memoir",
@@ -6165,7 +5973,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En toda mi vida nunca' covers up to the present → perfecto.",
-"id": 188
+"id": 182
 },
 {
 "source": "mystery",
@@ -6184,7 +5992,7 @@ window.SENTENCES = [
 "tense": "pretérito imperfecto"
 },
 {
-"form": "encontraron",
+"form": "encontraste",
 "tense": "pretérito indefinido"
 },
 {
@@ -6197,7 +6005,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' links the past to the present → perfecto.",
-"id": 189
+"id": 183
 },
 {
 "source": "short story",
@@ -6212,7 +6020,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "escribió",
+"form": "escribieron",
 "tense": "pretérito indefinido"
 },
 {
@@ -6229,7 +6037,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "The action has a result in the present (the letter is here now) → perfecto.",
-"id": 190
+"id": 184
 },
 {
 "source": "memoir",
@@ -6244,7 +6052,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "vinieron",
+"form": "viniste",
 "tense": "pretérito indefinido"
 },
 {
@@ -6261,7 +6069,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Este año' is an unfinished period → perfecto.",
-"id": 191
+"id": 185
 },
 {
 "source": "joke",
@@ -6293,7 +6101,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Alguna vez' asks about experience up to now → perfecto.",
-"id": 192
+"id": 186
 },
 {
 "source": "mystery",
@@ -6308,7 +6116,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "habló",
+"form": "hablaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -6325,7 +6133,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hoy ya' marks an unfinished day → perfecto.",
-"id": 193
+"id": 187
 },
 {
 "source": "memoir",
@@ -6340,7 +6148,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "cambiaron",
+"form": "cambiaste",
 "tense": "pretérito indefinido"
 },
 {
@@ -6357,43 +6165,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta ahora' and 'nunca' link the past to the present → perfecto.",
-"id": 194
-},
-{
-"source": "short story",
-"text": "Esta mañana me ___ muy temprano porque tenía un examen.",
-"infinitive": "levantar",
-"english": "This morning I got up very early because I had an exam.",
-"answers": [
-{
-"form": "levanté",
-"tense": "pretérito indefinido"
-},
-{
-"form": "he levantado",
-"tense": "pretérito perfecto"
-}
-],
-"distractors": [
-{
-"form": "levantaba",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "había levantado",
-"tense": "pretérito pluscuamperfecto"
-},
-{
-"form": "levantaste",
-"tense": "pretérito indefinido"
-},
-{
-"form": "levantaré",
-"tense": "futuro"
-}
-],
-"explanation": "'Esta mañana' can be indefinido or perfecto depending on the region.",
-"id": 195
+"id": 188
 },
 {
 "source": "fable",
@@ -6408,7 +6180,7 @@ window.SENTENCES = [
 ],
 "distractors": [
 {
-"form": "comió",
+"form": "comiste",
 "tense": "pretérito indefinido"
 },
 {
@@ -6425,7 +6197,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' and 'hoy' → perfecto.",
-"id": 196
+"id": 189
 },
 {
 "source": "memoir",
@@ -6457,7 +6229,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Nunca' with 'esta noche' (still the present period) → perfecto.",
-"id": 197
+"id": 190
 },
 {
 "source": "mystery",
@@ -6489,7 +6261,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' with a present result (we can't find it) → perfecto.",
-"id": 198
+"id": 191
 },
 {
 "source": "mystery",
@@ -6521,7 +6293,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' plus 'cuando llegó' shows an earlier past action → pluscuamperfecto.",
-"id": 199
+"id": 192
 },
 {
 "source": "memoir",
@@ -6553,7 +6325,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Antes de casarse' refers to a time before another past moment → pluscuamperfecto.",
-"id": 200
+"id": 193
 },
 {
 "source": "fairy tale",
@@ -6585,7 +6357,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' and 'cuando llegó' mark an earlier action → pluscuamperfecto.",
-"id": 201
+"id": 194
 },
 {
 "source": "short story",
@@ -6617,7 +6389,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "The leaving happened before the past moment of not entering → pluscuamperfecto.",
-"id": 202
+"id": 195
 },
 {
 "source": "joke",
@@ -6649,7 +6421,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' plus 'cuando llegué' → the start happened earlier → pluscuamperfecto.",
-"id": 203
+"id": 196
 },
 {
 "source": "legend",
@@ -6681,39 +6453,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' and 'cuando volvieron' → earlier action → pluscuamperfecto.",
-"id": 204
-},
-{
-"source": "memoir",
-"text": "Yo ya ___ la carta cuando mi hermana me dijo que no la enviara.",
-"infinitive": "escribir",
-"english": "I had already written the letter when my sister told me not to send it.",
-"answers": [
-{
-"form": "había escrito",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"distractors": [
-{
-"form": "escribí",
-"tense": "pretérito indefinido"
-},
-{
-"form": "escribía",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "he escrito",
-"tense": "pretérito perfecto"
-},
-{
-"form": "habías escrito",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"explanation": "'Ya' plus a later past event (me dijo) → pluscuamperfecto.",
-"id": 205
+"id": 197
 },
 {
 "source": "mystery",
@@ -6745,7 +6485,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' plus 'cuando llegó' → earlier action → pluscuamperfecto.",
-"id": 206
+"id": 198
 },
 {
 "source": "travel blog",
@@ -6777,7 +6517,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El sábado pasado' marks a finished event -> indefinido.",
-"id": 207
+"id": 199
 },
 {
 "source": "hotel review",
@@ -6809,7 +6549,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Anoche' and a specific time -> a single finished event -> indefinido.",
-"id": 208
+"id": 200
 },
 {
 "source": "product review",
@@ -6841,7 +6581,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'La semana pasada' is a finished time period -> indefinido.",
-"id": 209
+"id": 201
 },
 {
 "source": "work email",
@@ -6873,7 +6613,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ayer' is a finished past time -> indefinido.",
-"id": 210
+"id": 202
 },
 {
 "source": "complaint",
@@ -6905,7 +6645,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El martes pasado' gives a finished moment -> indefinido.",
-"id": 211
+"id": 203
 },
 {
 "source": "incident report",
@@ -6937,7 +6677,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'A las 10:15' is a specific point in the past -> indefinido.",
-"id": 212
+"id": 204
 },
 {
 "source": "school report",
@@ -6969,7 +6709,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'En 1969' is a specific past date -> indefinido.",
-"id": 213
+"id": 205
 },
 {
 "source": "recipe",
@@ -7001,7 +6741,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Primero... después' narrates a sequence of finished actions -> indefinido.",
-"id": 214
+"id": 206
 },
 {
 "source": "job interview",
@@ -7033,7 +6773,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A single completed action in a finished period, with a result -> indefinido.",
-"id": 215
+"id": 207
 },
 {
 "source": "forum post",
@@ -7069,7 +6809,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hace dos semanas' places a finished event in the past -> indefinido.",
-"id": 216
+"id": 208
 },
 {
 "source": "gym diary",
@@ -7101,7 +6841,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ayer' marks a finished event -> indefinido.",
-"id": 217
+"id": 209
 },
 {
 "source": "travel blog",
@@ -7133,7 +6873,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'De repente' signals a sudden finished event -> indefinido.",
-"id": 218
+"id": 210
 },
 {
 "source": "hotel review",
@@ -7165,7 +6905,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "A chain of completed actions ('nos explicó') -> indefinido.",
-"id": 219
+"id": 211
 },
 {
 "source": "work email",
@@ -7201,7 +6941,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El lunes pasado' is a finished time -> indefinido.",
-"id": 220
+"id": 212
 },
 {
 "source": "forum post",
@@ -7233,7 +6973,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'El mes pasado' plus 'por primera vez' -> a finished event -> indefinido.",
-"id": 221
+"id": 213
 },
 {
 "source": "travel blog",
@@ -7269,7 +7009,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cuando éramos pequeños' and 'todos los veranos' -> habitual past -> imperfecto.",
-"id": 222
+"id": 214
 },
 {
 "source": "hotel review",
@@ -7301,7 +7041,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Description of the scene in the past -> imperfecto.",
-"id": 223
+"id": 215
 },
 {
 "source": "product review",
@@ -7337,7 +7077,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Mientras' marks an ongoing action interrupted by another -> imperfecto.",
-"id": 224
+"id": 216
 },
 {
 "source": "work email",
@@ -7373,7 +7113,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todos los días' = habitual action in the past -> imperfecto.",
-"id": 225
+"id": 217
 },
 {
 "source": "complaint",
@@ -7405,7 +7145,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todos los días' and 'siempre' -> repeated past action -> imperfecto.",
-"id": 226
+"id": 218
 },
 {
 "source": "incident report",
@@ -7441,7 +7181,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Ongoing background action when another event happened -> imperfecto.",
-"id": 227
+"id": 219
 },
 {
 "source": "school report",
@@ -7473,7 +7213,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'De niño' and 'todos los días' -> habit in the past -> imperfecto.",
-"id": 228
+"id": 220
 },
 {
 "source": "recipe",
@@ -7505,7 +7245,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Mientras' marks an ongoing background action -> imperfecto.",
-"id": 229
+"id": 221
 },
 {
 "source": "job interview",
@@ -7541,7 +7281,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Siempre' shows a repeated habit in the past -> imperfecto.",
-"id": 230
+"id": 222
 },
 {
 "source": "forum post",
@@ -7577,7 +7317,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cuando era estudiante' describes a past situation -> imperfecto.",
-"id": 231
+"id": 223
 },
 {
 "source": "gym diary",
@@ -7613,7 +7353,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Antes de empezar' and 'todas las tardes' -> habitual state -> imperfecto.",
-"id": 232
+"id": 224
 },
 {
 "source": "travel blog",
@@ -7645,7 +7385,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Weather as background description -> imperfecto.",
-"id": 233
+"id": 225
 },
 {
 "source": "school report",
@@ -7681,7 +7421,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Normalmente' describes a habit in the past -> imperfecto.",
-"id": 234
+"id": 226
 },
 {
 "source": "hotel review",
@@ -7717,7 +7457,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Recurring situation ('por las noches') described in the past -> imperfecto.",
-"id": 235
+"id": 227
 },
 {
 "source": "customer review",
@@ -7749,43 +7489,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Cuando era niña' and 'cada noche' -> habit -> imperfecto.",
-"id": 236
-},
-{
-"source": "gym diary",
-"text": "Esta mañana me ___ muy temprano para ir al gimnasio.",
-"infinitive": "levantar",
-"english": "This morning I got up very early to go to the gym.",
-"answers": [
-{
-"form": "levanté",
-"tense": "pretérito indefinido"
-},
-{
-"form": "he levantado",
-"tense": "pretérito perfecto"
-}
-],
-"distractors": [
-{
-"form": "levantaba",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "había levantado",
-"tense": "pretérito pluscuamperfecto"
-},
-{
-"form": "levantaré",
-"tense": "futuro"
-},
-{
-"form": "hemos levantado",
-"tense": "pretérito perfecto"
-}
-],
-"explanation": "'Esta mañana' can take either indefinido or perfecto.",
-"id": 237
+"id": 228
 },
 {
 "source": "travel blog",
@@ -7817,7 +7521,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' links to the present -> perfecto.",
-"id": 238
+"id": 229
 },
 {
 "source": "hotel review",
@@ -7849,7 +7553,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Nunca' in life experience up to now -> perfecto.",
-"id": 239
+"id": 230
 },
 {
 "source": "product review",
@@ -7881,7 +7585,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Todavía no' and a period reaching now -> perfecto.",
-"id": 240
+"id": 231
 },
 {
 "source": "work email",
@@ -7913,7 +7617,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Esta mañana' with present relevance ('ya está') -> perfecto.",
-"id": 241
+"id": 232
 },
 {
 "source": "complaint",
@@ -7945,7 +7649,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Es la tercera vez que' + 'ha resuelto' links to the present -> perfecto.",
-"id": 242
+"id": 233
 },
 {
 "source": "incident report",
@@ -7977,7 +7681,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta ahora' covers up to the present -> perfecto.",
-"id": 243
+"id": 234
 },
 {
 "source": "school report",
@@ -8009,7 +7713,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Aún no las hemos ordenado' shows present relevance -> perfecto.",
-"id": 244
+"id": 235
 },
 {
 "source": "gym diary",
@@ -8041,7 +7745,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Este mes' is an unfinished period -> perfecto.",
-"id": 245
+"id": 236
 },
 {
 "source": "forum post",
@@ -8073,7 +7777,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' in a question about now -> perfecto.",
-"id": 246
+"id": 237
 },
 {
 "source": "job interview",
@@ -8105,7 +7809,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hasta hoy' includes the present -> perfecto.",
-"id": 247
+"id": 238
 },
 {
 "source": "gym diary",
@@ -8141,39 +7845,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Hoy' with present relevance; both perfecto and indefinido are used.",
-"id": 248
-},
-{
-"source": "travel blog",
-"text": "Cuando llegamos a la estación, el tren ya ___.",
-"infinitive": "salir",
-"english": "When we got to the station, the train had already left.",
-"answers": [
-{
-"form": "había salido",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"distractors": [
-{
-"form": "salía",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "ha salido",
-"tense": "pretérito perfecto"
-},
-{
-"form": "habían salido",
-"tense": "pretérito pluscuamperfecto"
-},
-{
-"form": "saldrá",
-"tense": "futuro"
-}
-],
-"explanation": "'Ya' + 'cuando llegamos' -> earlier past action -> pluscuamperfecto.",
-"id": 249
+"id": 239
 },
 {
 "source": "hotel review",
@@ -8205,39 +7877,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "Action before 'cuando entramos' -> pluscuamperfecto.",
-"id": 250
-},
-{
-"source": "incident report",
-"text": "Cuando llegó la policía, los ladrones ya se ___.",
-"infinitive": "ir",
-"english": "When the police arrived, the thieves had already left.",
-"answers": [
-{
-"form": "habían ido",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"distractors": [
-{
-"form": "iban",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "han ido",
-"tense": "pretérito perfecto"
-},
-{
-"form": "había ido",
-"tense": "pretérito pluscuamperfecto"
-},
-{
-"form": "irán",
-"tense": "futuro"
-}
-],
-"explanation": "'Ya' + 'cuando llegó' -> earlier past action -> pluscuamperfecto.",
-"id": 251
+"id": 240
 },
 {
 "source": "job interview",
@@ -8269,39 +7909,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Antes de entrar' + 'nunca' -> before a past point -> pluscuamperfecto.",
-"id": 252
-},
-{
-"source": "complaint",
-"text": "Cuando abrí el paquete, vi que alguien ya lo ___.",
-"infinitive": "abrir",
-"english": "When I opened the package, I saw that someone had already opened it.",
-"answers": [
-{
-"form": "había abierto",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"distractors": [
-{
-"form": "abría",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "ha abierto",
-"tense": "pretérito perfecto"
-},
-{
-"form": "habían abierto",
-"tense": "pretérito pluscuamperfecto"
-},
-{
-"form": "abrirá",
-"tense": "futuro"
-}
-],
-"explanation": "'Ya' + 'cuando abrí' -> earlier past action -> pluscuamperfecto.",
-"id": 253
+"id": 241
 },
 {
 "source": "school report",
@@ -8333,7 +7941,7 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Antes de la excursión' + 'ya' -> earlier past action -> pluscuamperfecto.",
-"id": 254
+"id": 242
 },
 {
 "source": "forum post",
@@ -8365,38 +7973,6 @@ window.SENTENCES = [
 }
 ],
 "explanation": "'Ya' + 'cuando empecé' -> earlier past action -> pluscuamperfecto.",
-"id": 255
-},
-{
-"source": "work email",
-"text": "Cuando recibí su correo, yo ya ___ la oferta de otra empresa.",
-"infinitive": "aceptar",
-"english": "When I received your email, I had already accepted another company's offer.",
-"answers": [
-{
-"form": "había aceptado",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"distractors": [
-{
-"form": "acepté",
-"tense": "pretérito indefinido"
-},
-{
-"form": "aceptaba",
-"tense": "pretérito imperfecto"
-},
-{
-"form": "he aceptado",
-"tense": "pretérito perfecto"
-},
-{
-"form": "habías aceptado",
-"tense": "pretérito pluscuamperfecto"
-}
-],
-"explanation": "'Ya' + 'cuando recibí' -> earlier past action -> pluscuamperfecto.",
-"id": 256
+"id": 243
 }
 ];
