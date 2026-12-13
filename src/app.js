@@ -218,6 +218,8 @@ function syncSection(body) {
     };
     const email = field('Email', 'sync-email', { type: 'text', name: 'username', autocomplete: 'username', autocapitalize: 'none', spellcheck: false });
     email.inputMode = 'email'; email.setAttribute('autocorrect', 'off');
+    const emailKey = (CFG.key || 'pasado.v1') + '.email';             // remembered (not a secret) so only the password needs filling
+    try { email.value = window.localStorage.getItem(emailKey) || ''; } catch { /* private mode */ }
     const pw = field('Password', 'sync-password', { type: 'password', name: 'password', autocomplete: 'current-password', minLength: 8 });
     const submit = button('Sign in', () => {}); submit.type = 'submit'; submit.id = 'sync-signin';
     const mode = button('Create an account instead', () => {}, 'secondary'); mode.id = 'sync-mode';
@@ -228,7 +230,7 @@ function syncSection(body) {
     };
     form.onsubmit = async e => {
       e.preventDefault(); note.textContent = '';
-      try { const r = await (creating ? sync.signUp : sync.signIn)(email.value, pw.value); if (r && r.confirm) note.textContent = r.message; } catch (err) { note.textContent = err.message; }
+      try { const r = await (creating ? sync.signUp : sync.signIn)(email.value, pw.value); if (r && r.confirm) note.textContent = r.message; else try { window.localStorage.setItem(emailKey, email.value.trim()); } catch { /* ignore */ } } catch (err) { note.textContent = err.message; }
     };
     form.append(submit, mode, note); box.append(form);
   };

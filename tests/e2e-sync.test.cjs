@@ -109,3 +109,11 @@ test('unconfigured app (the default): no request to any supabase host, no Sync s
   assert.deepEqual((await attempts(page)).length, 1); assert.deepEqual(await page.evaluate(k => JSON.parse(localStorage.getItem(k)).sync.outbox, KEY), {}, 'outbox not used without sync');
   assert.equal(await page.evaluate(() => Object.keys(localStorage).filter(k => /auth|sync/.test(k)).length), 0);
 });
+
+test('the email is remembered after signing in, so after sign-out only the password needs filling', async t => {
+  const fake = createFake({ url: 'https://fake-project.supabase.co' });
+  const { page } = await open(t, fake);
+  await signIn(page, 'me@example.com');
+  await page.click('#sheet-body button:has-text("Sign out")'); await page.waitForSelector('#sync-email');
+  assert.equal(await page.inputValue('#sync-email'), 'me@example.com');
+});
