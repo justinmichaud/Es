@@ -60,6 +60,21 @@
     <div id="history-body"></div>
   </div>
 </div>
+<div id="signin" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="signin-title">
+  <div class="sheet-inner">
+    <div class="sheet-head"><b id="signin-title">Sign in</b><button id="signin-close" type="button" class="link">Cancel</button></div>
+    <!-- Static, standard login form (the only password form on the page) so password managers recognise it: docs/login-autofill.md -->
+    <form id="sync-form" method="post" action="#" autocomplete="on">
+      <label class="fld" for="sync-email">Email</label>
+      <input id="sync-email" name="username" type="email" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false">
+      <label class="fld" for="sync-password">Password</label>
+      <input id="sync-password" name="password" type="password" autocomplete="current-password">
+      <button id="sync-signin" type="submit" class="btn">Sign in</button>
+    </form>
+    <button id="sync-mode" type="button" class="btn secondary">Create an account instead</button>
+    <div id="sync-note" class="dim" role="status"></div>
+  </div>
+</div>
 <script>window.APP = { id: '', key: 'pasado.v1', supabase: { url: 'https://zxypanmcmgqiilvfieag.supabase.co', anonKey: 'sb_publishable_Z4l6tFi3mAPqkeNVCvhA0A_LeYHYIph' } };</script>   <!-- Sync is off until both are set: docs/supabase.md -->
 <script type="module" src="src/app.js"></script>
 </body>

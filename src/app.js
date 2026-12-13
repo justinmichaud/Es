@@ -15,7 +15,7 @@ const store = createStore(window.localStorage, CFG.key);
 // Optional cloud sync (window.APP.supabase = { url, anonKey }); inert, with no network calls and no UI, when not configured.
 const sync = createSync({ store, storage: window.localStorage, config: CFG.supabase, onStatus: s => syncUI && syncUI.update(s),
   onMerge: () => { if (!current) return; renderDue(); if (phase === 'idle') ask(); if (!el.history.hidden) renderHistory(); } });
-let syncUI = null;
+let syncUI = null, openSignin = () => {};
 let challenges = [], byId = new Map();   // challenges: [{id, title, items:[normalized]}]; byId: itemId -> {item, challenge}
 let current, item, phase, selected, shuffled, askedAt, lastKey, learnMore = false;
 const lastIdx = () => lastKey ? store.data.attempts.findIndex(a => a[0] === lastKey[0] && a[1] === lastKey[1]) : -1;   // a sync may have moved it
@@ -204,37 +204,35 @@ function syncSection(body) {
   const build = () => {
     box.textContent = '';
     const s = sync.status(), line = row('', ''); line.id = 'sync-status'; box.append(line);
-    const note = make('div', 'dim'); note.id = 'sync-note'; note.style.fontSize = '13px';
     syncUI = { update: st => { const [a, b] = syncText(st); line.firstChild.textContent = a; line.lastChild.textContent = b; if (st.signedIn !== s.signedIn) build(); } };
     syncUI.update(s);
     if (s.signedIn) { box.append(button('Sync now', () => sync.sync()), button('Sign out', () => sync.signOut())); return; }
-    // A plain login form (labels, username + password, ONE submit button) so password managers (iCloud Keychain, Bitwarden) recognise it.
-    // Create-account is a mode of the same form, not a second button.
-    let creating = false;
-    const form = make('form'); form.id = 'sync-form'; form.method = 'post'; form.action = '#'; form.autocomplete = 'on';
-    const field = (label, id, attrs) => {
-      const l = make('label', '', label); l.htmlFor = id; const i = make('input'); i.id = id; Object.assign(i, attrs); i.required = true;
-      l.style.display = 'block'; l.style.fontSize = '13px'; l.style.marginTop = '8px'; form.append(l, i); return i;
-    };
-    const email = field('Email', 'sync-email', { type: 'text', name: 'username', autocomplete: 'username', autocapitalize: 'none', spellcheck: false });
-    email.inputMode = 'email'; email.setAttribute('autocorrect', 'off');
-    const emailKey = (CFG.key || 'pasado.v1') + '.email';             // remembered (not a secret) so only the password needs filling
-    try { email.value = window.localStorage.getItem(emailKey) || ''; } catch { /* private mode */ }
-    const pw = field('Password', 'sync-password', { type: 'password', name: 'password', autocomplete: 'current-password', minLength: 8 });
-    const submit = button('Sign in', () => {}); submit.type = 'submit'; submit.id = 'sync-signin';
-    const mode = button('Create an account instead', () => {}, 'secondary'); mode.id = 'sync-mode';
-    mode.onclick = () => {
-      creating = !creating; note.textContent = '';
-      pw.autocomplete = creating ? 'new-password' : 'current-password';
-      submit.textContent = creating ? 'Create account' : 'Sign in'; mode.textContent = creating ? 'I already have an account' : 'Create an account instead';
-    };
-    form.onsubmit = async e => {
-      e.preventDefault(); note.textContent = '';
-      try { const r = await (creating ? sync.signUp : sync.signIn)(email.value, pw.value); if (r && r.confirm) note.textContent = r.message; else try { window.localStorage.setItem(emailKey, email.value.trim()); } catch { /* ignore */ } } catch (err) { note.textContent = err.message; }
-    };
-    form.append(submit, mode, note); box.append(form);
+    box.append(button('Sign in', openSignin));
   };
   build();
+}
+// The login form is static markup in index.html (a separate sheet, the only password form on the page); here we only wire it.
+// Create-account is a mode of the same form. The email is never remembered by the app; password managers fill it.
+const signinEl = $('signin');
+if (!sync.enabled) signinEl.remove();                                 // no sync = no password form at all
+else {
+  const form = $('sync-form'), email = $('sync-email'), pw = $('sync-password'), submit = $('sync-signin'), mode = $('sync-mode'), note = $('sync-note');
+  let creating = false;
+  const setMode = c => {
+    creating = c; note.textContent = '';
+    pw.autocomplete = c ? 'new-password' : 'current-password';
+    submit.textContent = $('signin-title').textContent = c ? 'Create account' : 'Sign in'; mode.textContent = c ? 'I already have an account' : 'Create an account instead';
+  };
+  mode.onclick = () => setMode(!creating);
+  $('signin-close').onclick = () => { signinEl.hidden = true; };
+  form.onsubmit = async e => {
+    e.preventDefault(); note.textContent = '';
+    try {
+      const r = await (creating ? sync.signUp : sync.signIn)(email.value, pw.value);
+      if (r && r.confirm) note.textContent = r.message; else { pw.value = ''; signinEl.hidden = true; }
+    } catch (err) { note.textContent = err.message; }
+  };
+  openSignin = () => { setMode(false); email.value = pw.value = ''; signinEl.hidden = false; };
 }
 el['due-btn'].onclick = openSheet; el['sheet-close'].onclick = closeSheet;
 el.sheet.onclick = e => { if (e.target === el.sheet) closeSheet(); };

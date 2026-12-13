@@ -23,7 +23,7 @@ Passwords are sent only to your Supabase project over HTTPS (`/auth/v1/token?gra
 
 ## What leaves the device
 
-Only the attempt log and the selected challenge, tied to your account: per attempt `item_id` (a number), `ts` (when), `result` (0 wrong, 1 right, 2 right-but-misspelled), `secs` (seconds taken), plus `deleted` and edit/sync timestamps; and per app the challenge id. **No sentences, answers, or other content.** Your email and (hashed) password are held by Supabase Auth. Auth tokens are kept in `localStorage` under `<store key>.auth` and are not part of backups.
+Only the attempt log and the selected challenge, tied to your account: per attempt `item_id` (a number), `ts` (when), `result` (0 wrong, 1 right, 2 right-but-misspelled), `secs` (seconds taken), plus `deleted` and edit/sync timestamps; and per app the challenge id. **No sentences, answers, or other content.** Your email and (hashed) password are held by Supabase Auth. Auth tokens are kept in `localStorage` under the single shared key `pasado.auth` (see "One session for both apps") and are not part of backups. The email is stored only inside that token record (so the sheet can say "Signed in as ..."; it is used for nothing else); the app does not remember it anywhere else, and the sign-in form is never prefilled by the app.
 
 ## How it works
 
@@ -39,6 +39,14 @@ Only the attempt log and the selected challenge, tied to your account: per attem
 * **Import replaces local data and propagates:** every imported attempt is queued as a fresh edit, so it overrides the cloud copy of the same attempt and uploads. Cloud attempts that are *not* in the backup: after import the app asks. **OK** tombstones them (cloud = backup exactly; other devices follow). **Cancel** keeps them and they merge back into this device on the next sync (the next sync re-reads the whole cloud).
 * **Reset all progress** asks the same question for the cloud copy. If you decline, or the cloud cannot be reached, it syncs back to the device.
 
+## One session for both apps
+
+The root (Spanish) and `fr/` apps are the same origin, so they share `localStorage`. The session (access + refresh token, user id, email for display) lives in ONE record, `pasado.auth`, independent of the per-app progress keys (`pasado.v1`, `pasado.fr.v1`) and the per-app outbox, which are unchanged. Sign in once in either app and the other is signed in; signing out in one signs out both (the progress stays on the device). An older per-app `<key>.auth` record is migrated automatically.
+
+* The record in storage is the truth: every sync re-reads it, so a sign-in, sign-out or token rotation done by the other app is picked up. Before refreshing, the app re-reads the record and adopts a newer one rather than refreshing with a stale token; one refresh at a time per page. If the server rejects a refresh token that the other app has meanwhile rotated, that is not treated as a sign-out.
+* "Log in only once": the refresh token is used automatically when the access token (1 h by default) expires, also after days offline. A **network error or 5xx/429 while refreshing never signs you out** (status "Offline"/"Sync problem", retried); only an explicit 400/401/403 rejection of the refresh token does. The app also asks the browser for persistent storage (`navigator.storage.persist()`), best effort. Remaining ways to be asked again: Supabase session limits (Authentication, Sessions: no time-box or inactivity timeout by default on the free plan; leave them off), rotating the JWT secret, or iOS evicting the home-screen app's storage.
+* The sign-in form is static markup (`#signin` in `index.html` and `fr/index.html`), see `docs/login-autofill.md`.
+
 ## Row Level Security (why the public anon key is safe)
 
 The anon key is in the page and is public by design. What protects data is RLS: both tables have it enabled, the `anon` role has no privileges, and `authenticated` users get select/insert/update policies that require `user_id = auth.uid()` (`user_id` defaults to `auth.uid()` and cannot be forged: a mismatched value fails the `with check`). There is no delete policy or grant; deletes are tombstones. **Never disable RLS** and never put the `service_role` key in the page.
@@ -52,7 +60,7 @@ Anon key: Project Settings, API, JWT settings, regenerate/rotate the JWT secret 
 * Free-tier projects **pause after about a week of inactivity**; while paused, sync fails silently and the app keeps working locally. Restore the project in the dashboard and the outbox uploads.
 * A history of tens of thousands of attempts is fine (about 100 bytes a row; 1,000 per page, 500 per upload).
 * Free tier: 500 MB database, plenty for this.
-* iOS: the first app launch after a long idle may refresh an expired token; the refresh token lives in `localStorage`, which iOS can evict if the app is unused for weeks (you would just sign in again; progress is in the cloud).
+* iOS: the first app launch after a long idle may refresh an expired token; the refresh token lives in `localStorage` (shared by both apps), which iOS can evict if the app is unused for weeks (you would just sign in again; progress is in the cloud).
 
 ## If something fails
 

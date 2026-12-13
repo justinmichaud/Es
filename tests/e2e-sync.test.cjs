@@ -16,7 +16,7 @@ async function open(t, fake, { context, expectedErrors = false } = {}) {
   // the fake server's, or an empty one (= the app with sync not configured).
   const cfg = fake ? `supabase: { url: '${fake.url}', anonKey: '${fake.anonKey}', debounceMs: 100 }` : "supabase: { url: '', anonKey: '' }";
   if (fake) await context.route(fake.url + '/**', fake.route);
-  await context.route(server.url, async route => {
+  await context.route(u => u.href === server.url || u.href === server.url + 'fr/', async route => {
     const res = await route.fetch(); const body = (await res.text()).replace(/supabase: \{[^}]*\}/, cfg);
     await route.fulfill({ response: res, body });
   });
@@ -33,8 +33,9 @@ async function answerOne(page) {                      // reveal, pick the first 
   await page.click('#action'); await page.waitForSelector('#feedback:not([hidden])');
 }
 async function signIn(page, email, { create = true } = {}) {
-  await page.click('#due-btn'); await page.waitForSelector('#sync-email');
+  await page.click('#due-btn'); await page.click('#sync-box button:has-text("Sign in")'); await page.waitForSelector('#sync-email', { state: 'visible' });
   await page.fill('#sync-email', email); await page.fill('#sync-password', PASSWORD); if (create) await page.click('#sync-mode'); await page.click('#sync-signin');
+  await page.waitForSelector('#signin', { state: 'hidden' });
   await page.waitForFunction(() => /Signed in as/.test(document.getElementById('sync-status').textContent));
 }
 const until = async (fn, ms = 5000) => { const end = Date.now() + ms; for (;;) { const v = await fn(); if (v) return v; if (Date.now() > end) assert.fail('condition not met in time'); await new Promise(r => setTimeout(r, 50)); } };
@@ -74,27 +75,42 @@ test('answers made offline upload when "Sync now" runs online; the page itself n
   await until(async () => /Up to date/.test(await page.textContent('#sync-status')));
 });
 
-test('sign-in form: password field is a real form with autofill hints; wrong password and confirm-email messages show', async t => {
+test('sign-in form: static standard login markup for password managers; wrong password and confirm-email messages show', async t => {
   const fake = createFake({ url: 'https://fake-project.supabase.co' }); fake.autoconfirm = false;
   const { page } = await open(t, fake, { expectedErrors: true });   // the browser logs rejected (400) auth calls
-  await page.click('#due-btn'); await page.waitForSelector('#sync-form');
-  assert.deepEqual(await page.evaluate(() => { const e = document.getElementById('sync-email'), p = document.getElementById('sync-password');
-    return [e.form === p.form, e.type, e.autocomplete, p.type, p.autocomplete, p.form.tagName]; }), [true, 'text', 'username', 'password', 'current-password', 'FORM']);
-  await page.fill('#sync-email', 'new@example.com'); await page.click('#sync-mode'); await page.fill('#sync-password', PASSWORD); await page.click('#sync-signin');
+  // The form is in the served HTML (not built by JS) and is the only password form on the page.
+  const html = await (await fetch(server.url)).text(); assert.match(html, /<form id="sync-form"[^>]*method="post"/);
+  assert.deepEqual(await page.evaluate(() => {
+    const f = document.getElementById('sync-form'), e = document.getElementById('sync-email'), p = document.getElementById('sync-password');
+    const inputs = [...f.elements], label = i => document.querySelector(`label[for="${i.id}"]`);
+    return { forms: document.forms.length, pw: document.querySelectorAll('input[type=password]').length, inForm: e.form === f && p.form === f,
+      fields: inputs.map(i => i.tagName + ':' + (i.type || '')), buttons: f.querySelectorAll('button').length,
+      order: e.compareDocumentPosition(p) === Node.DOCUMENT_POSITION_FOLLOWING && inputs.indexOf(p) === inputs.indexOf(e) + 1,
+      labels: [label(e).textContent, label(p).textContent], names: [e.name, p.name], ac: [e.autocomplete, p.autocomplete], types: [e.type, p.type],
+      modeInsideForm: f.contains(document.getElementById('sync-mode')), insideDialog: !!f.closest('[role=dialog]') };
+  }), { forms: 1, pw: 1, inForm: true, fields: ['INPUT:email', 'INPUT:password', 'BUTTON:submit'], buttons: 1, order: true, labels: ['Email', 'Password'],
+    names: ['username', 'password'], ac: ['username', 'current-password'], types: ['email', 'password'], modeInsideForm: false, insideDialog: true });
+  await page.click('#due-btn'); await page.click('#sync-box button:has-text("Sign in")'); await page.waitForSelector('#sync-email', { state: 'visible' });
+  assert.equal(await page.inputValue('#sync-email'), '', 'the app never prefills (or remembers) the email');
+  await page.fill('#sync-email', 'new@example.com'); await page.click('#sync-mode');
+  assert.equal(await page.getAttribute('#sync-password', 'autocomplete'), 'new-password');
+  await page.fill('#sync-password', PASSWORD); await page.click('#sync-signin');
   await until(async () => /Check your email to confirm, then sign in\./.test(await page.textContent('#sync-note')));
   await page.click('#sync-mode'); assert.equal(await page.textContent('#sync-signin'), 'Sign in');   // back to sign-in mode
-  await page.fill('#sync-password', 'wrong password'); await page.click('#sync-signin');
+  assert.equal(await page.getAttribute('#sync-password', 'autocomplete'), 'current-password');
+  await page.fill('#sync-email', 'new@example.com'); await page.fill('#sync-password', 'wrong password'); await page.click('#sync-signin');
   await until(async () => /Confirm your email|Wrong email or password/.test(await page.textContent('#sync-note')));
   fake.confirm('new@example.com'); await page.fill('#sync-password', 'wrong password'); await page.click('#sync-signin');
   await until(async () => /Wrong email or password/.test(await page.textContent('#sync-note')));
   await page.fill('#sync-password', PASSWORD); await page.click('#sync-signin');
+  await page.waitForSelector('#signin', { state: 'hidden' });
   await page.waitForFunction(() => /Signed in as new@example.com/.test(document.getElementById('sync-status').textContent));
 });
 
 test('signing out stops all sync traffic but keeps local progress', async t => {
   const fake = createFake({ url: 'https://fake-project.supabase.co' });
   const { page } = await open(t, fake);
-  await signIn(page, 's@example.com'); await page.click('#sheet-body button:has-text("Sign out")'); await page.waitForSelector('#sync-email');
+  await signIn(page, 's@example.com'); await page.click('#sheet-body button:has-text("Sign out")'); await page.waitForSelector('#sync-box button:has-text("Sign in")');
   await page.click('#sheet-close'); const n = fake.calls.length; await answerOne(page);
   await new Promise(r => setTimeout(r, 400)); assert.equal(fake.calls.length, n); assert.equal((await attempts(page)).length, 1);
 });
@@ -110,10 +126,33 @@ test('unconfigured app (the default): no request to any supabase host, no Sync s
   assert.equal(await page.evaluate(() => Object.keys(localStorage).filter(k => /auth|sync/.test(k)).length), 0);
 });
 
-test('the email is remembered after signing in, so after sign-out only the password needs filling', async t => {
+test('no email is remembered outside the auth record; the sign-in form is empty again after sign-out', async t => {
   const fake = createFake({ url: 'https://fake-project.supabase.co' });
   const { page } = await open(t, fake);
   await signIn(page, 'me@example.com');
-  await page.click('#sheet-body button:has-text("Sign out")'); await page.waitForSelector('#sync-email');
-  assert.equal(await page.inputValue('#sync-email'), 'me@example.com');
+  await page.click('#sheet-body button:has-text("Sign out")'); await page.click('#sync-box button:has-text("Sign in")'); await page.waitForSelector('#sync-email', { state: 'visible' });
+  assert.equal(await page.inputValue('#sync-email'), '');
+  assert.deepEqual(await page.evaluate(() => Object.keys(localStorage).filter(k => /email/i.test(k) || (!/auth/.test(k) && /me@example/.test(localStorage.getItem(k))))), []);
+});
+
+test('log in once for both apps (same origin): signed in the root app, the fr app is already signed in; reload keeps the session', async t => {
+  const fake = createFake({ url: 'https://fake-project.supabase.co' });
+  const { page, context } = await open(t, fake);
+  await signIn(page, 'both@example.com'); await page.click('#sheet-close');
+  assert.equal(await page.evaluate(() => Object.keys(localStorage).filter(k => /auth/.test(k)).join()), 'pasado.auth');
+  await page.reload(); await page.waitForSelector('#sentence:not(:empty)'); await page.click('#due-btn');
+  await page.waitForFunction(() => /Signed in as both@example.com/.test(document.getElementById('sync-status').textContent));
+  const fr = await context.newPage(); fr.on('pageerror', e => assert.fail(e.message));
+  await fr.goto(server.url + 'fr/'); await fr.waitForSelector('#sentence:not(:empty)'); await fr.click('#due-btn');
+  await fr.waitForFunction(() => /Signed in as both@example.com/.test(document.getElementById('sync-status').textContent));
+  assert.equal(await fr.locator('#sync-box button:has-text("Sign in")').count(), 0, 'no second sign-in needed');
+  assert.equal(fake.users.size, 1);
+  await fr.click('#sheet-close'); await fr.click('#action'); await fr.waitForSelector('#options .opt'); await fr.locator('#options .opt').first().click();
+  await fr.click('#action'); await fr.waitForSelector('#feedback:not([hidden])');
+  await until(() => fake.rows('pasado.fr.v1').length === 1); assert.equal(fake.rows(KEY).length, 0);
+});
+
+test('unconfigured app has no password form at all', async t => {
+  const { page } = await open(t);
+  assert.equal(await page.locator('input[type=password], #signin, #sync-form').count(), 0);
 });
