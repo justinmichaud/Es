@@ -2,467 +2,467 @@
  {
   "id": 21101,
   "book": "A1 · Common words 2",
-  "term": "aider",
-  "pos": "verb",
-  "en": "to help",
+  "term": "Aidez-moi, s'il vous plaît !",
+  "pos": "sentence",
+  "en": "Help me, please!",
   "distractors": [
-   "to give",
-   "to ask",
-   "to explain"
+   "Call me, please!",
+   "Wait for me, please!",
+   "Listen to me, please!"
   ],
-  "example": "Vous pouvez m'aider, s'il vous plaît ?",
-  "example_en": "Can you help me, please?",
-  "note": "≈ ayudar."
+  "example": "Je peux vous aider ?",
+  "example_en": "Can I help you?",
+  "note": "≈ ayudar. Key word: aidez (aider)."
  },
  {
   "id": 21102,
   "book": "A1 · Common words 2",
-  "term": "comprendre",
-  "pos": "verb",
-  "en": "to understand",
+  "term": "Je ne comprends pas.",
+  "pos": "sentence",
+  "en": "I do not understand.",
   "distractors": [
-   "to learn",
-   "to speak",
-   "to ask"
+   "I do not speak.",
+   "I do not know.",
+   "I do not answer."
   ],
-  "example": "Je ne comprends pas.",
-  "example_en": "I do not understand.",
-  "note": "≈ comprender."
+  "example": "Vous comprenez le français ?",
+  "example_en": "Do you understand French?",
+  "note": "≈ comprender. Key word: comprends (comprendre)."
  },
  {
   "id": 21103,
   "book": "A1 · Common words 2",
-  "term": "connaître",
-  "pos": "verb",
-  "en": "to know (a person or place)",
+  "term": "Tu connais Paris ?",
+  "pos": "sentence",
+  "en": "Do you know Paris?",
   "distractors": [
-   "to learn",
-   "to ask",
-   "to find"
+   "Do you visit Paris?",
+   "Do you like Paris?",
+   "Do you live in Paris?"
   ],
-  "example": "Tu connais Paris ?",
-  "example_en": "Do you know Paris?",
-  "note": "≈ conocer. French: connaître = conocer, savoir = saber."
+  "example": "Je connais ce restaurant.",
+  "example_en": "I know this restaurant.",
+  "note": "≈ conocer (people, places). For facts use 'savoir'. Key word: connais (connaître)."
  },
  {
   "id": 21104,
   "book": "A1 · Common words 2",
-  "term": "appeler",
-  "pos": "verb",
-  "en": "to call",
+  "term": "J'appelle un taxi.",
+  "pos": "sentence",
+  "en": "I am calling a taxi.",
   "distractors": [
-   "to ask",
-   "to answer",
-   "to tell"
+   "I am taking a taxi.",
+   "I am waiting for a taxi.",
+   "I am missing a taxi."
   ],
-  "example": "J'appelle un taxi.",
-  "example_en": "I call a taxi.",
-  "note": "≈ llamar. 'S'appeler' = to be called: je m'appelle Léa."
+  "example": "Il appelle sa mère.",
+  "example_en": "He calls his mother.",
+  "note": "≈ llamar. Key word: appelle (appeler)."
  },
  {
   "id": 21105,
   "book": "A1 · Common words 2",
-  "term": "demander",
-  "pos": "verb",
-  "en": "to ask (for)",
+  "term": "Je demande l'addition.",
+  "pos": "sentence",
+  "en": "I ask for the bill.",
   "distractors": [
-   "to answer",
-   "to give",
-   "to pay"
+   "I pay the bill.",
+   "I check the bill.",
+   "I give you the bill."
   ],
-  "example": "Je demande l'addition.",
-  "example_en": "I ask for the bill.",
-  "note": "FALSE FRIEND: Spanish 'demandar' = to sue; demander = pedir / preguntar."
+  "example": "Elle demande un verre d'eau.",
+  "example_en": "She asks for a glass of water.",
+  "note": "≈ pedir / preguntar. Key word: demande (demander)."
  },
  {
   "id": 21106,
   "book": "A1 · Common words 2",
-  "term": "répondre",
-  "pos": "verb",
-  "en": "to answer",
+  "term": "Je réponds à la question.",
+  "pos": "sentence",
+  "en": "I answer the question.",
   "distractors": [
-   "to ask",
-   "to repeat",
-   "to call"
+   "I ask the question.",
+   "I read the question.",
+   "I forget the question."
   ],
-  "example": "Je réponds à la question.",
-  "example_en": "I answer the question.",
-  "note": "≈ responder."
+  "example": "Il ne répond pas.",
+  "example_en": "He does not answer.",
+  "note": "≈ responder. Key word: réponds (répondre)."
  },
  {
   "id": 21107,
   "book": "A1 · Common words 2",
-  "term": "écouter",
-  "pos": "verb",
-  "en": "to listen (to)",
+  "term": "J'écoute de la musique.",
+  "pos": "sentence",
+  "en": "I listen to music.",
   "distractors": [
-   "to buy",
-   "to speak",
-   "to see"
+   "I play music.",
+   "I buy music.",
+   "I read music."
   ],
-  "example": "J'écoute de la musique en courant.",
-  "example_en": "I listen to music while running.",
-  "note": "≈ escuchar. No preposition: écouter la musique."
+  "example": "Écoutez, s'il vous plaît.",
+  "example_en": "Listen, please.",
+  "note": "≈ escuchar. No 'to' needed in French: j'écoute la musique. Key word: écoute (écouter)."
  },
  {
   "id": 21108,
   "book": "A1 · Common words 2",
-  "term": "écrire",
-  "pos": "verb",
-  "en": "to write",
+  "term": "J'écris une carte postale.",
+  "pos": "sentence",
+  "en": "I am writing a postcard.",
   "distractors": [
-   "to read",
-   "to speak",
-   "to draw"
+   "I am reading a postcard.",
+   "I am buying a postcard.",
+   "I am sending a postcard."
   ],
-  "example": "J'écris une carte postale.",
-  "example_en": "I am writing a postcard.",
-  "note": "≈ escribir."
+  "example": "Il écrit son nom.",
+  "example_en": "He writes his name.",
+  "note": "≈ escribir. Key word: écris (écrire)."
  },
  {
   "id": 21109,
   "book": "A1 · Common words 2",
-  "term": "lire",
-  "pos": "verb",
-  "en": "to read",
+  "term": "Je lis le menu.",
+  "pos": "sentence",
+  "en": "I read the menu.",
   "distractors": [
-   "to write",
-   "to say",
-   "to hear"
+   "I write the menu.",
+   "I take the menu.",
+   "I ask for the menu."
   ],
-  "example": "Je lis le menu.",
-  "example_en": "I read the menu.",
-  "note": "≈ leer."
+  "example": "Elle lit un livre.",
+  "example_en": "She reads a book.",
+  "note": "≈ leer. Key word: lis (lire)."
  },
  {
   "id": 21110,
   "book": "A1 · Common words 2",
-  "term": "jouer",
-  "pos": "verb",
-  "en": "to play",
+  "term": "Les enfants jouent dans le parc.",
+  "pos": "sentence",
+  "en": "The children play in the park.",
   "distractors": [
-   "to win",
-   "to run",
-   "to read"
+   "The children walk in the park.",
+   "The children work in the park.",
+   "The children sleep in the park."
   ],
-  "example": "Les enfants jouent dans le parc.",
-  "example_en": "The children play in the park.",
-  "note": "≈ jugar. Jouer au football = jugar al fútbol."
+  "example": "Il joue au football.",
+  "example_en": "He plays football.",
+  "note": "≈ jugar. Key word: jouent (jouer)."
  },
  {
   "id": 21111,
   "book": "A1 · Common words 2",
-  "term": "penser",
-  "pos": "verb",
-  "en": "to think",
+  "term": "Je pense à ma famille.",
+  "pos": "sentence",
+  "en": "I am thinking of my family.",
   "distractors": [
-   "to say",
-   "to know",
-   "to forget"
+   "I am calling my family.",
+   "I am visiting my family.",
+   "I am helping my family."
   ],
-  "example": "Je pense que c'est facile.",
-  "example_en": "I think that it is easy.",
-  "note": "≈ pensar."
+  "example": "Je pense à toi.",
+  "example_en": "I am thinking of you.",
+  "note": "≈ pensar. 'penser à' = to think of / about. Key word: pense (penser)."
  },
  {
   "id": 21112,
   "book": "A1 · Common words 2",
-  "term": "travailler",
-  "pos": "verb",
-  "en": "to work",
+  "term": "Je travaille à Madrid.",
+  "pos": "sentence",
+  "en": "I work in Madrid.",
   "distractors": [
-   "to run",
-   "to rest",
-   "to play"
+   "I live in Madrid.",
+   "I arrive in Madrid.",
+   "I stay in Madrid."
   ],
-  "example": "Je travaille à Madrid.",
-  "example_en": "I work in Madrid.",
-  "note": "≈ trabajar."
+  "example": "Elle travaille dans un restaurant.",
+  "example_en": "She works in a restaurant.",
+  "note": "≈ trabajar. Key word: travaille (travailler)."
  },
  {
   "id": 21113,
   "book": "A1 · Common words 2",
-  "term": "habiter",
-  "pos": "verb",
-  "en": "to live (in a place)",
+  "term": "Nous habitons près de la gare.",
+  "pos": "sentence",
+  "en": "We live near the station.",
   "distractors": [
-   "to visit",
-   "to stay",
-   "to arrive"
+   "We work near the station.",
+   "We wait near the station.",
+   "We arrive near the station."
   ],
-  "example": "J'habite à Madrid.",
-  "example_en": "I live in Madrid.",
-  "note": "≈ habitar. French habiter = vivir in a place. 'Vivre' is to be alive."
+  "example": "Il habite à Lyon.",
+  "example_en": "He lives in Lyon.",
+  "note": "≈ vivir (reside). Key word: habitons (habiter)."
  },
  {
   "id": 21114,
   "book": "A1 · Common words 2",
-  "term": "dormir",
-  "pos": "verb",
-  "en": "to sleep",
+  "term": "Le bébé dort.",
+  "pos": "sentence",
+  "en": "The baby is sleeping.",
   "distractors": [
-   "to eat",
-   "to wake up",
-   "to lie down"
+   "The baby is eating.",
+   "The baby is crying.",
+   "The baby is playing."
   ],
-  "example": "Je dors huit heures par nuit.",
-  "example_en": "I sleep eight hours a night.",
-  "note": "≈ dormir."
+  "example": "Je dors huit heures.",
+  "example_en": "I sleep eight hours.",
+  "note": "≈ dormir. Key word: dort (dormir)."
  },
  {
   "id": 21115,
   "book": "A1 · Common words 2",
-  "term": "se lever",
-  "pos": "verb",
-  "en": "to get up",
+  "term": "Je me lève à sept heures.",
+  "pos": "sentence",
+  "en": "I get up at seven o'clock.",
   "distractors": [
-   "to go to bed",
-   "to wash",
-   "to sit"
+   "I go to bed at seven o'clock.",
+   "I leave at seven o'clock.",
+   "I arrive at seven o'clock."
   ],
-  "example": "Je me lève à cinq heures.",
-  "example_en": "I get up at five o'clock.",
-  "note": "≈ levantarse. Reflexive verb: je me lève."
+  "example": "Je me lève tôt demain.",
+  "example_en": "I am getting up early tomorrow.",
+  "note": "≈ levantarse. Reflexive verb: je me lève, tu te lèves. Key word: me lève (se lever)."
  },
  {
   "id": 21116,
   "book": "A1 · Common words 2",
-  "term": "arriver",
-  "pos": "verb",
-  "en": "to arrive",
+  "term": "Nous arrivons à Paris demain.",
+  "pos": "sentence",
+  "en": "We arrive in Paris tomorrow.",
   "distractors": [
-   "to leave",
-   "to stay",
-   "to enter"
+   "We leave Paris tomorrow.",
+   "We visit Paris tomorrow.",
+   "We stay in Paris tomorrow."
   ],
-  "example": "Nous arrivons à Paris demain.",
-  "example_en": "We arrive in Paris tomorrow.",
-  "note": "≈ llegar (formal Spanish has 'arribar'). Arriver à = llegar a."
+  "example": "Le bus arrive.",
+  "example_en": "The bus is arriving.",
+  "note": "≈ llegar. Key word: arrivons (arriver)."
  },
  {
   "id": 21117,
   "book": "A1 · Common words 2",
-  "term": "partir",
-  "pos": "verb",
-  "en": "to leave / to depart",
+  "term": "Le train part à huit heures.",
+  "pos": "sentence",
+  "en": "The train leaves at eight o'clock.",
   "distractors": [
-   "to arrive",
-   "to stay",
-   "to enter"
+   "The train arrives at eight o'clock.",
+   "The train waits at eight o'clock.",
+   "The train comes back at eight o'clock."
   ],
-  "example": "Le train part à huit heures.",
-  "example_en": "The train leaves at eight o'clock.",
-  "note": "≈ partir. French: partir = salir / irse."
+  "example": "Je pars demain.",
+  "example_en": "I am leaving tomorrow.",
+  "note": "≈ partir / salir. Key word: part (partir)."
  },
  {
   "id": 21118,
   "book": "A1 · Common words 2",
-  "term": "rester",
-  "pos": "verb",
-  "en": "to stay / to remain",
+  "term": "Je reste à l'hôtel ce soir.",
+  "pos": "sentence",
+  "en": "I am staying at the hotel tonight.",
   "distractors": [
-   "to subtract",
-   "to leave",
-   "to return"
+   "I am leaving the hotel tonight.",
+   "I am going to the hotel tonight.",
+   "I am looking for the hotel tonight."
   ],
-  "example": "Je reste à l'hôtel ce soir.",
-  "example_en": "I stay at the hotel tonight.",
-  "note": "FALSE FRIEND: rester = quedarse, NOT 'restar' (to subtract = soustraire)."
+  "example": "Restez ici, s'il vous plaît.",
+  "example_en": "Stay here, please.",
+  "note": "≈ quedarse. Key word: reste (rester)."
  },
  {
   "id": 21119,
   "book": "A1 · Common words 2",
-  "term": "rentrer",
-  "pos": "verb",
-  "en": "to go back / to return home",
+  "term": "Nous rentrons à l'hôtel.",
+  "pos": "sentence",
+  "en": "We are going back to the hotel.",
   "distractors": [
-   "to go out",
-   "to wait",
-   "to stay"
+   "We are staying at the hotel.",
+   "We are leaving the hotel.",
+   "We are booking the hotel."
   ],
-  "example": "Nous rentrons à l'hôtel après le dîner.",
-  "example_en": "We go back to the hotel after dinner.",
-  "note": "≈ volver (a casa). Not 'entrar' (that is entrer): rentrer = go back in / go home."
+  "example": "Il rentre à la maison.",
+  "example_en": "He goes home.",
+  "note": "≈ volver (a casa). Key word: rentrons (rentrer)."
  },
  {
   "id": 21120,
   "book": "A1 · Common words 2",
-  "term": "entrer",
-  "pos": "verb",
-  "en": "to enter / to go in",
+  "term": "Entrez, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "Come in, please.",
   "distractors": [
-   "to go out",
-   "to return",
-   "to stay"
+   "Go out, please.",
+   "Sit down, please.",
+   "Wait here, please."
   ],
-  "example": "Entrez, s'il vous plaît.",
-  "example_en": "Come in, please.",
-  "note": "≈ entrar."
+  "example": "Nous entrons dans le musée.",
+  "example_en": "We go into the museum.",
+  "note": "≈ entrar. Key word: entrez (entrer)."
  },
  {
   "id": 21121,
   "book": "A1 · Common words 2",
-  "term": "sortir",
-  "pos": "verb",
-  "en": "to go out / to leave",
+  "term": "Nous sortons ce soir.",
+  "pos": "sentence",
+  "en": "We are going out tonight.",
   "distractors": [
-   "to enter",
-   "to return",
-   "to stay"
+   "We are staying in tonight.",
+   "We are arriving tonight.",
+   "We are coming back tonight."
   ],
-  "example": "Nous sortons ce soir.",
-  "example_en": "We are going out tonight.",
-  "note": "≈ salir."
+  "example": "Elle sort de la gare.",
+  "example_en": "She leaves the station.",
+  "note": "≈ salir. Key word: sortons (sortir)."
  },
  {
   "id": 21122,
   "book": "A1 · Common words 2",
-  "term": "chercher",
-  "pos": "verb",
-  "en": "to look for",
+  "term": "Je cherche la gare.",
+  "pos": "sentence",
+  "en": "I am looking for the station.",
   "distractors": [
-   "to find",
-   "to lose",
-   "to ask"
+   "I see the station.",
+   "I am leaving the station.",
+   "I am visiting the station."
   ],
-  "example": "Je cherche la gare.",
-  "example_en": "I am looking for the station.",
-  "note": "≈ buscar. No preposition after chercher."
+  "example": "Il cherche son sac.",
+  "example_en": "He is looking for his bag.",
+  "note": "≈ buscar. No 'for' needed in French. Key word: cherche (chercher)."
  },
  {
   "id": 21123,
   "book": "A1 · Common words 2",
-  "term": "trouver",
-  "pos": "verb",
-  "en": "to find",
+  "term": "Je ne trouve pas ma clé.",
+  "pos": "sentence",
+  "en": "I cannot find my key.",
   "distractors": [
-   "to look for",
-   "to lose",
-   "to buy"
+   "I do not want my key.",
+   "I do not take my key.",
+   "I do not give my key."
   ],
   "example": "Je trouve la station de métro.",
   "example_en": "I find the metro station.",
-  "note": "≈ encontrar / hallar."
+  "note": "≈ encontrar. Key word: trouve (trouver)."
  },
  {
   "id": 21124,
   "book": "A1 · Common words 2",
-  "term": "regarder",
-  "pos": "verb",
-  "en": "to look at / to watch",
+  "term": "Je regarde la carte.",
+  "pos": "sentence",
+  "en": "I am looking at the map.",
   "distractors": [
-   "to find",
-   "to hear",
-   "to ask"
+   "I am buying the map.",
+   "I am taking the map.",
+   "I am losing the map."
   ],
-  "example": "Je regarde la carte.",
-  "example_en": "I look at the menu.",
-  "note": "≈ mirar. NOT 'regardar'. Voir = ver, regarder = mirar."
+  "example": "Elle regarde un film.",
+  "example_en": "She is watching a film.",
+  "note": "≈ mirar. Key word: regarde (regarder)."
  },
  {
   "id": 21125,
   "book": "A1 · Common words 2",
-  "term": "oublier",
-  "pos": "verb",
-  "en": "to forget",
+  "term": "J'oublie toujours mon passeport.",
+  "pos": "sentence",
+  "en": "I always forget my passport.",
   "distractors": [
-   "to lose",
-   "to buy",
-   "to remember"
+   "I always take my passport.",
+   "I always show my passport.",
+   "I always find my passport."
   ],
-  "example": "J'oublie toujours mon passeport.",
-  "example_en": "I always forget my passport.",
-  "note": "≈ olvidar."
+  "example": "Il oublie sa clé.",
+  "example_en": "He forgets his key.",
+  "note": "≈ olvidar. Key word: oublie (oublier)."
  },
  {
   "id": 21126,
   "book": "A1 · Common words 2",
-  "term": "perdre",
-  "pos": "verb",
-  "en": "to lose",
+  "term": "Je ne veux pas perdre mon billet.",
+  "pos": "sentence",
+  "en": "I do not want to lose my ticket.",
   "distractors": [
-   "to find",
-   "to forget",
-   "to win"
+   "I do not want to buy my ticket.",
+   "I do not want to show my ticket.",
+   "I do not want to give my ticket."
   ],
-  "example": "Je ne veux pas perdre mon billet.",
-  "example_en": "I do not want to lose my ticket.",
-  "note": "≈ perder."
+  "example": "Elle perd son sac.",
+  "example_en": "She loses her bag.",
+  "note": "≈ perder. Key word: perdre."
  },
  {
   "id": 21127,
   "book": "A1 · Common words 2",
-  "term": "visiter",
-  "pos": "verb",
-  "en": "to visit (a place)",
+  "term": "Nous visitons le musée demain.",
+  "pos": "sentence",
+  "en": "We are visiting the museum tomorrow.",
   "distractors": [
-   "to buy",
-   "to meet",
-   "to leave"
+   "We are calling the museum tomorrow.",
+   "We are leaving the museum tomorrow.",
+   "We are booking the museum tomorrow."
   ],
-  "example": "Nous visitons le musée demain.",
-  "example_en": "We visit the museum tomorrow.",
-  "note": "≈ visitar. For people: rendre visite à."
+  "example": "Elle visite Paris.",
+  "example_en": "She is visiting Paris.",
+  "note": "≈ visitar (places only; for people use 'rendre visite à'). Key word: visitons (visiter)."
  },
  {
   "id": 21128,
   "book": "A1 · Common words 2",
-  "term": "réserver",
-  "pos": "verb",
-  "en": "to book / to reserve",
+  "term": "Je voudrais réserver une table pour deux.",
+  "pos": "sentence",
+  "en": "I would like to book a table for two.",
   "distractors": [
-   "to pay",
-   "to cancel",
-   "to choose"
+   "I would like to find a table for two.",
+   "I would like to cancel a table for two.",
+   "I would like to pay for a table for two."
   ],
-  "example": "Je voudrais réserver une table pour deux.",
-  "example_en": "I would like to book a table for two.",
-  "note": "≈ reservar."
+  "example": "Nous réservons une chambre.",
+  "example_en": "We are booking a room.",
+  "note": "≈ reservar. Key word: réserver."
  },
  {
   "id": 21129,
   "book": "A1 · Common words 2",
-  "term": "attendre",
-  "pos": "verb",
-  "en": "to wait (for)",
+  "term": "J'attends le bus.",
+  "pos": "sentence",
+  "en": "I am waiting for the bus.",
   "distractors": [
-   "to attend",
-   "to hear",
-   "to arrive"
+   "I am taking the bus.",
+   "I am calling the bus.",
+   "I am missing the bus."
   ],
-  "example": "J'attends le bus.",
-  "example_en": "I am waiting for the bus.",
-  "note": "FALSE FRIEND: attendre = esperar, NOT 'atender' (to serve = servir)."
+  "example": "Attendez ici, s'il vous plaît.",
+  "example_en": "Wait here, please.",
+  "note": "≈ esperar (wait). 'Esperar' also means 'hope' in Spanish: not in French. No 'for' needed. Key word: attends (attendre)."
  },
  {
   "id": 21130,
   "book": "A1 · Common words 2",
-  "term": "tourner",
-  "pos": "verb",
-  "en": "to turn",
+  "term": "Il faut tourner à droite.",
+  "pos": "sentence",
+  "en": "You have to turn right.",
   "distractors": [
-   "to cross",
-   "to go",
-   "to stop"
+   "You have to turn left.",
+   "You have to cross on the right.",
+   "You have to stay on the right."
   ],
-  "example": "Il faut tourner à droite.",
-  "example_en": "You have to turn right.",
-  "note": "≈ girar / doblar: tournez à droite = gire a la derecha."
+  "example": "Tournez à gauche, s'il vous plaît.",
+  "example_en": "Turn left, please.",
+  "note": "≈ girar / torcer. Key word: tourner."
  },
  {
   "id": 21131,
   "book": "A1 · Common words 2",
-  "term": "traverser",
-  "pos": "verb",
-  "en": "to cross",
+  "term": "Nous traversons la Seine.",
+  "pos": "sentence",
+  "en": "We are crossing the Seine.",
   "distractors": [
-   "to turn",
-   "to follow",
-   "to stop"
+   "We are visiting the Seine.",
+   "We are leaving the Seine.",
+   "We are looking at the Seine."
   ],
-  "example": "Nous traversons la Seine.",
-  "example_en": "We cross the Seine.",
-  "note": "≈ atravesar."
+  "example": "Je traverse la rue.",
+  "example_en": "I am crossing the street.",
+  "note": "≈ atravesar / cruzar. Key word: traversons (traverser)."
  },
  {
   "id": 21132,
@@ -595,8 +595,8 @@
    "fast",
    "small"
   ],
-  "example": "Le premier kilomètre est facile.",
-  "example_en": "The first kilometre is easy.",
+  "example": "Ce menu est facile.",
+  "example_en": "This menu is easy.",
   "note": "≈ fácil."
  },
  {
@@ -610,8 +610,8 @@
    "long",
    "slow"
   ],
-  "example": "Ce kilomètre est très difficile.",
-  "example_en": "This kilometre is very difficult.",
+  "example": "Ce mot est très difficile.",
+  "example_en": "This word is very difficult.",
   "note": "≈ difícil."
  },
  {
@@ -685,8 +685,8 @@
    "late",
    "happy"
   ],
-  "example": "Tu es prêt pour dimanche ?",
-  "example_en": "Are you ready for Sunday?",
+  "example": "Tu es prêt pour le dîner ?",
+  "example_en": "Are you ready for dinner?",
   "note": "≈ listo. As a noun, un prêt = a loan (≈ préstamo)."
  },
  {
@@ -730,8 +730,8 @@
    "neighbour",
    "colleague"
   ],
-  "example": "Mon ami court avec moi.",
-  "example_en": "My friend runs with me.",
+  "example": "Mon ami habite à Paris.",
+  "example_en": "My friend lives in Paris.",
   "note": "≈ amigo. Feminine: l'amie."
  },
  {
@@ -760,8 +760,8 @@
    "sister",
    "grandmother"
   ],
-  "example": "Ma mère est à l'arrivée.",
-  "example_en": "My mother is at the finish.",
+  "example": "Ma mère habite à Madrid.",
+  "example_en": "My mother lives in Madrid.",
   "note": "≈ madre. 'Maman' is 'mum'."
  },
  {
@@ -790,8 +790,8 @@
    "cousin",
    "uncle"
   ],
-  "example": "Mon frère court aussi.",
-  "example_en": "My brother runs too.",
+  "example": "Mon frère est grand.",
+  "example_en": "My brother is tall.",
   "note": "≈ hermano (cf. 'fraile')."
  },
  {
@@ -835,8 +835,8 @@
    "child",
    "boy"
   ],
-  "example": "Cet homme est très rapide.",
-  "example_en": "This man is very fast.",
+  "example": "Cet homme est très grand.",
+  "example_en": "This man is very tall.",
   "note": "≈ hombre (the h is silent)."
  },
  {
@@ -850,8 +850,8 @@
    "girl",
    "mother"
   ],
-  "example": "Cette femme court avec nous.",
-  "example_en": "This woman runs with us.",
+  "example": "Cette femme travaille ici.",
+  "example_en": "This woman works here.",
   "note": "Related to 'hembra' (female), but femme = mujer / esposa."
  },
  {
@@ -925,8 +925,8 @@
    "week",
    "day"
   ],
-  "example": "L'année dernière, j'étais ici.",
-  "example_en": "Last year I was here.",
+  "example": "Bonne année !",
+  "example_en": "Happy New Year!",
   "note": "≈ año. 'Année' = the year as a period; 'an' counts years (un an)."
  },
  {
@@ -1075,8 +1075,8 @@
    "bathroom",
    "key"
   ],
-  "example": "Notre chambre est au troisième étage.",
-  "example_en": "Our room is on the third floor.",
+  "example": "La chambre est petite.",
+  "example_en": "The room is small.",
   "note": "Looks like 'cámara', but in French it is the room where you sleep."
  },
  {
@@ -1135,8 +1135,8 @@
    "river",
    "street"
   ],
-  "example": "Nous courons dans le parc.",
-  "example_en": "We run in the park.",
+  "example": "Le parc est très grand.",
+  "example_en": "The park is very big.",
   "note": "≈ parque."
  },
  {
@@ -1180,24 +1180,24 @@
    "river",
    "tower"
   ],
-  "example": "Nous marchons sur le pont.",
-  "example_en": "We walk on the bridge.",
+  "example": "Le pont est très long.",
+  "example_en": "The bridge is very long.",
   "note": "≈ puente. Same Latin root as 'pontífice' (bridge-builder)."
  },
  {
   "id": 21180,
   "book": "A1 · Common words 2",
-  "term": "le temps",
-  "pos": "noun",
-  "en": "weather / time",
+  "term": "Quel temps fait-il aujourd'hui ?",
+  "pos": "sentence",
+  "en": "What is the weather like today?",
   "distractors": [
-   "season",
-   "price",
-   "weekend"
+   "What time is it today?",
+   "How long does it take today?",
+   "What day is it today?"
   ],
-  "example": "Quel temps fait-il à Paris ?",
-  "example_en": "What is the weather like in Paris?",
-  "note": "≈ tiempo: both 'time' and 'weather'."
+  "example": "Je n'ai pas le temps.",
+  "example_en": "I do not have time.",
+  "note": "'le temps' = weather or time in general (≈ el tiempo). Key word: temps."
  },
  {
   "id": 21181,
@@ -1322,17 +1322,17 @@
  {
   "id": 21189,
   "book": "A1 · Common words 2",
-  "term": "s'il vous plaît",
+  "term": "Un café, s'il vous plaît.",
   "pos": "phrase",
-  "en": "please",
+  "en": "A coffee, please.",
   "distractors": [
-   "thank you",
-   "sorry",
-   "excuse me"
+   "A coffee, thank you.",
+   "A coffee, excuse me.",
+   "A coffee, sorry."
   ],
-  "example": "Un café, s'il vous plaît.",
-  "example_en": "A coffee, please.",
-  "note": "≈ por favor. Lit. 'if it pleases you'. Informal: s'il te plaît."
+  "example": "L'addition, s'il vous plaît.",
+  "example_en": "The bill, please.",
+  "note": "≈ por favor. Literally 'if it pleases you' (formal). Key words: s'il vous plaît."
  },
  {
   "id": 21190,
@@ -1380,21 +1380,6 @@
   "note": "≈ buena suerte."
  },
  {
-  "id": 21193,
-  "book": "A1 · Common words 2",
-  "term": "félicitations",
-  "pos": "phrase",
-  "en": "congratulations",
-  "distractors": [
-   "thank you",
-   "good luck",
-   "sorry"
-  ],
-  "example": "Félicitations, tu as fini !",
-  "example_en": "Congratulations, you finished!",
-  "note": "≈ felicitaciones / enhorabuena. Always plural in French."
- },
- {
   "id": 21194,
   "book": "A1 · Common words 2",
   "term": "bienvenue",
@@ -1414,7 +1399,7 @@
   "book": "A1 · Common words 2",
   "term": "l'argent",
   "pos": "noun",
-  "en": "money / silver",
+  "en": "money",
   "distractors": [
    "gold",
    "change",
@@ -1422,6 +1407,111 @@
   ],
   "example": "Je n'ai pas d'argent.",
   "example_en": "I have no money.",
-  "note": "≈ plata: like Spanish 'plata', it means both silver and money."
+  "note": "≈ dinero. In French 'l'argent' also means silver, but at A1 you will mostly meet 'money'."
+ },
+ {
+  "id": 23639,
+  "book": "A1 · Common words 2",
+  "term": "Vous pouvez ouvrir la porte ?",
+  "pos": "sentence",
+  "en": "Can you open the door?",
+  "distractors": [
+   "Can you close the door?",
+   "Can you find the door?",
+   "Can you wait at the door?"
+  ],
+  "example": "Le magasin ouvre à dix heures.",
+  "example_en": "The shop opens at ten o'clock.",
+  "note": "≈ abrir. Key word: ouvrir."
+ },
+ {
+  "id": 23640,
+  "book": "A1 · Common words 2",
+  "term": "Nous marchons dans le parc.",
+  "pos": "sentence",
+  "en": "We are walking in the park.",
+  "distractors": [
+   "We are running in the park.",
+   "We are playing in the park.",
+   "We are sleeping in the park."
+  ],
+  "example": "Je marche dix minutes.",
+  "example_en": "I walk for ten minutes.",
+  "note": "≈ caminar / andar. Key word: marchons (marcher)."
+ },
+ {
+  "id": 23641,
+  "book": "A1 · Common words 2",
+  "term": "Elle vit bien à Madrid.",
+  "pos": "sentence",
+  "en": "She lives well in Madrid.",
+  "distractors": [
+   "She sleeps well in Madrid.",
+   "She eats well in Madrid.",
+   "She works well in Madrid."
+  ],
+  "example": "Ils vivent à Lyon.",
+  "example_en": "They live in Lyon.",
+  "note": "≈ vivir (be alive / lead a life). For simply 'reside', 'habiter' is more common. Key word: vit (vivre)."
+ },
+ {
+  "id": 23642,
+  "book": "A1 · Common words 2",
+  "term": "vieux",
+  "pos": "adjective",
+  "en": "old",
+  "distractors": [
+   "new",
+   "young",
+   "small"
+  ],
+  "example": "Le musée est dans un vieux quartier.",
+  "example_en": "The museum is in an old neighbourhood.",
+  "note": "≈ viejo. Feminine: vieille; before a vowel: vieil (un vieil hôtel). Key word: vieux."
+ },
+ {
+  "id": 23643,
+  "book": "A1 · Common words 2",
+  "term": "Je voyage seul.",
+  "pos": "sentence",
+  "en": "I travel alone.",
+  "distractors": [
+   "I travel with a friend.",
+   "I travel with my family.",
+   "I travel a lot."
+  ],
+  "example": "Elle est seule à la maison.",
+  "example_en": "She is alone at home.",
+  "note": "≈ solo. Feminine: seule. Key word: seul."
+ },
+ {
+  "id": 23644,
+  "book": "A1 · Common words 2",
+  "term": "la porte",
+  "pos": "noun",
+  "en": "door",
+  "distractors": [
+   "window",
+   "key",
+   "wall"
+  ],
+  "example": "La porte est ouverte.",
+  "example_en": "The door is open.",
+  "note": "≈ la puerta. Key word: porte."
+ },
+ {
+  "id": 23645,
+  "book": "A1 · Common words 2",
+  "term": "le téléphone",
+  "pos": "noun",
+  "en": "phone",
+  "distractors": [
+   "watch",
+   "camera",
+   "map"
+  ],
+  "example": "Où est mon téléphone ?",
+  "example_en": "Where is my phone?",
+  "note": "≈ el teléfono. Often shortened to 'le portable' (mobile). Key word: téléphone."
  }
 ]
