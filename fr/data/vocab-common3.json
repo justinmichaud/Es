@@ -32,407 +32,167 @@
  {
   "id": 21203,
   "book": "A1 · Common words 3",
-  "term": "tout",
-  "pos": "pronoun",
-  "en": "all / everything",
+  "term": "Tout est très bon ici.",
+  "pos": "sentence",
+  "en": "Everything is very good here.",
   "distractors": [
-   "nothing",
-   "something",
-   "nobody"
+   "Nothing is very good here.",
+   "Someone is very good here.",
+   "Every day is very good here."
   ],
-  "example": "Tout est très bon ici.",
-  "example_en": "Everything is very good here.",
-  "note": "≈ todo. Also an adjective: tout le monde = todo el mundo."
+  "example": "Nous avons tout.",
+  "example_en": "We have everything.",
+  "note": "≈ todo. Key word: tout (everything)."
  },
  {
   "id": 21204,
   "book": "A1 · Common words 3",
-  "term": "tous",
-  "pos": "determiner",
-  "en": "all / every (plural)",
+  "term": "Nous mangeons ici tous les jours.",
+  "pos": "sentence",
+  "en": "We eat here every day.",
   "distractors": [
-   "nobody",
-   "some",
-   "never"
+   "We eat here on some days.",
+   "We never eat here.",
+   "We eat here every week."
   ],
-  "example": "Nous mangeons ici tous les jours.",
-  "example_en": "We eat here every day.",
-  "note": "≈ todos. Tous les jours = todos los días."
+  "example": "Il travaille tous les jours.",
+  "example_en": "He works every day.",
+  "note": "≈ todos los días. Key phrase: tous les jours."
  },
  {
   "id": 21205,
   "book": "A1 · Common words 3",
-  "term": "autre",
-  "pos": "adjective",
-  "en": "other / another",
+  "term": "Je voudrais un autre café.",
+  "pos": "sentence",
+  "en": "I would like another coffee.",
   "distractors": [
-   "same",
-   "first",
-   "last"
+   "I would like a black coffee.",
+   "I would like a small coffee.",
+   "I would like a coffee with milk."
   ],
-  "example": "Je voudrais un autre café.",
-  "example_en": "I would like another coffee.",
-  "note": "≈ otro."
- },
- {
-  "id": 21206,
-  "book": "A1 · Common words 3",
-  "term": "même",
-  "pos": "adjective",
-  "en": "same / even",
-  "distractors": [
-   "other",
-   "new",
-   "last"
-  ],
-  "example": "Nous prenons le même train.",
-  "example_en": "We take the same train.",
-  "note": "≈ mismo."
+  "example": "Elle a une autre sœur.",
+  "example_en": "She has another sister.",
+  "note": "≈ otro. Key word: autre (another)."
  },
  {
   "id": 21207,
   "book": "A1 · Common words 3",
-  "term": "aussi",
-  "pos": "adverb",
-  "en": "also / too",
+  "term": "Moi aussi, je voudrais un thé.",
+  "pos": "sentence",
+  "en": "I would like a tea too.",
   "distractors": [
-   "never",
-   "already",
-   "less"
+   "I would never like a tea.",
+   "I would like only a tea.",
+   "I would like a tea already."
   ],
-  "example": "Moi aussi, j'aime ce café.",
-  "example_en": "I like this café too.",
-  "note": "≈ también."
- },
- {
-  "id": 21208,
-  "book": "A1 · Common words 3",
-  "term": "chaque",
-  "pos": "determiner",
-  "en": "each / every",
-  "distractors": [
-   "some",
-   "no",
-   "many"
-  ],
-  "example": "Chaque matin, je prends un café.",
-  "example_en": "Every morning I have a coffee.",
-  "note": "≈ cada."
+  "example": "Mon frère vient aussi.",
+  "example_en": "My brother is coming too.",
+  "note": "≈ también. Key word: aussi (too)."
  },
  {
   "id": 21209,
   "book": "A1 · Common words 3",
-  "term": "quelque chose",
-  "pos": "pronoun",
-  "en": "something",
+  "term": "Je cherche quelque chose pour ma mère.",
+  "pos": "sentence",
+  "en": "I am looking for something for my mother.",
   "distractors": [
-   "nothing",
-   "everything",
-   "nobody"
+   "I am looking for nothing for my mother.",
+   "I am looking for someone for my mother.",
+   "I am looking for my mother."
   ],
-  "example": "Vous voulez quelque chose ?",
+  "example": "Tu veux quelque chose ?",
   "example_en": "Do you want something?",
-  "note": "≈ algo."
+  "note": "≈ algo. Key phrase: quelque chose (something)."
  },
  {
   "id": 21210,
   "book": "A1 · Common words 3",
-  "term": "rien",
-  "pos": "pronoun",
-  "en": "nothing",
+  "term": "Je n'ai rien dans mon sac.",
+  "pos": "sentence",
+  "en": "I have nothing in my bag.",
   "distractors": [
-   "something",
-   "everything",
-   "nobody"
+   "I have something in my bag.",
+   "I have everything in my bag.",
+   "I have nobody in my bag."
   ],
-  "example": "Je ne mange rien le matin.",
-  "example_en": "I eat nothing in the morning.",
-  "note": "≈ nada. With ne: ne ... rien."
- },
- {
-  "id": 21211,
-  "book": "A1 · Common words 3",
-  "term": "peu",
-  "pos": "adverb",
-  "en": "little / not much",
-  "distractors": [
-   "a lot",
-   "too much",
-   "very"
-  ],
-  "example": "Il y a peu de monde ici.",
-  "example_en": "There are few people here.",
-  "note": "≈ poco. Un peu = a little; peu de = few."
- },
- {
-  "id": 21212,
-  "book": "A1 · Common words 3",
-  "term": "assez",
-  "pos": "adverb",
-  "en": "enough / quite",
-  "distractors": [
-   "too much",
-   "never",
-   "always"
-  ],
-  "example": "J'ai assez mangé, merci.",
-  "example_en": "I have eaten enough, thank you.",
-  "note": "≈ bastante. Old Spanish 'asaz' is the same word."
- },
- {
-  "id": 21213,
-  "book": "A1 · Common words 3",
-  "term": "alors",
-  "pos": "adverb",
-  "en": "then / so",
-  "distractors": [
-   "never",
-   "before",
-   "always"
-  ],
-  "example": "Il pleut, alors je prends un taxi.",
-  "example_en": "It is raining, so I take a taxi.",
-  "note": "≈ entonces / pues."
- },
- {
-  "id": 21214,
-  "book": "A1 · Common words 3",
-  "term": "puis",
-  "pos": "adverb",
-  "en": "then / next",
-  "distractors": [
-   "before",
-   "never",
-   "always"
-  ],
-  "example": "Allez tout droit, puis tournez à gauche.",
-  "example_en": "Go straight ahead, then turn left.",
-  "note": "≈ luego / después."
- },
- {
-  "id": 21215,
-  "book": "A1 · Common words 3",
-  "term": "ensuite",
-  "pos": "adverb",
-  "en": "then / after that",
-  "distractors": [
-   "before",
-   "never",
-   "always"
-  ],
-  "example": "Ensuite, nous allons au café.",
-  "example_en": "After that we go to the café.",
-  "note": "≈ después."
- },
- {
-  "id": 21216,
-  "book": "A1 · Common words 3",
-  "term": "comme",
-  "pos": "conjunction",
-  "en": "like / as",
-  "distractors": [
-   "but",
-   "if",
-   "without"
-  ],
-  "example": "Il fait chaud comme en été.",
-  "example_en": "It is hot like in summer.",
-  "note": "≈ como."
- },
- {
-  "id": 21217,
-  "book": "A1 · Common words 3",
-  "term": "si",
-  "pos": "conjunction",
-  "en": "if",
-  "distractors": [
-   "when",
-   "because",
-   "but"
-  ],
-  "example": "Si tu veux, nous mangeons ici.",
-  "example_en": "If you want, we eat here.",
-  "note": "≈ si. Also 'yes' after a negative question: Tu n'as pas faim ? — Si !"
- },
- {
-  "id": 21218,
-  "book": "A1 · Common words 3",
-  "term": "seulement",
-  "pos": "adverb",
-  "en": "only",
-  "distractors": [
-   "also",
-   "never",
-   "too"
-  ],
-  "example": "J'ai seulement vingt euros.",
-  "example_en": "I only have twenty euros.",
-  "note": "≈ solamente."
+  "example": "Il ne mange rien.",
+  "example_en": "He eats nothing.",
+  "note": "≈ nada. French needs ne ... rien (like no ... nada)."
  },
  {
   "id": 21219,
   "book": "A1 · Common words 3",
-  "term": "devoir",
-  "pos": "verb",
-  "en": "to have to / must",
+  "term": "Je dois partir à six heures.",
+  "pos": "sentence",
+  "en": "I have to leave at six.",
   "distractors": [
-   "to be able to",
-   "to want",
-   "to know"
+   "I want to leave at six.",
+   "I can leave at six.",
+   "I must not leave at six."
   ],
-  "example": "Je dois partir à huit heures.",
-  "example_en": "I have to leave at eight o'clock.",
-  "note": "≈ deber. Je dois, tu dois, il doit, nous devons."
+  "example": "Nous devons attendre ici.",
+  "example_en": "We have to wait here.",
+  "note": "≈ deber. Key word: dois (devoir, must / have to)."
  },
  {
   "id": 21220,
   "book": "A1 · Common words 3",
-  "term": "il faut",
-  "pos": "phrase",
-  "en": "it is necessary / one must",
+  "term": "Il faut tourner à gauche.",
+  "pos": "sentence",
+  "en": "You have to turn left.",
   "distractors": [
-   "it is possible",
-   "it is forbidden",
-   "it is good"
+   "You must not turn left.",
+   "You can turn left.",
+   "You have turned left."
   ],
-  "example": "Il faut prendre le métro ici.",
-  "example_en": "You have to take the metro here.",
-  "note": "≈ hay que. From 'falloir'."
- },
- {
-  "id": 21221,
-  "book": "A1 · Common words 3",
-  "term": "croire",
-  "pos": "verb",
-  "en": "to believe / to think",
-  "distractors": [
-   "to know",
-   "to hope",
-   "to ask"
-  ],
-  "example": "Je crois que le magasin est fermé.",
-  "example_en": "I think the shop is closed.",
-  "note": "≈ creer."
- },
- {
-  "id": 21222,
-  "book": "A1 · Common words 3",
-  "term": "laisser",
-  "pos": "verb",
-  "en": "to leave (something) / to let",
-  "distractors": [
-   "to take",
-   "to give",
-   "to lose"
-  ],
-  "example": "Je laisse mon sac à l'hôtel.",
-  "example_en": "I leave my bag at the hotel.",
-  "note": "≈ dejar. Not the same as partir (to leave a place)."
- },
- {
-  "id": 21223,
-  "book": "A1 · Common words 3",
-  "term": "passer",
-  "pos": "verb",
-  "en": "to pass / to spend (time)",
-  "distractors": [
-   "to stay",
-   "to arrive",
-   "to stop"
-  ],
-  "example": "Le bus passe toutes les dix minutes.",
-  "example_en": "The bus comes every ten minutes.",
-  "note": "≈ pasar."
- },
- {
-  "id": 21224,
-  "book": "A1 · Common words 3",
-  "term": "montrer",
-  "pos": "verb",
-  "en": "to show",
-  "distractors": [
-   "to see",
-   "to look",
-   "to give"
-  ],
-  "example": "Je montre mon billet au contrôleur.",
-  "example_en": "I show my ticket to the inspector.",
-  "note": "≈ mostrar."
+  "example": "Il faut payer à la caisse.",
+  "example_en": "You have to pay at the till.",
+  "note": "No Spanish word-for-word match: il faut ≈ hay que. Key phrase: il faut."
  },
  {
   "id": 21225,
   "book": "A1 · Common words 3",
-  "term": "apprendre",
-  "pos": "verb",
-  "en": "to learn",
+  "term": "J'apprends le français.",
+  "pos": "sentence",
+  "en": "I am learning French.",
   "distractors": [
-   "to write",
-   "to forget",
-   "to read"
+   "I am teaching French.",
+   "I speak French.",
+   "I am forgetting French."
   ],
-  "example": "J'apprends le français.",
-  "example_en": "I am learning French.",
-  "note": "≈ aprender."
- },
- {
-  "id": 21226,
-  "book": "A1 · Common words 3",
-  "term": "continuer",
-  "pos": "verb",
-  "en": "to continue",
-  "distractors": [
-   "to stop",
-   "to turn",
-   "to cross"
-  ],
-  "example": "Continuez tout droit jusqu'à la gare.",
-  "example_en": "Continue straight on to the station.",
-  "note": "≈ continuar."
+  "example": "Il apprend vite.",
+  "example_en": "He learns quickly.",
+  "note": "≈ aprender. Key word: apprends."
  },
  {
   "id": 21227,
   "book": "A1 · Common words 3",
-  "term": "finir",
-  "pos": "verb",
-  "en": "to finish",
+  "term": "Le film finit à dix heures.",
+  "pos": "sentence",
+  "en": "The film ends at ten o'clock.",
   "distractors": [
-   "to start",
-   "to continue",
-   "to forget"
+   "The film starts at ten o'clock.",
+   "The film is at ten o'clock.",
+   "The film is long."
   ],
-  "example": "Le film finit à dix heures.",
-  "example_en": "The film finishes at ten o'clock.",
-  "note": "≈ finalizar. Je finis, nous finissons."
+  "example": "Je finis mon café.",
+  "example_en": "I finish my coffee.",
+  "note": "≈ terminar. Key word: finit (finir)."
  },
  {
   "id": 21228,
   "book": "A1 · Common words 3",
-  "term": "commencer",
-  "pos": "verb",
-  "en": "to begin / to start",
+  "term": "Le cours commence à neuf heures.",
+  "pos": "sentence",
+  "en": "The class starts at nine o'clock.",
   "distractors": [
-   "to finish",
-   "to stop",
-   "to continue"
+   "The class ends at nine o'clock.",
+   "The class is very long.",
+   "The class is at nine tomorrow."
   ],
-  "example": "Le concert commence à huit heures.",
-  "example_en": "The concert starts at eight o'clock.",
-  "note": "≈ comenzar. Nous commençons (with ç)."
- },
- {
-  "id": 21229,
-  "book": "A1 · Common words 3",
-  "term": "revenir",
-  "pos": "verb",
-  "en": "to come back",
-  "distractors": [
-   "to go away",
-   "to stay",
-   "to arrive"
-  ],
-  "example": "Je reviens dans cinq minutes.",
-  "example_en": "I am coming back in five minutes.",
-  "note": "≈ volver. Same pattern as venir."
+  "example": "Nous commençons demain.",
+  "example_en": "We start tomorrow.",
+  "note": "≈ comenzar. Key word: commence (commencer)."
  },
  {
   "id": 21230,
@@ -503,7 +263,7 @@
   "distractors": [
    "plane",
    "delay",
-   "trip"
+   "ticket"
   ],
   "example": "Mon vol part à huit heures.",
   "example_en": "My flight leaves at eight o'clock.",
@@ -662,47 +422,47 @@
  {
   "id": 21245,
   "book": "A1 · Common words 3",
-  "term": "tout droit",
-  "pos": "adverb",
-  "en": "straight ahead",
+  "term": "Allez tout droit, puis à gauche.",
+  "pos": "sentence",
+  "en": "Go straight ahead, then turn left.",
   "distractors": [
-   "on the left",
-   "on the right",
-   "back"
+   "Go back, then turn left.",
+   "Go straight ahead, then turn right.",
+   "Stop here, then go left."
   ],
-  "example": "Allez tout droit, puis tournez à gauche.",
-  "example_en": "Go straight ahead, then turn left.",
-  "note": "≈ todo recto / todo derecho."
+  "example": "Le musée est tout droit.",
+  "example_en": "The museum is straight ahead.",
+  "note": "≈ todo recto. Key phrase: tout droit."
  },
  {
   "id": 21246,
   "book": "A1 · Common words 3",
-  "term": "à gauche",
-  "pos": "adverb",
-  "en": "on the left / to the left",
+  "term": "La gare est à gauche.",
+  "pos": "sentence",
+  "en": "The station is on the left.",
   "distractors": [
-   "on the right",
-   "straight",
-   "behind"
+   "The station is on the right.",
+   "The station is straight ahead.",
+   "The station is behind you."
   ],
-  "example": "Tournez à gauche après le pont.",
-  "example_en": "Turn left after the bridge.",
-  "note": "≈ a la izquierda. 'Gauche' also means clumsy."
+  "example": "Tournez à gauche.",
+  "example_en": "Turn left.",
+  "note": "≈ a la izquierda. Key phrase: à gauche."
  },
  {
   "id": 21247,
   "book": "A1 · Common words 3",
-  "term": "à droite",
-  "pos": "adverb",
-  "en": "on the right / to the right",
+  "term": "La banque est à droite.",
+  "pos": "sentence",
+  "en": "The bank is on the right.",
   "distractors": [
-   "on the left",
-   "straight",
-   "behind"
+   "The bank is on the left.",
+   "The bank is straight ahead.",
+   "The bank is right here."
   ],
-  "example": "La pharmacie est à droite.",
-  "example_en": "The pharmacy is on the right.",
-  "note": "≈ a la derecha. 'Droite' also means straight (feminine)."
+  "example": "Tournez à droite.",
+  "example_en": "Turn right.",
+  "note": "≈ a la derecha. Key phrase: à droite (not 'right' as in correct)."
  },
  {
   "id": 21248,
@@ -754,15 +514,15 @@
   "book": "A1 · Common words 3",
   "term": "le souvenir",
   "pos": "noun",
-  "en": "souvenir / memory",
+  "en": "souvenir",
   "distractors": [
-   "present",
-   "card",
-   "postcard"
+   "ticket",
+   "receipt",
+   "suitcase"
   ],
   "example": "J'achète un souvenir pour ma mère.",
   "example_en": "I buy a souvenir for my mother.",
-  "note": "≈ recuerdo (souvenir = recuerdo as an object AND as a memory)."
+  "note": "≈ recuerdo. Also 'memory' in other contexts."
  },
  {
   "id": 21252,
@@ -820,8 +580,8 @@
    "arm",
    "finger"
   ],
-  "example": "Il a une médaille dans la main.",
-  "example_en": "He has a medal in his hand.",
+  "example": "Il a un livre dans la main.",
+  "example_en": "He has a book in his hand.",
   "note": "≈ mano. Feminine like in Spanish."
  },
  {
@@ -832,27 +592,12 @@
   "en": "leg",
   "distractors": [
    "arm",
-   "foot",
-   "knee"
+   "head",
+   "hand"
   ],
   "example": "J'ai mal à la jambe droite.",
   "example_en": "My right leg hurts.",
   "note": "≈ pierna (jamba in Spanish = door jamb)."
- },
- {
-  "id": 21257,
-  "book": "A1 · Common words 3",
-  "term": "le genou",
-  "pos": "noun",
-  "en": "knee",
-  "distractors": [
-   "ankle",
-   "leg",
-   "foot"
-  ],
-  "example": "J'ai mal au genou.",
-  "example_en": "My knee hurts.",
-  "note": "≈ rodilla. Plural: genoux."
  },
  {
   "id": 21258,
@@ -868,126 +613,6 @@
   "example": "J'ai mal au pied gauche.",
   "example_en": "My left foot hurts.",
   "note": "≈ pie. 'À pied' = on foot."
- },
- {
-  "id": 21259,
-  "book": "A1 · Common words 3",
-  "term": "le dos",
-  "pos": "noun",
-  "en": "back",
-  "distractors": [
-   "chest",
-   "stomach",
-   "neck"
-  ],
-  "example": "J'ai mal au dos.",
-  "example_en": "My back hurts.",
-  "note": "FALSE FRIEND: French 'dos' = espalda (back), not Spanish 'dos' (two = deux)."
- },
- {
-  "id": 21260,
-  "book": "A1 · Common words 3",
-  "term": "le cœur",
-  "pos": "noun",
-  "en": "heart",
-  "distractors": [
-   "head",
-   "chest",
-   "lung"
-  ],
-  "example": "Mon cœur bat très vite.",
-  "example_en": "My heart beats very fast.",
-  "note": "≈ corazón. The œ is pronounced 'eu'."
- },
- {
-  "id": 21261,
-  "book": "A1 · Common words 3",
-  "term": "le ventre",
-  "pos": "noun",
-  "en": "stomach / belly",
-  "distractors": [
-   "back",
-   "chest",
-   "head"
-  ],
-  "example": "J'ai mal au ventre.",
-  "example_en": "My stomach hurts.",
-  "note": "≈ vientre."
- },
- {
-  "id": 21262,
-  "book": "A1 · Common words 3",
-  "term": "la cheville",
-  "pos": "noun",
-  "en": "ankle",
-  "distractors": [
-   "knee",
-   "toe",
-   "hip"
-  ],
-  "example": "J'ai mal à la cheville.",
-  "example_en": "My ankle hurts.",
-  "note": "No cognate (tobillo). J'ai mal à la cheville = me duele el tobillo."
- },
- {
-  "id": 21263,
-  "book": "A1 · Common words 3",
-  "term": "le muscle",
-  "pos": "noun",
-  "en": "muscle",
-  "distractors": [
-   "bone",
-   "skin",
-   "foot"
-  ],
-  "example": "J'ai mal aux muscles après le sport.",
-  "example_en": "My muscles hurt after sport.",
-  "note": "≈ músculo."
- },
- {
-  "id": 21264,
-  "book": "A1 · Common words 3",
-  "term": "le corps",
-  "pos": "noun",
-  "en": "body",
-  "distractors": [
-   "head",
-   "heart",
-   "skin"
-  ],
-  "example": "Mon corps est très fatigué.",
-  "example_en": "My body is very tired.",
-  "note": "≈ cuerpo. The p is silent."
- },
- {
-  "id": 21265,
-  "book": "A1 · Common words 3",
-  "term": "la douleur",
-  "pos": "noun",
-  "en": "pain",
-  "distractors": [
-   "fever",
-   "cold",
-   "rest"
-  ],
-  "example": "J'ai une douleur dans la jambe.",
-  "example_en": "I have a pain in my leg.",
-  "note": "≈ dolor."
- },
- {
-  "id": 21266,
-  "book": "A1 · Common words 3",
-  "term": "la blessure",
-  "pos": "noun",
-  "en": "injury",
-  "distractors": [
-   "pain",
-   "fever",
-   "medicine"
-  ],
-  "example": "Ma blessure est au genou.",
-  "example_en": "My injury is in my knee.",
-  "note": "No cognate (herida). Verb: blesser = herir."
  },
  {
   "id": 21267,
@@ -1020,154 +645,34 @@
   "note": "≈ farmacia. Look for the green cross."
  },
  {
-  "id": 21269,
-  "book": "A1 · Common words 3",
-  "term": "le médicament",
-  "pos": "noun",
-  "en": "medicine / drug",
-  "distractors": [
-   "bandage",
-   "doctor",
-   "pain"
-  ],
-  "example": "J'ai besoin d'un médicament.",
-  "example_en": "I need a medicine.",
-  "note": "≈ medicamento."
- },
- {
-  "id": 21270,
-  "book": "A1 · Common words 3",
-  "term": "le pansement",
-  "pos": "noun",
-  "en": "plaster / bandage",
-  "distractors": [
-   "medicine",
-   "cream",
-   "pill"
-  ],
-  "example": "J'ai besoin d'un pansement.",
-  "example_en": "I need a plaster.",
-  "note": "No cognate; ≈ tirita / vendaje. From 'panser' (to dress a wound)."
- },
- {
-  "id": 21271,
-  "book": "A1 · Common words 3",
-  "term": "la fièvre",
-  "pos": "noun",
-  "en": "fever",
-  "distractors": [
-   "pain",
-   "cold",
-   "cough"
-  ],
-  "example": "J'ai de la fièvre.",
-  "example_en": "I have a fever.",
-  "note": "≈ fiebre."
- },
- {
-  "id": 21272,
-  "book": "A1 · Common words 3",
-  "term": "la course",
-  "pos": "noun",
-  "en": "race / run",
-  "distractors": [
-   "class",
-   "walk",
-   "trip"
-  ],
-  "example": "La course commence à neuf heures.",
-  "example_en": "The race starts at nine o'clock.",
-  "note": "≈ carrera. Do not confuse with 'le cours' (class / lesson). Also 'faire des courses' = to go shopping."
- },
- {
-  "id": 21273,
-  "book": "A1 · Common words 3",
-  "term": "le marathon",
-  "pos": "noun",
-  "en": "marathon",
-  "distractors": [
-   "half marathon",
-   "race",
-   "walk"
-  ],
-  "example": "Dimanche, je cours le marathon de Paris.",
-  "example_en": "On Sunday I am running the Paris marathon.",
-  "note": "≈ maratón. Same word, almost the same spelling."
- },
- {
   "id": 21274,
   "book": "A1 · Common words 3",
-  "term": "courir",
-  "pos": "verb",
-  "en": "to run",
+  "term": "Je cours dans le parc.",
+  "pos": "sentence",
+  "en": "I run in the park.",
   "distractors": [
-   "to walk",
-   "to stop",
-   "to rest"
+   "I walk in the park.",
+   "I sleep in the park.",
+   "I eat in the park."
   ],
-  "example": "Je cours tous les dimanches.",
-  "example_en": "I run every Sunday.",
-  "note": "≈ correr. Irregular: je cours, nous courons."
- },
- {
-  "id": 21275,
-  "book": "A1 · Common words 3",
-  "term": "gagner",
-  "pos": "verb",
-  "en": "to win / to earn",
-  "distractors": [
-   "to lose",
-   "to run",
-   "to finish"
-  ],
-  "example": "Je ne veux pas gagner, je veux finir.",
-  "example_en": "I do not want to win, I want to finish.",
-  "note": "≈ ganar. Also 'to earn' (money)."
- },
- {
-  "id": 21276,
-  "book": "A1 · Common words 3",
-  "term": "respirer",
-  "pos": "verb",
-  "en": "to breathe",
-  "distractors": [
-   "to sleep",
-   "to run",
-   "to drink"
-  ],
-  "example": "Je respire bien en courant.",
-  "example_en": "I breathe well while running.",
-  "note": "≈ respirar."
+  "example": "Il court vite.",
+  "example_en": "He runs fast.",
+  "note": "≈ correr. Key word: cours (courir)."
  },
  {
   "id": 21277,
   "book": "A1 · Common words 3",
-  "term": "se reposer",
-  "pos": "verb",
-  "en": "to rest",
+  "term": "Je me repose à l'hôtel.",
+  "pos": "sentence",
+  "en": "I am resting at the hotel.",
   "distractors": [
-   "to run",
-   "to wake up",
-   "to drink"
+   "I am working at the hotel.",
+   "I am eating at the hotel.",
+   "I am waiting at the hotel."
   ],
-  "example": "Après le dîner, je me repose.",
-  "example_en": "After dinner I rest.",
-  "note": "≈ reposar(se). Reflexive: je me repose."
- },
- {
-  "id": 21278,
-  "book": "A1 · Common words 3",
-  "term": "la médaille",
-  "pos": "noun",
-  "en": "medal",
-  "distractors": [
-   "cup",
-   "bib",
-   "ticket"
-  ],
-  "example": "J'ai ma médaille !",
-  "example_en": "I have my medal!",
-  "note": "≈ medalla."
+  "example": "Elle se repose le soir.",
+  "example_en": "She rests in the evening.",
+  "note": "≈ descansar. Key word: me repose (se reposer)."
  },
  {
   "id": 21279,
@@ -1185,18 +690,603 @@
   "note": "No cognate; from 'chausser'. Always plural in this sense."
  },
  {
-  "id": 21280,
+  "id": 23801,
   "book": "A1 · Common words 3",
-  "term": "le dossard",
-  "pos": "noun",
-  "en": "race bib",
+  "term": "J'ai faim.",
+  "pos": "sentence",
+  "en": "I am hungry.",
   "distractors": [
-   "medal",
-   "shirt",
-   "ticket"
+   "I am thirsty.",
+   "I am tired.",
+   "I am cold."
   ],
-  "example": "Je retire mon dossard avant la course.",
-  "example_en": "I pick up my bib before the race.",
-  "note": "≈ dorsal. From 'dos' (back), because the bib is pinned on your back."
+  "example": "Tu as faim ?",
+  "example_en": "Are you hungry?",
+  "note": "≈ tengo hambre: French also uses avoir (j'ai faim)."
+ },
+ {
+  "id": 23802,
+  "book": "A1 · Common words 3",
+  "term": "J'ai soif.",
+  "pos": "sentence",
+  "en": "I am thirsty.",
+  "distractors": [
+   "I am hungry.",
+   "I am hot.",
+   "I am late."
+  ],
+  "example": "Nous avons soif.",
+  "example_en": "We are thirsty.",
+  "note": "≈ tengo sed: avoir soif."
+ },
+ {
+  "id": 23803,
+  "book": "A1 · Common words 3",
+  "term": "J'ai froid.",
+  "pos": "sentence",
+  "en": "I am cold.",
+  "distractors": [
+   "I am hot.",
+   "I am hungry.",
+   "I have a cold."
+  ],
+  "example": "Elle a froid.",
+  "example_en": "She is cold.",
+  "note": "≈ tengo frío: avoir froid. Key word: froid."
+ },
+ {
+  "id": 23804,
+  "book": "A1 · Common words 3",
+  "term": "Il pleut aujourd'hui.",
+  "pos": "sentence",
+  "en": "It is raining today.",
+  "distractors": [
+   "It is snowing today.",
+   "It is sunny today.",
+   "It is windy today."
+  ],
+  "example": "Il pleut beaucoup à Paris.",
+  "example_en": "It rains a lot in Paris.",
+  "note": "≈ llueve. Key word: pleut (pleuvoir)."
+ },
+ {
+  "id": 23805,
+  "book": "A1 · Common words 3",
+  "term": "Il fait beau aujourd'hui.",
+  "pos": "sentence",
+  "en": "The weather is nice today.",
+  "distractors": [
+   "He is doing a nice job today.",
+   "It is raining today.",
+   "He is making a cake today."
+  ],
+  "example": "Il fait beau et chaud.",
+  "example_en": "The weather is nice and warm.",
+  "note": "≈ hace buen tiempo: Spanish also uses 'hacer' for weather. Key phrase: il fait beau."
+ },
+ {
+  "id": 23806,
+  "book": "A1 · Common words 3",
+  "term": "Il fait froid ce matin.",
+  "pos": "sentence",
+  "en": "It is cold this morning.",
+  "distractors": [
+   "It is hot this morning.",
+   "He is cold this morning.",
+   "It is raining this morning."
+  ],
+  "example": "Il fait chaud en été.",
+  "example_en": "It is hot in summer.",
+  "note": "≈ hace frío. Key phrase: il fait froid."
+ },
+ {
+  "id": 23807,
+  "book": "A1 · Common words 3",
+  "term": "Il y a un café près d'ici.",
+  "pos": "sentence",
+  "en": "There is a café near here.",
+  "distractors": [
+   "He has a café near here.",
+   "There was a café near here.",
+   "There is no café near here."
+  ],
+  "example": "Il y a deux lits dans la chambre.",
+  "example_en": "There are two beds in the room.",
+  "note": "≈ hay. Key phrase: il y a (there is / there are)."
+ },
+ {
+  "id": 23808,
+  "book": "A1 · Common words 3",
+  "term": "Ça va bien, merci.",
+  "pos": "sentence",
+  "en": "I am fine, thank you.",
+  "distractors": [
+   "It is going badly, thank you.",
+   "I am going to the station.",
+   "Thank you, goodbye."
+  ],
+  "example": "Ça va ?",
+  "example_en": "How are you?",
+  "note": "≈ ¿qué tal? Key phrase: ça va (not 'it goes')."
+ },
+ {
+  "id": 23809,
+  "book": "A1 · Common words 3",
+  "term": "Combien ça coûte ?",
+  "pos": "sentence",
+  "en": "How much is it?",
+  "distractors": [
+   "How many are there?",
+   "When does it open?",
+   "Where is it?"
+  ],
+  "example": "Ça coûte cinq euros.",
+  "example_en": "It costs five euros.",
+  "note": "≈ ¿cuánto cuesta? Key word: coûte (coûter)."
+ },
+ {
+  "id": 23810,
+  "book": "A1 · Common words 3",
+  "term": "Je prends cette veste.",
+  "pos": "sentence",
+  "en": "I will take this jacket.",
+  "distractors": [
+   "I am wearing this jacket.",
+   "I will sell this jacket.",
+   "I am looking for this jacket."
+  ],
+  "example": "Je prends le train de huit heures.",
+  "example_en": "I take the eight o'clock train.",
+  "note": "≈ tomar / llevar. Key word: prends (prendre)."
+ },
+ {
+  "id": 23811,
+  "book": "A1 · Common words 3",
+  "term": "Je vais au marché demain.",
+  "pos": "sentence",
+  "en": "I am going to the market tomorrow.",
+  "distractors": [
+   "I went to the market yesterday.",
+   "I am at the market now.",
+   "I never go to the market."
+  ],
+  "example": "Nous allons manger ici.",
+  "example_en": "We are going to eat here.",
+  "note": "≈ voy al mercado. Aller + infinitive = near future (ir a + infinitivo)."
+ },
+ {
+  "id": 23812,
+  "book": "A1 · Common words 3",
+  "term": "Je veux un thé, s'il vous plaît.",
+  "pos": "sentence",
+  "en": "I want a tea, please.",
+  "distractors": [
+   "I can have a tea, please.",
+   "I have a tea, please.",
+   "I must make a tea, please."
+  ],
+  "example": "Que voulez-vous ?",
+  "example_en": "What do you want?",
+  "note": "≈ quiero. Key word: veux (vouloir)."
+ },
+ {
+  "id": 23813,
+  "book": "A1 · Common words 3",
+  "term": "Je peux entrer ?",
+  "pos": "sentence",
+  "en": "Can I come in?",
+  "distractors": [
+   "Must I come in?",
+   "Do I want to come in?",
+   "Will I come in?"
+  ],
+  "example": "Vous pouvez venir demain.",
+  "example_en": "You can come tomorrow.",
+  "note": "≈ ¿puedo entrar? Key word: peux (pouvoir)."
+ },
+ {
+  "id": 23814,
+  "book": "A1 · Common words 3",
+  "term": "Elle fait ses courses.",
+  "pos": "sentence",
+  "en": "She is doing her shopping.",
+  "distractors": [
+   "She is doing her homework.",
+   "She is making her bed.",
+   "She is making her lunch."
+  ],
+  "example": "Je fais le café.",
+  "example_en": "I am making the coffee.",
+  "note": "'Faire les courses' = hacer la compra. Key phrase: faire les courses."
+ },
+ {
+  "id": 23815,
+  "book": "A1 · Common words 3",
+  "term": "Je mets mon manteau.",
+  "pos": "sentence",
+  "en": "I put on my coat.",
+  "distractors": [
+   "I take off my coat.",
+   "I buy my coat.",
+   "I lose my coat."
+  ],
+  "example": "Il met le sac sur la table.",
+  "example_en": "He puts the bag on the table.",
+  "note": "≈ poner(se). Key word: mets (mettre)."
+ },
+ {
+  "id": 23816,
+  "book": "A1 · Common words 3",
+  "term": "Il est huit heures et demie.",
+  "pos": "sentence",
+  "en": "It is half past eight.",
+  "distractors": [
+   "It is half past nine.",
+   "It is a quarter past eight.",
+   "It is eight o'clock exactly."
+  ],
+  "example": "Il est midi.",
+  "example_en": "It is noon.",
+  "note": "≈ son las ocho y media. Key phrase: et demie."
+ },
+ {
+  "id": 23817,
+  "book": "A1 · Common words 3",
+  "term": "Je suis né en France.",
+  "pos": "sentence",
+  "en": "I was born in France.",
+  "distractors": [
+   "I live in France.",
+   "I work in France.",
+   "I am going to France."
+  ],
+  "example": "Elle est née à Lyon.",
+  "example_en": "She was born in Lyon.",
+  "note": "≈ nací. Key word: né (naître)."
+ },
+ {
+  "id": 23818,
+  "book": "A1 · Common words 3",
+  "term": "la fille",
+  "pos": "noun",
+  "en": "girl / daughter",
+  "distractors": [
+   "son",
+   "woman",
+   "mother"
+  ],
+  "example": "Ma fille a six ans.",
+  "example_en": "My daughter is six years old.",
+  "note": "≈ hija / chica."
+ },
+ {
+  "id": 23819,
+  "book": "A1 · Common words 3",
+  "term": "le fils",
+  "pos": "noun",
+  "en": "son",
+  "distractors": [
+   "daughter",
+   "brother",
+   "father"
+  ],
+  "example": "Mon fils est grand.",
+  "example_en": "My son is tall.",
+  "note": "≈ hijo. The s is pronounced: [fis]."
+ },
+ {
+  "id": 23820,
+  "book": "A1 · Common words 3",
+  "term": "les parents",
+  "pos": "noun",
+  "en": "parents",
+  "distractors": [
+   "relatives",
+   "grandparents",
+   "children"
+  ],
+  "example": "Mes parents habitent à Paris.",
+  "example_en": "My parents live in Paris.",
+  "note": "False friend: les parents = padres, NOT parientes."
+ },
+ {
+  "id": 23821,
+  "book": "A1 · Common words 3",
+  "term": "le mari",
+  "pos": "noun",
+  "en": "husband",
+  "distractors": [
+   "wife",
+   "brother",
+   "friend"
+  ],
+  "example": "Son mari travaille ici.",
+  "example_en": "Her husband works here.",
+  "note": "≈ marido."
+ },
+ {
+  "id": 23822,
+  "book": "A1 · Common words 3",
+  "term": "la cuisine",
+  "pos": "noun",
+  "en": "kitchen",
+  "distractors": [
+   "bedroom",
+   "bathroom",
+   "garden"
+  ],
+  "example": "La cuisine est petite.",
+  "example_en": "The kitchen is small.",
+  "note": "≈ cocina."
+ },
+ {
+  "id": 23823,
+  "book": "A1 · Common words 3",
+  "term": "la salle de bains",
+  "pos": "noun",
+  "en": "bathroom",
+  "distractors": [
+   "kitchen",
+   "bedroom",
+   "toilet"
+  ],
+  "example": "La salle de bains est à gauche.",
+  "example_en": "The bathroom is on the left.",
+  "note": "≈ cuarto de baño."
+ },
+ {
+  "id": 23824,
+  "book": "A1 · Common words 3",
+  "term": "le lit",
+  "pos": "noun",
+  "en": "bed",
+  "distractors": [
+   "table",
+   "chair",
+   "sofa"
+  ],
+  "example": "Le lit est grand.",
+  "example_en": "The bed is big.",
+  "note": "≈ cama."
+ },
+ {
+  "id": 23825,
+  "book": "A1 · Common words 3",
+  "term": "la porte",
+  "pos": "noun",
+  "en": "door",
+  "distractors": [
+   "window",
+   "wall",
+   "key"
+  ],
+  "example": "Fermez la porte, s'il vous plaît.",
+  "example_en": "Close the door, please.",
+  "note": "≈ puerta."
+ },
+ {
+  "id": 23826,
+  "book": "A1 · Common words 3",
+  "term": "la fenêtre",
+  "pos": "noun",
+  "en": "window",
+  "distractors": [
+   "door",
+   "wall",
+   "room"
+  ],
+  "example": "J'ouvre la fenêtre.",
+  "example_en": "I open the window.",
+  "note": "≈ ventana."
+ },
+ {
+  "id": 23827,
+  "book": "A1 · Common words 3",
+  "term": "rouge",
+  "pos": "adjective",
+  "en": "red",
+  "distractors": [
+   "blue",
+   "green",
+   "black"
+  ],
+  "example": "Je voudrais un vin rouge.",
+  "example_en": "I would like a red wine.",
+  "note": "≈ rojo."
+ },
+ {
+  "id": 23828,
+  "book": "A1 · Common words 3",
+  "term": "bleu",
+  "pos": "adjective",
+  "en": "blue",
+  "distractors": [
+   "red",
+   "white",
+   "green"
+  ],
+  "example": "Le ciel est bleu.",
+  "example_en": "The sky is blue.",
+  "note": "≈ azul."
+ },
+ {
+  "id": 23829,
+  "book": "A1 · Common words 3",
+  "term": "blanc",
+  "pos": "adjective",
+  "en": "white",
+  "distractors": [
+   "black",
+   "yellow",
+   "grey"
+  ],
+  "example": "Un café blanc, s'il vous plaît.",
+  "example_en": "A white coffee, please.",
+  "note": "≈ blanco. Feminine: blanche."
+ },
+ {
+  "id": 23830,
+  "book": "A1 · Common words 3",
+  "term": "noir",
+  "pos": "adjective",
+  "en": "black",
+  "distractors": [
+   "white",
+   "brown",
+   "red"
+  ],
+  "example": "Je prends un café noir.",
+  "example_en": "I take a black coffee.",
+  "note": "≈ negro."
+ },
+ {
+  "id": 23831,
+  "book": "A1 · Common words 3",
+  "term": "vert",
+  "pos": "adjective",
+  "en": "green",
+  "distractors": [
+   "red",
+   "blue",
+   "yellow"
+  ],
+  "example": "La salade est verte.",
+  "example_en": "The salad is green.",
+  "note": "≈ verde. Feminine: verte."
+ },
+ {
+  "id": 23832,
+  "book": "A1 · Common words 3",
+  "term": "le chat",
+  "pos": "noun",
+  "en": "cat",
+  "distractors": [
+   "dog",
+   "bird",
+   "horse"
+  ],
+  "example": "Le chat dort sur le lit.",
+  "example_en": "The cat is sleeping on the bed.",
+  "note": "≈ gato."
+ },
+ {
+  "id": 23833,
+  "book": "A1 · Common words 3",
+  "term": "le chien",
+  "pos": "noun",
+  "en": "dog",
+  "distractors": [
+   "cat",
+   "bird",
+   "horse"
+  ],
+  "example": "Le chien est dans le parc.",
+  "example_en": "The dog is in the park.",
+  "note": "≈ perro."
+ },
+ {
+  "id": 23834,
+  "book": "A1 · Common words 3",
+  "term": "le livre",
+  "pos": "noun",
+  "en": "book",
+  "distractors": [
+   "newspaper",
+   "notebook",
+   "library"
+  ],
+  "example": "J'ai un livre sur Paris.",
+  "example_en": "I have a book about Paris.",
+  "note": "False friend: le livre = libro, but la librairie = bookshop (not library)."
+ },
+ {
+  "id": 23835,
+  "book": "A1 · Common words 3",
+  "term": "le téléphone",
+  "pos": "noun",
+  "en": "phone",
+  "distractors": [
+   "watch",
+   "camera",
+   "computer"
+  ],
+  "example": "Mon téléphone est dans mon sac.",
+  "example_en": "My phone is in my bag.",
+  "note": "≈ teléfono. Often shortened to 'le portable' (mobile)."
+ },
+ {
+  "id": 23836,
+  "book": "A1 · Common words 3",
+  "term": "la veste",
+  "pos": "noun",
+  "en": "jacket",
+  "distractors": [
+   "shirt",
+   "coat",
+   "trousers"
+  ],
+  "example": "Cette veste est trop chère.",
+  "example_en": "This jacket is too expensive.",
+  "note": "≈ chaqueta."
+ },
+ {
+  "id": 23837,
+  "book": "A1 · Common words 3",
+  "term": "lent",
+  "pos": "adjective",
+  "en": "slow",
+  "distractors": [
+   "fast",
+   "late",
+   "early"
+  ],
+  "example": "Le train est lent.",
+  "example_en": "The train is slow.",
+  "note": "≈ lento."
+ },
+ {
+  "id": 23838,
+  "book": "A1 · Common words 3",
+  "term": "rapide",
+  "pos": "adjective",
+  "en": "fast",
+  "distractors": [
+   "slow",
+   "late",
+   "small"
+  ],
+  "example": "Le métro est rapide.",
+  "example_en": "The metro is fast.",
+  "note": "≈ rápido."
+ },
+ {
+  "id": 23839,
+  "book": "A1 · Common words 3",
+  "term": "heureux",
+  "pos": "adjective",
+  "en": "happy",
+  "distractors": [
+   "sad",
+   "tired",
+   "angry"
+  ],
+  "example": "Je suis heureux ici.",
+  "example_en": "I am happy here.",
+  "note": "≈ feliz. Feminine: heureuse."
+ },
+ {
+  "id": 23840,
+  "book": "A1 · Common words 3",
+  "term": "triste",
+  "pos": "adjective",
+  "en": "sad",
+  "distractors": [
+   "happy",
+   "tired",
+   "angry"
+  ],
+  "example": "Elle est triste aujourd'hui.",
+  "example_en": "She is sad today.",
+  "note": "≈ triste."
  }
 ]
