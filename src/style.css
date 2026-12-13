@@ -65,3 +65,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
 .glossary{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
 .glossary dt{display:inline;font-weight:700} .glossary dd{display:inline;margin:0 0 0 4px;color:var(--dim)}
 .glossary div{margin:2px 0}
+.seg button,.stats{white-space:nowrap}
+.top{gap:8px}
+#app{overflow-x:hidden}
+@media (max-width:350px){.brand{display:none}.top{justify-content:space-between}}

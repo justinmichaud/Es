@@ -1,4 +1,4 @@
-const CACHE = 'pasado-v2';
+const CACHE = 'pasado-v4';
 const ASSETS = ['./','index.html','src/style.css','src/app.js','data/sentences.js','data/books.js','manifest.webmanifest',
   'icons/icon-180.png','icons/icon-192.png','icons/icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))); self.skipWaiting(); });

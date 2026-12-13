@@ -127,7 +127,7 @@
     el.glossary.hidden = !g.length;
     el.feedback.hidden = false;
     el.action.textContent = 'Next';
-    el.feedback.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    el.card.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   el.action.onclick = () => {

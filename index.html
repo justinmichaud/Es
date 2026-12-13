@@ -20,7 +20,7 @@
 <div id="app">
   <header class="top">
     <div class="brand">Pasado</div>
-    <div class="seg" role="tablist" aria-label="Question set"><button id="set-everyday" role="tab" type="button">Everyday</button><button id="set-books" role="tab" type="button">Dune &amp; Macondo</button></div>
+    <div class="seg" role="tablist" aria-label="Question set"><button id="set-everyday" role="tab" type="button">Everyday</button><button id="set-books" title="Dune &amp; Cien años de soledad" role="tab" type="button">Books</button></div>
     <div class="stats" aria-live="polite">
       <span id="stat-streak" title="Racha">🔥 0</span>
       <span id="stat-acc" title="Precisión">0%</span>
@@ -32,17 +32,17 @@
     <p id="sentence" class="sentence"></p>
     <p id="hint" class="hint" hidden></p>
 
-    <section id="options-wrap" hidden>
-      <p class="prompt">Select <b>all</b> correct options</p>
-      <ul id="options" class="options" role="group" aria-label="Opciones"></ul>
-    </section>
-
     <section id="feedback" class="feedback" hidden>
       <div id="verdict" class="verdict"></div>
       <p id="explanation" class="explanation"></p>
       <p id="english" class="english"></p>
       <dl id="glossary" class="glossary" hidden></dl>
     </section>
+    <section id="options-wrap" hidden>
+      <p class="prompt">Select <b>all</b> correct options</p>
+      <ul id="options" class="options" role="group" aria-label="Opciones"></ul>
+    </section>
+
   </main>
 
   <footer class="actions">
