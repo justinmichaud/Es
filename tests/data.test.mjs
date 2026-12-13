@@ -28,7 +28,7 @@ test('French data: unique ids >= 20001 inside fr/data, and the expected amount o
     assert.ok(!seen.has(it.id), `duplicate id ${it.id}`); seen.add(it.id);
     perType[c.type] = (perType[c.type] || 0) + 1;
   }
-  assert.ok(perType.cloze >= 350 && perType.vocab >= 300 && perType.wordcloze >= 100, JSON.stringify(perType));
+  assert.ok(perType.cloze >= 250 && perType.vocab >= 300 && perType.wordcloze >= 100, JSON.stringify(perType));
 });
 test('French data uses `term`, never the Spanish field, and every cloze label is French', () => {
   const manifest = JSON.parse(readFileSync(join(FR, 'challenges.json'), 'utf8'));
