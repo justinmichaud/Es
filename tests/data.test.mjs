@@ -28,7 +28,9 @@ function run(items, type = 'cloze', extra = {}) {
   writeFileSync(join(dir, 'c.json'), JSON.stringify(items));
   return validate(dir);
 }
-const bad = (mut, type) => { const it = structuredClone(type === 'vocab' ? vocabOk : clozeOk); mut(it); return run([it], type); };
+const wcOk = { id: 3, source: 's', target: 't', text: 'Se ___ mucho.', english: 'e', explanation: 'x',
+  options: [{ es: 'queja', en: 'complains', correct: true }, { es: 'alegra', en: 'g', correct: false }, { es: 'olvida', en: 'f', correct: false }, { es: 'cansa', en: 't', correct: false }] };
+const bad = (mut, type) => { const it = structuredClone({ vocab: vocabOk, wordcloze: wcOk }[type] || clozeOk); mut(it); return run([it], type); };
 
 test('validator: accepts good cloze and vocab items', () => { assert.deepEqual(run([clozeOk]), []); assert.deepEqual(run([vocabOk], 'vocab'), []); });
 test('validator: rejects cloze problems', () => {
@@ -52,4 +54,14 @@ test('validator: rejects duplicate ids/sentences, unknown types, unreadable file
   assert.match(run([clozeOk], 'mystery').join(), /unknown type/);
   assert.match(run([clozeOk], 'cloze', { labels: undefined }).join(), /needs labels/);
   assert.match(run([]).join(), /no items/);
+});
+
+test('validator: wordcloze rules', () => {
+  assert.deepEqual(run([wcOk], 'wordcloze'), []);
+  assert.match(bad(i => { i.options.pop(); }, 'wordcloze').join(), /exactly 4/);
+  assert.match(bad(i => { i.options[1].correct = true; }, 'wordcloze').join(), /exactly 1 correct/);
+  assert.match(bad(i => { i.options[0].correct = false; }, 'wordcloze').join(), /exactly 1 correct/);
+  assert.match(bad(i => { i.options[1].es = 'QUEJA'; }, 'wordcloze').join(), /duplicate option/);
+  assert.match(bad(i => { delete i.options[2].en; }, 'wordcloze').join(), /es and en/);
+  assert.match(bad(i => { i.text = 'sin hueco'; }, 'wordcloze').join(), /exactly one/);
 });

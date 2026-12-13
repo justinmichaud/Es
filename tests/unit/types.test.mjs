@@ -27,4 +27,14 @@ test('vocab: word shown alone, one correct option, single select', () => {
   assert.equal(n.answer, 'dune'); assert.equal(n.context, 'Subimos la duna.'); assert.equal(n.tag, 'noun'); assert.equal(n.source, 'Dune');
 });
 
+const wc = { id: 16001, source: 'Core', target: 'quejarse', text: 'Mi vecino siempre se ___ del ruido.', english: 'My neighbour always complains about the noise.', explanation: 'x',
+  options: [{ es: 'queja', en: 'complains', correct: true }, { es: 'alegra', en: 'is glad', correct: false }, { es: 'olvida', en: 'forgets', correct: false }, { es: 'cansa', en: 'gets tired', correct: false }] };
+test('wordcloze: Spanish-only options, translations kept as gloss (not shown as label), single select', () => {
+  const n = normalize('wordcloze', wc);
+  assert.ok(n.text.includes(BLANK)); assert.equal(n.multi, false); assert.equal(n.cue, ''); assert.equal(n.answer, 'queja');
+  assert.deepEqual(n.options.map(o => o.label), ['', '', '', '']);
+  assert.deepEqual(n.options.map(o => o.gloss), ['complains', 'is glad', 'forgets', 'gets tired']);
+  assert.equal(n.options.filter(o => o.correct).length, 1); assert.equal(n.english, wc.english);
+});
+
 test('unknown type throws', () => assert.throws(() => normalize('nope', {}), /unknown item type/));

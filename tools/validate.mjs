@@ -31,6 +31,16 @@ const checkers = {
   },
 };
 
+checkers.wordcloze = (it, c, err) => {
+  if ((it.text || '').split(BLANK).length !== 2) err('text must contain exactly one ' + BLANK);
+  for (const k of ['source', 'target', 'english', 'explanation']) if (!nonEmpty(it[k])) err('missing ' + k);
+  const o = it.options || [];
+  if (o.length !== 4) err('needs exactly 4 options');
+  if (o.filter(x => x.correct === true).length !== 1) err('needs exactly 1 correct option');
+  for (const x of o) if (!nonEmpty(x.es) || !nonEmpty(x.en)) err('option needs es and en');
+  if (new Set(o.map(x => String(x.es).trim().toLowerCase())).size !== o.length) err('duplicate option text');
+};
+
 export function validate(dataDir) {
   const errors = [];
   const manifest = JSON.parse(readFileSync(join(dataDir, 'challenges.json'), 'utf8'));

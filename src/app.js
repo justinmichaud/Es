@@ -110,6 +110,7 @@ function grade() {
   el.options.querySelectorAll('.opt').forEach((b, i) => {
     const o = shuffled[i], picked = selected.has(i), box = b.querySelector('.box');
     b.disabled = true; b.classList.remove('sel');
+    if (o.gloss) b.querySelector('.label').textContent = o.gloss;
     if (o.correct) { b.classList.add(picked ? 'ok' : 'miss'); if (!picked) box.textContent = '!'; }
     else if (picked) { b.classList.add('bad'); box.textContent = '✕'; }
   });
