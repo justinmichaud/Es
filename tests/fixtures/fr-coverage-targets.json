@@ -1,0 +1,17 @@
+{
+ "description": "Forms that must appear as ANSWERS in the French cloze sets. 'forms' lists alternatives for agreement (any one counts). Negated answers (ne ... pas) count for their positive form.",
+ "present": {
+  "être": ["suis", "es", "est", "sommes", "êtes", "sont"],
+  "avoir": ["ai", "as", "a", "avons", "avez", "ont"],
+  "aller": ["vais", "vas", "va", "allons", "allez", "vont"],
+  "faire": ["fais", "fais", "fait", "faisons", "faites", "font"]
+ },
+ "passeCompose": {
+  "être": ["ai été", "as été", "a été", "avons été", "avez été", "ont été"],
+  "avoir": ["ai eu", "as eu", "a eu", "avons eu", "avez eu", "ont eu"],
+  "aller": [["suis allé", "suis allée"], ["es allé", "es allée"], ["est allé", "est allée"], ["sommes allés", "sommes allées"], ["êtes allé", "êtes allée", "êtes allés", "êtes allées"], ["sont allés", "sont allées"]],
+  "faire": ["ai fait", "as fait", "a fait", "avons fait", "avez fait", "ont fait"]
+ },
+ "participles": ["été", "eu", "fait", "pris", "couru", "vu", "mis", "voulu", "pu", "dit", "bu", "écrit"],
+ "minAnswersPerChallenge": { "present": 100, "pc": 90, "imparfait": 60, "time-frame": 75 }
+}
