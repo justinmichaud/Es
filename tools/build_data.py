@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Merge item JSON files into data/sentences.js (validates schema, assigns ids).
-usage: build_data.py out.js in1.json [in2.json ...]"""
+usage: build_data.py [--var NAME] [--offset N] out.js in1.json [in2.json ...]"""
 import json, sys, re
 TENSES = {"pretérito indefinido","pretérito imperfecto","pretérito perfecto","pretérito pluscuamperfecto","presente","futuro","condicional"}
-out, ins = sys.argv[1], sys.argv[2:]
+args = sys.argv[1:]; var, offset = "SENTENCES", 0
+while args and args[0].startswith("--"):
+    if args[0] == "--var": var = args[1]
+    if args[0] == "--offset": offset = int(args[1])
+    args = args[2:]
+out, ins = args[0], args[1:]
 items, seen, bad = [], set(), 0
 for p in ins:
     for it in json.load(open(p, encoding="utf-8")):
@@ -19,6 +24,6 @@ for p in ins:
         if it.get("text") in seen: errs.append("dup text")
         if errs: bad += 1; print("skip", errs, it.get("text")); continue
         seen.add(it["text"]); items.append(it)
-for i, it in enumerate(items, 1): it["id"] = i
-open(out, "w", encoding="utf-8").write("window.SENTENCES = " + json.dumps(items, ensure_ascii=False, indent=0) + ";\n")
+for i, it in enumerate(items, 1): it["id"] = offset + i
+open(out, "w", encoding="utf-8").write("window." + var + " = " + json.dumps(items, ensure_ascii=False, indent=0) + ";\n")
 print(len(items), "items,", bad, "skipped")

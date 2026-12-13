@@ -59,3 +59,9 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
 .primary:disabled{opacity:.4}
 .primary:active:not(:disabled){transform:scale(.99)}
 .reveal-note{color:var(--dim);font-size:15px;margin:18px 0 8px;text-align:center}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px}
+.seg button{border:0;background:none;color:var(--dim);font:inherit;font-size:13px;font-weight:650;padding:5px 10px;border-radius:999px;touch-action:manipulation}
+.seg button[aria-selected=true]{background:var(--accent);color:var(--accent-ink)}
+.glossary{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
+.glossary dt{display:inline;font-weight:700} .glossary dd{display:inline;margin:0 0 0 4px;color:var(--dim)}
+.glossary div{margin:2px 0}

@@ -1,15 +1,16 @@
 (() => {
   'use strict';
-  const ITEMS = window.SENTENCES || [];
+  const SETS = { everyday: window.SENTENCES || [], books: window.BOOK_SENTENCES || [] };
+  let ITEMS = SETS.everyday;
   const $ = id => document.getElementById(id);
   const el = { source: $('source'), remaining: $('remaining'), sentence: $('sentence'),
     wrap: $('options-wrap'), options: $('options'), feedback: $('feedback'), verdict: $('verdict'),
-    explanation: $('explanation'), english: $('english'), action: $('action'), card: $('card'),
+    explanation: $('explanation'), english: $('english'), glossary: $('glossary'), action: $('action'), card: $('card'),
     streak: $('stat-streak'), acc: $('stat-acc') };
 
   // ---- persistence -------------------------------------------------------
   const KEY = 'pasado.v1';
-  let store = { items: {}, streak: 0, right: 0, total: 0 };
+  let store = { items: {}, streak: 0, right: 0, total: 0, set: 'everyday' };
   try { Object.assign(store, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
 
@@ -120,6 +121,10 @@
       extra && !missed ? 'Not quite – that option doesn’t fit' : 'Not quite';
     el.explanation.textContent = cur.explanation;
     el.english.textContent = cur.english;
+    el.glossary.textContent = '';
+    const g = Object.entries(cur.glossary || {});
+    g.forEach(([w, m]) => { const d = document.createElement('div'), t = document.createElement('dt'), n = document.createElement('dd'); t.textContent = w; n.textContent = '– ' + m; d.append(t, n); el.glossary.append(d); });
+    el.glossary.hidden = !g.length;
     el.feedback.hidden = false;
     el.action.textContent = 'Next';
     el.feedback.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
@@ -132,6 +137,15 @@
   };
 
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
-  if (!ITEMS.length) { el.sentence.textContent = 'No sentences loaded.'; el.action.disabled = true; }
-  else showAsk();
+  function useSet(name) {
+    if (!SETS[name] || !SETS[name].length) name = 'everyday';
+    store.set = name; ITEMS = SETS[name]; retry.length = 0; recent.length = 0; save();
+    $('set-everyday').setAttribute('aria-selected', name === 'everyday');
+    $('set-books').setAttribute('aria-selected', name === 'books');
+    if (!ITEMS.length) { el.sentence.textContent = 'No sentences loaded.'; el.action.disabled = true; return; }
+    showAsk();
+  }
+  $('set-everyday').onclick = () => useSet('everyday');
+  $('set-books').onclick = () => useSet('books');
+  useSet(store.set);
 })();
