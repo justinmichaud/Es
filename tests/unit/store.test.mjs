@@ -1,25 +1,96 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore } from '../../src/store.js';
+import { createStore, migrate, VERSION, FORMAT, KEY } from '../../src/store.js';
+import { RIGHT, WRONG, MISSPELLED } from '../../src/history.js';
+import { DAY } from '../../src/srs.js';
 
 const fake = (init = {}) => { const m = { ...init }; return { m, getItem: k => m[k] ?? null, setItem: (k, v) => { m[k] = v; }, removeItem: k => { delete m[k]; } }; };
+const T = 1_700_000_000_000;
 
-test('starts empty', () => { const s = createStore(fake()); assert.deepEqual(s.data, { items: {}, challenge: null }); });
-test('save + reload round-trips', () => {
+test('starts empty at the current version', () => {
+  const s = createStore(fake());
+  assert.deepEqual(s.data, { version: VERSION, challenge: null, base: {}, attempts: [] }); assert.deepEqual(s.records, {});
+});
+
+test('attempts are persisted and records are derived from them after reload', () => {
   const st = fake(); const a = createStore(st);
-  a.data.items[7] = { box: 2, seen: 3 }; a.data.challenge = 'past'; a.save();
-  assert.deepEqual(createStore(st).data, { items: { 7: { box: 2, seen: 3 } }, challenge: 'past' });
+  a.addAttempt(7, T, RIGHT, 12); a.addAttempt(7, T + DAY, WRONG, 20); a.setChallenge('past');
+  const b = createStore(st);
+  assert.deepEqual(b.data.attempts, [[7, T, 1, 12], [7, T + DAY, 0, 20]]); assert.equal(b.data.challenge, 'past');
+  assert.deepEqual([b.records[7].seen, b.records[7].right, b.records[7].wrong, b.records[7].box], [2, 1, 1, 0]);
 });
-test('ignores legacy fields and corrupt JSON', () => {
-  const legacy = createStore(fake({ 'pasado.v1': JSON.stringify({ items: { 1: { box: 1 } }, streak: 4, log: [1], set: 'books' }) }));
-  assert.deepEqual(legacy.data, { items: { 1: { box: 1 } }, challenge: null });
-  assert.deepEqual(createStore(fake({ 'pasado.v1': '{not json' })).data, { items: {}, challenge: null });
+
+test('marking an answer as misspelled schedules it like a miss; unmarking restores it', () => {
+  const s = createStore(fake()); s.addAttempt(1, T, RIGHT, 5);
+  const before = { ...s.records[1] }; assert.equal(before.box, 1);
+  s.setResult(0, MISSPELLED);
+  assert.deepEqual([s.records[1].box, s.records[1].wrong, s.records[1].right, s.records[1].due], [0, 1, 0, T]);
+  s.setResult(0, RIGHT); assert.deepEqual(s.records[1], before);
 });
-test('reset clears data and storage', () => {
-  const st = fake(); const s = createStore(st); s.data.items[1] = {}; s.save(); s.reset();
-  assert.deepEqual(s.data, { items: {}, challenge: null }); assert.equal(st.getItem('pasado.v1'), null);
+
+test('removing an attempt recomputes the schedule as if it never happened', () => {
+  const s = createStore(fake()); s.addAttempt(1, T, RIGHT, 5); s.addAttempt(2, T + 1, WRONG, 5); s.addAttempt(1, T + DAY, RIGHT, 5);
+  assert.equal(s.records[1].box, 2);
+  s.remove(2); assert.equal(s.records[1].box, 1); s.remove(0); assert.deepEqual(Object.keys(s.records), ['2']);
+  s.remove(0); assert.deepEqual(s.records, {});
 });
-test('storage failures are swallowed', () => {
+
+test('v1 documents (the old format) migrate: records become the base snapshot, junk is dropped, progress survives', () => {
+  const v1 = { items: { 3: { box: 2, seen: 2, right: 2, wrong: 0, due: T } }, streak: 4, log: [1], set: 'books', challenge: 'past' };
+  const d = migrate(v1);
+  assert.deepEqual(d, { version: 2, challenge: 'past', base: v1.items, attempts: [] });
+  const s = createStore(fake({ [KEY]: JSON.stringify(v1) }));
+  assert.equal(s.records[3].box, 2);
+  s.addAttempt(3, T + DAY, RIGHT, 9); assert.equal(s.records[3].box, 3, 'new attempts build on the legacy snapshot');
+});
+
+test('v2 documents keep unknown fields and attempts for ids that may no longer exist', () => {
+  const doc = { version: 2, challenge: 'x', base: {}, attempts: [[999999, T, 1, 3]], futureField: { a: 1 } };
+  const st = fake({ [KEY]: JSON.stringify(doc) }); const s = createStore(st); s.addAttempt(1, T, RIGHT, 1);
+  const saved = JSON.parse(st.m[KEY]);
+  assert.deepEqual(saved.futureField, { a: 1 }); assert.deepEqual(saved.attempts[0], [999999, T, 1, 3]);
+});
+
+test('malformed attempts are filtered, other data kept', () => {
+  const d = migrate({ version: 2, base: {}, attempts: [[1, T, 1, 2], 'x', [1], [1, T, 9, 1], [null, T, 1]] });
+  assert.deepEqual(d.attempts, [[1, T, 1, 2]]);
+});
+
+test('a document from a NEWER version is never overwritten', () => {
+  const doc = JSON.stringify({ version: 99, attempts: [[1, T, 1, 1]], who: 'future' });
+  const st = fake({ [KEY]: doc }); const s = createStore(st);
+  assert.equal(s.locked, true); s.addAttempt(1, T, RIGHT, 1); s.setChallenge('a'); s.save();
+  assert.equal(st.m[KEY], doc);
+});
+
+test('corrupt JSON is set aside, not silently destroyed', () => {
+  const st = fake({ [KEY]: '{not json' }); const s = createStore(st);
+  assert.deepEqual(s.records, {}); assert.equal(st.m[KEY + '.corrupt'], '{not json');
+});
+
+test('backup round-trip: export has a header and re-imports to identical state', () => {
+  const st = fake(); const a = createStore(st); a.addAttempt(5, T, WRONG, 9); a.addAttempt(5, T + 2, RIGHT, 4); a.setChallenge('imperative');
+  const backup = a.exportBackup(new Date(T));
+  assert.equal(backup.format, FORMAT); assert.equal(backup.version, VERSION); assert.equal(backup.exportedAt, new Date(T).toISOString());
+  const b = createStore(fake()); const r = b.importBackup(JSON.stringify(backup));
+  assert.deepEqual(r, { attempts: 2, items: 1 });
+  assert.deepEqual(b.data.attempts, a.data.attempts); assert.deepEqual(b.records, a.records); assert.equal(b.data.challenge, 'imperative');
+  assert.equal(b.data.format, undefined, 'header fields are not persisted');
+});
+
+test('import accepts the old v1 "Copy backup" text (whole old store, no header) and rejects foreign data', () => {
+  const old = JSON.stringify({ items: { 1: { box: 1, seen: 1, right: 1, wrong: 0, due: T } }, streak: 1, right: 1, total: 1, set: 'everyday', tense: {}, mix: {}, log: [] });
+  const s = createStore(fake()); assert.deepEqual(s.importBackup(old), { attempts: 0, items: 1 });
+  assert.throws(() => s.importBackup('{"format":"something-else","version":2}'), /not a Pasado backup/);
+  assert.throws(() => s.importBackup('[]'), /not a Pasado/);
+  assert.throws(() => s.importBackup('nope'));
+  assert.throws(() => s.importBackup(JSON.stringify({ format: FORMAT, version: 3 })), /newer version/);
+  assert.equal(s.records[1].box, 1, 'a failed import leaves the existing data untouched');
+});
+
+test('reset clears data and storage; storage failures are swallowed', () => {
+  const st = fake(); const s = createStore(st); s.addAttempt(1, T, RIGHT, 1); s.reset();
+  assert.deepEqual(s.records, {}); assert.equal(st.getItem(KEY), null);
   const broken = { getItem() { throw new Error('x'); }, setItem() { throw new Error('x'); }, removeItem() { throw new Error('x'); } };
-  const s = createStore(broken); s.save(); s.reset();
+  const b = createStore(broken); b.addAttempt(1, T, RIGHT, 1); b.reset();
 });

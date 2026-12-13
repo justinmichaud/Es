@@ -41,6 +41,10 @@ async function shown(page) {
 }
 const optionTexts = page => page.$$eval('#options .form', es => es.map(e => e.textContent));
 const store = page => page.evaluate(k => JSON.parse(localStorage.getItem(k) || 'null'), KEY);
+const attemptsFor = async (page, id) => ((await store(page))?.attempts || []).filter(a => a[0] === id);
+const NOW = () => Date.now();
+const openSheet = async page => { await page.click('#due-btn'); await page.waitForSelector('#sheet:not([hidden])'); };
+const openHistory = async page => { await openSheet(page); await page.click('#sheet-body button:has-text("History")'); await page.waitForSelector('#history:not([hidden])'); };
 async function reveal(page) { await page.click('#action'); await page.waitForSelector('#options .opt'); }
 async function pick(page, forms) { for (const f of forms) await page.locator('#options .opt', { has: page.locator('.form', { hasText: new RegExp(`^${f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }) }).click(); }
 async function answer(page, right = true) {
@@ -84,14 +88,16 @@ test('cloze: the verb is shown in the blank and labels appear only with the opti
   assert.ok(labels.every(l => l.length > 0));
 });
 
-test('cloze: selecting exactly the correct set is graded correct and stored with SRS data', async t => {
+test('cloze: selecting exactly the correct set is graded correct and the attempt is logged', async t => {
   const page = await open(t, { challenge: 'Past tenses' });
   const s = await answer(page, true);
   assert.match(await page.textContent('#verdict'), /^Correct/);
   assert.equal(await page.$$eval('#options .opt.ok', e => e.length), s.correct.length);
   assert.equal(await page.textContent('#sentence .gap'), s.it.answers.map(a => a.form).join(' / '));
-  const rec = (await store(page)).items[s.it.id];
-  assert.equal(rec.box, 1); assert.equal(rec.right, 1); assert.ok(rec.due > Date.now() + 20 * 3600e3);
+  const [a] = await attemptsFor(page, s.it.id);
+  assert.equal(a[2], 1); assert.ok(a[1] <= NOW() && a[3] >= 0, 'attempt records time and seconds taken');
+  assert.match(await page.textContent('#verdict'), /next review in 24 h/);
+  assert.equal(await page.textContent('#due-btn'), '0 due');
 });
 
 test('cloze: a wrong pick is graded wrong, the right answer is revealed and the item is due again', async t => {
@@ -101,8 +107,7 @@ test('cloze: a wrong pick is graded wrong, the right answer is revealed and the 
   assert.ok(await page.$$eval('#options .opt.bad', e => e.length) >= 1);
   assert.equal(await page.$$eval('#options .opt.miss', e => e.length), s.correct.length);
   assert.equal(await page.textContent('#due-btn'), '1 due');
-  const rec = (await store(page)).items[s.it.id];
-  assert.equal(rec.wrong, 1); assert.equal(rec.box, 0); assert.ok(rec.due <= Date.now());
+  assert.equal((await attemptsFor(page, s.it.id))[0][2], 0);
 });
 
 test('cloze: with several correct answers, selecting only some of them is wrong', async t => {
@@ -136,7 +141,7 @@ test('progress survives a reload, including the selected challenge', async t => 
   const s = await answer(page, true);
   await page.reload(); await page.waitForSelector('#sentence:not(:empty)');
   assert.equal(await page.$eval('#challenge', e => e.selectedOptions[0].textContent), 'Books: past tenses');
-  assert.equal((await store(page)).items[s.it.id].seen, 1);
+  assert.equal((await attemptsFor(page, s.it.id)).length, 1);
   assert.equal((await shown(page)).it.id !== s.it.id, true, 'the item just answered is not shown again immediately');
 });
 
@@ -152,22 +157,133 @@ test('a missed item comes back within a few cards (deterministic: due items are 
   assert.ok(back >= 4 && back <= 6, `missed item returned after ${back} cards`);
 });
 
-test('progress sheet lists mistakes with the correct answer; reset erases everything', async t => {
+test('progress sheet shows today and per-challenge stats; reset erases everything', async t => {
   const page = await open(t, { challenge: 'Past tenses' });
-  const s = await answer(page, false);
-  await page.click('#due-btn');
-  assert.equal(await page.isVisible('#sheet'), true);
-  const mistakes = await page.textContent('#sheet-body');
-  assert.ok(mistakes.includes(s.correct[0]), 'mistakes list shows the correct form');
-  assert.match(mistakes, /missed 1×/);
-  assert.match(mistakes, /Past tenses/);
+  await answer(page, false);
+  await openSheet(page);
+  const body = await page.textContent('#sheet-body');
+  assert.match(body, /1 answers/); assert.match(body, /1\/15 new items/); assert.match(body, /Past tenses/); assert.match(body, /0% of 1 answers/);
   await page.click('#sheet-close'); assert.equal(await page.isVisible('#sheet'), false);
-  await page.click('#due-btn');
+  await openSheet(page);
   page.once('dialog', d => d.accept());
   await Promise.all([page.waitForNavigation(), page.click('#reset')]);
   await page.waitForSelector('#sentence:not(:empty)');
-  assert.deepEqual((await store(page)).items, {}, 'no progress left after reset');
+  assert.deepEqual((await store(page))?.attempts ?? [], [], 'no history left after reset');
   assert.equal(await page.textContent('#due-btn'), '0 due');
+});
+
+test('"Mark for review" after a correct answer (spelling slip) reschedules the item as a miss', async t => {
+  const page = await open(t, { challenge: 'Past tenses' });
+  const s = await answer(page, true);
+  assert.equal(await page.isVisible('#mark'), true);
+  await page.click('#mark');
+  assert.match(await page.textContent('#verdict'), /^Marked for review/);
+  assert.equal(await page.isVisible('#mark'), false);
+  assert.equal((await attemptsFor(page, s.it.id))[0][2], 2);
+  assert.equal(await page.textContent('#due-btn'), '1 due');
+});
+test('the Mark button is not offered after a wrong answer', async t => {
+  const page = await open(t, { challenge: 'Past tenses' });
+  await answer(page, false);
+  assert.equal(await page.isVisible('#mark'), false);
+});
+
+test('history page: lists answers, filters to mistakes, marks/unmarks and deletes (schedule follows)', async t => {
+  const page = await open(t, { challenge: 'Past tenses', random: 0.5 });
+  const good = await answer(page, true);
+  await page.click('#action');
+  const bad = await answer(page, false);
+  await openHistory(page);
+  assert.equal(await page.locator('.hrow').count(), 2);
+  assert.match(await page.textContent('.hrow:first-child'), /✗/, 'newest first');
+  await page.check('#wrong-only'); assert.equal(await page.locator('.hrow').count(), 1);
+  await page.uncheck('#wrong-only');
+  // mark the correct one for review, then unmark
+  const goodRow = page.locator('.hrow', { hasText: '✓' });
+  await goodRow.locator('button:has-text("Mark for review")').click();
+  assert.equal((await attemptsFor(page, good.it.id))[0][2], 2);
+  await page.check('#wrong-only'); assert.equal(await page.locator('.hrow').count(), 2);
+  await page.locator('.hrow', { hasText: '✎' }).locator('button:has-text("Unmark")').click();
+  assert.equal((await attemptsFor(page, good.it.id))[0][2], 1);
+  await page.uncheck('#wrong-only');
+  // delete the wrong one: it disappears and is no longer due
+  page.once('dialog', d => d.accept());
+  await page.locator('.hrow', { hasText: '✗' }).locator('button:has-text("Delete")').click();
+  assert.equal(await page.locator('.hrow').count(), 1);
+  assert.deepEqual(await attemptsFor(page, bad.it.id), []);
+  await page.click('#history-close');
+  assert.equal(await page.textContent('#due-btn'), '0 due');
+});
+
+test('history delete can be cancelled', async t => {
+  const page = await open(t, { challenge: 'Past tenses' });
+  const s = await answer(page, true);
+  await openHistory(page);
+  page.once('dialog', d => d.dismiss());
+  await page.click('.hrow button:has-text("Delete")');
+  assert.equal((await attemptsFor(page, s.it.id)).length, 1);
+});
+
+test('backup: copy -> reset -> import restores the same history', async t => {
+  const page = await open(t, { challenge: 'Past tenses' });
+  await answer(page, true); await page.click('#action'); await answer(page, false);
+  const before = (await store(page)).attempts;
+  await openSheet(page); await page.click('button:has-text("Copy backup")');
+  const text = await page.inputValue('#backup-text');
+  const doc = JSON.parse(text);
+  assert.equal(doc.format, 'pasado-backup'); assert.equal(doc.version, 2); assert.deepEqual(doc.attempts, before);
+  page.once('dialog', d => d.accept());
+  await Promise.all([page.waitForNavigation(), page.click('#reset')]);
+  await page.waitForSelector('#sentence:not(:empty)');
+  assert.deepEqual((await store(page))?.attempts ?? [], []);
+  await openSheet(page);
+  await page.fill('#backup-text', text);
+  page.on('dialog', d => d.accept());
+  await page.click('button:has-text("Import backup")');
+  await page.waitForFunction(([k, n]) => (JSON.parse(localStorage.getItem(k) || '{}').attempts || []).length === n, [KEY, before.length]);
+  assert.deepEqual((await store(page)).attempts, before);
+  assert.equal(await page.textContent('#due-btn'), '1 due');
+});
+
+test('importing garbage is rejected and keeps existing progress', async t => {
+  const page = await open(t, { challenge: 'Past tenses' });
+  const s = await answer(page, true);
+  await openSheet(page);
+  await page.fill('#backup-text', '{"format":"other"}');
+  const msgs = []; page.on('dialog', d => { msgs.push(d.message()); d.accept(); });
+  await page.click('button:has-text("Import backup")');
+  await page.waitForFunction(() => true);
+  assert.ok(msgs.some(m => /Could not import/.test(m)));
+  assert.equal((await attemptsFor(page, s.it.id)).length, 1);
+});
+
+test('a v1 store (old app version) is migrated without losing progress', async t => {
+  const past = byTitle['Past tenses'].items;
+  const old = Object.fromEntries(past.slice(0, 3).map((i, n) => [i.id, { box: 2, seen: 2, right: 2, wrong: 0, due: NOW() + 3 * 864e5 }]));
+  const page = await open(t, { challenge: 'Past tenses', seed: { items: old, streak: 5, log: [], challenge: 'past' } });
+  await answer(page, true);
+  const st = await store(page);
+  assert.equal(st.version, 2); assert.equal(Object.keys(st.base).length, 3); assert.equal(st.streak, undefined);
+  await openSheet(page); assert.match(await page.textContent('#sheet-body'), /4\/469 seen/);
+});
+
+test('data written by a newer app version is left untouched and the user is warned', async t => {
+  const doc = { version: 99, attempts: [[1, 1, 1, 1]], mystery: true };
+  const page = await open(t, { challenge: 'Past tenses', seed: doc });
+  await answer(page, true);
+  assert.deepEqual(await store(page), doc);
+  await openSheet(page); assert.match(await page.textContent('#sheet-body'), /newer version/);
+});
+
+test('daily new-item limit: a done-for-today screen, with an explicit override', async t => {
+  const past = byTitle['Past tenses'].items, now = NOW();
+  const attempts = past.slice(0, 15).map((i, n) => [i.id, now - 60000 + n, 1, 20]);
+  const page = await open(t, { seed: { version: 2, challenge: 'past', base: {}, attempts } });
+  assert.match(await page.textContent('#sentence'), /Daily limit of new items reached/);
+  assert.equal(await page.textContent('#action'), 'Learn new items anyway');
+  await page.click('#action');
+  await page.waitForSelector('#sentence .gap');
+  assert.equal(await page.textContent('#action'), 'I know the answer');
 });
 
 test('caught-up state: nothing due and nothing new shows the wait and disables the button', async t => {

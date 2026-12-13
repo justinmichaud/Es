@@ -1,0 +1,3194 @@
+[
+ {
+  "source": "dialogue",
+  "text": "Todos los días yo ___ el autobús a las ocho.",
+  "infinitive": "tomar",
+  "english": "Every day I take the bus at eight.",
+  "answers": [
+   {
+    "form": "tomo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tomé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tomaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "toma",
+    "tense": "presente"
+   },
+   {
+    "form": "tomamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Todos los días' = habitual action, so the present.",
+  "id": 10001
+ },
+ {
+  "source": "text message",
+  "text": "María ___ al gimnasio todos los días antes de trabajar.",
+  "infinitive": "ir",
+  "english": "María goes to the gym every day before work.",
+  "answers": [
+   {
+    "form": "va",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fue",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "irá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy",
+    "tense": "presente"
+   },
+   {
+    "form": "van",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Todos los días' = a routine, expressed with the present.",
+  "id": 10002
+ },
+ {
+  "source": "email",
+  "text": "Ahora mis padres ___ en una casa pequeña cerca del mar.",
+  "infinitive": "vivir",
+  "english": "Now my parents live in a small house near the sea.",
+  "answers": [
+   {
+    "form": "viven",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vivieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vivirán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vive",
+    "tense": "presente"
+   },
+   {
+    "form": "vivo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Ahora' + a current state = present.",
+  "id": 10003
+ },
+ {
+  "source": "diary entry",
+  "text": "Mi hermano ___ a trabajar a las siete cada mañana.",
+  "infinitive": "empezar",
+  "english": "My brother starts work at seven every morning.",
+  "answers": [
+   {
+    "form": "empieza",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "empezó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "empezará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "empiezo",
+    "tense": "presente"
+   },
+   {
+    "form": "empiezan",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Cada mañana' = routine, so the present (with e>ie stem change).",
+  "id": 10004
+ },
+ {
+  "source": "dialogue",
+  "text": "Ahora yo ___ treinta euros en mi cuenta, nada más.",
+  "infinitive": "tener",
+  "english": "Right now I have thirty euros in my account, nothing more.",
+  "answers": [
+   {
+    "form": "tengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tiene",
+    "tense": "presente"
+   },
+   {
+    "form": "tienes",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Ahora' + a current possession = present.",
+  "id": 10005
+ },
+ {
+  "source": "dialogue",
+  "text": "¿A qué hora te ___ tú todas las mañanas?",
+  "infinitive": "levantar",
+  "english": "What time do you get up every morning?",
+  "answers": [
+   {
+    "form": "levantas",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "levantaste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "levantarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "levanto",
+    "tense": "presente"
+   },
+   {
+    "form": "levanta",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Todas las mañanas' = routine, so the present.",
+  "id": 10006
+ },
+ {
+  "source": "travel blog",
+  "text": "Cada verano mi familia ___ a la playa de Cádiz.",
+  "infinitive": "viajar",
+  "english": "Every summer my family travels to the beach in Cádiz.",
+  "answers": [
+   {
+    "form": "viaja",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viajó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "viajará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "viajo",
+    "tense": "presente"
+   },
+   {
+    "form": "viajan",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Cada verano' = repeated habit, so the present.",
+  "id": 10007
+ },
+ {
+  "source": "text message",
+  "text": "Ahora mismo Lucía ___ muy cansada después del viaje.",
+  "infinitive": "estar",
+  "english": "Right now Lucía is very tired after the trip.",
+  "answers": [
+   {
+    "form": "está",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estoy",
+    "tense": "presente"
+   },
+   {
+    "form": "están",
+    "tense": "presente"
+   },
+   {
+    "form": "estabas",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "'Ahora mismo' + a current state = present of estar.",
+  "id": 10008
+ },
+ {
+  "source": "family chat",
+  "text": "Los sábados mis abuelos ___ la comida para toda la familia.",
+  "infinitive": "preparar",
+  "english": "On Saturdays my grandparents make lunch for the whole family.",
+  "answers": [
+   {
+    "form": "preparan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prepararon",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "prepararán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "preparo",
+    "tense": "presente"
+   },
+   {
+    "form": "prepara",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Los sábados' = a weekly habit, so the present.",
+  "id": 10009
+ },
+ {
+  "source": "dialogue",
+  "text": "Normalmente yo ___ un café con leche antes de salir de casa.",
+  "infinitive": "beber",
+  "english": "I normally have a coffee with milk before leaving the house.",
+  "answers": [
+   {
+    "form": "bebo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bebí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "beberé",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "bebes",
+    "tense": "presente"
+   },
+   {
+    "form": "bebemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Normalmente' = habit, so the present.",
+  "id": 10010
+ },
+ {
+  "source": "travel guide",
+  "text": "En esta ciudad siempre ___ mucho en invierno.",
+  "infinitive": "llover",
+  "english": "In this city it always rains a lot in winter.",
+  "answers": [
+   {
+    "form": "llueve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llovió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "lloverá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llueven",
+    "tense": "presente"
+   },
+   {
+    "form": "llovieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Siempre' as a general fact = present (o>ue stem change).",
+  "id": 10011
+ },
+ {
+  "source": "diary entry",
+  "text": "Mi hermana y yo ___ inglés los martes por la tarde.",
+  "infinitive": "estudiar",
+  "english": "My sister and I study English on Tuesday afternoons.",
+  "answers": [
+   {
+    "form": "estudiamos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estudié",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estudiaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estudian",
+    "tense": "presente"
+   },
+   {
+    "form": "estudias",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Los martes' = a regular schedule, so the present.",
+  "id": 10012
+ },
+ {
+  "source": "shop ad",
+  "text": "Ahora estos zapatos ___ solo veinte euros por la oferta.",
+  "infinitive": "costar",
+  "english": "Now these shoes cost only twenty euros because of the sale.",
+  "answers": [
+   {
+    "form": "cuestan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "costaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "costarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "cuesta",
+    "tense": "presente"
+   },
+   {
+    "form": "costaba",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "'Ahora' = a current price, so the present (o>ue).",
+  "id": 10013
+ },
+ {
+  "source": "dialogue",
+  "text": "Mi vecino ___ la guitarra todos los días después de cenar.",
+  "infinitive": "tocar",
+  "english": "My neighbour plays the guitar every day after dinner.",
+  "answers": [
+   {
+    "form": "toca",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tocó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tocará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "toco",
+    "tense": "presente"
+   },
+   {
+    "form": "tocan",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Todos los días' = routine, so the present.",
+  "id": 10014
+ },
+ {
+  "source": "email",
+  "text": "Ahora Pablo y Ana ___ en Bogotá, pero son de Lima.",
+  "infinitive": "trabajar",
+  "english": "Now Pablo and Ana work in Bogotá, but they are from Lima.",
+  "answers": [
+   {
+    "form": "trabajan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "trabajaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "trabajarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "trabaja",
+    "tense": "presente"
+   },
+   {
+    "form": "trabajo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Ahora' + a current situation = present.",
+  "id": 10015
+ },
+ {
+  "source": "diary entry",
+  "text": "Los domingos nosotros ___ en casa de mis tíos.",
+  "infinitive": "comer",
+  "english": "On Sundays we have lunch at my aunt and uncle's house.",
+  "answers": [
+   {
+    "form": "comemos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "comimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "comeremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "como",
+    "tense": "presente"
+   },
+   {
+    "form": "comen",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Los domingos' = a weekly habit, so the present.",
+  "id": 10016
+ },
+ {
+  "source": "letter",
+  "text": "Ahora que vivo lejos de ti, yo ___ muchas ganas de verte.",
+  "infinitive": "tener",
+  "english": "Now that I live far from you, I really want to see you.",
+  "answers": [
+   {
+    "form": "tengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tiene",
+    "tense": "presente"
+   },
+   {
+    "form": "tenemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Ahora que...' = the current moment, so the present.",
+  "id": 10017
+ },
+ {
+  "source": "workplace notice",
+  "text": "En esta oficina, el jefe siempre ___ la puerta a las seis.",
+  "infinitive": "cerrar",
+  "english": "In this office, the boss always closes the door at six.",
+  "answers": [
+   {
+    "form": "cierra",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cerró",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cerrará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "cierro",
+    "tense": "presente"
+   },
+   {
+    "form": "cerramos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Siempre' = habitual action, so the present (e>ie).",
+  "id": 10018
+ },
+ {
+  "source": "school diary",
+  "text": "Todas las tardes tú ___ la tarea antes de jugar.",
+  "infinitive": "hacer",
+  "english": "Every afternoon you do your homework before playing.",
+  "answers": [
+   {
+    "form": "haces",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hiciste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "harás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hago",
+    "tense": "presente"
+   },
+   {
+    "form": "hace",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Todas las tardes' = routine, so the present.",
+  "id": 10019
+ },
+ {
+  "source": "dialogue",
+  "text": "Todos los días yo ___ de casa a las siete de la mañana.",
+  "infinitive": "salir",
+  "english": "Every day I leave home at seven in the morning.",
+  "answers": [
+   {
+    "form": "salgo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "saldré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "sale",
+    "tense": "presente"
+   },
+   {
+    "form": "salimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Todos los días' = routine, so the present (yo: salgo).",
+  "id": 10020
+ },
+ {
+  "source": "diary entry",
+  "text": "Ayer yo ___ a mi madre por teléfono.",
+  "infinitive": "llamar",
+  "english": "Yesterday I called my mother on the phone.",
+  "answers": [
+   {
+    "form": "llamé",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llamo",
+    "tense": "presente"
+   },
+   {
+    "form": "llamaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llamó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "he llamado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Ayer' = finished past, so the indefinido.",
+  "id": 10021
+ },
+ {
+  "source": "news",
+  "text": "Anoche Carmen ___ muy tarde del trabajo.",
+  "infinitive": "volver",
+  "english": "Last night Carmen came back from work very late.",
+  "answers": [
+   {
+    "form": "volvió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vuelve",
+    "tense": "presente"
+   },
+   {
+    "form": "volverá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "volví",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha vuelto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "volvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Anoche' = finished past, so the indefinido.",
+  "id": 10022
+ },
+ {
+  "source": "travel blog",
+  "text": "Hace dos años nosotros ___ a Perú de vacaciones.",
+  "infinitive": "ir",
+  "english": "Two years ago we went to Peru on holiday.",
+  "answers": [
+   {
+    "form": "fuimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vamos",
+    "tense": "presente"
+   },
+   {
+    "form": "iremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "fui",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "fueron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hemos ido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Hace dos años' = finished past, so the indefinido of ir.",
+  "id": 10023
+ },
+ {
+  "source": "news",
+  "text": "El año pasado mi hermano ___ su primer coche.",
+  "infinitive": "comprar",
+  "english": "Last year my brother bought his first car.",
+  "answers": [
+   {
+    "form": "compró",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "compra",
+    "tense": "presente"
+   },
+   {
+    "form": "comprará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "compré",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "compraron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'El año pasado' = finished past, so the indefinido.",
+  "id": 10024
+ },
+ {
+  "source": "dialogue",
+  "text": "El lunes pasado tú ___ a Ana en la fiesta, ¿verdad?",
+  "infinitive": "ver",
+  "english": "Last Monday you saw Ana at the party, right?",
+  "answers": [
+   {
+    "form": "viste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ves",
+    "tense": "presente"
+   },
+   {
+    "form": "verás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vi",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vio",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "has visto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El lunes pasado' = finished past, so the indefinido.",
+  "id": 10025
+ },
+ {
+  "source": "family chat",
+  "text": "En 2019 mis tíos se ___ a Valencia.",
+  "infinitive": "mudar",
+  "english": "In 2019 my aunt and uncle moved to Valencia.",
+  "answers": [
+   {
+    "form": "mudaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mudan",
+    "tense": "presente"
+   },
+   {
+    "form": "mudarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "mudó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mudé",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'En 2019' = a finished past year, so the indefinido.",
+  "id": 10026
+ },
+ {
+  "source": "diary entry",
+  "text": "Anoche yo no ___ casi nada de la cena.",
+  "infinitive": "comer",
+  "english": "Last night I hardly ate any of the dinner.",
+  "answers": [
+   {
+    "form": "comí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "como",
+    "tense": "presente"
+   },
+   {
+    "form": "comeré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "comió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "he comido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Anoche' = finished past, so the indefinido.",
+  "id": 10027
+ },
+ {
+  "source": "school news",
+  "text": "Ayer Laura ___ un examen muy difícil de matemáticas.",
+  "infinitive": "hacer",
+  "english": "Yesterday Laura took a very difficult maths exam.",
+  "answers": [
+   {
+    "form": "hizo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hace",
+    "tense": "presente"
+   },
+   {
+    "form": "hará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hice",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hicieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha hecho",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Ayer' = finished past, so the indefinido (hizo).",
+  "id": 10028
+ },
+ {
+  "source": "work chat",
+  "text": "Hace tres semanas mi jefe me ___ un aumento de sueldo.",
+  "infinitive": "dar",
+  "english": "Three weeks ago my boss gave me a pay rise.",
+  "answers": [
+   {
+    "form": "dio",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "da",
+    "tense": "presente"
+   },
+   {
+    "form": "dará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "di",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha dado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Hace tres semanas' = finished past, so the indefinido (dio).",
+  "id": 10029
+ },
+ {
+  "source": "diary entry",
+  "text": "Anoche nosotros ___ una película de terror en casa.",
+  "infinitive": "ver",
+  "english": "Last night we watched a horror film at home.",
+  "answers": [
+   {
+    "form": "vimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vemos",
+    "tense": "presente"
+   },
+   {
+    "form": "veremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vi",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hemos visto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Anoche' = finished past, so the indefinido.",
+  "id": 10030
+ },
+ {
+  "source": "news",
+  "text": "Ayer por la tarde los niños ___ en el parque hasta las siete.",
+  "infinitive": "jugar",
+  "english": "Yesterday afternoon the children played in the park until seven.",
+  "answers": [
+   {
+    "form": "jugaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "juegan",
+    "tense": "presente"
+   },
+   {
+    "form": "jugarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "jugó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "jugué",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "han jugado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Ayer por la tarde' = finished past, so the indefinido.",
+  "id": 10031
+ },
+ {
+  "source": "diary entry",
+  "text": "Hace un mes yo ___ el carné de conducir.",
+  "infinitive": "sacar",
+  "english": "A month ago I got my driving licence.",
+  "answers": [
+   {
+    "form": "saqué",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "saco",
+    "tense": "presente"
+   },
+   {
+    "form": "sacaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "sacó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sacaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "he sacado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Hace un mes' = finished past, so the indefinido (saqué).",
+  "id": 10032
+ },
+ {
+  "source": "text message",
+  "text": "El sábado pasado Pedro me ___ que no podía venir a la cena.",
+  "infinitive": "decir",
+  "english": "Last Saturday Pedro told me he could not come to dinner.",
+  "answers": [
+   {
+    "form": "dijo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dice",
+    "tense": "presente"
+   },
+   {
+    "form": "dirá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "dije",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dijeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha dicho",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El sábado pasado' = finished past, so the indefinido (dijo).",
+  "id": 10033
+ },
+ {
+  "source": "sports news",
+  "text": "Ayer mi equipo ___ el partido por dos goles.",
+  "infinitive": "ganar",
+  "english": "Yesterday my team won the match by two goals.",
+  "answers": [
+   {
+    "form": "ganó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "gana",
+    "tense": "presente"
+   },
+   {
+    "form": "ganará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "gané",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ganaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha ganado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Ayer' = finished past, so the indefinido.",
+  "id": 10034
+ },
+ {
+  "source": "travel blog",
+  "text": "El verano pasado tú ___ en un hotel de Cancún.",
+  "infinitive": "estar",
+  "english": "Last summer you stayed in a hotel in Cancún.",
+  "answers": [
+   {
+    "form": "estuviste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estás",
+    "tense": "presente"
+   },
+   {
+    "form": "estarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "has estado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El verano pasado' = finished past, so the indefinido (estuviste).",
+  "id": 10035
+ },
+ {
+  "source": "work chat",
+  "text": "Anoche nosotros ___ una reunión muy larga con el cliente.",
+  "infinitive": "tener",
+  "english": "Last night we had a very long meeting with the client.",
+  "answers": [
+   {
+    "form": "tuvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tenemos",
+    "tense": "presente"
+   },
+   {
+    "form": "tendremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tuvieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hemos tenido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Anoche' = finished past, so the indefinido (tuvimos).",
+  "id": 10036
+ },
+ {
+  "source": "family chat",
+  "text": "Hace dos días Marta ___ a Madrid en tren.",
+  "infinitive": "venir",
+  "english": "Two days ago Marta came to Madrid by train.",
+  "answers": [
+   {
+    "form": "vino",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viene",
+    "tense": "presente"
+   },
+   {
+    "form": "vendrá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vine",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vinieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha venido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Hace dos días' = finished past, so the indefinido (vino).",
+  "id": 10037
+ },
+ {
+  "source": "email",
+  "text": "Ayer yo ___ un mensaje de mi profesor de español.",
+  "infinitive": "recibir",
+  "english": "Yesterday I received a message from my Spanish teacher.",
+  "answers": [
+   {
+    "form": "recibí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "recibo",
+    "tense": "presente"
+   },
+   {
+    "form": "recibiré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "recibió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "recibieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "he recibido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Ayer' = finished past, so the indefinido.",
+  "id": 10038
+ },
+ {
+  "source": "diary entry",
+  "text": "Anoche Elena ___ la mesa para diez personas.",
+  "infinitive": "poner",
+  "english": "Last night Elena set the table for ten people.",
+  "answers": [
+   {
+    "form": "puso",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pone",
+    "tense": "presente"
+   },
+   {
+    "form": "pondrá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "puse",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pusieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha puesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Anoche' = finished past, so the indefinido (puso).",
+  "id": 10039
+ },
+ {
+  "source": "family news",
+  "text": "El año pasado mi abuela ___ noventa años.",
+  "infinitive": "cumplir",
+  "english": "Last year my grandmother turned ninety.",
+  "answers": [
+   {
+    "form": "cumplió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cumple",
+    "tense": "presente"
+   },
+   {
+    "form": "cumplirá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "cumplí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cumplieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ha cumplido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El año pasado' = finished past, so the indefinido.",
+  "id": 10040
+ },
+ {
+  "source": "dialogue",
+  "text": "Yo todavía no ___ el desayuno y tengo mucha hambre.",
+  "infinitive": "tomar",
+  "english": "I still haven't had breakfast and I'm very hungry.",
+  "answers": [
+   {
+    "form": "he tomado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ha tomado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "hemos tomado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "tomaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "había tomado",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Todavía no' = unfinished time up to now, so the pretérito perfecto.",
+  "id": 10041
+ },
+ {
+  "source": "email",
+  "text": "Últimamente mi hermano ___ mucho por su trabajo.",
+  "infinitive": "viajar",
+  "english": "Lately my brother has travelled a lot for work.",
+  "answers": [
+   {
+    "form": "ha viajado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "han viajado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he viajado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "viajará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "había viajado",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Últimamente' = period reaching the present, so the pretérito perfecto.",
+  "id": 10042
+ },
+ {
+  "source": "dialogue",
+  "text": "Tú nunca ___ en un avión, ¿verdad?",
+  "infinitive": "montar",
+  "english": "You have never been on a plane, right?",
+  "answers": [
+   {
+    "form": "has montado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "he montado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "ha montado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "montarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "habías montado",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Nunca' = experience up to now, so the pretérito perfecto.",
+  "id": 10043
+ },
+ {
+  "source": "diary entry",
+  "text": "Este año Lucía ya ___ dos veces a Chile.",
+  "infinitive": "volver",
+  "english": "This year Lucía has already gone back to Chile twice.",
+  "answers": [
+   {
+    "form": "ha vuelto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "he vuelto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "han vuelto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "volverá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "había vuelto",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Este año ... ya' = period not finished, so the pretérito perfecto.",
+  "id": 10044
+ },
+ {
+  "source": "dialogue",
+  "text": "Mamá, yo ya ___ los deberes, ¿puedo salir?",
+  "infinitive": "terminar",
+  "english": "Mum, I have already finished my homework, can I go out?",
+  "answers": [
+   {
+    "form": "he terminado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ha terminado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "hemos terminado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "terminaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "había terminado",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Ya' = completed before now, so the pretérito perfecto.",
+  "id": 10045
+ },
+ {
+  "source": "work chat",
+  "text": "Esta mañana nosotros ___ tres cafés en la oficina.",
+  "infinitive": "beber",
+  "english": "This morning we have drunk three coffees in the office.",
+  "answers": [
+   {
+    "form": "hemos bebido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "he bebido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "han bebido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "beberemos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "habíamos bebido",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto.",
+  "id": 10046
+ },
+ {
+  "source": "school diary",
+  "text": "Hoy el profesor nos ___ mucha tarea y estoy cansado.",
+  "infinitive": "poner",
+  "english": "Today the teacher has given us a lot of homework and I'm tired.",
+  "answers": [
+   {
+    "form": "ha puesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "he puesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "han puesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había puesto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "hemos puesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Hoy' = time not yet over, so the pretérito perfecto.",
+  "id": 10047
+ },
+ {
+  "source": "interview",
+  "text": "¿Alguna vez ___ usted paella auténtica en Valencia?",
+  "infinitive": "probar",
+  "english": "Have you ever tried authentic paella in Valencia?",
+  "answers": [
+   {
+    "form": "ha probado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "he probado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "han probado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "probará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "había probado",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Alguna vez' = experience up to now, so the pretérito perfecto.",
+  "id": 10048
+ },
+ {
+  "source": "diary entry",
+  "text": "Esta mañana yo me ___ muy temprano para llegar al aeropuerto.",
+  "infinitive": "levantar",
+  "english": "This morning I have got up very early to reach the airport.",
+  "answers": [
+   {
+    "form": "he levantado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ha levantado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "hemos levantado",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "levantaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "había levantado",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto.",
+  "id": 10049
+ },
+ {
+  "source": "diary entry",
+  "text": "Mañana por la mañana yo ___ a mi abuela.",
+  "infinitive": "llamar",
+  "english": "Tomorrow morning I will call my grandmother.",
+  "answers": [
+   {
+    "form": "voy a llamar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "llamaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llamo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llamé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "llamaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "llamaremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "va a llamar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "he llamado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Mañana' = future; ir a + infinitive, the simple future and the present (planned event) are all natural.",
+  "id": 10050
+ },
+ {
+  "source": "email",
+  "text": "La semana que viene mi hermana ___ el piso nuevo.",
+  "infinitive": "ver",
+  "english": "Next week my sister will see the new flat.",
+  "answers": [
+   {
+    "form": "va a ver",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "verá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "ve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vio",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "veía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "veré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy a ver",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "explanation": "'La semana que viene' is a neutral future cue; ir a, the simple future and the present all work.",
+  "id": 10051
+ },
+ {
+  "source": "travel blog",
+  "text": "Dentro de un mes nosotros ___ las vacaciones en Mallorca.",
+  "infinitive": "pasar",
+  "english": "In a month we will spend our holidays in Mallorca.",
+  "answers": [
+   {
+    "form": "vamos a pasar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "pasaremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pasamos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pasé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pasaban",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a pasar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "pasarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hemos pasado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Dentro de un mes' is a neutral future cue; ir a, the simple future and the present all work.",
+  "id": 10052
+ },
+ {
+  "source": "diary entry",
+  "text": "El año que viene yo ___ al gimnasio tres veces por semana.",
+  "infinitive": "ir",
+  "english": "Next year I will go to the gym three times a week.",
+  "answers": [
+   {
+    "form": "voy a ir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "iré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fui",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "iba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vamos a ir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "irán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "he ido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El año que viene' is a neutral future cue; ir a, the simple future and the present all work.",
+  "id": 10053
+ },
+ {
+  "source": "text message",
+  "text": "Mañana tú ___ tu nuevo trabajo, ¡felicidades!",
+  "infinitive": "empezar",
+  "english": "Tomorrow you start your new job, congratulations!",
+  "answers": [
+   {
+    "form": "vas a empezar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "empezarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "empiezas",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "empezaste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "empezabas",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a empezar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "empezaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "has empezado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Mañana' is a neutral future cue; ir a, the simple future and the present all work.",
+  "id": 10054
+ },
+ {
+  "source": "family chat",
+  "text": "El próximo mes mis primos ___ de Argentina.",
+  "infinitive": "venir",
+  "english": "Next month my cousins will come from Argentina.",
+  "answers": [
+   {
+    "form": "van a venir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vendrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vienen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vinieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "venían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vamos a venir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vendremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "han venido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El próximo mes' is a neutral future cue; ir a, the simple future and the present all work (irregular stem vendr-).",
+  "id": 10055
+ },
+ {
+  "source": "workplace notice",
+  "text": "El viernes que viene el director ___ la oficina nueva.",
+  "infinitive": "inaugurar",
+  "english": "Next Friday the director will open the new office.",
+  "answers": [
+   {
+    "form": "va a inaugurar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "inaugurará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "inaugura",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "inauguró",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "inauguraba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a inaugurar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "inauguraremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "ha inaugurado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El viernes que viene' is a neutral future cue; ir a, the simple future and the present all work.",
+  "id": 10056
+ },
+ {
+  "source": "dialogue",
+  "text": "Mañana nosotros ___ el resultado del examen.",
+  "infinitive": "saber",
+  "english": "Tomorrow we will know the result of the exam.",
+  "answers": [
+   {
+    "form": "vamos a saber",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "sabremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "sabemos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "supimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sabíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a saber",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "sabrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hemos sabido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Mañana' is a neutral future cue; ir a, the simple future and the present all work (irregular stem sabr-).",
+  "id": 10057
+ },
+ {
+  "source": "work chat",
+  "text": "Mañana yo ___ pronto del trabajo.",
+  "infinitive": "salir",
+  "english": "Tomorrow I will leave work early.",
+  "answers": [
+   {
+    "form": "voy a salir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "saldré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "salgo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "salía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a salir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "saldrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "he salido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Mañana' is a neutral future cue; ir a, the simple future and the present all work (irregular stem saldr-).",
+  "id": 10058
+ },
+ {
+  "source": "news",
+  "text": "El año que viene la empresa ___ cien empleados nuevos.",
+  "infinitive": "contratar",
+  "english": "Next year the company will hire a hundred new employees.",
+  "answers": [
+   {
+    "form": "va a contratar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "contratará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "contrata",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contrató",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "contrataba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vamos a contratar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "contrataremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "han contratado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El año que viene' is a neutral future cue; ir a, the simple future and the present all work.",
+  "id": 10059
+ },
+ {
+  "source": "dialogue",
+  "text": "¡Mira esas nubes negras! Seguro que ___ dentro de poco.",
+  "infinitive": "llover",
+  "english": "Look at those black clouds! It's sure to rain soon.",
+  "answers": [
+   {
+    "form": "va a llover",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "lloverá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llueve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llovió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "llovía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "ha llovido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "van a llover",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "explanation": "Visible evidence ('¡Mira esas nubes!') favours ir a; after 'seguro que' the simple future and the present also work.",
+  "id": 10060
+ },
+ {
+  "source": "dialogue",
+  "text": "¡Cuidado! El niño se ___ de la silla.",
+  "infinitive": "caer",
+  "english": "Careful! The boy is going to fall off the chair.",
+  "answers": [
+   {
+    "form": "va a caer",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "cae",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cayó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "caía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "ha caído",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "van a caer",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "explanation": "'¡Cuidado!' signals something about to happen: ir a + infinitive (the present also works; a simple future would sound odd).",
+  "id": 10061
+ },
+ {
+  "source": "dialogue",
+  "text": "¡Qué hambre tengo! Ahora mismo yo ___ un bocadillo.",
+  "infinitive": "preparar",
+  "english": "I'm so hungry! I'm going to make a sandwich right now.",
+  "answers": [
+   {
+    "form": "voy a preparar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "preparo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preparé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "preparaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "va a preparar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "he preparado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "An immediate intention after a stated need favours ir a + infinitive; the present also works with 'ahora mismo'.",
+  "id": 10062
+ },
+ {
+  "source": "sports commentary",
+  "text": "Mira, el árbitro saca la tarjeta roja: ___ al portero.",
+  "infinitive": "expulsar",
+  "english": "Look, the referee takes out the red card: he's going to send off the goalkeeper.",
+  "answers": [
+   {
+    "form": "va a expulsar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "expulsa",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "expulsó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "expulsaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "van a expulsar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "ha expulsado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Present evidence (the red card) makes ir a + infinitive natural; the present also works for an imminent event.",
+  "id": 10063
+ },
+ {
+  "source": "diary entry",
+  "text": "Estoy muy cansada, así que esta noche yo me ___ pronto.",
+  "infinitive": "acostar",
+  "english": "I'm very tired, so tonight I'm going to bed early.",
+  "answers": [
+   {
+    "form": "voy a acostar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "acuesto",
+    "tense": "presente"
+   },
+   {
+    "form": "acostaré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "acosté",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "acostaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a acostar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "he acostado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "A decision based on how I feel now favours ir a + infinitive; the present and the simple future also work.",
+  "id": 10064
+ },
+ {
+  "source": "dialogue",
+  "text": "Mira ese coche: no frena y ___ con el camión.",
+  "infinitive": "chocar",
+  "english": "Look at that car: it isn't braking and it's going to crash into the truck.",
+  "answers": [
+   {
+    "form": "va a chocar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "choca",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "chocó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "chocaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "van a chocar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "ha chocado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Visible evidence makes ir a + infinitive natural; the present also works for an imminent event.",
+  "id": 10065
+ },
+ {
+  "source": "diary entry",
+  "text": "He decidido cambiar de vida: el próximo año yo ___ un negocio propio.",
+  "infinitive": "abrir",
+  "english": "I've decided to change my life: next year I'm going to open my own business.",
+  "answers": [
+   {
+    "form": "voy a abrir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "abriré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "abro",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "abrí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "abría",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a abrir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "he abierto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'He decidido' = prior intention, so ir a + infinitive; the simple future and the present (planned event) also work.",
+  "id": 10066
+ },
+ {
+  "source": "text message",
+  "text": "Tengo tanto sueño que ahora mismo me ___ en el sofá.",
+  "infinitive": "dormir",
+  "english": "I'm so sleepy that right now I'm going to fall asleep on the sofa.",
+  "answers": [
+   {
+    "form": "voy a dormir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "duermo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dormí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dormía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a dormir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "he dormido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "An immediate intention based on a current feeling favours ir a + infinitive; the present also works with 'ahora mismo'.",
+  "id": 10067
+ },
+ {
+  "source": "dialogue",
+  "text": "¡Oye, corre! El autobús ___ ya.",
+  "infinitive": "salir",
+  "english": "Hey, run! The bus is about to leave.",
+  "answers": [
+   {
+    "form": "va a salir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "sale",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "salía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "van a salir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "salimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "An imminent event seen now takes ir a + infinitive; the present ('sale ya') also works.",
+  "id": 10068
+ },
+ {
+  "source": "text message",
+  "text": "Ya tengo las entradas: esta tarde mi amiga y yo ___ el concierto.",
+  "infinitive": "escuchar",
+  "english": "I already have the tickets: this afternoon my friend and I are going to hear the concert.",
+  "answers": [
+   {
+    "form": "vamos a escuchar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "escuchamos",
+    "tense": "presente"
+   },
+   {
+    "form": "escucharemos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escuchábamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a escuchar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "van a escuchar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "escuché",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "escuchan",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Ya tengo las entradas' = a plan already made: ir a + infinitive; the present and the simple future also work.",
+  "id": 10069
+ },
+ {
+  "source": "dialogue",
+  "text": "Mira cuánto viento hace: dentro de poco ___ una tormenta.",
+  "infinitive": "haber",
+  "english": "Look how windy it is: there will be a storm soon.",
+  "answers": [
+   {
+    "form": "va a haber",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "habrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hubo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "había",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "ha habido",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Present evidence (the wind) favours ir a + infinitive; the simple future also works.",
+  "id": 10070
+ },
+ {
+  "source": "diary entry",
+  "text": "Algún día yo ___ en Chile.",
+  "infinitive": "vivir",
+  "english": "One day I will live in Chile.",
+  "answers": [
+   {
+    "form": "viviré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy a vivir",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viví",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vivía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vivirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vivirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' with a dream/prediction takes the simple future or ir a + infinitive.",
+  "id": 10071
+ },
+ {
+  "source": "letter",
+  "text": "Te lo prometo: nunca más te ___ una mentira.",
+  "infinitive": "decir",
+  "english": "I promise you: I will never tell you a lie again.",
+  "answers": [
+   {
+    "form": "diré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy a decir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "digo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dije",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "decía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "dirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "dirán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "A promise: the simple future (irregular stem dir-), ir a + infinitive or even the present ('nunca más te digo') all work.",
+  "id": 10072
+ },
+ {
+  "source": "magazine",
+  "text": "Dentro de veinte años, la gente ___ en coches eléctricos.",
+  "infinitive": "viajar",
+  "english": "In twenty years, people will travel in electric cars.",
+  "answers": [
+   {
+    "form": "viajará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "va a viajar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viajó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "viajaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "viajaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "viajaremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Dentro de veinte años' with a general prediction takes the simple future or ir a + infinitive.",
+  "id": 10073
+ },
+ {
+  "source": "magazine",
+  "text": "En el año 2050 nuestros nietos ___ vacaciones en la Luna.",
+  "infinitive": "pasar",
+  "english": "In 2050 our grandchildren will spend holidays on the Moon.",
+  "answers": [
+   {
+    "form": "pasarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "van a pasar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pasaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pasaban",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "pasaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pasaremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "A distant-future prediction takes the simple future or ir a + infinitive.",
+  "id": 10074
+ },
+ {
+  "source": "letter",
+  "text": "Te prometo que el próximo año yo ___ más tiempo para ti.",
+  "infinitive": "tener",
+  "english": "I promise that next year I will have more time for you.",
+  "answers": [
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy a tener",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "tengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tenía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "tendrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tendrán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "A promise: the simple future (irregular stem tendr-) is classic; ir a + infinitive and the present also work.",
+  "id": 10075
+ },
+ {
+  "source": "public notice",
+  "text": "Estimados clientes: la tienda ___ cerrada el próximo lunes por reforma.",
+  "infinitive": "estar",
+  "english": "Dear customers: the shop will be closed next Monday for renovation.",
+  "answers": [
+   {
+    "form": "estará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "va a estar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "está",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "estaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estarán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "A scheduled closure announced formally: the simple future is typical; ir a + infinitive and the present also work.",
+  "id": 10076
+ },
+ {
+  "source": "dialogue",
+  "text": "Algún día mis hijos ___ a verme a Colombia.",
+  "infinitive": "venir",
+  "english": "One day my children will come to see me in Colombia.",
+  "answers": [
+   {
+    "form": "vendrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "van a venir",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vinieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "venían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vendrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' with a hope takes the simple future or ir a + infinitive (irregular stem vendr-).",
+  "id": 10077
+ },
+ {
+  "source": "dialogue",
+  "text": "Si estudias mucho, algún día tú ___ intérprete.",
+  "infinitive": "ser",
+  "english": "If you study hard, one day you will be an interpreter.",
+  "answers": [
+   {
+    "form": "serás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vas a ser",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fuiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "eras",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "seré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "será",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' with a prediction takes the simple future or ir a + infinitive.",
+  "id": 10078
+ },
+ {
+  "source": "dialogue",
+  "text": "Algún día tú ___ lo que es ser padre.",
+  "infinitive": "saber",
+  "english": "One day you will know what it is like to be a father.",
+  "answers": [
+   {
+    "form": "sabrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vas a saber",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "supiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sabías",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "sabré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "sabrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' with a prediction takes the simple future or ir a + infinitive (irregular stem sabr-).",
+  "id": 10079
+ },
+ {
+  "source": "magazine",
+  "text": "En el futuro los robots ___ las tareas más pesadas.",
+  "infinitive": "hacer",
+  "english": "In the future robots will do the heaviest tasks.",
+  "answers": [
+   {
+    "form": "harán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "van a hacer",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hicieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hacían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "haré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "haremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'En el futuro' with a general prediction takes the simple future or ir a + infinitive (irregular stem har-).",
+  "id": 10080
+ },
+ {
+  "source": "diary entry",
+  "text": "Algún día yo ___ comprar una casa junto al mar.",
+  "infinitive": "poder",
+  "english": "One day I will be able to buy a house by the sea.",
+  "answers": [
+   {
+    "form": "podré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy a poder",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pude",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "podía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "podrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "podrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' with a hope takes the simple future or ir a + infinitive (irregular stem podr-).",
+  "id": 10081
+ },
+ {
+  "source": "diary entry",
+  "text": "Algún día yo ___ de viaje por toda Sudamérica.",
+  "infinitive": "salir",
+  "english": "One day I will go on a trip around South America.",
+  "answers": [
+   {
+    "form": "saldré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy a salir",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "salía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "saldrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "saldrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' with a dream takes the simple future or ir a + infinitive (irregular stem saldr-).",
+  "id": 10082
+ },
+ {
+  "source": "dialogue",
+  "text": "En este momento mi madre ___ la comida en la cocina.",
+  "infinitive": "preparar",
+  "english": "At the moment my mother is making lunch in the kitchen.",
+  "answers": [
+   {
+    "form": "está preparando",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preparó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "preparará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estoy preparando",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "están preparando",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "explanation": "'En este momento' = action in progress, so estar + gerundio.",
+  "id": 10083
+ },
+ {
+  "source": "email",
+  "text": "Ahora mismo yo ___ una carta a mi profesora.",
+  "infinitive": "escribir",
+  "english": "Right now I am writing a letter to my teacher.",
+  "answers": [
+   {
+    "form": "estoy escribiendo",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escribí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "escribiré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estás escribiendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "está escribiendo",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "explanation": "'Ahora mismo' = action in progress, so estar + gerundio.",
+  "id": 10084
+ },
+ {
+  "source": "dialogue",
+  "text": "Shh, el bebé ___ ahora mismo.",
+  "infinitive": "dormir",
+  "english": "Shh, the baby is sleeping right now.",
+  "answers": [
+   {
+    "form": "está durmiendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "duerme",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "durmió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dormirá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estoy durmiendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "están durmiendo",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "explanation": "'Ahora mismo' = action in progress: estar + gerundio (the present is also possible here).",
+  "id": 10085
+ },
+ {
+  "source": "dialogue",
+  "text": "¿Qué ___ tú en este momento?",
+  "infinitive": "hacer",
+  "english": "What are you doing at the moment?",
+  "answers": [
+   {
+    "form": "estás haciendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "haces",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hiciste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "harás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estoy haciendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "está haciendo",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "explanation": "'En este momento' = action in progress: estar + gerundio (the present '¿qué haces?' is also common).",
+  "id": 10086
+ },
+ {
+  "source": "phone call",
+  "text": "No puedo hablar ahora: yo ___ en el metro.",
+  "infinitive": "viajar",
+  "english": "I can't talk now: I'm travelling on the metro.",
+  "answers": [
+   {
+    "form": "estoy viajando",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viajé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "viajaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estás viajando",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "estamos viajando",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "explanation": "'Ahora' = action in progress, so estar + gerundio.",
+  "id": 10087
+ },
+ {
+  "source": "sports commentary",
+  "text": "En este momento los jugadores ___ en el campo.",
+  "infinitive": "calentar",
+  "english": "At this moment the players are warming up on the pitch.",
+  "answers": [
+   {
+    "form": "están calentando",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "calentaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "calentarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estoy calentando",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "está calentando",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "explanation": "'En este momento' = action in progress, so estar + gerundio.",
+  "id": 10088
+ },
+ {
+  "source": "workplace chat",
+  "text": "Ahora mismo nosotros ___ el informe para el jefe.",
+  "infinitive": "leer",
+  "english": "Right now we are reading the report for the boss.",
+  "answers": [
+   {
+    "form": "estamos leyendo",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "leímos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "leeremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estoy leyendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "están leyendo",
+    "tense": "estar + gerundio"
+   }
+  ],
+  "explanation": "'Ahora mismo' = action in progress, so estar + gerundio (leyendo).",
+  "id": 10089
+ },
+ {
+  "source": "weather report",
+  "text": "Ahora mismo en Lima ___ muchísimo.",
+  "infinitive": "llover",
+  "english": "Right now it is raining a lot in Lima.",
+  "answers": [
+   {
+    "form": "está lloviendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "llueve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llovió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "lloverá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "están lloviendo",
+    "tense": "estar + gerundio"
+   },
+   {
+    "form": "llovieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Ahora mismo' = action in progress: estar + gerundio (the present 'llueve' also works).",
+  "id": 10090
+ }
+]

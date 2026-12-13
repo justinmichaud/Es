@@ -1,0 +1,2882 @@
+[
+ {
+  "source": "dialogue",
+  "text": "Hoy yo ___ un café con leche, por favor.",
+  "infinitive": "querer",
+  "english": "Today I want a coffee with milk, please.",
+  "answers": [
+   {
+    "form": "quiero",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "quero",
+    "tense": "presente"
+   },
+   {
+    "form": "queremos",
+    "tense": "presente"
+   },
+   {
+    "form": "quise",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "querré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of querer: e>ie (quiero); 'quero' is a learner error.",
+  "id": 11001
+ },
+ {
+  "source": "travel",
+  "text": "Ahora nosotros ___ en las vacaciones de agosto.",
+  "infinitive": "pensar",
+  "english": "Right now we are thinking about the August holidays.",
+  "answers": [
+   {
+    "form": "pensamos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "piensamos",
+    "tense": "presente"
+   },
+   {
+    "form": "pienso",
+    "tense": "presente"
+   },
+   {
+    "form": "piensan",
+    "tense": "presente"
+   },
+   {
+    "form": "pensé",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Nosotros keeps the stem (pensamos); the e>ie change only affects yo, tú, él, ellos.",
+  "id": 11002
+ },
+ {
+  "source": "work",
+  "text": "Siempre ellos ___ la clase a las nueve en punto.",
+  "infinitive": "empezar",
+  "english": "They always start class at nine on the dot.",
+  "answers": [
+   {
+    "form": "empiezan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "empezan",
+    "tense": "presente"
+   },
+   {
+    "form": "empezamos",
+    "tense": "presente"
+   },
+   {
+    "form": "empiecen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "empezarán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Ellos form: e>ie (empiezan); 'siempre' needs the present.",
+  "id": 11003
+ },
+ {
+  "source": "news",
+  "text": "Todos los días la dependienta ___ la tienda a las ocho.",
+  "infinitive": "cerrar",
+  "english": "Every day the shop assistant closes the shop at eight.",
+  "answers": [
+   {
+    "form": "cierra",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cerra",
+    "tense": "presente"
+   },
+   {
+    "form": "cierro",
+    "tense": "presente"
+   },
+   {
+    "form": "cerramos",
+    "tense": "presente"
+   },
+   {
+    "form": "cerró",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of cerrar: e>ie (cierra); 'todos los días' = habitual present.",
+  "id": 11004
+ },
+ {
+  "source": "school",
+  "text": "Ahora tú ya ___ todo el menú en español.",
+  "infinitive": "entender",
+  "english": "Now you already understand the whole menu in Spanish.",
+  "answers": [
+   {
+    "form": "entiendes",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "entendes",
+    "tense": "presente"
+   },
+   {
+    "form": "entiendo",
+    "tense": "presente"
+   },
+   {
+    "form": "entendemos",
+    "tense": "presente"
+   },
+   {
+    "form": "entenderás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Tú form of entender: e>ie (entiendes); 'tú' excludes entiendo.",
+  "id": 11005
+ },
+ {
+  "source": "diary entry",
+  "text": "Normalmente mis padres ___ viajar en tren.",
+  "infinitive": "preferir",
+  "english": "Normally my parents prefer to travel by train.",
+  "answers": [
+   {
+    "form": "prefieren",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preferen",
+    "tense": "presente"
+   },
+   {
+    "form": "prefiero",
+    "tense": "presente"
+   },
+   {
+    "form": "preferimos",
+    "tense": "presente"
+   },
+   {
+    "form": "preferirán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Ellos form of preferir: e>ie (prefieren); 'normalmente' = present habit.",
+  "id": 11006
+ },
+ {
+  "source": "email",
+  "text": "Cuando hace frío, yo me ___ muy mal.",
+  "infinitive": "sentir",
+  "english": "When it is cold, I feel very bad.",
+  "answers": [
+   {
+    "form": "siento",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sento",
+    "tense": "presente"
+   },
+   {
+    "form": "sientes",
+    "tense": "presente"
+   },
+   {
+    "form": "sentimos",
+    "tense": "presente"
+   },
+   {
+    "form": "sentí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of sentir: e>ie (siento); the subject is yo.",
+  "id": 11007
+ },
+ {
+  "source": "chat message",
+  "text": "Chicos, ¿vosotros ___ venir al cine con nosotros esta noche?",
+  "infinitive": "querer",
+  "english": "Guys, do you want to come to the cinema with us tonight?",
+  "answers": [
+   {
+    "form": "queréis",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "quieréis",
+    "tense": "presente"
+   },
+   {
+    "form": "quieren",
+    "tense": "presente"
+   },
+   {
+    "form": "queremos",
+    "tense": "presente"
+   },
+   {
+    "form": "queráis",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Vosotros keeps the stem (queréis); no e>ie in nosotros/vosotros.",
+  "id": 11008
+ },
+ {
+  "source": "home",
+  "text": "Nosotros siempre ___ el sofá de cuero; es más cómodo.",
+  "infinitive": "preferir",
+  "english": "We always prefer the leather sofa; it is more comfortable.",
+  "answers": [
+   {
+    "form": "preferimos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prefierimos",
+    "tense": "presente"
+   },
+   {
+    "form": "prefiero",
+    "tense": "presente"
+   },
+   {
+    "form": "prefieren",
+    "tense": "presente"
+   },
+   {
+    "form": "preferiremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Nosotros keeps the stem (preferimos), so 'prefierimos' is wrong.",
+  "id": 11009
+ },
+ {
+  "source": "diary entry",
+  "text": "Yo ___ a trabajar a las siete cada mañana.",
+  "infinitive": "empezar",
+  "english": "I start work at seven every morning.",
+  "answers": [
+   {
+    "form": "empiezo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "empiezas",
+    "tense": "presente"
+   },
+   {
+    "form": "empezamos",
+    "tense": "presente"
+   },
+   {
+    "form": "empecé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "empiece",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of empezar: e>ie (empiezo); 'cada mañana' = habit.",
+  "id": 11010
+ },
+ {
+  "source": "dialogue",
+  "text": "Oye, ¿qué ___ tú de esta película ahora?",
+  "infinitive": "pensar",
+  "english": "Hey, what do you think of this film now?",
+  "answers": [
+   {
+    "form": "piensas",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pensas",
+    "tense": "presente"
+   },
+   {
+    "form": "pienso",
+    "tense": "presente"
+   },
+   {
+    "form": "pensamos",
+    "tense": "presente"
+   },
+   {
+    "form": "pensarás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Tú form of pensar: e>ie (piensas); 'pienso' would be yo.",
+  "id": 11011
+ },
+ {
+  "source": "news",
+  "text": "Los domingos nosotros ___ el bar a las doce.",
+  "infinitive": "cerrar",
+  "english": "On Sundays we close the bar at twelve.",
+  "answers": [
+   {
+    "form": "cerramos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cierramos",
+    "tense": "presente"
+   },
+   {
+    "form": "cierran",
+    "tense": "presente"
+   },
+   {
+    "form": "cierro",
+    "tense": "presente"
+   },
+   {
+    "form": "cerremos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Nosotros keeps the stem (cerramos); 'los domingos' = habitual present.",
+  "id": 11012
+ },
+ {
+  "source": "chat message",
+  "text": "Vosotros no ___ nada cuando el profesor habla rápido.",
+  "infinitive": "entender",
+  "english": "You do not understand anything when the teacher speaks fast.",
+  "answers": [
+   {
+    "form": "entendéis",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "entiendéis",
+    "tense": "presente"
+   },
+   {
+    "form": "entienden",
+    "tense": "presente"
+   },
+   {
+    "form": "entendemos",
+    "tense": "presente"
+   },
+   {
+    "form": "entendisteis",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Vosotros keeps the stem (entendéis); no e>ie here.",
+  "id": 11013
+ },
+ {
+  "source": "dialogue",
+  "text": "Doctor, ¿dónde ___ usted el dolor ahora?",
+  "infinitive": "sentir",
+  "english": "Doctor, where do you feel the pain now?",
+  "answers": [
+   {
+    "form": "siente",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sente",
+    "tense": "presente"
+   },
+   {
+    "form": "siento",
+    "tense": "presente"
+   },
+   {
+    "form": "sienten",
+    "tense": "presente"
+   },
+   {
+    "form": "sentimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Usted takes the él form of sentir: e>ie (siente).",
+  "id": 11014
+ },
+ {
+  "source": "diary entry",
+  "text": "Mi hermana ahora ___ estudiar medicina en Madrid.",
+  "infinitive": "querer",
+  "english": "My sister now wants to study medicine in Madrid.",
+  "answers": [
+   {
+    "form": "quiere",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "quere",
+    "tense": "presente"
+   },
+   {
+    "form": "quieres",
+    "tense": "presente"
+   },
+   {
+    "form": "queremos",
+    "tense": "presente"
+   },
+   {
+    "form": "quiso",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ella form of querer: e>ie (quiere).",
+  "id": 11015
+ },
+ {
+  "source": "email",
+  "text": "Hoy no ___ salir contigo porque tengo mucho trabajo.",
+  "infinitive": "poder",
+  "english": "Today I cannot go out with you because I have a lot of work.",
+  "answers": [
+   {
+    "form": "puedo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "podo",
+    "tense": "presente"
+   },
+   {
+    "form": "podemos",
+    "tense": "presente"
+   },
+   {
+    "form": "puede",
+    "tense": "presente"
+   },
+   {
+    "form": "pude",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of poder: o>ue (puedo); 'tengo' shows the subject is yo.",
+  "id": 11016
+ },
+ {
+  "source": "home",
+  "text": "Mi padre siempre ___ a casa a las seis.",
+  "infinitive": "volver",
+  "english": "My father always comes back home at six.",
+  "answers": [
+   {
+    "form": "vuelve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "volve",
+    "tense": "presente"
+   },
+   {
+    "form": "vuelvo",
+    "tense": "presente"
+   },
+   {
+    "form": "volvemos",
+    "tense": "presente"
+   },
+   {
+    "form": "vuelva",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Él form of volver: o>ue (vuelve); 'siempre' = present habit.",
+  "id": 11017
+ },
+ {
+  "source": "news",
+  "text": "Los bebés ___ muchas horas todos los días.",
+  "infinitive": "dormir",
+  "english": "Babies sleep many hours every day.",
+  "answers": [
+   {
+    "form": "duermen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dormen",
+    "tense": "presente"
+   },
+   {
+    "form": "durmen",
+    "tense": "presente"
+   },
+   {
+    "form": "duermes",
+    "tense": "presente"
+   },
+   {
+    "form": "dormirán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Ellos form of dormir: o>ue (duermen).",
+  "id": 11018
+ },
+ {
+  "source": "home",
+  "text": "Nosotros ___ siempre con la ventana abierta.",
+  "infinitive": "dormir",
+  "english": "We always sleep with the window open.",
+  "answers": [
+   {
+    "form": "dormimos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "duermemos",
+    "tense": "presente"
+   },
+   {
+    "form": "duermo",
+    "tense": "presente"
+   },
+   {
+    "form": "duermen",
+    "tense": "presente"
+   },
+   {
+    "form": "dormiremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Nosotros keeps the stem (dormimos); 'duermemos' does not exist.",
+  "id": 11019
+ },
+ {
+  "source": "dialogue",
+  "text": "Yo no ___ mis llaves por ninguna parte ahora.",
+  "infinitive": "encontrar",
+  "english": "I cannot find my keys anywhere right now.",
+  "answers": [
+   {
+    "form": "encuentro",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "encontramos",
+    "tense": "presente"
+   },
+   {
+    "form": "encuentras",
+    "tense": "presente"
+   },
+   {
+    "form": "encuentran",
+    "tense": "presente"
+   },
+   {
+    "form": "encontré",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of encontrar: o>ue (encuentro); 'ahora' = present.",
+  "id": 11020
+ },
+ {
+  "source": "travel",
+  "text": "En este restaurante el menú del día siempre ___ diez euros.",
+  "infinitive": "costar",
+  "english": "In this restaurant the set menu always costs ten euros.",
+  "answers": [
+   {
+    "form": "cuesta",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "costa",
+    "tense": "presente"
+   },
+   {
+    "form": "cuestan",
+    "tense": "presente"
+   },
+   {
+    "form": "costó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "costará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Singular 'el menú' needs cuesta: o>ue; 'cuestan' is plural.",
+  "id": 11021
+ },
+ {
+  "source": "diary entry",
+  "text": "Mi abuela todavía ___ muy bien su infancia en el pueblo.",
+  "infinitive": "recordar",
+  "english": "My grandmother still remembers her childhood in the village very well.",
+  "answers": [
+   {
+    "form": "recuerda",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "recorda",
+    "tense": "presente"
+   },
+   {
+    "form": "recuerdo",
+    "tense": "presente"
+   },
+   {
+    "form": "recordamos",
+    "tense": "presente"
+   },
+   {
+    "form": "recordó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ella form of recordar: o>ue (recuerda).",
+  "id": 11022
+ },
+ {
+  "source": "home",
+  "text": "Todas las noches papá nos ___ un cuento.",
+  "infinitive": "contar",
+  "english": "Every night Dad tells us a story.",
+  "answers": [
+   {
+    "form": "cuenta",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conta",
+    "tense": "presente"
+   },
+   {
+    "form": "cuento",
+    "tense": "presente"
+   },
+   {
+    "form": "contamos",
+    "tense": "presente"
+   },
+   {
+    "form": "contará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Él form of contar: o>ue (cuenta); 'todas las noches' = habit.",
+  "id": 11023
+ },
+ {
+  "source": "work",
+  "text": "Nosotros normalmente ___ en la cafetería de la oficina.",
+  "infinitive": "almorzar",
+  "english": "We normally have lunch in the office cafeteria.",
+  "answers": [
+   {
+    "form": "almorzamos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "almuerzamos",
+    "tense": "presente"
+   },
+   {
+    "form": "almuerzan",
+    "tense": "presente"
+   },
+   {
+    "form": "almuerzo",
+    "tense": "presente"
+   },
+   {
+    "form": "almorzaremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Nosotros keeps the stem (almorzamos), so 'almuerzamos' is wrong.",
+  "id": 11024
+ },
+ {
+  "source": "chat message",
+  "text": "Chicos, ¿cuándo ___ vosotros a casa normalmente?",
+  "infinitive": "volver",
+  "english": "Guys, when do you normally get back home?",
+  "answers": [
+   {
+    "form": "volvéis",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vuelvéis",
+    "tense": "presente"
+   },
+   {
+    "form": "vuelven",
+    "tense": "presente"
+   },
+   {
+    "form": "volvemos",
+    "tense": "presente"
+   },
+   {
+    "form": "volváis",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Vosotros keeps the stem (volvéis); 'vuelvéis' is a learner error.",
+  "id": 11025
+ },
+ {
+  "source": "news",
+  "text": "Ahora mismo mis vecinos no ___ dormir con tanto ruido.",
+  "infinitive": "poder",
+  "english": "Right now my neighbours cannot sleep with so much noise.",
+  "answers": [
+   {
+    "form": "pueden",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "poden",
+    "tense": "presente"
+   },
+   {
+    "form": "puedo",
+    "tense": "presente"
+   },
+   {
+    "form": "podemos",
+    "tense": "presente"
+   },
+   {
+    "form": "pudieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos form of poder: o>ue (pueden).",
+  "id": 11026
+ },
+ {
+  "source": "school",
+  "text": "Mira, ahora los niños ___ al fútbol en el parque, como cada tarde.",
+  "infinitive": "jugar",
+  "english": "Look, the children are playing football in the park now, as every afternoon.",
+  "answers": [
+   {
+    "form": "juegan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "jugan",
+    "tense": "presente"
+   },
+   {
+    "form": "juego",
+    "tense": "presente"
+   },
+   {
+    "form": "jugamos",
+    "tense": "presente"
+   },
+   {
+    "form": "jugaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Jugar is u>ue: juegan (ellos); 'cada tarde' = habit.",
+  "id": 11027
+ },
+ {
+  "source": "home",
+  "text": "Yo ___ levantarme temprano, sobre las seis y media.",
+  "infinitive": "soler",
+  "english": "I usually get up early, around half past six.",
+  "answers": [
+   {
+    "form": "suelo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "solgo",
+    "tense": "presente"
+   },
+   {
+    "form": "sueles",
+    "tense": "presente"
+   },
+   {
+    "form": "solemos",
+    "tense": "presente"
+   },
+   {
+    "form": "suela",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of soler: o>ue (suelo).",
+  "id": 11028
+ },
+ {
+  "source": "dialogue",
+  "text": "Siempre yo ___ una ensalada de primero.",
+  "infinitive": "pedir",
+  "english": "I always order a salad as a starter.",
+  "answers": [
+   {
+    "form": "pido",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pedes",
+    "tense": "presente"
+   },
+   {
+    "form": "pides",
+    "tense": "presente"
+   },
+   {
+    "form": "pedimos",
+    "tense": "presente"
+   },
+   {
+    "form": "pida",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of pedir: e>i (pido).",
+  "id": 11029
+ },
+ {
+  "source": "chat message",
+  "text": "Tú todavía ___ viviendo en Valencia, ¿verdad?",
+  "infinitive": "seguir",
+  "english": "You are still living in Valencia, right?",
+  "answers": [
+   {
+    "form": "sigues",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "segues",
+    "tense": "presente"
+   },
+   {
+    "form": "sigo",
+    "tense": "presente"
+   },
+   {
+    "form": "seguimos",
+    "tense": "presente"
+   },
+   {
+    "form": "sigas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Tú form of seguir: e>i (sigues); 'todavía' = still, present.",
+  "id": 11030
+ },
+ {
+  "source": "travel",
+  "text": "Los camareros de este bar ___ el café muy caliente.",
+  "infinitive": "servir",
+  "english": "The waiters in this bar serve the coffee very hot.",
+  "answers": [
+   {
+    "form": "sirven",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "serven",
+    "tense": "presente"
+   },
+   {
+    "form": "sirve",
+    "tense": "presente"
+   },
+   {
+    "form": "servimos",
+    "tense": "presente"
+   },
+   {
+    "form": "sirvió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos form of servir: e>i (sirven).",
+  "id": 11031
+ },
+ {
+  "source": "school",
+  "text": "Cuando no entiendo, yo ___ la pregunta en voz alta.",
+  "infinitive": "repetir",
+  "english": "When I do not understand, I repeat the question out loud.",
+  "answers": [
+   {
+    "form": "repito",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "repeto",
+    "tense": "presente"
+   },
+   {
+    "form": "repites",
+    "tense": "presente"
+   },
+   {
+    "form": "repetimos",
+    "tense": "presente"
+   },
+   {
+    "form": "repetí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of repetir: e>i (repito).",
+  "id": 11032
+ },
+ {
+  "source": "home",
+  "text": "Mi madre siempre ___ que hay que comer verduras.",
+  "infinitive": "decir",
+  "english": "My mother always says we have to eat vegetables.",
+  "answers": [
+   {
+    "form": "dice",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dece",
+    "tense": "presente"
+   },
+   {
+    "form": "digo",
+    "tense": "presente"
+   },
+   {
+    "form": "decimos",
+    "tense": "presente"
+   },
+   {
+    "form": "dijeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ella form of decir: e>i (dice); 'siempre' = habit.",
+  "id": 11033
+ },
+ {
+  "source": "home",
+  "text": "Mi hermana pequeña se ___ sola todas las mañanas.",
+  "infinitive": "vestir",
+  "english": "My little sister gets dressed by herself every morning.",
+  "answers": [
+   {
+    "form": "viste",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "veste",
+    "tense": "presente"
+   },
+   {
+    "form": "visto",
+    "tense": "presente"
+   },
+   {
+    "form": "vestimos",
+    "tense": "presente"
+   },
+   {
+    "form": "visten",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ella form of vestir: e>i (viste).",
+  "id": 11034
+ },
+ {
+  "source": "school",
+  "text": "En clase nosotros siempre ___ las palabras nuevas después del profesor.",
+  "infinitive": "repetir",
+  "english": "In class we repeat the new words after the teacher.",
+  "answers": [
+   {
+    "form": "repetimos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "repitimos",
+    "tense": "presente"
+   },
+   {
+    "form": "repiten",
+    "tense": "presente"
+   },
+   {
+    "form": "repito",
+    "tense": "presente"
+   },
+   {
+    "form": "repetiremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Nosotros keeps the stem (repetimos); 'repitimos' is wrong in the present.",
+  "id": 11035
+ },
+ {
+  "source": "chat message",
+  "text": "Vosotros siempre ___ postre al final de la comida.",
+  "infinitive": "pedir",
+  "english": "You always order dessert at the end of the meal.",
+  "answers": [
+   {
+    "form": "pedís",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pidís",
+    "tense": "presente"
+   },
+   {
+    "form": "piden",
+    "tense": "presente"
+   },
+   {
+    "form": "pedimos",
+    "tense": "presente"
+   },
+   {
+    "form": "pidáis",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Vosotros keeps the stem (pedís); 'pidís' is a learner error.",
+  "id": 11036
+ },
+ {
+  "source": "diary entry",
+  "text": "Perdona, ahora yo ___ mucha prisa.",
+  "infinitive": "tener",
+  "english": "Sorry, right now I am in a big hurry.",
+  "answers": [
+   {
+    "form": "tengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tenego",
+    "tense": "presente"
+   },
+   {
+    "form": "tienes",
+    "tense": "presente"
+   },
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tenemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of tener ends in -go (tengo); not 'tenego'.",
+  "id": 11037
+ },
+ {
+  "source": "email",
+  "text": "Normalmente yo ___ la compra los viernes.",
+  "infinitive": "hacer",
+  "english": "Normally I do the shopping on Fridays.",
+  "answers": [
+   {
+    "form": "hago",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hazo",
+    "tense": "presente"
+   },
+   {
+    "form": "haces",
+    "tense": "presente"
+   },
+   {
+    "form": "hice",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "haré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of hacer is hago, not 'hazo'.",
+  "id": 11038
+ },
+ {
+  "source": "home",
+  "text": "Yo siempre ___ la mesa antes de cenar.",
+  "infinitive": "poner",
+  "english": "I always set the table before dinner.",
+  "answers": [
+   {
+    "form": "pongo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "poneo",
+    "tense": "presente"
+   },
+   {
+    "form": "pones",
+    "tense": "presente"
+   },
+   {
+    "form": "puse",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pondría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Yo form of poner is pongo; 'poneo' is a learner error.",
+  "id": 11039
+ },
+ {
+  "source": "diary entry",
+  "text": "Cada mañana yo ___ de casa a las ocho.",
+  "infinitive": "salir",
+  "english": "Every morning I leave home at eight.",
+  "answers": [
+   {
+    "form": "salgo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salo",
+    "tense": "presente"
+   },
+   {
+    "form": "sales",
+    "tense": "presente"
+   },
+   {
+    "form": "salí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "salga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of salir adds -g- (salgo).",
+  "id": 11040
+ },
+ {
+  "source": "work",
+  "text": "Yo ___ a la oficina en autobús todos los días.",
+  "infinitive": "venir",
+  "english": "I come to the office by bus every day.",
+  "answers": [
+   {
+    "form": "vengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "veno",
+    "tense": "presente"
+   },
+   {
+    "form": "vienes",
+    "tense": "presente"
+   },
+   {
+    "form": "vine",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vendré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of venir is vengo (-go).",
+  "id": 11041
+ },
+ {
+  "source": "work",
+  "text": "Siempre yo ___ el pan fresco a la oficina.",
+  "infinitive": "traer",
+  "english": "I always bring fresh bread to the office.",
+  "answers": [
+   {
+    "form": "traigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "trao",
+    "tense": "presente"
+   },
+   {
+    "form": "traes",
+    "tense": "presente"
+   },
+   {
+    "form": "traemos",
+    "tense": "presente"
+   },
+   {
+    "form": "traje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of traer is traigo (-go).",
+  "id": 11042
+ },
+ {
+  "source": "dialogue",
+  "text": "Yo siempre ___ la verdad a mis amigos.",
+  "infinitive": "decir",
+  "english": "I always tell my friends the truth.",
+  "answers": [
+   {
+    "form": "digo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dico",
+    "tense": "presente"
+   },
+   {
+    "form": "dices",
+    "tense": "presente"
+   },
+   {
+    "form": "decimos",
+    "tense": "presente"
+   },
+   {
+    "form": "diga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of decir is digo (-go).",
+  "id": 11043
+ },
+ {
+  "source": "home",
+  "text": "Ahora yo no ___ nada con tanto ruido.",
+  "infinitive": "oír",
+  "english": "Right now I cannot hear anything with so much noise.",
+  "answers": [
+   {
+    "form": "oigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "oyo",
+    "tense": "presente"
+   },
+   {
+    "form": "oyes",
+    "tense": "presente"
+   },
+   {
+    "form": "oí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "oiré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of oír is oigo; oyes/oyen use -y-.",
+  "id": 11044
+ },
+ {
+  "source": "dialogue",
+  "text": "Siempre yo ___ en la misma trampa con él.",
+  "infinitive": "caer",
+  "english": "I always fall into the same trap with him.",
+  "answers": [
+   {
+    "form": "caigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cao",
+    "tense": "presente"
+   },
+   {
+    "form": "caes",
+    "tense": "presente"
+   },
+   {
+    "form": "caiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "caeré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of caer is caigo (-go).",
+  "id": 11045
+ },
+ {
+  "source": "email",
+  "text": "Yo ya ___ a tus padres; son muy simpáticos.",
+  "infinitive": "conocer",
+  "english": "I already know your parents; they are very nice.",
+  "answers": [
+   {
+    "form": "conozco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conozo",
+    "tense": "presente"
+   },
+   {
+    "form": "conoces",
+    "tense": "presente"
+   },
+   {
+    "form": "conocemos",
+    "tense": "presente"
+   },
+   {
+    "form": "conoceré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of conocer ends in -zco (conozco).",
+  "id": 11046
+ },
+ {
+  "source": "work",
+  "text": "Cada semana yo ___ textos del inglés al español para una revista.",
+  "infinitive": "traducir",
+  "english": "Every week I translate texts from English into Spanish for a magazine.",
+  "answers": [
+   {
+    "form": "traduzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "traduzo",
+    "tense": "presente"
+   },
+   {
+    "form": "traduces",
+    "tense": "presente"
+   },
+   {
+    "form": "traduje",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "traduzca",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of traducir ends in -zco (traduzco).",
+  "id": 11047
+ },
+ {
+  "source": "dialogue",
+  "text": "Ahora yo ___ más joven con este peinado, ¿no?",
+  "infinitive": "parecer",
+  "english": "Now I look younger with this hairstyle, don't I?",
+  "answers": [
+   {
+    "form": "parezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "parezo",
+    "tense": "presente"
+   },
+   {
+    "form": "pareces",
+    "tense": "presente"
+   },
+   {
+    "form": "parecí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pareceré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of parecer ends in -zco (parezco).",
+  "id": 11048
+ },
+ {
+  "source": "ad",
+  "text": "Siempre yo ___ descuentos a los clientes habituales.",
+  "infinitive": "ofrecer",
+  "english": "I always offer discounts to regular customers.",
+  "answers": [
+   {
+    "form": "ofrezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ofrezo",
+    "tense": "presente"
+   },
+   {
+    "form": "ofreces",
+    "tense": "presente"
+   },
+   {
+    "form": "ofrecemos",
+    "tense": "presente"
+   },
+   {
+    "form": "ofrezca",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of ofrecer ends in -zco (ofrezco).",
+  "id": 11049
+ },
+ {
+  "source": "news",
+  "text": "Yo ___ un coche eléctrico desde hace un año.",
+  "infinitive": "conducir",
+  "english": "I have been driving an electric car for a year.",
+  "answers": [
+   {
+    "form": "conduzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conduco",
+    "tense": "presente"
+   },
+   {
+    "form": "conduces",
+    "tense": "presente"
+   },
+   {
+    "form": "conduje",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "conduciré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of conducir ends in -zco (conduzco).",
+  "id": 11050
+ },
+ {
+  "source": "chat message",
+  "text": "Yo ___ que llegarás tarde, como siempre.",
+  "infinitive": "suponer",
+  "english": "I suppose you will arrive late, as always.",
+  "answers": [
+   {
+    "form": "supongo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "supono",
+    "tense": "presente"
+   },
+   {
+    "form": "supones",
+    "tense": "presente"
+   },
+   {
+    "form": "supuse",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "supondría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Yo form of suponer is supongo (-go).",
+  "id": 11051
+ },
+ {
+  "source": "school",
+  "text": "Yo siempre ___ las normas del colegio.",
+  "infinitive": "obedecer",
+  "english": "I always obey the school rules.",
+  "answers": [
+   {
+    "form": "obedezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "obedezo",
+    "tense": "presente"
+   },
+   {
+    "form": "obedeces",
+    "tense": "presente"
+   },
+   {
+    "form": "obedezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "obedeceré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of obedecer ends in -zco (obedezco).",
+  "id": 11052
+ },
+ {
+  "source": "diary entry",
+  "text": "Todavía yo ___ el contacto con mis amigos de Chile.",
+  "infinitive": "mantener",
+  "english": "I still keep in touch with my friends in Chile.",
+  "answers": [
+   {
+    "form": "mantengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mantenego",
+    "tense": "presente"
+   },
+   {
+    "form": "mantienes",
+    "tense": "presente"
+   },
+   {
+    "form": "mantuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mantendré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of mantener is mantengo (-go).",
+  "id": 11053
+ },
+ {
+  "source": "school",
+  "text": "Yo siempre ___ a mis alumnos por su voz.",
+  "infinitive": "reconocer",
+  "english": "I always recognise my students by their voice.",
+  "answers": [
+   {
+    "form": "reconozco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reconozo",
+    "tense": "presente"
+   },
+   {
+    "form": "reconoces",
+    "tense": "presente"
+   },
+   {
+    "form": "reconozca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reconoceré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of reconocer ends in -zco (reconozco).",
+  "id": 11054
+ },
+ {
+  "source": "dialogue",
+  "text": "Perdone, ¿qué ___ usted? No le oigo bien.",
+  "infinitive": "decir",
+  "english": "Excuse me, what are you saying? I cannot hear you well.",
+  "answers": [
+   {
+    "form": "dice",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dise",
+    "tense": "presente"
+   },
+   {
+    "form": "digo",
+    "tense": "presente"
+   },
+   {
+    "form": "dices",
+    "tense": "presente"
+   },
+   {
+    "form": "dijeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Usted takes the él form of decir: e>i (dice).",
+  "id": 11055
+ },
+ {
+  "source": "dialogue",
+  "text": "Yo ___ de Colombia, de Medellín.",
+  "infinitive": "ser",
+  "english": "I am from Colombia, from Medellín.",
+  "answers": [
+   {
+    "form": "soy",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "eres",
+    "tense": "presente"
+   },
+   {
+    "form": "es",
+    "tense": "presente"
+   },
+   {
+    "form": "estoy",
+    "tense": "presente"
+   },
+   {
+    "form": "fui",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Origin uses ser; the yo form is soy.",
+  "id": 11056
+ },
+ {
+  "source": "home",
+  "text": "Siempre que mi abuela cocina, la casa ___ a pan recién hecho.",
+  "infinitive": "oler",
+  "english": "Whenever my grandmother bakes, the house smells of freshly baked bread.",
+  "answers": [
+   {
+    "form": "huele",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ole",
+    "tense": "presente"
+   },
+   {
+    "form": "huelo",
+    "tense": "presente"
+   },
+   {
+    "form": "huelen",
+    "tense": "presente"
+   },
+   {
+    "form": "olió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Oler is o>ue with an h: huele.",
+  "id": 11057
+ },
+ {
+  "source": "home",
+  "text": "Todos los lunes yo ___ al gimnasio.",
+  "infinitive": "ir",
+  "english": "Every Monday I go to the gym.",
+  "answers": [
+   {
+    "form": "voy",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vo",
+    "tense": "presente"
+   },
+   {
+    "form": "vas",
+    "tense": "presente"
+   },
+   {
+    "form": "fui",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vaya",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of ir is voy.",
+  "id": 11058
+ },
+ {
+  "source": "dialogue",
+  "text": "¿Adónde ___ tú ahora con tanta prisa?",
+  "infinitive": "ir",
+  "english": "Where are you going now in such a hurry?",
+  "answers": [
+   {
+    "form": "vas",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "va",
+    "tense": "presente"
+   },
+   {
+    "form": "voy",
+    "tense": "presente"
+   },
+   {
+    "form": "vamos",
+    "tense": "presente"
+   },
+   {
+    "form": "fuiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Tú form of ir is vas.",
+  "id": 11059
+ },
+ {
+  "source": "home",
+  "text": "Yo siempre ___ propina en los restaurantes.",
+  "infinitive": "dar",
+  "english": "I always leave a tip in restaurants.",
+  "answers": [
+   {
+    "form": "doy",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "das",
+    "tense": "presente"
+   },
+   {
+    "form": "damos",
+    "tense": "presente"
+   },
+   {
+    "form": "di",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "daré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of dar is doy.",
+  "id": 11060
+ },
+ {
+  "source": "dialogue",
+  "text": "Yo no ___ dónde está la estación, lo siento.",
+  "infinitive": "saber",
+  "english": "I do not know where the station is, sorry.",
+  "answers": [
+   {
+    "form": "sé",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sabo",
+    "tense": "presente"
+   },
+   {
+    "form": "sabes",
+    "tense": "presente"
+   },
+   {
+    "form": "supe",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sabré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of saber is sé.",
+  "id": 11061
+ },
+ {
+  "source": "home",
+  "text": "Desde mi ventana yo ___ el mar todos los días.",
+  "infinitive": "ver",
+  "english": "From my window I see the sea every day.",
+  "answers": [
+   {
+    "form": "veo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ves",
+    "tense": "presente"
+   },
+   {
+    "form": "vemos",
+    "tense": "presente"
+   },
+   {
+    "form": "vi",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vea",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of ver is veo.",
+  "id": 11062
+ },
+ {
+  "source": "dialogue",
+  "text": "Tú ___ los ojos de tu madre, ¿sabes?",
+  "infinitive": "tener",
+  "english": "You have your mother's eyes, you know?",
+  "answers": [
+   {
+    "form": "tienes",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tenes",
+    "tense": "presente"
+   },
+   {
+    "form": "tengo",
+    "tense": "presente"
+   },
+   {
+    "form": "tienen",
+    "tense": "presente"
+   },
+   {
+    "form": "tuviste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Tú form of tener: e>ie (tienes).",
+  "id": 11063
+ },
+ {
+  "source": "home",
+  "text": "Mi vecino ___ dos perros muy grandes.",
+  "infinitive": "tener",
+  "english": "My neighbour has two very big dogs.",
+  "answers": [
+   {
+    "form": "tiene",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tene",
+    "tense": "presente"
+   },
+   {
+    "form": "tengo",
+    "tense": "presente"
+   },
+   {
+    "form": "tienen",
+    "tense": "presente"
+   },
+   {
+    "form": "tuvo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él form of tener: e>ie (tiene).",
+  "id": 11064
+ },
+ {
+  "source": "travel",
+  "text": "Los sábados nosotros ___ al mercado en bici.",
+  "infinitive": "ir",
+  "english": "On Saturdays we go to the market by bike.",
+  "answers": [
+   {
+    "form": "vamos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "van",
+    "tense": "presente"
+   },
+   {
+    "form": "voy",
+    "tense": "presente"
+   },
+   {
+    "form": "vais",
+    "tense": "presente"
+   },
+   {
+    "form": "vayamos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Nosotros form of ir is vamos.",
+  "id": 11065
+ },
+ {
+  "source": "school",
+  "text": "Nosotros ya ___ la respuesta; no hace falta preguntar.",
+  "infinitive": "saber",
+  "english": "We already know the answer; there is no need to ask.",
+  "answers": [
+   {
+    "form": "sabemos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sabimos",
+    "tense": "presente"
+   },
+   {
+    "form": "sé",
+    "tense": "presente"
+   },
+   {
+    "form": "saben",
+    "tense": "presente"
+   },
+   {
+    "form": "sabremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Nosotros form of saber is regular: sabemos.",
+  "id": 11066
+ },
+ {
+  "source": "home",
+  "text": "La ventana de mi cuarto ___ al patio.",
+  "infinitive": "dar",
+  "english": "My bedroom window looks onto the courtyard.",
+  "answers": [
+   {
+    "form": "da",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dé",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "doy",
+    "tense": "presente"
+   },
+   {
+    "form": "dan",
+    "tense": "presente"
+   },
+   {
+    "form": "das",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Third-person singular of dar is da (no accent).",
+  "id": 11067
+ },
+ {
+  "source": "work",
+  "text": "Tú siempre ___ tarde a clase.",
+  "infinitive": "venir",
+  "english": "You always arrive late to class.",
+  "answers": [
+   {
+    "form": "vienes",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "venes",
+    "tense": "presente"
+   },
+   {
+    "form": "vengo",
+    "tense": "presente"
+   },
+   {
+    "form": "vienen",
+    "tense": "presente"
+   },
+   {
+    "form": "vengas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Tú form of venir: e>ie (vienes).",
+  "id": 11068
+ },
+ {
+  "source": "news",
+  "text": "Mis primos ___ a la playa cada verano.",
+  "infinitive": "ir",
+  "english": "My cousins go to the beach every summer.",
+  "answers": [
+   {
+    "form": "van",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vais",
+    "tense": "presente"
+   },
+   {
+    "form": "vamos",
+    "tense": "presente"
+   },
+   {
+    "form": "voy",
+    "tense": "presente"
+   },
+   {
+    "form": "vayan",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Ellos form of ir is van; 'cada verano' = habit.",
+  "id": 11069
+ },
+ {
+  "source": "chat message",
+  "text": "Tú ___ que el chino es fácil, pero a mí me parece difícil.",
+  "infinitive": "decir",
+  "english": "You say that Chinese is easy, but it seems difficult to me.",
+  "answers": [
+   {
+    "form": "dices",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dises",
+    "tense": "presente"
+   },
+   {
+    "form": "digo",
+    "tense": "presente"
+   },
+   {
+    "form": "dice",
+    "tense": "presente"
+   },
+   {
+    "form": "dijo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Tú form of decir: e>i (dices); 'dice' would be él/ella.",
+  "id": 11070
+ },
+ {
+  "source": "home",
+  "text": "Ahora yo ___ una casa de madera en el jardín.",
+  "infinitive": "construir",
+  "english": "Right now I am building a wooden house in the garden.",
+  "answers": [
+   {
+    "form": "construyo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "construo",
+    "tense": "presente"
+   },
+   {
+    "form": "construyes",
+    "tense": "presente"
+   },
+   {
+    "form": "construí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "construiré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Construir takes -y- before o/e/a: construyo.",
+  "id": 11071
+ },
+ {
+  "source": "work",
+  "text": "Mi tío ___ casas para una empresa pequeña; es albañil.",
+  "infinitive": "construir",
+  "english": "My uncle builds houses for a small company; he is a bricklayer.",
+  "answers": [
+   {
+    "form": "construye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "construe",
+    "tense": "presente"
+   },
+   {
+    "form": "construyo",
+    "tense": "presente"
+   },
+   {
+    "form": "construyen",
+    "tense": "presente"
+   },
+   {
+    "form": "construyes",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él form of construir: -y- spelling (construye).",
+  "id": 11072
+ },
+ {
+  "source": "travel",
+  "text": "Yo siempre ___ el asiento de ventana en el tren.",
+  "infinitive": "escoger",
+  "english": "I always choose the window seat on the train.",
+  "answers": [
+   {
+    "form": "escojo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escogo",
+    "tense": "presente"
+   },
+   {
+    "form": "escoges",
+    "tense": "presente"
+   },
+   {
+    "form": "escoja",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "escogeré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of escoger changes g to j (escojo).",
+  "id": 11073
+ },
+ {
+  "source": "home",
+  "text": "Ahora yo ___ las instrucciones de la receta paso a paso.",
+  "infinitive": "seguir",
+  "english": "Now I follow the recipe instructions step by step.",
+  "answers": [
+   {
+    "form": "sigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "siguo",
+    "tense": "presente"
+   },
+   {
+    "form": "sigues",
+    "tense": "presente"
+   },
+   {
+    "form": "seguí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "seguiré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of seguir: e>i and gu>g (sigo).",
+  "id": 11074
+ },
+ {
+  "source": "school",
+  "text": "Cada semana yo ___ un libro nuevo en la biblioteca.",
+  "infinitive": "elegir",
+  "english": "Every week I choose a new book at the library.",
+  "answers": [
+   {
+    "form": "elijo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "elego",
+    "tense": "presente"
+   },
+   {
+    "form": "eliges",
+    "tense": "presente"
+   },
+   {
+    "form": "elegí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "elija",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of elegir: e>i and g>j (elijo).",
+  "id": 11075
+ },
+ {
+  "source": "diary entry",
+  "text": "Yo no ___ bien los colores; soy daltónico.",
+  "infinitive": "distinguir",
+  "english": "I cannot tell colours apart well; I am colour-blind.",
+  "answers": [
+   {
+    "form": "distingo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "distinguo",
+    "tense": "presente"
+   },
+   {
+    "form": "distingues",
+    "tense": "presente"
+   },
+   {
+    "form": "distinguí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "distinguiré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of distinguir drops the u (distingo).",
+  "id": 11076
+ },
+ {
+  "source": "home",
+  "text": "Mi gato ___ cuando oye la aspiradora.",
+  "infinitive": "huir",
+  "english": "My cat runs away when it hears the vacuum cleaner.",
+  "answers": [
+   {
+    "form": "huye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hue",
+    "tense": "presente"
+   },
+   {
+    "form": "huyo",
+    "tense": "presente"
+   },
+   {
+    "form": "huyen",
+    "tense": "presente"
+   },
+   {
+    "form": "huyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Huir takes -y- (huye); 'cuando oye' = present habit.",
+  "id": 11077
+ },
+ {
+  "source": "ad",
+  "text": "El precio ___ el desayuno y la cena.",
+  "infinitive": "incluir",
+  "english": "The price includes breakfast and dinner.",
+  "answers": [
+   {
+    "form": "incluye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "incluya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "incluyen",
+    "tense": "presente"
+   },
+   {
+    "form": "incluyes",
+    "tense": "presente"
+   },
+   {
+    "form": "incluí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Incluir takes -y-; singular 'el precio' needs incluye.",
+  "id": 11078
+ },
+ {
+  "source": "work",
+  "text": "Ahora yo ___ un pequeño equipo de cinco personas en mi empresa.",
+  "infinitive": "dirigir",
+  "english": "Now I lead a small team of five people in my company.",
+  "answers": [
+   {
+    "form": "dirijo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dirigo",
+    "tense": "presente"
+   },
+   {
+    "form": "diriges",
+    "tense": "presente"
+   },
+   {
+    "form": "dirigí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dirigiré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Yo form of dirigir changes g to j (dirijo).",
+  "id": 11079
+ },
+ {
+  "source": "school",
+  "text": "Yo ___ los exámenes todos los viernes por la tarde.",
+  "infinitive": "corregir",
+  "english": "I mark the exams every Friday afternoon.",
+  "answers": [
+   {
+    "form": "corrijo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "corrigo",
+    "tense": "presente"
+   },
+   {
+    "form": "corriges",
+    "tense": "presente"
+   },
+   {
+    "form": "corregí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "corrija",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Yo form of corregir: e>i and g>j (corrijo).",
+  "id": 11080
+ },
+ {
+  "source": "chat message",
+  "text": "Vosotros siempre ___ castillos de arena enormes.",
+  "infinitive": "construir",
+  "english": "You always build enormous sand castles.",
+  "answers": [
+   {
+    "form": "construís",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "construis",
+    "tense": "presente"
+   },
+   {
+    "form": "construyen",
+    "tense": "presente"
+   },
+   {
+    "form": "construimos",
+    "tense": "presente"
+   },
+   {
+    "form": "construyáis",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Vosotros form of construir: construís (accent on the i).",
+  "id": 11081
+ },
+ {
+  "source": "dialogue",
+  "text": "Tú siempre ___ de los problemas.",
+  "infinitive": "huir",
+  "english": "You always run away from problems.",
+  "answers": [
+   {
+    "form": "huyes",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hues",
+    "tense": "presente"
+   },
+   {
+    "form": "huyo",
+    "tense": "presente"
+   },
+   {
+    "form": "huimos",
+    "tense": "presente"
+   },
+   {
+    "form": "huya",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Tú form of huir takes -y- (huyes).",
+  "id": 11082
+ },
+ {
+  "source": "home",
+  "text": "Mira, la puerta ___ abierta.",
+  "infinitive": "estar",
+  "english": "Look, the door is open.",
+  "answers": [
+   {
+    "form": "está",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es",
+    "tense": "presente"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   },
+   {
+    "form": "estás",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "A temporary state uses estar (está), not ser.",
+  "id": 11083
+ },
+ {
+  "source": "dialogue",
+  "text": "Mi hermano ___ médico y trabaja en un hospital.",
+  "infinitive": "ser",
+  "english": "My brother is a doctor and works in a hospital.",
+  "answers": [
+   {
+    "form": "es",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "está",
+    "tense": "presente"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   },
+   {
+    "form": "soy",
+    "tense": "presente"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Profession uses ser (es).",
+  "id": 11084
+ },
+ {
+  "source": "email",
+  "text": "La reunión de hoy ___ a las cinco de la tarde.",
+  "infinitive": "ser",
+  "english": "Today's meeting is at five in the afternoon.",
+  "answers": [
+   {
+    "form": "es",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "eres",
+    "tense": "presente"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   },
+   {
+    "form": "estoy",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Time of an event uses ser (es).",
+  "id": 11085
+ },
+ {
+  "source": "travel",
+  "text": "En esta calle ___ muchas tiendas pequeñas.",
+  "infinitive": "haber",
+  "english": "On this street there are many small shops.",
+  "answers": [
+   {
+    "form": "hay",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es",
+    "tense": "presente"
+   },
+   {
+    "form": "está",
+    "tense": "presente"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   },
+   {
+    "form": "haya",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "Existence of something uses hay (invariable).",
+  "id": 11086
+ },
+ {
+  "source": "travel",
+  "text": "El museo ___ al lado de la catedral, junto al río.",
+  "infinitive": "estar",
+  "english": "The museum is next to the cathedral, by the river.",
+  "answers": [
+   {
+    "form": "está",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es",
+    "tense": "presente"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   },
+   {
+    "form": "estoy",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Location of a known place uses estar (está).",
+  "id": 11087
+ },
+ {
+  "source": "diary entry",
+  "text": "Hoy yo ___ muy contento porque mañana empiezo mis vacaciones.",
+  "infinitive": "estar",
+  "english": "Today I am very happy because tomorrow my holidays begin.",
+  "answers": [
+   {
+    "form": "estoy",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "soy",
+    "tense": "presente"
+   },
+   {
+    "form": "es",
+    "tense": "presente"
+   },
+   {
+    "form": "estás",
+    "tense": "presente"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Mood/state uses estar; yo form is estoy.",
+  "id": 11088
+ },
+ {
+  "source": "chat message",
+  "text": "Vosotros ___ estudiantes de español, ¿verdad?",
+  "infinitive": "ser",
+  "english": "You are Spanish students, right?",
+  "answers": [
+   {
+    "form": "sois",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estáis",
+    "tense": "presente"
+   },
+   {
+    "form": "somos",
+    "tense": "presente"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Identity uses ser; vosotros form is sois.",
+  "id": 11089
+ },
+ {
+  "source": "chat message",
+  "text": "Ahora nosotros ___ en la biblioteca, así que hablamos bajito.",
+  "infinitive": "estar",
+  "english": "Right now we are in the library, so we speak quietly.",
+  "answers": [
+   {
+    "form": "estamos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "somos",
+    "tense": "presente"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   },
+   {
+    "form": "estáis",
+    "tense": "presente"
+   },
+   {
+    "form": "estábamos",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "Location uses estar; nosotros form is estamos.",
+  "id": 11090
+ }
+]

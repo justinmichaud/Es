@@ -11,9 +11,126 @@
    "pretérito imperfecto",
    "pretérito pluscuamperfecto",
    "futuro simple",
-   "condicional simple"
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
   ],
   "description": "Indefinido, imperfecto, perfecto, pluscuamperfecto, incl. every irregular form"
+ },
+ {
+  "id": "time-frame",
+  "title": "Present · past · future",
+  "type": "cloze",
+  "file": "time-frame.json",
+  "description": "Pick the right time frame: presente, indefinido, perfecto, futuro, ir a, estar + gerundio",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "irregular-present",
+  "title": "Irregular present",
+  "type": "cloze",
+  "file": "irregular-present.json",
+  "description": "Stem changes, -go verbs and other irregular present forms",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "imperative",
+  "title": "Imperative",
+  "type": "cloze",
+  "file": "imperative.json",
+  "description": "Affirmative and negative commands, tú and usted",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "future-plans",
+  "title": "Future & conditional",
+  "type": "cloze",
+  "file": "future-plans.json",
+  "description": "Futuro simple, ir a + infinitivo and condicional for plans, predictions and polite requests",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "subjunctive",
+  "title": "Subjunctive or indicative",
+  "type": "cloze",
+  "file": "subjunctive.json",
+  "description": "Present subjunctive after unambiguous triggers",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "core-vocab",
+  "title": "Core vocabulary A2→B1",
+  "type": "vocab",
+  "file": "core-vocab.json",
+  "description": "High-value A2→B1 words, false friends and gender traps"
  },
  {
   "id": "books",
@@ -27,7 +144,12 @@
    "pretérito imperfecto",
    "pretérito pluscuamperfecto",
    "futuro simple",
-   "condicional simple"
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
   ],
   "description": "Past tenses in the worlds of Dune and Cien años de soledad"
  },

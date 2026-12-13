@@ -1,12 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { review, pickNext, nextDue, isDue, isMastered, formatWait, INTERVALS, MIN, DAY } from '../../src/srs.js';
+import { review, pickNext, nextDue, isDue, isMastered, formatWait, INTERVALS, MIN, DAY, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../../src/srs.js';
 
 const NOW = 1_000_000_000_000;
 
+test('interval ladder is increasing, starts with a same-session step and ends at 120 days', () => {
+  assert.equal(INTERVALS[0], 10 * MIN); assert.equal(INTERVALS[1], DAY); assert.equal(INTERVALS.at(-1), 120 * DAY);
+  for (let i = 1; i < INTERVALS.length; i++) assert.ok(INTERVALS[i] > INTERVALS[i - 1]);
+  assert.ok(NEW_PER_DAY > 0 && MAX_DUE_FOR_NEW < DAILY_BUDGET);
+});
 test('review: first correct answer -> box 1, due in 1 day', () => {
   const r = review(undefined, true, NOW);
-  assert.deepEqual([r.box, r.seen, r.right, r.wrong, r.due], [1, 1, 1, 0, NOW + INTERVALS[1]]);
+  assert.deepEqual([r.box, r.seen, r.right, r.wrong, r.due, r.first], [1, 1, 1, 0, NOW + INTERVALS[1], NOW]);
 });
 test('review: correct answers climb to the top box and stay there', () => {
   let r; for (let i = 0; i < 9; i++) r = review(r, true, NOW);
@@ -35,6 +40,11 @@ test('pickNext: oldest-due item first when due items exist (rand < .75)', () => 
 test('pickNext: sometimes serves a new item even when due ones exist (rand >= .75)', () => {
   const recs = { 1: { seen: 1, due: NOW - 10 }, 2: { seen: 1, due: NOW - 50 }, 3: { seen: 1, due: NOW + 1000 } };
   assert.equal(pickNext(items, recs, [], NOW, () => 0.9).id, 4);
+});
+test('pickNext: no new items when new items are not allowed', () => {
+  const recs = { 1: { seen: 1, due: NOW + 5 } };
+  assert.equal(pickNext(items, recs, [], NOW, () => 0, false), null);
+  assert.equal(pickNext(items, { ...recs, 2: { seen: 1, due: NOW - 5 } }, [], NOW, () => 0.99, false).id, 2);
 });
 test('pickNext: new items when nothing is due', () => {
   assert.equal(pickNext(items, { 1: { seen: 1, due: NOW + 5 } }, [], NOW, () => 0).id, 2);

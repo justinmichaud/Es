@@ -1,0 +1,2310 @@
+[
+ {
+  "source": "diary entry",
+  "text": "Algún día yo ___ una casa con jardín cerca del mar.",
+  "infinitive": "tener",
+  "english": "Some day I will have a house with a garden near the sea.",
+  "answers": [
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tengo",
+    "tense": "presente"
+   },
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tendrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tendremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' points to a distant future prediction, so the simple future with 'yo' is tendré.",
+  "id": 13001
+ },
+ {
+  "source": "travel blog",
+  "text": "Dentro de diez años mis hijos y yo ___ un viaje por todo el mundo.",
+  "infinitive": "hacer",
+  "english": "In ten years my children and I will take a trip around the world.",
+  "answers": [
+   {
+    "form": "haremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hicimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hacíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "harán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "haré",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Dentro de diez años' marks a far future; the irregular stem har- plus -emos fits 'mis hijos y yo'.",
+  "id": 13002
+ },
+ {
+  "source": "diary entry",
+  "text": "Si ahorro cada mes, el año que viene yo ___ comprar un coche.",
+  "infinitive": "poder",
+  "english": "If I save every month, next year I will be able to buy a car.",
+  "answers": [
+   {
+    "form": "podré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pude",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "podías",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "podrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "podréis",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'El año que viene' is future and 'yo' needs the irregular stem podr- plus -é.",
+  "id": 13003
+ },
+ {
+  "source": "email",
+  "text": "Mañana, si no hay tráfico, nosotros ___ de casa a las siete.",
+  "infinitive": "salir",
+  "english": "Tomorrow, if there is no traffic, we will leave the house at seven.",
+  "answers": [
+   {
+    "form": "saldremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "salíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "saldré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "saldrán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Mañana' with 'nosotros' needs the irregular future stem saldr- plus -emos.",
+  "id": 13004
+ },
+ {
+  "source": "dialogue",
+  "text": "Te prometo que mañana yo te ___ toda la verdad.",
+  "infinitive": "decir",
+  "english": "I promise that tomorrow I will tell you the whole truth.",
+  "answers": [
+   {
+    "form": "diré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dije",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "decía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "dirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "diría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "A promise about 'mañana' uses the simple future; decir has the irregular stem dir-.",
+  "id": 13005
+ },
+ {
+  "source": "family message",
+  "text": "El próximo verano mis primos ___ a visitarnos a Valencia.",
+  "infinitive": "venir",
+  "english": "Next summer my cousins will come to visit us in Valencia.",
+  "answers": [
+   {
+    "form": "vendrán",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vinieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "venían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vendrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'El próximo verano' is future; venir has the stem vendr- and the subject is plural.",
+  "id": 13006
+ },
+ {
+  "source": "dialogue",
+  "text": "Prometo que mañana yo ___ la mesa antes de comer.",
+  "infinitive": "poner",
+  "english": "I promise that tomorrow I will set the table before eating.",
+  "answers": [
+   {
+    "form": "pondré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "puse",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ponía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "pondrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pondría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "A promise about 'mañana' needs the simple future; poner has the stem pondr-.",
+  "id": 13007
+ },
+ {
+  "source": "advice column",
+  "text": "Cuando seas mayor, tú ___ ser independiente y vivir solo.",
+  "infinitive": "querer",
+  "english": "When you are older, you will want to be independent and live on your own.",
+  "answers": [
+   {
+    "form": "querrás",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "quisiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "querré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "querremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "querrán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "A prediction about the time 'cuando seas mayor' uses the future; querer has the stem querr-.",
+  "id": 13008
+ },
+ {
+  "source": "school newsletter",
+  "text": "Dentro de un año nosotros ___ hablar español perfectamente.",
+  "infinitive": "saber",
+  "english": "In a year we will know how to speak Spanish perfectly.",
+  "answers": [
+   {
+    "form": "sabremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "supimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sabíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "sabré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "sabrían",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'Dentro de un año' is future; saber has the stem sabr- and the subject is 'nosotros'.",
+  "id": 13009
+ },
+ {
+  "source": "news",
+  "text": "Según el pronóstico, mañana ___ mucho viento en toda la costa.",
+  "infinitive": "haber",
+  "english": "According to the forecast, there will be a lot of wind along the whole coast tomorrow.",
+  "answers": [
+   {
+    "form": "habrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hubo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "había",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "ha habido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habrán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Mañana' is future; impersonal haber uses the irregular future habrá.",
+  "id": 13010
+ },
+ {
+  "source": "diary entry",
+  "text": "Dentro de un mes, esta ropa ya no te ___ : estás creciendo muy rápido.",
+  "infinitive": "caber",
+  "english": "In a month, these clothes will no longer fit you: you are growing very fast.",
+  "answers": [
+   {
+    "form": "cabrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cupo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cabía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "cabrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "cupieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Dentro de un mes' is future and the subject is singular, so the irregular future is cabrá.",
+  "id": 13011
+ },
+ {
+  "source": "advice column",
+  "text": "Estudia ahora: en el futuro todo este esfuerzo te ___ la pena.",
+  "infinitive": "valer",
+  "english": "Study now: in the future all this effort will be worth it.",
+  "answers": [
+   {
+    "form": "valdrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "valió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "valía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "valdrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "valdremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'En el futuro' with a singular subject needs the irregular future valdrá.",
+  "id": 13012
+ },
+ {
+  "source": "work email",
+  "text": "Seguramente mañana yo ___ mucho trabajo en la oficina.",
+  "infinitive": "tener",
+  "english": "I will probably have a lot of work at the office tomorrow.",
+  "answers": [
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tenía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "tendrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tenemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'Mañana' and 'yo' call for the future tendré; 'tuve' and 'tenía' are past.",
+  "id": 13013
+ },
+ {
+  "source": "news",
+  "text": "En 2040 las personas ___ menos carne que ahora, según los expertos.",
+  "infinitive": "comer",
+  "english": "In 2040 people will eat less meat than now, according to the experts.",
+  "answers": [
+   {
+    "form": "comerán",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "comieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "comían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "comerá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "comeríamos",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'En 2040' is future and 'las personas' is plural, so comerán.",
+  "id": 13014
+ },
+ {
+  "source": "travel blog",
+  "text": "El verano que viene mi hermana y yo ___ por Argentina.",
+  "infinitive": "viajar",
+  "english": "Next summer my sister and I will travel around Argentina.",
+  "answers": [
+   {
+    "form": "viajaremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viajaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "viajábamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "viajaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "viajarán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'El verano que viene' is future; 'mi hermana y yo' is 'nosotros'.",
+  "id": 13015
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando me jubile, yo ___ en una isla tranquila, lejos del ruido.",
+  "infinitive": "vivir",
+  "english": "When I retire, I will live on a quiet island, far from the noise.",
+  "answers": [
+   {
+    "form": "viviré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viví",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vivía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vivirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "viviremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Cuando me jubile' refers to the future, and 'yo' takes viviré; vivirás/viviremos have the wrong person.",
+  "id": 13016
+ },
+ {
+  "source": "news",
+  "text": "En el año 2050 las ciudades ___ mucho más verdes que hoy.",
+  "infinitive": "ser",
+  "english": "In 2050 cities will be much greener than today.",
+  "answers": [
+   {
+    "form": "serán",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fueron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "eran",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "será",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'En el año 2050' is future and 'las ciudades' is plural, so serán.",
+  "id": 13017
+ },
+ {
+  "source": "sports chat",
+  "text": "Dentro de cinco años mi equipo ___ la liga, ya verás.",
+  "infinitive": "ganar",
+  "english": "In five years my team will win the league, you'll see.",
+  "answers": [
+   {
+    "form": "ganará",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ganó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ganaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "ganarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "ha ganado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Dentro de cinco años' and 'ya verás' signal a future prediction with a singular subject.",
+  "id": 13018
+ },
+ {
+  "source": "weather report",
+  "text": "Mañana ___ en todo el norte de Chile; lleve paraguas.",
+  "infinitive": "llover",
+  "english": "Tomorrow it will rain across all of northern Chile; take an umbrella.",
+  "answers": [
+   {
+    "form": "lloverá",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llovió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "llovía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "ha llovido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "lloverán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Mañana' is future and llover is impersonal, so lloverá.",
+  "id": 13019
+ },
+ {
+  "source": "work email",
+  "text": "El mes próximo nosotros ___ en Bogotá por trabajo.",
+  "infinitive": "estar",
+  "english": "Next month we will be in Bogotá for work.",
+  "answers": [
+   {
+    "form": "estaremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estuvimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estábamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "estaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estarán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'El mes próximo' is future and the subject is 'nosotros'.",
+  "id": 13020
+ },
+ {
+  "source": "language class",
+  "text": "Si practicas cada día, tú ___ mucho más rápido.",
+  "infinitive": "aprender",
+  "english": "If you practise every day, you will learn much faster.",
+  "answers": [
+   {
+    "form": "aprenderás",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aprendiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "aprendías",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "aprenderé",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "aprenderemos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "A prediction with 'tú' after 'si practicas' uses aprenderás.",
+  "id": 13021
+ },
+ {
+  "source": "text message",
+  "text": "Tranquilo, el paquete ___ el jueves, me lo han confirmado.",
+  "infinitive": "llegar",
+  "english": "Don't worry, the package will arrive on Thursday, they've confirmed it to me.",
+  "answers": [
+   {
+    "form": "llegará",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llegó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "llegaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "llegarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "ha llegado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "A confident prediction about 'el jueves' with a singular subject uses llegará.",
+  "id": 13022
+ },
+ {
+  "source": "news",
+  "text": "El nuevo museo ___ sus puertas el próximo año.",
+  "infinitive": "abrir",
+  "english": "The new museum will open its doors next year.",
+  "answers": [
+   {
+    "form": "abrirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "abrió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "abría",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "abrirán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "ha abierto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'El próximo año' is future and 'el museo' is singular.",
+  "id": 13023
+ },
+ {
+  "source": "email",
+  "text": "Te ___ yo en cuanto llegue al hotel, no te preocupes.",
+  "infinitive": "escribir",
+  "english": "I will write to you as soon as I get to the hotel, don't worry.",
+  "answers": [
+   {
+    "form": "escribiré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escribí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "escribía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "escribirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "escribirían",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "A promise with 'yo' about a later moment uses escribiré.",
+  "id": 13024
+ },
+ {
+  "source": "travel blog",
+  "text": "Mañana tú ___ el mar desde tu habitación; la vista es preciosa.",
+  "infinitive": "ver",
+  "english": "Tomorrow you will see the sea from your room; the view is beautiful.",
+  "answers": [
+   {
+    "form": "verás",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "veías",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "veré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "veremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Mañana' with 'tú' uses the simple future verás.",
+  "id": 13025
+ },
+ {
+  "source": "diary entry",
+  "text": "Algún día nosotros ___ Machu Picchu, estoy segura.",
+  "infinitive": "conocer",
+  "english": "Some day we will visit Machu Picchu, I'm sure.",
+  "answers": [
+   {
+    "form": "conoceremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conocimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "conocíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "conoceré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "conocerán",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "'Algún día' with 'nosotros' is a future hope, so conoceremos.",
+  "id": 13026
+ },
+ {
+  "source": "advice",
+  "text": "Yo que tú ___ más cuidado con ese perro.",
+  "infinitive": "tener",
+  "english": "If I were you, I would be more careful with that dog.",
+  "answers": [
+   {
+    "form": "tendría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tengo",
+    "tense": "presente"
+   },
+   {
+    "form": "tendrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Yo que tú' introduces advice, which takes the conditional; tener has the stem tendr-.",
+  "id": 13027
+ },
+ {
+  "source": "advice",
+  "text": "En tu lugar, yo ___ un curso de inglés antes de mudarme.",
+  "infinitive": "hacer",
+  "english": "In your place, I would take an English course before moving.",
+  "answers": [
+   {
+    "form": "haría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "haré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hago",
+    "tense": "presente"
+   },
+   {
+    "form": "harías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "hice",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'En tu lugar, yo' signals advice, so the conditional haría.",
+  "id": 13028
+ },
+ {
+  "source": "street dialogue",
+  "text": "Perdone, señor, ¿___ decirme dónde está la farmacia?",
+  "infinitive": "poder",
+  "english": "Excuse me, sir, could you tell me where the pharmacy is?",
+  "answers": [
+   {
+    "form": "podría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "podrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "podrían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "pudo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pude",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "A polite request to 'señor' (usted) uses the conditional podría; podrías is for 'tú'.",
+  "id": 13029
+ },
+ {
+  "source": "restaurant dialogue",
+  "text": "Señor camarero, ¿me ___ un café con leche, por favor?",
+  "infinitive": "poner",
+  "english": "Waiter, could you give me a coffee with milk, please?",
+  "answers": [
+   {
+    "form": "pondría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pondré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "puso",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pondrían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "pongo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "A polite request to an 'usted' addressee uses the conditional; poner has the stem pondr-.",
+  "id": 13030
+ },
+ {
+  "source": "advice",
+  "text": "Yo que tú no le ___ nada a tu jefe todavía.",
+  "infinitive": "decir",
+  "english": "If I were you, I wouldn't tell your boss anything yet.",
+  "answers": [
+   {
+    "form": "diría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "diré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "digo",
+    "tense": "presente"
+   },
+   {
+    "form": "dirías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "dije",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Yo que tú' means advice, so the conditional diría (irregular stem dir-).",
+  "id": 13031
+ },
+ {
+  "source": "advice",
+  "text": "Yo que tú ___ con más tiempo para no llegar tarde.",
+  "infinitive": "salir",
+  "english": "If I were you, I would leave earlier so as not to be late.",
+  "answers": [
+   {
+    "form": "saldría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "saldré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "salgo",
+    "tense": "presente"
+   },
+   {
+    "form": "saldrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "salí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Yo que tú' gives advice, so the conditional saldría.",
+  "id": 13032
+ },
+ {
+  "source": "text message",
+  "text": "Ayer Marta me dijo que ella ___ a mi casa a las ocho.",
+  "infinitive": "venir",
+  "english": "Yesterday Marta told me she would come to my house at eight.",
+  "answers": [
+   {
+    "form": "vendría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vinieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vendrían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "vendrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "vienes",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "After 'Marta me dijo que' (past main clause) the reported future is the conditional vendría; vendrías/vendrían have the wrong person for 'ella'.",
+  "id": 13033
+ },
+ {
+  "source": "hotel dialogue",
+  "text": "Buenos días, yo ___ una habitación doble para esta noche.",
+  "infinitive": "querer",
+  "english": "Good morning, I would like a double room for tonight.",
+  "answers": [
+   {
+    "form": "querría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "querré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "querrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "querrían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "quise",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "A polite request with 'yo' takes the conditional querría.",
+  "id": 13034
+ },
+ {
+  "source": "text message",
+  "text": "Marta, ¿___ ayudarme con la mudanza el sábado?",
+  "infinitive": "poder",
+  "english": "Marta, could you help me with the move on Saturday?",
+  "answers": [
+   {
+    "form": "podrías",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "podríamos",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "podríais",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "pudiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "podían",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A polite request to 'Marta' (tú) uses podrías; podría would be usted/third person, podríamos is 'nosotros'.",
+  "id": 13035
+ },
+ {
+  "source": "phone call",
+  "text": "Hola, Luis, ¿___ tú un momento para hablar? Te necesito.",
+  "infinitive": "tener",
+  "english": "Hi, Luis, would you have a moment to talk? I need you.",
+  "answers": [
+   {
+    "form": "tendrías",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tendría",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "tuviste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tendréis",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tenían",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A polite request addressed to 'tú' uses the conditional tendrías.",
+  "id": 13036
+ },
+ {
+  "source": "text message",
+  "text": "Si te va bien, nosotros ___ quedar a las seis frente al cine.",
+  "infinitive": "poder",
+  "english": "If it suits you, we could meet at six in front of the cinema.",
+  "answers": [
+   {
+    "form": "podríamos",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pudimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "podría",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "podrían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "podíamos",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A suggestion with 'nosotros' uses the conditional podríamos.",
+  "id": 13037
+ },
+ {
+  "source": "street dialogue",
+  "text": "Perdona, Ana, ¿___ decirme a qué hora cierra la tienda?",
+  "infinitive": "saber",
+  "english": "Excuse me, Ana, would you know what time the shop closes?",
+  "answers": [
+   {
+    "form": "sabrías",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sabría",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "supiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sabríais",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "sabían",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A polite question to 'Ana' (tú) uses the conditional sabrías.",
+  "id": 13038
+ },
+ {
+  "source": "restaurant dialogue",
+  "text": "Perdone, mi hermana y yo ___ una mesa para dos en la terraza.",
+  "infinitive": "querer",
+  "english": "Excuse me, my sister and I would like a table for two on the terrace.",
+  "answers": [
+   {
+    "form": "querríamos",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "quisimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "querría",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "querrían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "querréis",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "A polite request with 'mi hermana y yo' uses querríamos.",
+  "id": 13039
+ },
+ {
+  "source": "advice",
+  "text": "En tu lugar, yo me ___ una chaqueta: hace mucho frío fuera.",
+  "infinitive": "poner",
+  "english": "In your place, I would put on a jacket: it's very cold outside.",
+  "answers": [
+   {
+    "form": "pondría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pondré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pongo",
+    "tense": "presente"
+   },
+   {
+    "form": "pondrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "puse",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'En tu lugar, yo' signals advice, so pondría.",
+  "id": 13040
+ },
+ {
+  "source": "advice",
+  "text": "Yo que tú ___ al médico hoy mismo.",
+  "infinitive": "ir",
+  "english": "If I were you, I would go to the doctor today.",
+  "answers": [
+   {
+    "form": "iría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "iré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "voy",
+    "tense": "presente"
+   },
+   {
+    "form": "irías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "fui",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Yo que tú' signals advice, so the conditional iría.",
+  "id": 13041
+ },
+ {
+  "source": "advice",
+  "text": "Yo que tú no ___ ese coche tan viejo.",
+  "infinitive": "comprar",
+  "english": "If I were you, I wouldn't buy that old car.",
+  "answers": [
+   {
+    "form": "compraría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "compraré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "compro",
+    "tense": "presente"
+   },
+   {
+    "form": "comprarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "compré",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Yo que tú' signals advice, so compraría.",
+  "id": 13042
+ },
+ {
+  "source": "advice",
+  "text": "Yo que tú le ___ un regalo a tu madre por su cumpleaños.",
+  "infinitive": "dar",
+  "english": "If I were you, I would give your mother a present for her birthday.",
+  "answers": [
+   {
+    "form": "daría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "daré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "doy",
+    "tense": "presente"
+   },
+   {
+    "form": "darías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "dio",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'Yo que tú' signals advice, so daría.",
+  "id": 13043
+ },
+ {
+  "source": "conversation",
+  "text": "Mi padre me aseguró que él ___ la cena antes de las nueve.",
+  "infinitive": "preparar",
+  "english": "My father assured me he would prepare dinner before nine.",
+  "answers": [
+   {
+    "form": "prepararía",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preparó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "prepararé",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "prepararían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "preparaste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "After 'me aseguró que' (past main clause), the reported future is the conditional prepararía.",
+  "id": 13044
+ },
+ {
+  "source": "conversation",
+  "text": "Ayer Luis prometió que él ___ los platos después de comer.",
+  "infinitive": "lavar",
+  "english": "Yesterday Luis promised that he would wash the dishes after lunch.",
+  "answers": [
+   {
+    "form": "lavaría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lavó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "lavarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "lavarían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "lavaba",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "After 'prometió que' (past main clause) the reported future is the conditional lavaría; lavarías/lavarían have the wrong person for 'él'.",
+  "id": 13045
+ },
+ {
+  "source": "diary entry",
+  "text": "Me ___ mucho viajar a Japón algún día.",
+  "infinitive": "gustar",
+  "english": "I would really like to travel to Japan some day.",
+  "answers": [
+   {
+    "form": "gustaría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "gustarían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "gustaríais",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "gustó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "gustan",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "A wish with 'Me ... viajar' (singular infinitive subject) uses the conditional gustaría.",
+  "id": 13046
+ },
+ {
+  "source": "diary entry",
+  "text": "Nos ___ conocer a tu familia este verano.",
+  "infinitive": "encantar",
+  "english": "We would love to meet your family this summer.",
+  "answers": [
+   {
+    "form": "encantaría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "encantaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "encantarían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "encantabas",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "encantas",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "A polite wish uses the conditional encantaría with a singular infinitive subject.",
+  "id": 13047
+ },
+ {
+  "source": "health blog",
+  "text": "Para mejorar tu salud, ___ una buena idea caminar media hora al día.",
+  "infinitive": "ser",
+  "english": "To improve your health, it would be a good idea to walk half an hour a day.",
+  "answers": [
+   {
+    "form": "sería",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fue",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "serían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "serías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "eran",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A soft recommendation takes the conditional sería with singular 'una buena idea'.",
+  "id": 13048
+ },
+ {
+  "source": "advice",
+  "text": "Estás agotada: tú ___ descansar más.",
+  "infinitive": "deber",
+  "english": "You're exhausted: you should rest more.",
+  "answers": [
+   {
+    "form": "deberías",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "debería",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "debieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "deberíais",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "debemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Advice addressed to 'tú' with deber takes the conditional deberías.",
+  "id": 13049
+ },
+ {
+  "source": "conversation",
+  "text": "Yo ___ quedarme en casa esta noche, estoy muy cansado.",
+  "infinitive": "preferir",
+  "english": "I would rather stay at home tonight, I'm very tired.",
+  "answers": [
+   {
+    "form": "preferiría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preferirías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "preferirían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "preferí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "preferías",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A polite preference with 'yo' uses the conditional preferiría.",
+  "id": 13050
+ },
+ {
+  "source": "hotel dialogue",
+  "text": "¿Le ___ a usted que abra la ventana? Hace mucho calor.",
+  "infinitive": "importar",
+  "english": "Would you mind if I open the window? It is very hot.",
+  "answers": [
+   {
+    "form": "importaría",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "importó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "importarían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "importarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "importaban",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A polite request with 'le' (usted) uses the conditional importaría.",
+  "id": 13051
+ },
+ {
+  "source": "text message",
+  "text": "Esta noche me ___ cenar fuera; ¿te apuntas?",
+  "infinitive": "apetecer",
+  "english": "Tonight I'd fancy eating out; are you in?",
+  "answers": [
+   {
+    "form": "apetecería",
+    "tense": "condicional simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "apeteció",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "apetecerían",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "apetecerías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "apetecían",
+    "tense": "pretérito imperfecto"
+   }
+  ],
+  "explanation": "A soft wish uses the conditional apetecería with a singular infinitive subject.",
+  "id": 13052
+ },
+ {
+  "source": "warning",
+  "text": "¡Cuidado! Tú ___ por la escalera mojada.",
+  "infinitive": "caer",
+  "english": "Careful! You are going to fall down the wet stairs.",
+  "answers": [
+   {
+    "form": "vas a caer",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "caíste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "caías",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a caer",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vamos a caer",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "caerían",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Immediate evidence (wet stairs, '¡Cuidado!') calls for ir a + infinitive; voy/vamos a caer have the wrong person for 'tú'.",
+  "id": 13053
+ },
+ {
+  "source": "dialogue",
+  "text": "Mira esas nubes negras: ___ muy pronto.",
+  "infinitive": "llover",
+  "english": "Look at those black clouds: it is going to rain.",
+  "answers": [
+   {
+    "form": "va a llover",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llovió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "llovía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "ha llovido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "van a llover",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "explanation": "Visible evidence ('esas nubes negras') calls for ir a + infinitive; 'van a llover' has the wrong number.",
+  "id": 13054
+ },
+ {
+  "source": "diary entry",
+  "text": "El sábado nosotros ___ la casa; ya tenemos la pintura.",
+  "infinitive": "pintar",
+  "english": "On Saturday we are going to paint the house; we already have the paint.",
+  "answers": [
+   {
+    "form": "vamos a pintar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pintaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pintábamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a pintar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "van a pintar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "hemos pintado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "A prepared plan ('ya tenemos la pintura') takes ir a + infinitive with 'nosotros'.",
+  "id": 13055
+ },
+ {
+  "source": "warning",
+  "text": "¡Frena ya! Nosotros ___ con ese camión.",
+  "infinitive": "chocar",
+  "english": "Brake now! We are going to crash into that truck.",
+  "answers": [
+   {
+    "form": "vamos a chocar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "chocaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "chocábamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a chocar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "van a chocar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "hemos chocado",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Imminent danger seen right now calls for ir a + infinitive.",
+  "id": 13056
+ },
+ {
+  "source": "family chat",
+  "text": "Mi hermana está embarazada de ocho meses y ___ un bebé en abril.",
+  "infinitive": "tener",
+  "english": "My sister is eight months pregnant and she is going to have a baby in April.",
+  "answers": [
+   {
+    "form": "va a tener",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tenía",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a tener",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "van a tener",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "tendrías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "The present situation (eight months pregnant) points to ir a + infinitive; tuvo/tenía are past and contradict 'está embarazada'.",
+  "id": 13057
+ },
+ {
+  "source": "cinema",
+  "text": "Silencio, por favor: la película ___ en un minuto.",
+  "infinitive": "empezar",
+  "english": "Silence, please: the film is about to start.",
+  "answers": [
+   {
+    "form": "va a empezar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "empezó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "empezaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "van a empezar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vamos a empezar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "empezaría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "An event about to happen right now ('en un minuto') takes ir a + infinitive; 'van a'/'vamos a' have the wrong subject.",
+  "id": 13058
+ },
+ {
+  "source": "diary entry",
+  "text": "Ya lo he decidido y ya tengo el dinero: yo ___ un piso en Madrid.",
+  "infinitive": "comprar",
+  "english": "I have decided and I already have the money: I am going to buy a flat in Madrid.",
+  "answers": [
+   {
+    "form": "voy a comprar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "compré",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "compraba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a comprar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vamos a comprar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "comprarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'Ya lo he decidido' and 'ya tengo el dinero' show a firm intention, so ir a + infinitive; vas/vamos a comprar have the wrong person for 'yo'.",
+  "id": 13059
+ },
+ {
+  "source": "dialogue",
+  "text": "Qué cansada estoy; ahora mismo me ___ una siesta.",
+  "infinitive": "echar",
+  "english": "I'm so tired; right now I'm going to take a nap.",
+  "answers": [
+   {
+    "form": "voy a echar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "eché",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "echaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a echar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vamos a echar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "echarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'Ahora mismo' plus a clear intention calls for ir a + infinitive with 'me'; 'me echaría' would be only a wish, not a decision.",
+  "id": 13060
+ },
+ {
+  "source": "warning",
+  "text": "¡No lo muevas! Tú ___ el jarrón.",
+  "infinitive": "romper",
+  "english": "Don't move it! You are going to break the vase.",
+  "answers": [
+   {
+    "form": "vas a romper",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "rompiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "rompías",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "voy a romper",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "van a romper",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "romperían",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "An immediate warning based on what is happening calls for ir a + infinitive.",
+  "id": 13061
+ },
+ {
+  "source": "news",
+  "text": "Mis padres se ___ a Cádiz el año próximo: ya han vendido la casa.",
+  "infinitive": "mudar",
+  "english": "My parents are going to move to Cádiz next year: they have already sold the house.",
+  "answers": [
+   {
+    "form": "van a mudar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mudaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mudaban",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "va a mudar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vamos a mudar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "mudaría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "The sale already made is evidence of a plan, so ir a + infinitive with plural 'mis padres'.",
+  "id": 13062
+ },
+ {
+  "source": "sports commentary",
+  "text": "Mira cómo corre ese niño sin mirar al suelo: ___ con el bordillo.",
+  "infinitive": "tropezar",
+  "english": "Look how that boy runs: he is going to trip on the kerb.",
+  "answers": [
+   {
+    "form": "va a tropezar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tropezó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tropezaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a tropezar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "van a tropezar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "tropezarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Immediate visible evidence (running without looking) calls for ir a + infinitive; 'vas/van a' have the wrong person.",
+  "id": 13063
+ },
+ {
+  "source": "school",
+  "text": "Marta ha estudiado muchísimo y ___ el examen, seguro.",
+  "infinitive": "aprobar",
+  "english": "Marta has studied a lot and she is going to pass the exam, for sure.",
+  "answers": [
+   {
+    "form": "va a aprobar",
+    "tense": "ir a + infinitivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aprobó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "aprobaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vas a aprobar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vamos a aprobar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "aprobarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Present evidence (she has studied a lot) supports ir a + infinitive; vas/vamos a aprobar have the wrong person for 'Marta'.",
+  "id": 13064
+ },
+ {
+  "source": "diary entry",
+  "text": "Mañana por la mañana yo ___ a mi abuela.",
+  "infinitive": "llamar",
+  "english": "Tomorrow morning I will call my grandmother.",
+  "answers": [
+   {
+    "form": "voy a llamar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "llamaré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llamé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "llamaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "llamaremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llamarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'Mañana' with 'yo': both ir a + infinitive and the simple future are natural.",
+  "id": 13065
+ },
+ {
+  "source": "work email",
+  "text": "El próximo lunes nosotros ___ una reunión con todo el equipo.",
+  "infinitive": "hacer",
+  "english": "Next Monday we will hold a meeting with the whole team.",
+  "answers": [
+   {
+    "form": "vamos a hacer",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "haremos",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hicimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hacíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "haré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "haría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'El próximo lunes' with 'nosotros': both ir a + infinitive and haremos are natural.",
+  "id": 13066
+ },
+ {
+  "source": "text message",
+  "text": "Te prometo que esta noche yo ___ los deberes antes de dormir.",
+  "infinitive": "terminar",
+  "english": "I promise I will finish my homework tonight before I sleep.",
+  "answers": [
+   {
+    "form": "voy a terminar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "terminaré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "terminé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "terminaba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "terminarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "terminarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "A promise about tonight with 'yo': ir a + infinitive and the simple future both work.",
+  "id": 13067
+ },
+ {
+  "source": "family message",
+  "text": "El año que viene mis primos ___ a Cuba para conocernos.",
+  "infinitive": "venir",
+  "english": "Next year my cousins will come to Cuba to meet us.",
+  "answers": [
+   {
+    "form": "van a venir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "vendrán",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vinieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "venían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "vendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vendría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'El año que viene' with plural 'mis primos': both forms are natural.",
+  "id": 13068
+ },
+ {
+  "source": "diary entry",
+  "text": "Mañana yo ___ al mercado temprano para comprar fruta.",
+  "infinitive": "ir",
+  "english": "Tomorrow I will go to the market early to buy fruit.",
+  "answers": [
+   {
+    "form": "voy a ir",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "iré",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fui",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "iba",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "irás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "irías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'Mañana' with 'yo': both voy a ir and iré are natural.",
+  "id": 13069
+ },
+ {
+  "source": "tourist guide",
+  "text": "Este fin de semana mis amigos ___ el museo de arte moderno.",
+  "infinitive": "visitar",
+  "english": "This weekend my friends will visit the modern art museum.",
+  "answers": [
+   {
+    "form": "van a visitar",
+    "tense": "ir a + infinitivo"
+   },
+   {
+    "form": "visitarán",
+    "tense": "futuro simple"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "visitaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "visitaban",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "visitará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "visitaría",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "'Este fin de semana' (future) with plural 'mis amigos': both forms are natural.",
+  "id": 13070
+ }
+]

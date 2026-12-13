@@ -1,0 +1,2250 @@
+[
+ {
+  "source": "text message",
+  "text": "Sara, ___ a mi casa esta tarde, tengo una sorpresa.",
+  "infinitive": "venir",
+  "english": "Sara, come to my house this afternoon, I have a surprise.",
+  "answers": [
+   {
+    "form": "ven",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "venga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "vengas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "vienen",
+    "tense": "presente"
+   },
+   {
+    "form": "vendrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Sara (tú): affirmative command to tú = 'ven'. Not 'venga' (usted form) or 'vengas' (negative).",
+  "id": 12001
+ },
+ {
+  "source": "dialogue (mother and son)",
+  "text": "Hijo, ___ los deberes antes de jugar con la tableta.",
+  "infinitive": "hacer",
+  "english": "Son, do your homework before playing on the tablet.",
+  "answers": [
+   {
+    "form": "haz",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "haga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "hagas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "hacen",
+    "tense": "presente"
+   },
+   {
+    "form": "hará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her son (tú): affirmative command to tú = 'haz'. Not 'haga' (usted form) or 'hagas' (negative).",
+  "id": 12002
+ },
+ {
+  "source": "dialogue (two friends)",
+  "text": "Ana, ___ la verdad: ¿te gustó mi regalo o no?",
+  "infinitive": "decir",
+  "english": "Ana, tell the truth: did you like my present or not?",
+  "answers": [
+   {
+    "form": "di",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "diga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "digas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "dicen",
+    "tense": "presente"
+   },
+   {
+    "form": "dirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Ana (tú): affirmative command to tú = 'di'. Not 'diga' (usted form) or 'digas' (negative).",
+  "id": 12003
+ },
+ {
+  "source": "dialogue (father and son)",
+  "text": "Carlos, ___ la mesa, que ya viene la abuela.",
+  "infinitive": "poner",
+  "english": "Carlos, set the table, because grandma is on her way.",
+  "answers": [
+   {
+    "form": "pon",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ponga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "pongas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "ponen",
+    "tense": "presente"
+   },
+   {
+    "form": "pondrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Father to his son (tú): affirmative command to tú = 'pon'. Not 'ponga' (usted form) or 'pongas' (negative).",
+  "id": 12004
+ },
+ {
+  "source": "dialogue (mother and son)",
+  "text": "Miguel, ___ de la cama ya, que son las ocho.",
+  "infinitive": "salir",
+  "english": "Miguel, get out of bed now, it is eight o'clock.",
+  "answers": [
+   {
+    "form": "sal",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "salgas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "salen",
+    "tense": "presente"
+   },
+   {
+    "form": "saldrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her son (tú): affirmative command to tú = 'sal'. Not 'salga' (usted form) or 'salgas' (negative).",
+  "id": 12005
+ },
+ {
+  "source": "dialogue (two friends)",
+  "text": "Luis, ___ paciencia, el tren llegará en diez minutos.",
+  "infinitive": "tener",
+  "english": "Luis, be patient, the train will arrive in ten minutes.",
+  "answers": [
+   {
+    "form": "ten",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tenga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "tengas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "tienen",
+    "tense": "presente"
+   },
+   {
+    "form": "tendrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Luis (tú): affirmative command to tú = 'ten'. Not 'tenga' (usted form) or 'tengas' (negative).",
+  "id": 12006
+ },
+ {
+  "source": "text message",
+  "text": "Marta, ___ al médico mañana, no puedes seguir con esa tos.",
+  "infinitive": "ir",
+  "english": "Marta, go to the doctor tomorrow, you can't carry on with that cough.",
+  "answers": [
+   {
+    "form": "ve",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vaya",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "vayas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "van",
+    "tense": "presente"
+   },
+   {
+    "form": "irá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Marta (tú): affirmative command to tú = 've'. Not 'vaya' (usted form) or 'vayas' (negative).",
+  "id": 12007
+ },
+ {
+  "source": "dialogue (mother and daughter)",
+  "text": "Hija, ___ amable con tu hermano pequeño, por favor.",
+  "infinitive": "ser",
+  "english": "Daughter, be kind to your little brother, please.",
+  "answers": [
+   {
+    "form": "sé",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sea",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "seas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   },
+   {
+    "form": "será",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her daughter (tú): affirmative command to tú = 'sé'. Not 'sea' (usted form) or 'seas' (negative).",
+  "id": 12008
+ },
+ {
+  "source": "email between colleagues",
+  "text": "Ana, ___ puntual mañana: la reunión con el cliente empieza a las nueve.",
+  "infinitive": "ser",
+  "english": "Ana, be on time tomorrow: the meeting with the client starts at nine.",
+  "answers": [
+   {
+    "form": "sé",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sea",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "seas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "son",
+    "tense": "presente"
+   },
+   {
+    "form": "será",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Colleague and friend Ana (tú): affirmative command to tú = 'sé'. Not 'sea' (usted form) or 'seas' (negative).",
+  "id": 12009
+ },
+ {
+  "source": "recipe (grandmother to granddaughter)",
+  "text": "Nieta, primero ___ las patatas en rodajas muy finas.",
+  "infinitive": "cortar",
+  "english": "Granddaughter, first cut the potatoes into very thin slices.",
+  "answers": [
+   {
+    "form": "corta",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "corte",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "cortes",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "cortan",
+    "tense": "presente"
+   },
+   {
+    "form": "cortará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Grandmother to her granddaughter (tú): affirmative command to tú = 'corta'. Not 'corte' (usted form) or 'cortes' (negative).",
+  "id": 12010
+ },
+ {
+  "source": "recipe (a dad cooking with his son)",
+  "text": "Pablo, ___ los huevos con el azúcar hasta que quede cremoso.",
+  "infinitive": "mezclar",
+  "english": "Pablo, mix the eggs with the sugar until it is creamy.",
+  "answers": [
+   {
+    "form": "mezcla",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mezcle",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "mezcles",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "mezclan",
+    "tense": "presente"
+   },
+   {
+    "form": "mezclará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Father to his son Pablo (tú): affirmative command to tú = 'mezcla'. Not 'mezcle' (usted form) or 'mezcles' (negative).",
+  "id": 12011
+ },
+ {
+  "source": "recipe (two friends cooking)",
+  "text": "Elena, ___ el aceite en la sartén, pero no mucho.",
+  "infinitive": "calentar",
+  "english": "Elena, heat the oil in the pan, but not too much.",
+  "answers": [
+   {
+    "form": "calienta",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "caliente",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "calientes",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "calientan",
+    "tense": "presente"
+   },
+   {
+    "form": "calentará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Elena (tú): affirmative command to tú = 'calienta'. Not 'caliente' (usted form) or 'calientes' (negative).",
+  "id": 12012
+ },
+ {
+  "source": "recipe (an uncle cooking with his niece)",
+  "text": "Sofía, ___ una pizca de sal, solo una pizca.",
+  "infinitive": "añadir",
+  "english": "Sofía, add a pinch of salt, just a pinch.",
+  "answers": [
+   {
+    "form": "añade",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "añada",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "añadas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "añaden",
+    "tense": "presente"
+   },
+   {
+    "form": "añadirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Uncle to his niece (tú): affirmative command to tú = 'añade'. Not 'añada' (usted form) or 'añadas' (negative).",
+  "id": 12013
+ },
+ {
+  "source": "dialogue (a mother and her son)",
+  "text": "Hijo, ___ la sopa y dime si necesita más sal.",
+  "infinitive": "probar",
+  "english": "Son, taste the soup and tell me if it needs more salt.",
+  "answers": [
+   {
+    "form": "prueba",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pruebe",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "pruebes",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "prueban",
+    "tense": "presente"
+   },
+   {
+    "form": "probará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her son (tú): affirmative command to tú = 'prueba'. Not 'pruebe' (usted form) or 'pruebes' (negative).",
+  "id": 12014
+ },
+ {
+  "source": "classroom (teacher and student)",
+  "text": "Marta, ___ con atención, que voy a explicar el ejercicio una sola vez.",
+  "infinitive": "escuchar",
+  "english": "Marta, listen carefully, I am going to explain the exercise only once.",
+  "answers": [
+   {
+    "form": "escucha",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escuche",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "escuches",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "escuchan",
+    "tense": "presente"
+   },
+   {
+    "form": "escuchará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Teacher to the student Marta (tú): affirmative command to tú = 'escucha'. Not 'escuche' (usted form) or 'escuches' (negative).",
+  "id": 12015
+ },
+ {
+  "source": "classroom (teacher and student)",
+  "text": "Juan, ___ el libro por la página veinte, por favor.",
+  "infinitive": "abrir",
+  "english": "Juan, open your book to page twenty, please.",
+  "answers": [
+   {
+    "form": "abre",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "abra",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "abras",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "abren",
+    "tense": "presente"
+   },
+   {
+    "form": "abrirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Teacher to the student Juan (tú): affirmative command to tú = 'abre'. Not 'abra' (usted form) or 'abras' (negative).",
+  "id": 12016
+ },
+ {
+  "source": "classroom (teacher and student)",
+  "text": "Lucía, ___ el primer párrafo en voz alta para toda la clase.",
+  "infinitive": "leer",
+  "english": "Lucía, read the first paragraph aloud for the whole class.",
+  "answers": [
+   {
+    "form": "lee",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lea",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "leas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "leen",
+    "tense": "presente"
+   },
+   {
+    "form": "leerá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Teacher to the student Lucía (tú): affirmative command to tú = 'lee'. Not 'lea' (usted form) or 'leas' (negative).",
+  "id": 12017
+ },
+ {
+  "source": "classroom (teacher and student)",
+  "text": "Andrés, ___ tu nombre en la parte de arriba de la hoja.",
+  "infinitive": "escribir",
+  "english": "Andrés, write your name at the top of the sheet.",
+  "answers": [
+   {
+    "form": "escribe",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escriba",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "escribas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "escriben",
+    "tense": "presente"
+   },
+   {
+    "form": "escribirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Teacher to the student Andrés (tú): affirmative command to tú = 'escribe'. Not 'escriba' (usted form) or 'escribas' (negative).",
+  "id": 12018
+ },
+ {
+  "source": "dialogue (father and daughter)",
+  "text": "Hija, ___ a los dos lados antes de cruzar la calle.",
+  "infinitive": "mirar",
+  "english": "Daughter, look both ways before crossing the street.",
+  "answers": [
+   {
+    "form": "mira",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mire",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "mires",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "miran",
+    "tense": "presente"
+   },
+   {
+    "form": "mirará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Father to his daughter (tú): affirmative command to tú = 'mira'. Not 'mire' (usted form) or 'mires' (negative).",
+  "id": 12019
+ },
+ {
+  "source": "directions (a friend explaining the way)",
+  "text": "Para llegar a mi casa, Laura, ___ la plaza y gira a la izquierda.",
+  "infinitive": "cruzar",
+  "english": "To get to my house, Laura, cross the square and turn left.",
+  "answers": [
+   {
+    "form": "cruza",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cruce",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "cruces",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "cruzan",
+    "tense": "presente"
+   },
+   {
+    "form": "cruzará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Laura (tú): affirmative command to tú = 'cruza'. Not 'cruce' (usted form) or 'cruces' (negative).",
+  "id": 12020
+ },
+ {
+  "source": "directions (a friend explaining the way)",
+  "text": "Tomás, ___ todo recto hasta el semáforo y allí está el banco.",
+  "infinitive": "seguir",
+  "english": "Tomás, keep going straight to the traffic light and the bank is there.",
+  "answers": [
+   {
+    "form": "sigue",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "siga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "sigas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "siguen",
+    "tense": "presente"
+   },
+   {
+    "form": "seguirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Tomás (tú): affirmative command to tú = 'sigue'. Not 'siga' (usted form) or 'sigas' (negative).",
+  "id": 12021
+ },
+ {
+  "source": "directions (a friend on the phone)",
+  "text": "Dani, en la farmacia ___ a la derecha y ya estás en mi calle.",
+  "infinitive": "girar",
+  "english": "Dani, at the pharmacy turn right and you are on my street.",
+  "answers": [
+   {
+    "form": "gira",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "gire",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "gires",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "giran",
+    "tense": "presente"
+   },
+   {
+    "form": "girará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Dani (tú): affirmative command to tú = 'gira'. Not 'gire' (usted form) or 'gires' (negative).",
+  "id": 12022
+ },
+ {
+  "source": "text message (a couple)",
+  "text": "Cariño, ___ leche y pan cuando vuelvas del trabajo.",
+  "infinitive": "comprar",
+  "english": "Darling, buy milk and bread when you come back from work.",
+  "answers": [
+   {
+    "form": "compra",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "compre",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "compres",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "compran",
+    "tense": "presente"
+   },
+   {
+    "form": "comprará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Partner (cariño, tú): affirmative command to tú = 'compra'. Not 'compre' (usted form) or 'compres' (negative).",
+  "id": 12023
+ },
+ {
+  "source": "text message (two friends)",
+  "text": "Rafa, ___ en la puerta del cine, llego en cinco minutos.",
+  "infinitive": "esperar",
+  "english": "Rafa, wait at the cinema door, I will be there in five minutes.",
+  "answers": [
+   {
+    "form": "espera",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "espere",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "esperes",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "esperan",
+    "tense": "presente"
+   },
+   {
+    "form": "esperará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Rafa (tú): affirmative command to tú = 'espera'. Not 'espere' (usted form) or 'esperes' (negative).",
+  "id": 12024
+ },
+ {
+  "source": "dialogue (two sisters)",
+  "text": "Rosa, ___ a mamá esta noche, que está un poco preocupada.",
+  "infinitive": "llamar",
+  "english": "Rosa, call mum tonight, she is a bit worried.",
+  "answers": [
+   {
+    "form": "llama",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llame",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "llames",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "llaman",
+    "tense": "presente"
+   },
+   {
+    "form": "llamará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Sister Rosa (tú): affirmative command to tú = 'llama'. Not 'llame' (usted form) or 'llames' (negative).",
+  "id": 12025
+ },
+ {
+  "source": "dialogue (a couple)",
+  "text": "Cariño, ___ un rato, que llevas toda la noche sin descansar.",
+  "infinitive": "dormir",
+  "english": "Darling, sleep for a while, you have had no rest all night.",
+  "answers": [
+   {
+    "form": "duerme",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "duerma",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "duermas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "duermen",
+    "tense": "presente"
+   },
+   {
+    "form": "dormirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Partner (cariño, tú): affirmative command to tú = 'duerme'. Not 'duerma' (usted form) or 'duermas' (negative).",
+  "id": 12026
+ },
+ {
+  "source": "text message",
+  "text": "Javi, no ___ en coche, aparcar aquí es imposible.",
+  "infinitive": "venir",
+  "english": "Javi, don't come by car, parking here is impossible.",
+  "answers": [
+   {
+    "form": "vengas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ven",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "venga",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "vendrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "vendrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Javi (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'vengas'. After 'no' use the subjunctive form, not the affirmative 'ven'.",
+  "id": 12027
+ },
+ {
+  "source": "dialogue (mother and son)",
+  "text": "Hijo, no ___ ruido, que el bebé está durmiendo.",
+  "infinitive": "hacer",
+  "english": "Son, don't make noise, the baby is sleeping.",
+  "answers": [
+   {
+    "form": "hagas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "haz",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "haga",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "harías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "hará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her son (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'hagas'. After 'no' use the subjunctive form, not the affirmative 'haz'.",
+  "id": 12028
+ },
+ {
+  "source": "dialogue (two friends)",
+  "text": "Ana, no lo ___ a nadie, por favor: es un secreto.",
+  "infinitive": "decir",
+  "english": "Ana, don't tell anyone, please: it's a secret.",
+  "answers": [
+   {
+    "form": "digas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "di",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "diga",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "dirías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "dirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Ana (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'digas'. After 'no' use the subjunctive form, not the affirmative 'di'.",
+  "id": 12029
+ },
+ {
+  "source": "dialogue (a flatmate to a flatmate)",
+  "text": "Nico, no ___ los pies en el sofá, acabo de limpiarlo.",
+  "infinitive": "poner",
+  "english": "Nico, don't put your feet on the sofa, I have just cleaned it.",
+  "answers": [
+   {
+    "form": "pongas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pon",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "ponga",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "pondrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "pondrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Flatmate Nico (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'pongas'. After 'no' use the subjunctive form, not the affirmative 'pon'.",
+  "id": 12030
+ },
+ {
+  "source": "dialogue (father and daughter)",
+  "text": "Hija, no ___ de casa sin el abrigo, hace mucho frío.",
+  "infinitive": "salir",
+  "english": "Daughter, don't go out without your coat, it is very cold.",
+  "answers": [
+   {
+    "form": "salgas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sal",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "salga",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "saldrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "saldrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Father to his daughter (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'salgas'. After 'no' use the subjunctive form, not the affirmative 'sal'.",
+  "id": 12031
+ },
+ {
+  "source": "dialogue (two friends)",
+  "text": "Mario, no ___ miedo del examen, estás muy bien preparado.",
+  "infinitive": "tener",
+  "english": "Mario, don't be afraid of the exam, you are very well prepared.",
+  "answers": [
+   {
+    "form": "tengas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ten",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "tenga",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "tendrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "tendrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Mario (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'tengas'. After 'no' use the subjunctive form, not the affirmative 'ten'.",
+  "id": 12032
+ },
+ {
+  "source": "dialogue (a friend to a friend)",
+  "text": "Pilar, no ___ sola a esa calle por la noche, es peligrosa.",
+  "infinitive": "ir",
+  "english": "Pilar, don't go alone to that street at night, it is dangerous.",
+  "answers": [
+   {
+    "form": "vayas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ve",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "vaya",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "irías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "irá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Pilar (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'vayas'. After 'no' use the subjunctive form, not the affirmative 've'.",
+  "id": 12033
+ },
+ {
+  "source": "dialogue (a mother and her son)",
+  "text": "Hijo, no ___ tan impaciente, la comida estará lista enseguida.",
+  "infinitive": "ser",
+  "english": "Son, don't be so impatient, the food will be ready right away.",
+  "answers": [
+   {
+    "form": "seas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sé",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "sea",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "serías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "será",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her son (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'seas'. After 'no' use the subjunctive form, not the affirmative 'sé'.",
+  "id": 12034
+ },
+ {
+  "source": "classroom (teacher and student)",
+  "text": "Pedro, no ___ el examen todavía, espera a que yo lo diga.",
+  "infinitive": "empezar",
+  "english": "Pedro, don't start the exam yet, wait until I say so.",
+  "answers": [
+   {
+    "form": "empieces",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "empieza",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "empiece",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "empezarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "empezará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Teacher to the student Pedro (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'empieces'. After 'no' use the subjunctive form, not the affirmative 'empieza'.",
+  "id": 12035
+ },
+ {
+  "source": "dialogue (two friends in a restaurant)",
+  "text": "Esta noche invito yo, Clara: no ___ nada, por favor.",
+  "infinitive": "pagar",
+  "english": "Tonight it's on me, Clara: don't pay anything, please.",
+  "answers": [
+   {
+    "form": "pagues",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "paga",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "pague",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "pagarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "pagará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Clara (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'pagues'. After 'no' use the subjunctive form, not the affirmative 'paga'.",
+  "id": 12036
+ },
+ {
+  "source": "dialogue (a mother and her daughter)",
+  "text": "Hija, no ___ más las llaves, ya las encontré en la cocina.",
+  "infinitive": "buscar",
+  "english": "Daughter, don't look for the keys any more, I already found them in the kitchen.",
+  "answers": [
+   {
+    "form": "busques",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "busca",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "busque",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "buscarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "buscará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her daughter (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'busques'. After 'no' use the subjunctive form, not the affirmative 'busca'.",
+  "id": 12037
+ },
+ {
+  "source": "dialogue (mother and son)",
+  "text": "No lo ___, Tomás, que la sartén está muy caliente.",
+  "infinitive": "tocar",
+  "english": "Don't touch it, Tomás, the pan is very hot.",
+  "answers": [
+   {
+    "form": "toques",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "toca",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "toque",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "tocarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "tocará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her son Tomás (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'toques'. After 'no' use the subjunctive form, not the affirmative 'toca'.",
+  "id": 12038
+ },
+ {
+  "source": "text message (two friends)",
+  "text": "Elena, no ___ el pasaporte, lo necesitas para el vuelo.",
+  "infinitive": "olvidar",
+  "english": "Elena, don't forget your passport, you need it for the flight.",
+  "answers": [
+   {
+    "form": "olvides",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "olvida",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "olvide",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "olvidarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "olvidará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Elena (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'olvides'. After 'no' use the subjunctive form, not the affirmative 'olvida'.",
+  "id": 12039
+ },
+ {
+  "source": "dialogue (a coach and a player)",
+  "text": "Jorge, no ___ la calma, todavía quedan diez minutos de partido.",
+  "infinitive": "perder",
+  "english": "Jorge, don't lose your cool, there are still ten minutes left in the match.",
+  "answers": [
+   {
+    "form": "pierdas",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pierde",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "pierda",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "perderías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "perderá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Coach to the player Jorge (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'pierdas'. After 'no' use the subjunctive form, not the affirmative 'pierde'.",
+  "id": 12040
+ },
+ {
+  "source": "dialogue (a mother and her son)",
+  "text": "Hijo, no ___ por la piscina, el suelo está mojado.",
+  "infinitive": "correr",
+  "english": "Son, don't run around the pool, the floor is wet.",
+  "answers": [
+   {
+    "form": "corras",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "corre",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "corra",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "correrías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "correrá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her son (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'corras'. After 'no' use the subjunctive form, not the affirmative 'corre'.",
+  "id": 12041
+ },
+ {
+  "source": "dialogue (two friends)",
+  "text": "Marcos, no me ___ así, que estoy a tu lado.",
+  "infinitive": "gritar",
+  "english": "Marcos, don't shout at me like that, I'm right next to you.",
+  "answers": [
+   {
+    "form": "grites",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "grita",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "grite",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "gritarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "gritará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Marcos (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'grites'. After 'no' use the subjunctive form, not the affirmative 'grita'.",
+  "id": 12042
+ },
+ {
+  "source": "text message (two friends)",
+  "text": "Isa, no ___ tarde a la cena, que mi madre se enfada.",
+  "infinitive": "llegar",
+  "english": "Isa, don't be late for dinner, my mother gets annoyed.",
+  "answers": [
+   {
+    "form": "llegues",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llega",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "llegue",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "llegarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "llegará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Friend Isa (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'llegues'. After 'no' use the subjunctive form, not the affirmative 'llega'.",
+  "id": 12043
+ },
+ {
+  "source": "dialogue (a mother and her daughter)",
+  "text": "Hija, no ___ la puerta a nadie que no conozcas.",
+  "infinitive": "abrir",
+  "english": "Daughter, don't open the door to anyone you don't know.",
+  "answers": [
+   {
+    "form": "abras",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "abre",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "abra",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "abrirías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "abrirá",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Mother to her daughter (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'abras'. After 'no' use the subjunctive form, not the affirmative 'abre'.",
+  "id": 12044
+ },
+ {
+  "source": "dialogue (a father and his son)",
+  "text": "Hijo, no ___ con el balón dentro de casa, por favor.",
+  "infinitive": "jugar",
+  "english": "Son, don't play with the ball inside the house, please.",
+  "answers": [
+   {
+    "form": "juegues",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "juega",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "juegue",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "jugarías",
+    "tense": "condicional simple"
+   },
+   {
+    "form": "jugará",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Father to his son (tú): negative command to tú (no + subjunctive form, not the affirmative) = 'juegues'. After 'no' use the subjunctive form, not the affirmative 'juega'.",
+  "id": 12045
+ },
+ {
+  "source": "shop (assistant and customer)",
+  "text": "Señora Ruiz, ___ mañana por la tarde y el vestido estará listo.",
+  "infinitive": "venir",
+  "english": "Mrs Ruiz, come tomorrow afternoon and the dress will be ready.",
+  "answers": [
+   {
+    "form": "venga",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ven",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "vengas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "vienes",
+    "tense": "presente"
+   },
+   {
+    "form": "vendrás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Shop assistant to a customer, 'señora Ruiz' (usted): affirmative command to usted (subjunctive-type form) = 'venga'. The tú form 'ven' does not fit 'señor/señora'.",
+  "id": 12046
+ },
+ {
+  "source": "doctor's office",
+  "text": "Señor Pérez, ___ ejercicio todos los días, pero sin cansarse demasiado.",
+  "infinitive": "hacer",
+  "english": "Mr Pérez, do exercise every day, but without tiring yourself out.",
+  "answers": [
+   {
+    "form": "haga",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "haz",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "hagas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "haces",
+    "tense": "presente"
+   },
+   {
+    "form": "harás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Doctor to a patient, 'señor Pérez' (usted): affirmative command to usted (subjunctive-type form) = 'haga'. The tú form 'haz' does not fit 'señor/señora'.",
+  "id": 12047
+ },
+ {
+  "source": "office (a boss and an employee)",
+  "text": "Señorita Gómez, ___ al cliente que la oferta termina el viernes.",
+  "infinitive": "decir",
+  "english": "Miss Gómez, tell the client that the offer ends on Friday.",
+  "answers": [
+   {
+    "form": "diga",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "di",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "digas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "dices",
+    "tense": "presente"
+   },
+   {
+    "form": "dirás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Boss to an employee, 'señorita Gómez' (usted): affirmative command to usted (subjunctive-type form) = 'diga'. The tú form 'di' does not fit 'señor/señora'.",
+  "id": 12048
+ },
+ {
+  "source": "shop (assistant and customer)",
+  "text": "Señor, ___ la bolsa aquí, en el mostrador, y yo se la pesaré.",
+  "infinitive": "poner",
+  "english": "Sir, put the bag here on the counter and I will weigh it for you.",
+  "answers": [
+   {
+    "form": "ponga",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pon",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "pongas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "pones",
+    "tense": "presente"
+   },
+   {
+    "form": "pondrás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Shop assistant to a customer, 'señor' (usted): affirmative command to usted (subjunctive-type form) = 'ponga'. The tú form 'pon' does not fit 'señor/señora'.",
+  "id": 12049
+ },
+ {
+  "source": "hotel (receptionist and guest)",
+  "text": "Señora López, ___ por la puerta de la izquierda para llegar al jardín.",
+  "infinitive": "salir",
+  "english": "Mrs López, go out through the door on the left to reach the garden.",
+  "answers": [
+   {
+    "form": "salga",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sal",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "salgas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "sales",
+    "tense": "presente"
+   },
+   {
+    "form": "saldrás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Receptionist to a guest, 'señora López' (usted): affirmative command to usted (subjunctive-type form) = 'salga'. The tú form 'sal' does not fit 'señor/señora'.",
+  "id": 12050
+ },
+ {
+  "source": "doctor's office",
+  "text": "Señor Torres, ___ cuidado con las comidas muy grasas, por favor.",
+  "infinitive": "tener",
+  "english": "Mr Torres, be careful with very fatty food, please.",
+  "answers": [
+   {
+    "form": "tenga",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ten",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "tengas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "tienes",
+    "tense": "presente"
+   },
+   {
+    "form": "tendrás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Doctor to a patient, 'señor Torres' (usted): affirmative command to usted (subjunctive-type form) = 'tenga'. The tú form 'ten' does not fit 'señor/señora'.",
+  "id": 12051
+ },
+ {
+  "source": "street directions (a stranger asking the way)",
+  "text": "Perdone, señora, ¿el museo? ___ por esta calle hasta el final.",
+  "infinitive": "ir",
+  "english": "Excuse me, madam, the museum? Go down this street to the end.",
+  "answers": [
+   {
+    "form": "vaya",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ve",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "vayas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "vas",
+    "tense": "presente"
+   },
+   {
+    "form": "irás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Stranger to a lady, 'señora' (usted): affirmative command to usted (subjunctive-type form) = 'vaya'. The tú form 've' does not fit 'señor/señora'.",
+  "id": 12052
+ },
+ {
+  "source": "job interview",
+  "text": "Señor Díaz, ___ sincero conmigo: ¿por qué quiere este trabajo?",
+  "infinitive": "ser",
+  "english": "Mr Díaz, be honest with me: why do you want this job?",
+  "answers": [
+   {
+    "form": "sea",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sé",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "seas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "eres",
+    "tense": "presente"
+   },
+   {
+    "form": "serás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Interviewer to a candidate, 'señor Díaz' (usted): affirmative command to usted (subjunctive-type form) = 'sea'. The tú form 'sé' does not fit 'señor/señora'.",
+  "id": 12053
+ },
+ {
+  "source": "doctor's office",
+  "text": "Señora Vega, ___ la boca, por favor, y diga «a».",
+  "infinitive": "abrir",
+  "english": "Mrs Vega, open your mouth, please, and say 'ah'.",
+  "answers": [
+   {
+    "form": "abra",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "abran",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "abras",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "abres",
+    "tense": "presente"
+   },
+   {
+    "form": "abrirás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Doctor to a patient, 'señora Vega' (usted): affirmative command to usted (subjunctive-type form) = 'abra'. 'abran' would be for several people (ustedes).",
+  "id": 12054
+ },
+ {
+  "source": "office (a boss and an employee)",
+  "text": "Señor Núñez, ___ bien las instrucciones antes de empezar el trabajo.",
+  "infinitive": "escuchar",
+  "english": "Mr Núñez, listen carefully to the instructions before starting the work.",
+  "answers": [
+   {
+    "form": "escuche",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escuchen",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "escuches",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "escuchas",
+    "tense": "presente"
+   },
+   {
+    "form": "escucharás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Boss to an employee, 'señor Núñez' (usted): affirmative command to usted (subjunctive-type form) = 'escuche'. 'escuchen' would be for several people (ustedes).",
+  "id": 12055
+ },
+ {
+  "source": "bank (clerk and customer)",
+  "text": "Señora Castro, ___ aquí, al final del documento, por favor.",
+  "infinitive": "firmar",
+  "english": "Mrs Castro, sign here, at the end of the document, please.",
+  "answers": [
+   {
+    "form": "firme",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "firmen",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "firmes",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "firmas",
+    "tense": "presente"
+   },
+   {
+    "form": "firmarás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Bank clerk to a customer, 'señora Castro' (usted): affirmative command to usted (subjunctive-type form) = 'firme'. 'firmen' would be for several people (ustedes).",
+  "id": 12056
+ },
+ {
+  "source": "office (receptionist and visitor)",
+  "text": "Señor Molina, ___ por aquí, el director lo espera en su despacho.",
+  "infinitive": "pasar",
+  "english": "Mr Molina, come this way, the director is waiting for you in his office.",
+  "answers": [
+   {
+    "form": "pase",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pasen",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "pases",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "pasas",
+    "tense": "presente"
+   },
+   {
+    "form": "pasarás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Receptionist to a visitor, 'señor Molina' (usted): affirmative command to usted (subjunctive-type form) = 'pase'. 'pasen' would be for several people (ustedes).",
+  "id": 12057
+ },
+ {
+  "source": "street directions (a passer-by to a tourist)",
+  "text": "Señor, ___ recto dos manzanas y verá la catedral a la derecha.",
+  "infinitive": "seguir",
+  "english": "Sir, go straight on for two blocks and you will see the cathedral on your right.",
+  "answers": [
+   {
+    "form": "siga",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sigan",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "sigas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "sigues",
+    "tense": "presente"
+   },
+   {
+    "form": "seguirás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Passer-by to a tourist, 'señor' (usted): affirmative command to usted (subjunctive-type form) = 'siga'. 'sigan' would be for several people (ustedes).",
+  "id": 12058
+ },
+ {
+  "source": "doctor's office",
+  "text": "Señora Soto, ___ una pastilla después de cada comida, durante una semana.",
+  "infinitive": "tomar",
+  "english": "Mrs Soto, take one pill after each meal for a week.",
+  "answers": [
+   {
+    "form": "tome",
+    "tense": "imperativo afirmativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tomen",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "tomes",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "tomas",
+    "tense": "presente"
+   },
+   {
+    "form": "tomarás",
+    "tense": "futuro simple"
+   }
+  ],
+  "explanation": "Doctor to a patient, 'señora Soto' (usted): affirmative command to usted (subjunctive-type form) = 'tome'. 'tomen' would be for several people (ustedes).",
+  "id": 12059
+ },
+ {
+  "source": "shop (assistant and customer)",
+  "text": "Señor Ramos, no ___ antes de las cinco: la tienda abre más tarde hoy.",
+  "infinitive": "venir",
+  "english": "Mr Ramos, don't come before five: the shop opens later today.",
+  "answers": [
+   {
+    "form": "venga",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ven",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "vengas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "vengan",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "vendrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vendrías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Shop assistant to a customer, 'señor Ramos' (usted): negative command to usted (no + subjunctive-type form) = 'venga'. Not the tú form 'vengas' with a formal address.",
+  "id": 12060
+ },
+ {
+  "source": "doctor's office",
+  "text": "Señora Prieto, no ___ esfuerzos con la rodilla durante dos semanas.",
+  "infinitive": "hacer",
+  "english": "Mrs Prieto, don't strain your knee for two weeks.",
+  "answers": [
+   {
+    "form": "haga",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "haz",
+    "tense": "imperativo afirmativo"
+   },
+   {
+    "form": "hagas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "hagan",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "harás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "harías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Doctor to a patient, 'señora Prieto' (usted): negative command to usted (no + subjunctive-type form) = 'haga'. Not the tú form 'hagas' with a formal address.",
+  "id": 12061
+ },
+ {
+  "source": "sign in a restaurant",
+  "text": "Estimado cliente, no ___ en el interior del restaurante, por favor.",
+  "infinitive": "fumar",
+  "english": "Dear customer, please do not smoke inside the restaurant.",
+  "answers": [
+   {
+    "form": "fume",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fumes",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "fumen",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "fumarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "fumarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Sign addressed to one customer (usted): negative command to usted (no + subjunctive-type form) = 'fume'. Not the tú form 'fumes'.",
+  "id": 12062
+ },
+ {
+  "source": "doctor's office",
+  "text": "Señor Gil, no ___ alcohol mientras tome estas pastillas.",
+  "infinitive": "beber",
+  "english": "Mr Gil, do not drink alcohol while you are taking these pills.",
+  "answers": [
+   {
+    "form": "beba",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bebas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "beban",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "beberás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "beberías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Doctor to a patient, 'señor Gil' (usted): negative command to usted (no + subjunctive-type form) = 'beba'. Not the tú form 'bebas' with a formal address.",
+  "id": 12063
+ },
+ {
+  "source": "office (a boss and an employee)",
+  "text": "Señorita Ortiz, no ___ enviar el informe antes de las tres.",
+  "infinitive": "olvidar",
+  "english": "Miss Ortiz, do not forget to send the report before three o'clock.",
+  "answers": [
+   {
+    "form": "olvide",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "olvides",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "olviden",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "olvidarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "olvidarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Boss to an employee, 'señorita Ortiz' (usted): negative command to usted (no + subjunctive-type form) = 'olvide'. Not the tú form 'olvides' with a formal address.",
+  "id": 12064
+ },
+ {
+  "source": "sign on a car park",
+  "text": "Señor conductor, no ___ a más de veinte kilómetros por hora aquí.",
+  "infinitive": "conducir",
+  "english": "Driver, do not drive faster than twenty kilometres per hour here.",
+  "answers": [
+   {
+    "form": "conduzca",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conduzcas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "conduzcan",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "conducirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "conducirías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Sign addressed to one driver (usted): negative command to usted (no + subjunctive-type form) = 'conduzca'. Not the tú form 'conduzcas'.",
+  "id": 12065
+ },
+ {
+  "source": "hotel (receptionist and guest)",
+  "text": "Señora Mora, no ___ la ventana, el aire acondicionado está roto.",
+  "infinitive": "cerrar",
+  "english": "Mrs Mora, do not close the window, the air conditioning is broken.",
+  "answers": [
+   {
+    "form": "cierre",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cierres",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "cierren",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "cerrarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "cerrarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Receptionist to a guest, 'señora Mora' (usted): negative command to usted (no + subjunctive-type form) = 'cierre'. Not the tú form 'cierres' with a formal address.",
+  "id": 12066
+ },
+ {
+  "source": "bank (clerk and customer)",
+  "text": "Señor Vidal, no ___ este papel, lo necesitará la próxima semana.",
+  "infinitive": "perder",
+  "english": "Mr Vidal, do not lose this paper, you will need it next week.",
+  "answers": [
+   {
+    "form": "pierda",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pierdas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "pierdan",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "perderás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "perderías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Bank clerk to a customer, 'señor Vidal' (usted): negative command to usted (no + subjunctive-type form) = 'pierda'. Not the tú form 'pierdas' with a formal address.",
+  "id": 12067
+ },
+ {
+  "source": "museum (guard and visitor)",
+  "text": "Señora, no ___ las pinturas, por favor: son muy antiguas.",
+  "infinitive": "tocar",
+  "english": "Madam, do not touch the paintings, please: they are very old.",
+  "answers": [
+   {
+    "form": "toque",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "toques",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "toquen",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "tocarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tocarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Museum guard to a visitor, 'señora' (usted): negative command to usted (no + subjunctive-type form) = 'toque'. Not the tú form 'toques' with a formal address.",
+  "id": 12068
+ },
+ {
+  "source": "restaurant (waiter and customer)",
+  "text": "Señor, no ___ el pescado hoy; el cocinero recomienda la carne.",
+  "infinitive": "pedir",
+  "english": "Sir, don't order the fish today; the chef recommends the meat.",
+  "answers": [
+   {
+    "form": "pida",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pidas",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "pidan",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "pedirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pedirías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Waiter to a customer, 'señor' (usted): negative command to usted (no + subjunctive-type form) = 'pida'. Not the tú form 'pidas' with a formal address.",
+  "id": 12069
+ },
+ {
+  "source": "sign in a hospital",
+  "text": "Estimado visitante, no ___ el teléfono móvil dentro de esta sala.",
+  "infinitive": "usar",
+  "english": "Dear visitor, do not use your mobile phone inside this room.",
+  "answers": [
+   {
+    "form": "use",
+    "tense": "imperativo negativo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "uses",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "usen",
+    "tense": "imperativo negativo"
+   },
+   {
+    "form": "usarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "usarías",
+    "tense": "condicional simple"
+   }
+  ],
+  "explanation": "Sign addressed to one visitor (usted): negative command to usted (no + subjunctive-type form) = 'use'. Not the tú form 'uses'.",
+  "id": 12070
+ }
+]

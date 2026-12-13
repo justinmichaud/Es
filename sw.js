@@ -1,6 +1,6 @@
 // Offline cache. The list of data files comes from data/challenges.json, so new challenges need no change here.
-const CACHE = 'pasado-v9';
-const CORE = ['./', 'index.html', 'manifest.webmanifest', 'src/style.css', 'src/app.js', 'src/types.js', 'src/srs.js', 'src/store.js',
+const CACHE = 'pasado-v10';
+const CORE = ['./', 'index.html', 'manifest.webmanifest', 'src/style.css', 'src/app.js', 'src/types.js', 'src/srs.js', 'src/store.js', 'src/history.js',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'data/challenges.json'];
 self.addEventListener('install', e => {
   e.waitUntil((async () => {

@@ -1,0 +1,1962 @@
+[
+ {
+  "book": "Core A2–B1",
+  "es": "quejarse",
+  "pos": "verb",
+  "en": "to complain",
+  "distractors": [
+   "to regret",
+   "to lean back",
+   "to boast"
+  ],
+  "example": "Mi vecino siempre se queja del ruido que hacen los niños.",
+  "example_en": "My neighbour always complains about the noise the children make.",
+  "id": 15001
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "darse cuenta de",
+  "pos": "verb",
+  "en": "to realize",
+  "distractors": [
+   "to give an account of",
+   "to pay the bill",
+   "to count on"
+  ],
+  "example": "Me di cuenta de que había perdido las llaves en el autobús.",
+  "example_en": "I realized I had lost my keys on the bus.",
+  "id": 15002
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "soportar",
+  "pos": "verb",
+  "en": "to put up with",
+  "distractors": [
+   "to carry out",
+   "to promote",
+   "to stop"
+  ],
+  "example": "No soporto el calor que hace en esta oficina en verano.",
+  "example_en": "I can't stand the heat in this office in summer.",
+  "id": 15003
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "asistir a",
+  "pos": "verb",
+  "en": "to attend",
+  "distractors": [
+   "to ask for",
+   "to arrive late for",
+   "to organize"
+  ],
+  "example": "Ayer asistí a una reunión muy larga sobre el presupuesto.",
+  "example_en": "Yesterday I attended a very long meeting about the budget.",
+  "id": 15004
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "pretender",
+  "pos": "verb",
+  "en": "to intend",
+  "distractors": [
+   "to pretend",
+   "to predict",
+   "to prevent"
+  ],
+  "example": "¿Qué pretendes hacer con tanto dinero si no lo ahorras?",
+  "example_en": "What do you intend to do with so much money if you don't save it?",
+  "id": 15005
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "realizar",
+  "pos": "verb",
+  "en": "to carry out",
+  "distractors": [
+   "to realize",
+   "to rent",
+   "to repeat"
+  ],
+  "example": "La empresa va a realizar unas obras en el edificio este mes.",
+  "example_en": "The company is going to carry out some work on the building this month.",
+  "id": 15006
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "molestar",
+  "pos": "verb",
+  "en": "to bother",
+  "distractors": [
+   "to molest",
+   "to mould",
+   "to mock"
+  ],
+  "example": "Perdona que te moleste, pero ¿puedes bajar un poco la música?",
+  "example_en": "Sorry to bother you, but can you turn the music down a bit?",
+  "id": 15007
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "mudarse",
+  "pos": "verb",
+  "en": "to move house",
+  "distractors": [
+   "to change clothes",
+   "to move furniture",
+   "to travel abroad"
+  ],
+  "example": "Mis tíos se mudaron a otra ciudad porque encontraron trabajo allí.",
+  "example_en": "My aunt and uncle moved to another city because they found work there.",
+  "id": 15008
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "aparcar",
+  "pos": "verb",
+  "en": "to park",
+  "distractors": [
+   "to hide",
+   "to take apart",
+   "to appear"
+  ],
+  "example": "Tardé media hora en aparcar cerca del centro comercial.",
+  "example_en": "It took me half an hour to park near the shopping centre.",
+  "id": 15009
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "quedar",
+  "pos": "verb",
+  "en": "to arrange to meet",
+  "distractors": [
+   "to hang up",
+   "to break up",
+   "to tidy up"
+  ],
+  "example": "Hemos quedado con Ana a las ocho delante del cine.",
+  "example_en": "We have arranged to meet Ana at eight in front of the cinema.",
+  "id": 15010
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "funcionar",
+  "pos": "verb",
+  "en": "to work (machine)",
+  "distractors": [
+   "to switch off",
+   "to repair",
+   "to wear out"
+  ],
+  "example": "La lavadora no funciona desde que se fue la luz.",
+  "example_en": "The washing machine hasn't worked since the power went out.",
+  "id": 15011
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "estropearse",
+  "pos": "verb",
+  "en": "to break down",
+  "distractors": [
+   "to get dirty",
+   "to get lost",
+   "to catch fire"
+  ],
+  "example": "Se me ha estropeado el móvil justo antes del viaje.",
+  "example_en": "My phone broke down just before the trip.",
+  "id": 15012
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "arreglar",
+  "pos": "verb",
+  "en": "to fix",
+  "distractors": [
+   "to break",
+   "to throw away",
+   "to pay for"
+  ],
+  "example": "Un técnico vendrá mañana para arreglar el grifo de la cocina.",
+  "example_en": "A technician will come tomorrow to fix the kitchen tap.",
+  "id": 15013
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "tirar",
+  "pos": "verb",
+  "en": "to throw away",
+  "distractors": [
+   "to tire out",
+   "to tie up",
+   "to touch"
+  ],
+  "example": "Tienes que tirar la basura antes de salir de casa.",
+  "example_en": "You have to throw the rubbish away before leaving the house.",
+  "id": 15014
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "sacar",
+  "pos": "verb",
+  "en": "to take out",
+  "distractors": [
+   "to sack",
+   "to sit down",
+   "to save up"
+  ],
+  "example": "Saqué la ropa de la maleta y la puse en el armario.",
+  "example_en": "I took the clothes out of the suitcase and put them in the wardrobe.",
+  "id": 15015
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "pedir",
+  "pos": "verb",
+  "en": "to ask for",
+  "distractors": [
+   "to paint",
+   "to walk",
+   "to peel"
+  ],
+  "example": "Voy a pedir una cita con el médico para la semana próxima.",
+  "example_en": "I'm going to ask for an appointment with the doctor for next week.",
+  "id": 15016
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "devolver",
+  "pos": "verb",
+  "en": "to return / give back",
+  "distractors": [
+   "to evolve",
+   "to borrow",
+   "to invent"
+  ],
+  "example": "Quiero devolver esta camisa porque me queda pequeña.",
+  "example_en": "I want to return this shirt because it is too small for me.",
+  "id": 15017
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "prestar",
+  "pos": "verb",
+  "en": "to lend",
+  "distractors": [
+   "to borrow",
+   "to press",
+   "to owe"
+  ],
+  "example": "¿Me puedes prestar tu paraguas hasta mañana, por favor?",
+  "example_en": "Can you lend me your umbrella until tomorrow, please?",
+  "id": 15018
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "cobrar",
+  "pos": "verb",
+  "en": "to charge",
+  "distractors": [
+   "to cover",
+   "to cook",
+   "to hide"
+  ],
+  "example": "En ese hotel te cobran un extra por usar el aparcamiento.",
+  "example_en": "In that hotel they charge you extra for using the car park.",
+  "id": 15019
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "ahorrar",
+  "pos": "verb",
+  "en": "to save money",
+  "distractors": [
+   "to hurry",
+   "to spend",
+   "to borrow"
+  ],
+  "example": "Estamos ahorrando para comprarnos un piso en el barrio.",
+  "example_en": "We are saving to buy ourselves a flat in the neighbourhood.",
+  "id": 15020
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "gastar",
+  "pos": "verb",
+  "en": "to spend",
+  "distractors": [
+   "to gather",
+   "to earn",
+   "to guess"
+  ],
+  "example": "No quiero gastar demasiado dinero en regalos este año.",
+  "example_en": "I don't want to spend too much money on presents this year.",
+  "id": 15021
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "ingresar",
+  "pos": "verb",
+  "en": "to deposit money",
+  "distractors": [
+   "to withdraw money",
+   "to invest",
+   "to borrow money"
+  ],
+  "example": "Mañana voy al banco para ingresar el cheque que me dieron.",
+  "example_en": "Tomorrow I'm going to the bank to deposit the cheque they gave me.",
+  "id": 15022
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "rellenar",
+  "pos": "verb",
+  "en": "to fill in",
+  "distractors": [
+   "to report",
+   "to cancel",
+   "to sign"
+  ],
+  "example": "Tienes que rellenar este formulario con tus datos personales.",
+  "example_en": "You have to fill in this form with your personal details.",
+  "id": 15023
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "apuntarse",
+  "pos": "verb",
+  "en": "to sign up",
+  "distractors": [
+   "to point at",
+   "to take notes",
+   "to aim"
+  ],
+  "example": "Me he apuntado a un curso de cocina los martes.",
+  "example_en": "I have signed up for a cooking course on Tuesdays.",
+  "id": 15024
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "matricularse",
+  "pos": "verb",
+  "en": "to enrol",
+  "distractors": [
+   "to get married",
+   "to graduate",
+   "to retire"
+  ],
+  "example": "Mi hermana se matriculó en la universidad el año pasado.",
+  "example_en": "My sister enrolled at university last year.",
+  "id": 15025
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "aprobar",
+  "pos": "verb",
+  "en": "to pass (an exam)",
+  "distractors": [
+   "to fail",
+   "to prove",
+   "to revise"
+  ],
+  "example": "Si estudias un poco más, seguro que aprobarás el examen.",
+  "example_en": "If you study a little more, you will surely pass the exam.",
+  "id": 15026
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "entregar",
+  "pos": "verb",
+  "en": "to hand in",
+  "distractors": [
+   "to enter",
+   "to throw",
+   "to entertain"
+  ],
+  "example": "Hay que entregar el trabajo antes del viernes a las doce.",
+  "example_en": "The assignment has to be handed in before Friday at twelve.",
+  "id": 15027
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "mejorar",
+  "pos": "verb",
+  "en": "to improve",
+  "distractors": [
+   "to worsen",
+   "to measure",
+   "to mix"
+  ],
+  "example": "Con tanta práctica, tu español ha mejorado muchísimo este año.",
+  "example_en": "With so much practice, your Spanish has improved a lot this year.",
+  "id": 15028
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "evitar",
+  "pos": "verb",
+  "en": "to avoid",
+  "distractors": [
+   "to evict",
+   "to invite",
+   "to wait for"
+  ],
+  "example": "Salimos temprano para evitar el atasco de la carretera.",
+  "example_en": "We left early to avoid the traffic jam on the road.",
+  "id": 15029
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "aprovechar",
+  "pos": "verb",
+  "en": "to take advantage of",
+  "distractors": [
+   "to prove",
+   "to approve",
+   "to approach"
+  ],
+  "example": "Vamos a aprovechar el buen tiempo para ir a la playa.",
+  "example_en": "Let's take advantage of the good weather to go to the beach.",
+  "id": 15030
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "conseguir",
+  "pos": "verb",
+  "en": "to manage to get",
+  "distractors": [
+   "to follow",
+   "to consider",
+   "to build"
+  ],
+  "example": "Por fin conseguí una entrada para el concierto del sábado.",
+  "example_en": "At last I managed to get a ticket for Saturday's concert.",
+  "id": 15031
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "intentar",
+  "pos": "verb",
+  "en": "to try",
+  "distractors": [
+   "to invent",
+   "to enter",
+   "to interrupt"
+  ],
+  "example": "Intenté llamarte tres veces, pero tenías el teléfono apagado.",
+  "example_en": "I tried to call you three times, but your phone was off.",
+  "id": 15032
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "acordarse de",
+  "pos": "verb",
+  "en": "to remember",
+  "distractors": [
+   "to forget",
+   "to agree on",
+   "to record"
+  ],
+  "example": "¿Te acuerdas de aquel viaje que hicimos a Sevilla?",
+  "example_en": "Do you remember that trip we took to Seville?",
+  "id": 15033
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "despedirse",
+  "pos": "verb",
+  "en": "to say goodbye",
+  "distractors": [
+   "to get fired",
+   "to ask for help",
+   "to take off"
+  ],
+  "example": "Nos despedimos en la estación y ella subió al tren.",
+  "example_en": "We said goodbye at the station and she got on the train.",
+  "id": 15034
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "acostumbrarse a",
+  "pos": "verb",
+  "en": "to get used to",
+  "distractors": [
+   "to put on a costume",
+   "to give up",
+   "to take care of"
+  ],
+  "example": "Todavía no me acostumbro a levantarme tan temprano.",
+  "example_en": "I still haven't got used to getting up so early.",
+  "id": 15035
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "fijarse en",
+  "pos": "verb",
+  "en": "to notice",
+  "distractors": [
+   "to fix up",
+   "to settle in",
+   "to stare blankly"
+  ],
+  "example": "¿Te has fijado en lo cansada que parecía María?",
+  "example_en": "Did you notice how tired Maria looked?",
+  "id": 15036
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "preocuparse por",
+  "pos": "verb",
+  "en": "to worry about",
+  "distractors": [
+   "to be busy with",
+   "to prepare for",
+   "to take over"
+  ],
+  "example": "No te preocupes por el examen; estás muy bien preparado.",
+  "example_en": "Don't worry about the exam; you are very well prepared.",
+  "id": 15037
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "enfadarse",
+  "pos": "verb",
+  "en": "to get angry",
+  "distractors": [
+   "to feel faint",
+   "to get dizzy",
+   "to give up"
+  ],
+  "example": "Mi padre se enfada cuando alguien llega tarde a cenar.",
+  "example_en": "My father gets angry when someone arrives late for dinner.",
+  "id": 15038
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "alegrarse de",
+  "pos": "verb",
+  "en": "to be glad about",
+  "distractors": [
+   "to get bored of",
+   "to get scared of",
+   "to feel jealous of"
+  ],
+  "example": "Me alegro de verte otra vez después de tanto tiempo.",
+  "example_en": "I'm glad to see you again after so long.",
+  "id": 15039
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "asustarse",
+  "pos": "verb",
+  "en": "to get scared",
+  "distractors": [
+   "to get lost",
+   "to feel ashamed",
+   "to calm down"
+  ],
+  "example": "El perro se asustó con los fuegos artificiales y salió corriendo.",
+  "example_en": "The dog got scared by the fireworks and ran away.",
+  "id": 15040
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "atreverse a",
+  "pos": "verb",
+  "en": "to dare to",
+  "distractors": [
+   "to attract",
+   "to try out",
+   "to cross"
+  ],
+  "example": "No me atrevo a decirle a mi jefe que quiero cambiar de puesto.",
+  "example_en": "I don't dare tell my boss that I want to change positions.",
+  "id": 15041
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "doler",
+  "pos": "verb",
+  "en": "to hurt (ache)",
+  "distractors": [
+   "to bleed",
+   "to swell",
+   "to itch"
+  ],
+  "example": "Me duele mucho la espalda después de trabajar tantas horas sentado.",
+  "example_en": "My back hurts a lot after working so many hours sitting.",
+  "id": 15042
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "lastimarse",
+  "pos": "verb",
+  "en": "to hurt oneself",
+  "distractors": [
+   "to hurry up",
+   "to heal",
+   "to get dressed"
+  ],
+  "example": "Mi hijo se lastimó la rodilla jugando al fútbol en el patio.",
+  "example_en": "My son hurt his knee playing football in the yard.",
+  "id": 15043
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "recetar",
+  "pos": "verb",
+  "en": "to prescribe",
+  "distractors": [
+   "to recite",
+   "to cook",
+   "to receive"
+  ],
+  "example": "El médico me recetó unas pastillas para el dolor de cabeza.",
+  "example_en": "The doctor prescribed me some pills for the headache.",
+  "id": 15044
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "estornudar",
+  "pos": "verb",
+  "en": "to sneeze",
+  "distractors": [
+   "to cough",
+   "to yawn",
+   "to snore"
+  ],
+  "example": "Estornudo mucho en primavera porque tengo alergia al polen.",
+  "example_en": "I sneeze a lot in spring because I'm allergic to pollen.",
+  "id": 15045
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "desmayarse",
+  "pos": "verb",
+  "en": "to faint",
+  "distractors": [
+   "to sweat",
+   "to fall asleep",
+   "to choke"
+  ],
+  "example": "Hacía tanto calor en la sala que una señora se desmayó.",
+  "example_en": "It was so hot in the room that a lady fainted.",
+  "id": 15046
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "adelgazar",
+  "pos": "verb",
+  "en": "to lose weight",
+  "distractors": [
+   "to put on weight",
+   "to go on holiday",
+   "to stretch"
+  ],
+  "example": "Mi abuelo ha adelgazado cinco kilos desde que camina cada día.",
+  "example_en": "My grandfather has lost five kilos since he started walking every day.",
+  "id": 15047
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "facturar",
+  "pos": "verb",
+  "en": "to check in (luggage)",
+  "distractors": [
+   "to manufacture",
+   "to send a fax",
+   "to pack"
+  ],
+  "example": "Tenemos que facturar las maletas dos horas antes del vuelo.",
+  "example_en": "We have to check in the suitcases two hours before the flight.",
+  "id": 15048
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "aterrizar",
+  "pos": "verb",
+  "en": "to land",
+  "distractors": [
+   "to take off",
+   "to crash",
+   "to board"
+  ],
+  "example": "El avión aterrizó con retraso por culpa de la tormenta.",
+  "example_en": "The plane landed late because of the storm.",
+  "id": 15049
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "alquilar",
+  "pos": "verb",
+  "en": "to rent",
+  "distractors": [
+   "to inherit",
+   "to lock",
+   "to reserve"
+  ],
+  "example": "Vamos a alquilar un coche para recorrer la costa.",
+  "example_en": "We are going to rent a car to tour the coast.",
+  "id": 15050
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "cruzar",
+  "pos": "verb",
+  "en": "to cross",
+  "distractors": [
+   "to cruise",
+   "to turn",
+   "to follow"
+  ],
+  "example": "Mira a los dos lados antes de cruzar la calle.",
+  "example_en": "Look both ways before crossing the street.",
+  "id": 15051
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "adelantar",
+  "pos": "verb",
+  "en": "to overtake",
+  "distractors": [
+   "to delay",
+   "to brake",
+   "to park"
+  ],
+  "example": "Es peligroso adelantar a otro coche en una curva.",
+  "example_en": "It is dangerous to overtake another car on a bend.",
+  "id": 15052
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "asomarse",
+  "pos": "verb",
+  "en": "to lean out",
+  "distractors": [
+   "to show off",
+   "to hide",
+   "to knock"
+  ],
+  "example": "Se asomó a la ventana para ver quién llamaba a la puerta.",
+  "example_en": "He leaned out of the window to see who was knocking at the door.",
+  "id": 15053
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "enterarse de",
+  "pos": "verb",
+  "en": "to find out about",
+  "distractors": [
+   "to enter",
+   "to be pleased about",
+   "to hear nothing of"
+  ],
+  "example": "Me enteré de la noticia por la radio esta mañana.",
+  "example_en": "I found out about the news on the radio this morning.",
+  "id": 15054
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "comprobar",
+  "pos": "verb",
+  "en": "to check",
+  "distractors": [
+   "to compromise",
+   "to buy",
+   "to promise"
+  ],
+  "example": "Antes de salir, comprueba que has cerrado bien todas las ventanas.",
+  "example_en": "Before leaving, check that you have closed all the windows properly.",
+  "id": 15055
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "denunciar",
+  "pos": "verb",
+  "en": "to report (a crime)",
+  "distractors": [
+   "to announce",
+   "to deny",
+   "to resign"
+  ],
+  "example": "Fui a la comisaría para denunciar el robo de mi bicicleta.",
+  "example_en": "I went to the police station to report the theft of my bike.",
+  "id": 15056
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "atender",
+  "pos": "verb",
+  "en": "to serve (customers)",
+  "distractors": [
+   "to attend a class",
+   "to extend",
+   "to understand"
+  ],
+  "example": "La dependienta nos atendió muy amablemente y nos explicó todo.",
+  "example_en": "The shop assistant served us very kindly and explained everything to us.",
+  "id": 15057
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "disfrutar",
+  "pos": "verb",
+  "en": "to enjoy",
+  "distractors": [
+   "to suffer",
+   "to taste",
+   "to deserve"
+  ],
+  "example": "Los niños disfrutaron mucho de la excursión al campo.",
+  "example_en": "The children enjoyed the trip to the countryside a lot.",
+  "id": 15058
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "rechazar",
+  "pos": "verb",
+  "en": "to reject",
+  "distractors": [
+   "to chase",
+   "to refresh",
+   "to rescue"
+  ],
+  "example": "Los vecinos rechazaron su propuesta porque costaba demasiado dinero.",
+  "example_en": "The neighbours rejected his proposal because it cost too much money.",
+  "id": 15059
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "apetecer",
+  "pos": "verb",
+  "en": "to feel like",
+  "distractors": [
+   "to be hungry",
+   "to smell good",
+   "to be cheap"
+  ],
+  "example": "¿Te apetece dar un paseo después de la comida?",
+  "example_en": "Do you feel like going for a walk after lunch?",
+  "id": 15060
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "echar de menos",
+  "pos": "verb",
+  "en": "to miss (someone)",
+  "distractors": [
+   "to forget",
+   "to look for",
+   "to regret"
+  ],
+  "example": "Echo de menos a mis amigos desde que vivo en el extranjero.",
+  "example_en": "I miss my friends since I started living abroad.",
+  "id": 15061
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "regañar",
+  "pos": "verb",
+  "en": "to scold",
+  "distractors": [
+   "to regain",
+   "to water",
+   "to rinse"
+  ],
+  "example": "La profesora regañó a los alumnos por hablar durante el examen.",
+  "example_en": "The teacher scolded the students for talking during the exam.",
+  "id": 15062
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "colgar",
+  "pos": "verb",
+  "en": "to hang up (phone)",
+  "distractors": [
+   "to dial a number",
+   "to switch on",
+   "to answer"
+  ],
+  "example": "Estaba tan enfadado que me colgó el teléfono sin despedirse.",
+  "example_en": "He was so angry that he hung up on me without saying goodbye.",
+  "id": 15063
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "tardar",
+  "pos": "verb",
+  "en": "to take (time)",
+  "distractors": [
+   "to dye",
+   "to grab",
+   "to be early"
+  ],
+  "example": "El autobús tarda unos veinte minutos en llegar al aeropuerto.",
+  "example_en": "The bus takes about twenty minutes to reach the airport.",
+  "id": 15064
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la carta",
+  "pos": "noun",
+  "en": "letter (also: menu)",
+  "distractors": [
+   "parcel",
+   "map",
+   "charter"
+  ],
+  "example": "Recibí una carta del banco con información sobre mi cuenta.",
+  "example_en": "I received a letter from the bank with information about my account.",
+  "id": 15065
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el éxito",
+  "pos": "noun",
+  "en": "success",
+  "distractors": [
+   "exit",
+   "excitement",
+   "experiment"
+  ],
+  "example": "Su última novela fue un gran éxito en toda España.",
+  "example_en": "His latest novel was a great success all over Spain.",
+  "id": 15066
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la librería",
+  "pos": "noun",
+  "en": "bookshop",
+  "distractors": [
+   "library",
+   "stationery shop",
+   "newsagent"
+  ],
+  "example": "Compré un diccionario en la librería que hay junto a mi casa.",
+  "example_en": "I bought a dictionary in the bookshop next to my house.",
+  "id": 15067
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el problema",
+  "pos": "noun",
+  "en": "problem",
+  "distractors": [
+   "programme",
+   "theme",
+   "system"
+  ],
+  "example": "Tenemos un problema con la calefacción desde hace una semana.",
+  "example_en": "We have had a problem with the heating for a week.",
+  "id": 15068
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el tema",
+  "pos": "noun",
+  "en": "topic",
+  "distractors": [
+   "theory",
+   "fear",
+   "team"
+  ],
+  "example": "El profesor eligió un tema muy interesante para la clase de hoy.",
+  "example_en": "The teacher chose a very interesting topic for today's class.",
+  "id": 15069
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el idioma",
+  "pos": "noun",
+  "en": "language",
+  "distractors": [
+   "idiom",
+   "idiot",
+   "accent"
+  ],
+  "example": "Aprender un idioma nuevo requiere tiempo y mucha paciencia.",
+  "example_en": "Learning a new language takes time and a lot of patience.",
+  "id": 15070
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el programa",
+  "pos": "noun",
+  "en": "programme",
+  "distractors": [
+   "problem",
+   "channel",
+   "password"
+  ],
+  "example": "Mi programa favorito de la tele empieza a las diez.",
+  "example_en": "My favourite TV programme starts at ten.",
+  "id": 15071
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el equipaje",
+  "pos": "noun",
+  "en": "luggage",
+  "distractors": [
+   "equipment",
+   "passenger",
+   "journey"
+  ],
+  "example": "Mi equipaje llegó dos días después que yo al hotel.",
+  "example_en": "My luggage arrived at the hotel two days after I did.",
+  "id": 15072
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el paisaje",
+  "pos": "noun",
+  "en": "landscape",
+  "distractors": [
+   "passage",
+   "village",
+   "tourist"
+  ],
+  "example": "Desde el tren se veía un paisaje precioso de montañas.",
+  "example_en": "From the train you could see a beautiful mountain landscape.",
+  "id": 15073
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la labor",
+  "pos": "noun",
+  "en": "task (work)",
+  "distractors": [
+   "laboratory",
+   "workshop",
+   "reward"
+  ],
+  "example": "Los enfermeros hacen una labor muy importante en el hospital.",
+  "example_en": "Nurses do very important work in the hospital.",
+  "id": 15074
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el dolor",
+  "pos": "noun",
+  "en": "pain",
+  "distractors": [
+   "dollar",
+   "illness",
+   "fever"
+  ],
+  "example": "Tengo un dolor fuerte en el cuello desde ayer.",
+  "example_en": "I have had a strong pain in my neck since yesterday.",
+  "id": 15075
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el resfriado",
+  "pos": "noun",
+  "en": "cold (illness)",
+  "distractors": [
+   "refrigerator",
+   "fever",
+   "cough"
+  ],
+  "example": "Cogí un resfriado y me quedé en la cama dos días.",
+  "example_en": "I caught a cold and stayed in bed for two days.",
+  "id": 15076
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la cita",
+  "pos": "noun",
+  "en": "appointment / date",
+  "distractors": [
+   "city",
+   "fine",
+   "queue"
+  ],
+  "example": "Tengo una cita con el dentista el jueves por la tarde.",
+  "example_en": "I have an appointment with the dentist on Thursday afternoon.",
+  "id": 15077
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el atasco",
+  "pos": "noun",
+  "en": "traffic jam",
+  "distractors": [
+   "attack",
+   "roadworks",
+   "speed limit"
+  ],
+  "example": "Llegamos tarde porque había un atasco enorme en la autopista.",
+  "example_en": "We arrived late because there was a huge traffic jam on the motorway.",
+  "id": 15078
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el retraso",
+  "pos": "noun",
+  "en": "delay",
+  "distractors": [
+   "withdrawal",
+   "retreat",
+   "refund"
+  ],
+  "example": "El tren llegó con un retraso de cuarenta minutos.",
+  "example_en": "The train arrived with a forty-minute delay.",
+  "id": 15079
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la huelga",
+  "pos": "noun",
+  "en": "strike",
+  "distractors": [
+   "holiday",
+   "shortage",
+   "protest march"
+  ],
+  "example": "Mañana habrá huelga de autobuses y tendré que ir andando.",
+  "example_en": "Tomorrow there will be a bus strike and I will have to walk.",
+  "id": 15080
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el alquiler",
+  "pos": "noun",
+  "en": "rent",
+  "distractors": [
+   "tenant",
+   "landlord",
+   "mortgage"
+  ],
+  "example": "El alquiler de este piso sube cada año.",
+  "example_en": "The rent for this flat goes up every year.",
+  "id": 15081
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el vecino",
+  "pos": "noun",
+  "en": "neighbour",
+  "distractors": [
+   "relative",
+   "tenant",
+   "visitor"
+  ],
+  "example": "El vecino del segundo toca la guitarra por las noches.",
+  "example_en": "The neighbour on the second floor plays the guitar at night.",
+  "id": 15082
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el barrio",
+  "pos": "noun",
+  "en": "neighbourhood",
+  "distractors": [
+   "pub",
+   "square",
+   "village"
+  ],
+  "example": "En mi barrio hay un mercado muy bueno los sábados.",
+  "example_en": "In my neighbourhood there is a very good market on Saturdays.",
+  "id": 15083
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la avería",
+  "pos": "noun",
+  "en": "breakdown (fault)",
+  "distractors": [
+   "average",
+   "insurance",
+   "adventure"
+  ],
+  "example": "Una avería en el motor nos dejó parados en la carretera.",
+  "example_en": "An engine breakdown left us stranded on the road.",
+  "id": 15084
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la factura",
+  "pos": "noun",
+  "en": "bill (invoice)",
+  "distractors": [
+   "factory",
+   "fracture",
+   "fact"
+  ],
+  "example": "La factura de la luz ha subido mucho este mes.",
+  "example_en": "The electricity bill has gone up a lot this month.",
+  "id": 15085
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la queja",
+  "pos": "noun",
+  "en": "complaint",
+  "distractors": [
+   "question",
+   "joke",
+   "cheese"
+  ],
+  "example": "Presentó una queja porque el hotel no tenía agua caliente.",
+  "example_en": "She made a complaint because the hotel had no hot water.",
+  "id": 15086
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el sueldo",
+  "pos": "noun",
+  "en": "salary",
+  "distractors": [
+   "dream",
+   "ground",
+   "sole"
+  ],
+  "example": "Con este sueldo es difícil pagar el alquiler y los gastos.",
+  "example_en": "With this salary it is hard to pay the rent and the bills.",
+  "id": 15087
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el jefe",
+  "pos": "noun",
+  "en": "boss",
+  "distractors": [
+   "chef",
+   "colleague",
+   "client"
+  ],
+  "example": "Mi jefe quiere el informe antes del lunes.",
+  "example_en": "My boss wants the report before Monday.",
+  "id": 15088
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la reunión",
+  "pos": "noun",
+  "en": "meeting",
+  "distractors": [
+   "reunion",
+   "lecture",
+   "interview"
+  ],
+  "example": "La reunión se canceló porque casi todos estaban de vacaciones.",
+  "example_en": "The meeting was cancelled because almost everyone was on holiday.",
+  "id": 15089
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la asignatura",
+  "pos": "noun",
+  "en": "school subject",
+  "distractors": [
+   "assignment",
+   "signature",
+   "exam"
+  ],
+  "example": "La asignatura que más me gusta es la historia.",
+  "example_en": "The subject I like most is history.",
+  "id": 15090
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "los apuntes",
+  "pos": "noun",
+  "en": "class notes",
+  "distractors": [
+   "appointments",
+   "apples",
+   "points"
+  ],
+  "example": "¿Me dejas tus apuntes de ayer? No pude ir a clase.",
+  "example_en": "Can you lend me your notes from yesterday? I couldn't go to class.",
+  "id": 15091
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la beca",
+  "pos": "noun",
+  "en": "scholarship",
+  "distractors": [
+   "bike",
+   "fee",
+   "blanket"
+  ],
+  "example": "Ganó una beca para estudiar un año en Alemania.",
+  "example_en": "She won a scholarship to study for a year in Germany.",
+  "id": 15092
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el titular",
+  "pos": "noun",
+  "en": "headline",
+  "distractors": [
+   "title",
+   "tutor",
+   "subtitle"
+  ],
+  "example": "El titular del periódico hablaba de una subida de precios.",
+  "example_en": "The newspaper headline talked about a rise in prices.",
+  "id": 15093
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la noticia",
+  "pos": "noun",
+  "en": "piece of news",
+  "distractors": [
+   "notice",
+   "notebook",
+   "fame"
+  ],
+  "example": "Tengo una buena noticia: van a abrir otra biblioteca.",
+  "example_en": "I have good news: they are going to open another library.",
+  "id": 15094
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el suceso",
+  "pos": "noun",
+  "en": "incident",
+  "distractors": [
+   "success",
+   "succession",
+   "luck"
+  ],
+  "example": "La policía investiga el suceso ocurrido anoche en el centro.",
+  "example_en": "The police are investigating the incident that happened last night downtown.",
+  "id": 15095
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la pantalla",
+  "pos": "noun",
+  "en": "screen",
+  "distractors": [
+   "pants",
+   "mouse",
+   "keyboard"
+  ],
+  "example": "La pantalla de mi ordenador se ha roto con el golpe.",
+  "example_en": "My computer screen broke with the knock.",
+  "id": 15096
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el ascensor",
+  "pos": "noun",
+  "en": "lift",
+  "distractors": [
+   "ascent",
+   "staircase",
+   "balcony"
+  ],
+  "example": "El ascensor no funciona, así que subiremos por las escaleras.",
+  "example_en": "The lift isn't working, so we will go up the stairs.",
+  "id": 15097
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la calefacción",
+  "pos": "noun",
+  "en": "heating",
+  "distractors": [
+   "air conditioning",
+   "fireplace",
+   "insulation"
+  ],
+  "example": "Enciende la calefacción, que hace mucho frío en el salón.",
+  "example_en": "Turn on the heating, it's very cold in the living room.",
+  "id": 15098
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el grifo",
+  "pos": "noun",
+  "en": "tap",
+  "distractors": [
+   "griffin",
+   "pipe",
+   "sink"
+  ],
+  "example": "El grifo del baño gotea y no me deja dormir.",
+  "example_en": "The bathroom tap drips and doesn't let me sleep.",
+  "id": 15099
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la bombilla",
+  "pos": "noun",
+  "en": "light bulb",
+  "distractors": [
+   "bomb",
+   "candle",
+   "switch"
+  ],
+  "example": "Se ha fundido la bombilla de la cocina y no tengo otra.",
+  "example_en": "The kitchen light bulb has blown and I don't have another.",
+  "id": 15100
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el enchufe",
+  "pos": "noun",
+  "en": "socket / plug",
+  "distractors": [
+   "hook",
+   "fuse",
+   "cable"
+  ],
+  "example": "No hay ningún enchufe cerca de la cama para cargar el móvil.",
+  "example_en": "There is no socket near the bed to charge the phone.",
+  "id": 15101
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la basura",
+  "pos": "noun",
+  "en": "rubbish",
+  "distractors": [
+   "base",
+   "cleaning",
+   "bucket"
+  ],
+  "example": "Los vecinos sacan la basura cada noche a las nueve.",
+  "example_en": "The neighbours take the rubbish out every night at nine.",
+  "id": 15102
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la mudanza",
+  "pos": "noun",
+  "en": "house move",
+  "distractors": [
+   "change of clothes",
+   "renovation",
+   "holiday"
+  ],
+  "example": "La mudanza nos costó dos días y mucho dinero.",
+  "example_en": "The move cost us two days and a lot of money.",
+  "id": 15103
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "la parada",
+  "pos": "noun",
+  "en": "stop (bus/tram)",
+  "distractors": [
+   "parade",
+   "car park",
+   "timetable"
+  ],
+  "example": "Espérame en la parada que hay delante del hospital.",
+  "example_en": "Wait for me at the stop in front of the hospital.",
+  "id": 15104
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "el semáforo",
+  "pos": "noun",
+  "en": "traffic light",
+  "distractors": [
+   "roundabout",
+   "zebra crossing",
+   "speed camera"
+  ],
+  "example": "Cuando el semáforo se puso en rojo, todos los coches se pararon.",
+  "example_en": "When the traffic light turned red, all the cars stopped.",
+  "id": 15105
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "sensible",
+  "pos": "adjective",
+  "en": "sensitive",
+  "distractors": [
+   "sensible",
+   "sensual",
+   "stubborn"
+  ],
+  "example": "Mi hermano es muy sensible y llora con las películas tristes.",
+  "example_en": "My brother is very sensitive and cries at sad films.",
+  "id": 15106
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "embarazada",
+  "pos": "adjective",
+  "en": "pregnant",
+  "distractors": [
+   "embarrassed",
+   "married",
+   "tired"
+  ],
+  "example": "Mi prima está embarazada y el bebé nacerá en mayo.",
+  "example_en": "My cousin is pregnant and the baby will be born in May.",
+  "id": 15107
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "constipado/-a",
+  "pos": "adjective",
+  "en": "having a cold",
+  "distractors": [
+   "constipated",
+   "frozen",
+   "tired"
+  ],
+  "example": "Estoy constipado, así que hoy me quedaré en casa.",
+  "example_en": "I have a cold, so today I will stay at home.",
+  "id": 15108
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "actual",
+  "pos": "adjective",
+  "en": "current",
+  "distractors": [
+   "actual",
+   "future",
+   "old"
+  ],
+  "example": "El gobierno actual quiere reducir los impuestos el próximo año.",
+  "example_en": "The current government wants to reduce taxes next year.",
+  "id": 15109
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "simpático/-a",
+  "pos": "adjective",
+  "en": "nice (friendly)",
+  "distractors": [
+   "sympathetic",
+   "shy",
+   "polite"
+  ],
+  "example": "La camarera era muy simpática y nos recomendó el mejor plato.",
+  "example_en": "The waitress was very friendly and recommended the best dish.",
+  "id": 15110
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "largo/-a",
+  "pos": "adjective",
+  "en": "long",
+  "distractors": [
+   "large",
+   "wide",
+   "tall"
+  ],
+  "example": "Fue un viaje muy largo y llegamos agotados al hotel.",
+  "example_en": "It was a very long trip and we arrived at the hotel exhausted.",
+  "id": 15111
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "cómodo/-a",
+  "pos": "adjective",
+  "en": "comfortable",
+  "distractors": [
+   "comic",
+   "cheap",
+   "quick"
+  ],
+  "example": "Estos zapatos son muy cómodos para caminar por la ciudad.",
+  "example_en": "These shoes are very comfortable for walking around the city.",
+  "id": 15112
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "grave",
+  "pos": "adjective",
+  "en": "serious",
+  "distractors": [
+   "slight",
+   "contagious",
+   "painful"
+  ],
+  "example": "El médico dijo que la lesión no era grave.",
+  "example_en": "The doctor said the injury was not serious.",
+  "id": 15113
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "mareado/-a",
+  "pos": "adjective",
+  "en": "dizzy",
+  "distractors": [
+   "married",
+   "sleepy",
+   "sunburnt"
+  ],
+  "example": "Me siento mareado, creo que necesito sentarme un momento.",
+  "example_en": "I feel dizzy, I think I need to sit down for a moment.",
+  "id": 15114
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "herido/-a",
+  "pos": "adjective",
+  "en": "injured",
+  "distractors": [
+   "healthy",
+   "unconscious",
+   "infected"
+  ],
+  "example": "Dos personas resultaron heridas en el accidente de tráfico.",
+  "example_en": "Two people were injured in the traffic accident.",
+  "id": 15115
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "anterior",
+  "pos": "adjective",
+  "en": "previous",
+  "distractors": [
+   "next",
+   "interior",
+   "later"
+  ],
+  "example": "En mi trabajo anterior ganaba menos que ahora.",
+  "example_en": "In my previous job I earned less than now.",
+  "id": 15116
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "diario/-a",
+  "pos": "adjective",
+  "en": "daily",
+  "distractors": [
+   "diary",
+   "weekly",
+   "nightly"
+  ],
+  "example": "Hacer ejercicio es parte de mi rutina diaria.",
+  "example_en": "Doing exercise is part of my daily routine.",
+  "id": 15117
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "ancho/-a",
+  "pos": "adjective",
+  "en": "wide",
+  "distractors": [
+   "ancient",
+   "short",
+   "tall"
+  ],
+  "example": "La calle es tan ancha que pueden pasar cuatro coches.",
+  "example_en": "The street is so wide that four cars can pass.",
+  "id": 15118
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "soltero/-a",
+  "pos": "adjective",
+  "en": "single (unmarried)",
+  "distractors": [
+   "divorced",
+   "widowed",
+   "lonely"
+  ],
+  "example": "Mi tío sigue soltero y vive solo en un apartamento.",
+  "example_en": "My uncle is still single and lives alone in an apartment.",
+  "id": 15119
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "emocionante",
+  "pos": "adjective",
+  "en": "exciting",
+  "distractors": [
+   "emotional",
+   "boring",
+   "frightening"
+  ],
+  "example": "El final del partido fue muy emocionante para todos.",
+  "example_en": "The end of the match was very exciting for everyone.",
+  "id": 15120
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "decepcionado/-a",
+  "pos": "adjective",
+  "en": "disappointed",
+  "distractors": [
+   "deceived",
+   "deceptive",
+   "delighted"
+  ],
+  "example": "Estoy decepcionado con el servicio de este restaurante.",
+  "example_en": "I am disappointed with the service at this restaurant.",
+  "id": 15121
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "gracioso/-a",
+  "pos": "adjective",
+  "en": "funny",
+  "distractors": [
+   "graceful",
+   "grateful",
+   "gracious"
+  ],
+  "example": "Mi compañero es muy gracioso y siempre nos hace reír.",
+  "example_en": "My colleague is very funny and always makes us laugh.",
+  "id": 15122
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "propio/-a",
+  "pos": "adjective",
+  "en": "own",
+  "distractors": [
+   "proper",
+   "private",
+   "previous"
+  ],
+  "example": "Quiere abrir su propio negocio en lugar de trabajar para otros.",
+  "example_en": "He wants to open his own business instead of working for others.",
+  "id": 15123
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "agotado/-a",
+  "pos": "adjective",
+  "en": "exhausted",
+  "distractors": [
+   "hungry",
+   "scared",
+   "abandoned"
+  ],
+  "example": "Después de la mudanza estábamos agotados y nos dormimos pronto.",
+  "example_en": "After the move we were exhausted and went to sleep early.",
+  "id": 15124
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "estrecho/-a",
+  "pos": "adjective",
+  "en": "narrow",
+  "distractors": [
+   "strict",
+   "cheap",
+   "dark"
+  ],
+  "example": "El pasillo es tan estrecho que no cabe el sofá.",
+  "example_en": "The corridor is so narrow that the sofa doesn't fit.",
+  "id": 15125
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "perezoso/-a",
+  "pos": "adjective",
+  "en": "lazy",
+  "distractors": [
+   "pessimistic",
+   "cautious",
+   "precious"
+  ],
+  "example": "No seas perezoso y ayúdame a limpiar la cocina.",
+  "example_en": "Don't be lazy and help me clean the kitchen.",
+  "id": 15126
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "sin embargo",
+  "pos": "phrase",
+  "en": "however",
+  "distractors": [
+   "therefore",
+   "besides",
+   "meanwhile"
+  ],
+  "example": "Llovía mucho; sin embargo, decidimos salir a dar un paseo.",
+  "example_en": "It was raining a lot; however, we decided to go for a walk.",
+  "id": 15127
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "mientras tanto",
+  "pos": "phrase",
+  "en": "in the meantime",
+  "distractors": [
+   "as soon as",
+   "from now on",
+   "in the end"
+  ],
+  "example": "El pan está en el horno; mientras tanto, preparo la ensalada.",
+  "example_en": "The bread is in the oven; in the meantime I prepare the salad.",
+  "id": 15128
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "aunque",
+  "pos": "phrase",
+  "en": "although",
+  "distractors": [
+   "therefore",
+   "because",
+   "unless"
+  ],
+  "example": "Voy a salir a correr aunque hace mucho frío.",
+  "example_en": "I'm going to go running even though it is very cold.",
+  "id": 15129
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "por eso",
+  "pos": "phrase",
+  "en": "that's why",
+  "distractors": [
+   "for example",
+   "in case",
+   "even so"
+  ],
+  "example": "Perdí el autobús; por eso llegué tarde a la reunión.",
+  "example_en": "I missed the bus; that's why I arrived late to the meeting.",
+  "id": 15130
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "de repente",
+  "pos": "adverb",
+  "en": "suddenly",
+  "distractors": [
+   "slowly",
+   "regularly",
+   "repeatedly"
+  ],
+  "example": "De repente se fue la luz y todo quedó a oscuras.",
+  "example_en": "Suddenly the power went out and everything was left in darkness.",
+  "id": 15131
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "a menudo",
+  "pos": "adverb",
+  "en": "often",
+  "distractors": [
+   "rarely",
+   "at once",
+   "in detail"
+  ],
+  "example": "Mis padres me llaman a menudo cuando estoy de viaje.",
+  "example_en": "My parents often call me when I'm travelling.",
+  "id": 15132
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "actualmente",
+  "pos": "adverb",
+  "en": "currently",
+  "distractors": [
+   "actually",
+   "recently",
+   "exactly"
+  ],
+  "example": "Actualmente trabajo en una oficina cerca de la estación.",
+  "example_en": "I currently work in an office near the station.",
+  "id": 15133
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "enseguida",
+  "pos": "adverb",
+  "en": "right away",
+  "distractors": [
+   "in sequence",
+   "eventually",
+   "all the time"
+  ],
+  "example": "Espera un momento, enseguida te traigo la cuenta.",
+  "example_en": "Wait a moment, I'll bring you the bill right away.",
+  "id": 15134
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "por lo menos",
+  "pos": "phrase",
+  "en": "at least",
+  "distractors": [
+   "at most",
+   "above all",
+   "in the end"
+  ],
+  "example": "Podrías avisarme por lo menos un día antes.",
+  "example_en": "You could let me know at least a day before.",
+  "id": 15135
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "de todas formas",
+  "pos": "phrase",
+  "en": "anyway",
+  "distractors": [
+   "in all shapes",
+   "altogether",
+   "in the same way"
+  ],
+  "example": "Dicen que lloverá mañana, pero iremos a la playa de todas formas.",
+  "example_en": "They say it will rain tomorrow, but we will go to the beach anyway.",
+  "id": 15136
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "sobre todo",
+  "pos": "phrase",
+  "en": "especially",
+  "distractors": [
+   "on top of everything",
+   "after all",
+   "overall"
+  ],
+  "example": "Me gustan las ciudades, sobre todo las que tienen mucha historia.",
+  "example_en": "I like cities, especially those with a lot of history.",
+  "id": 15137
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "por fin",
+  "pos": "phrase",
+  "en": "at last",
+  "distractors": [
+   "for now",
+   "for fun",
+   "by chance"
+  ],
+  "example": "Por fin han arreglado el ascensor de nuestro edificio.",
+  "example_en": "At last they have fixed the lift in our building.",
+  "id": 15138
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "en cambio",
+  "pos": "phrase",
+  "en": "on the other hand",
+  "distractors": [
+   "in short",
+   "in the meantime",
+   "by the way"
+  ],
+  "example": "Mi hermano es muy ordenado; yo, en cambio, soy un desastre.",
+  "example_en": "My brother is very tidy; I, on the other hand, am a mess.",
+  "id": 15139
+ },
+ {
+  "book": "Core A2–B1",
+  "es": "eventualmente",
+  "pos": "adverb",
+  "en": "occasionally",
+  "distractors": [
+   "eventually",
+   "finally",
+   "unavoidably"
+  ],
+  "example": "Eventualmente trabajo los sábados, cuando hay mucha gente en la tienda.",
+  "example_en": "I occasionally work on Saturdays, when there are many people in the shop.",
+  "id": 15140
+ }
+]

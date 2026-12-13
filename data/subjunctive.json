@@ -1,0 +1,2562 @@
+[
+ {
+  "source": "dialogue",
+  "text": "—Quiero que tú me ___ la verdad.",
+  "infinitive": "decir",
+  "english": "I want you to tell me the truth.",
+  "answers": [
+   {
+    "form": "digas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dices",
+    "tense": "presente"
+   },
+   {
+    "form": "diga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "dirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "dijiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiero que' + a different subject takes the subjunctive.",
+  "id": 14001
+ },
+ {
+  "source": "text message",
+  "text": "Mamá quiere que yo ___ temprano a casa.",
+  "infinitive": "volver",
+  "english": "Mom wants me to come back home early.",
+  "answers": [
+   {
+    "form": "vuelva",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vuelvo",
+    "tense": "presente"
+   },
+   {
+    "form": "vuelvas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "volveré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "volví",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiere que' + a different subject takes the subjunctive.",
+  "id": 14002
+ },
+ {
+  "source": "invitation",
+  "text": "Quiero que ustedes ___ a mi fiesta el sábado.",
+  "infinitive": "venir",
+  "english": "I want you to come to my party on Saturday.",
+  "answers": [
+   {
+    "form": "vengan",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vienen",
+    "tense": "presente"
+   },
+   {
+    "form": "venga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "vendrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vinieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiero que' + a different subject takes the subjunctive.",
+  "id": 14003
+ },
+ {
+  "source": "work email",
+  "text": "El jefe quiere que nosotros ___ el informe hoy.",
+  "infinitive": "terminar",
+  "english": "The boss wants us to finish the report today.",
+  "answers": [
+   {
+    "form": "terminemos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "terminamos",
+    "tense": "presente"
+   },
+   {
+    "form": "terminen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "terminaremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "terminaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiere que' + a different subject takes the subjunctive.",
+  "id": 14004
+ },
+ {
+  "source": "diary entry",
+  "text": "Quiero que Laura ___ conmigo al concierto.",
+  "infinitive": "ir",
+  "english": "I want Laura to go with me to the concert.",
+  "answers": [
+   {
+    "form": "vaya",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "va",
+    "tense": "presente"
+   },
+   {
+    "form": "vayas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "irá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "fue",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiero que' + a different subject takes the subjunctive.",
+  "id": 14005
+ },
+ {
+  "source": "dialogue",
+  "text": "Mi abuela quiere que yo ___ más verdura.",
+  "infinitive": "comer",
+  "english": "My grandmother wants me to eat more vegetables.",
+  "answers": [
+   {
+    "form": "coma",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "como",
+    "tense": "presente"
+   },
+   {
+    "form": "comas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "comeré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "comí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiere que' + a different subject takes the subjunctive.",
+  "id": 14006
+ },
+ {
+  "source": "letter",
+  "text": "Quiero que tú ___ feliz en tu nuevo trabajo.",
+  "infinitive": "ser",
+  "english": "I want you to be happy in your new job.",
+  "answers": [
+   {
+    "form": "seas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "eres",
+    "tense": "presente"
+   },
+   {
+    "form": "sea",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "serás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "fuiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiero que' + a different subject takes the subjunctive.",
+  "id": 14007
+ },
+ {
+  "source": "restaurant scene",
+  "text": "Quiero que el camarero nos ___ la cuenta ya.",
+  "infinitive": "traer",
+  "english": "I want the waiter to bring us the bill now.",
+  "answers": [
+   {
+    "form": "traiga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "trae",
+    "tense": "presente"
+   },
+   {
+    "form": "traigan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "traerá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "trajo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiero que' + a different subject takes the subjunctive.",
+  "id": 14008
+ },
+ {
+  "source": "hotel notice",
+  "text": "Quiero que ustedes ___ la puerta con llave.",
+  "infinitive": "cerrar",
+  "english": "I want you (pl.) to lock the door.",
+  "answers": [
+   {
+    "form": "cierren",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cierran",
+    "tense": "presente"
+   },
+   {
+    "form": "cierre",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "cerrarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "cerraron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiero que' + a different subject takes the subjunctive.",
+  "id": 14009
+ },
+ {
+  "source": "dialogue",
+  "text": "Quiero que tú me ___ un favor.",
+  "infinitive": "hacer",
+  "english": "I want you to do me a favor.",
+  "answers": [
+   {
+    "form": "hagas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "haces",
+    "tense": "presente"
+   },
+   {
+    "form": "haga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "harás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hiciste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'quiero que' + a different subject takes the subjunctive.",
+  "id": 14010
+ },
+ {
+  "source": "text message",
+  "text": "Necesito que tú me ___ con la tarea.",
+  "infinitive": "ayudar",
+  "english": "I need you to help me with my homework.",
+  "answers": [
+   {
+    "form": "ayudes",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ayudas",
+    "tense": "presente"
+   },
+   {
+    "form": "ayude",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "ayudarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "ayudaste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'necesito que' + a different subject takes the subjunctive.",
+  "id": 14011
+ },
+ {
+  "source": "diary entry",
+  "text": "Necesito que el médico me ___ hoy.",
+  "infinitive": "ver",
+  "english": "I need the doctor to see me today.",
+  "answers": [
+   {
+    "form": "vea",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ve",
+    "tense": "presente"
+   },
+   {
+    "form": "veas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "verá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vio",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'necesito que' + a different subject takes the subjunctive.",
+  "id": 14012
+ },
+ {
+  "source": "work email",
+  "text": "Necesitamos que ustedes ___ la dirección exacta.",
+  "infinitive": "saber",
+  "english": "We need you (pl.) to know the exact address.",
+  "answers": [
+   {
+    "form": "sepan",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "saben",
+    "tense": "presente"
+   },
+   {
+    "form": "sepa",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sabrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "supieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'necesitamos que' + a different subject takes the subjunctive.",
+  "id": 14013
+ },
+ {
+  "source": "dialogue",
+  "text": "Necesito que tú ___ el coche al taller.",
+  "infinitive": "llevar",
+  "english": "I need you to take the car to the garage.",
+  "answers": [
+   {
+    "form": "lleves",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llevas",
+    "tense": "presente"
+   },
+   {
+    "form": "lleve",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "llevarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llevaste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'necesito que' + a different subject takes the subjunctive.",
+  "id": 14014
+ },
+ {
+  "source": "text message",
+  "text": "Necesito que mi hermano me ___ dinero.",
+  "infinitive": "dar",
+  "english": "I need my brother to give me money.",
+  "answers": [
+   {
+    "form": "dé",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "da",
+    "tense": "presente"
+   },
+   {
+    "form": "des",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "dará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "dio",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'necesito que' + a different subject takes the subjunctive.",
+  "id": 14015
+ },
+ {
+  "source": "work email",
+  "text": "Necesitamos que ustedes ___ aquí a las ocho.",
+  "infinitive": "estar",
+  "english": "We need you (pl.) to be here at eight.",
+  "answers": [
+   {
+    "form": "estén",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "están",
+    "tense": "presente"
+   },
+   {
+    "form": "esté",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "estarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estuvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'necesitamos que' + a different subject takes the subjunctive.",
+  "id": 14016
+ },
+ {
+  "source": "dialogue",
+  "text": "Prefiero que Ana ___ con tarjeta.",
+  "infinitive": "pagar",
+  "english": "I prefer that Ana pay by card.",
+  "answers": [
+   {
+    "form": "pague",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "paga",
+    "tense": "presente"
+   },
+   {
+    "form": "pagues",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "pagará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pagó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'prefiero que' + a different subject takes the subjunctive.",
+  "id": 14017
+ },
+ {
+  "source": "text message",
+  "text": "Prefiero que tú no ___ tan tarde.",
+  "infinitive": "salir",
+  "english": "I prefer that you don't go out so late.",
+  "answers": [
+   {
+    "form": "salgas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sales",
+    "tense": "presente"
+   },
+   {
+    "form": "salga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "saldrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "saliste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'prefiero que' + a different subject takes the subjunctive.",
+  "id": 14018
+ },
+ {
+  "source": "diary entry",
+  "text": "Mi madre prefiere que yo ___ en casa.",
+  "infinitive": "dormir",
+  "english": "My mother prefers that I sleep at home.",
+  "answers": [
+   {
+    "form": "duerma",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "duermo",
+    "tense": "presente"
+   },
+   {
+    "form": "duermas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "dormiré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "dormí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'prefiere que' + a different subject takes the subjunctive.",
+  "id": 14019
+ },
+ {
+  "source": "dialogue",
+  "text": "Prefiero que nosotros ___ el tren; es más barato.",
+  "infinitive": "tomar",
+  "english": "I prefer that we take the train; it is cheaper.",
+  "answers": [
+   {
+    "form": "tomemos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tomamos",
+    "tense": "presente"
+   },
+   {
+    "form": "tomen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tomaremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tomaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'prefiero que' + a different subject takes the subjunctive.",
+  "id": 14020
+ },
+ {
+  "source": "work email",
+  "text": "Prefiero que el profesor me ___ el examen por correo.",
+  "infinitive": "enviar",
+  "english": "I prefer that the teacher send me the exam by email.",
+  "answers": [
+   {
+    "form": "envíe",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "envía",
+    "tense": "presente"
+   },
+   {
+    "form": "envíes",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "enviará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "envió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'prefiero que' + a different subject takes the subjunctive.",
+  "id": 14021
+ },
+ {
+  "source": "postcard",
+  "text": "Espero que tú ___ buen tiempo en la playa.",
+  "infinitive": "tener",
+  "english": "I hope you have good weather at the beach.",
+  "answers": [
+   {
+    "form": "tengas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tienes",
+    "tense": "presente"
+   },
+   {
+    "form": "tenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tendrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tuviste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'espero que' + a different subject takes the subjunctive.",
+  "id": 14022
+ },
+ {
+  "source": "postcard",
+  "text": "Espero que ustedes ___ de las vacaciones.",
+  "infinitive": "disfrutar",
+  "english": "I hope you (pl.) enjoy the holidays.",
+  "answers": [
+   {
+    "form": "disfruten",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "disfrutan",
+    "tense": "presente"
+   },
+   {
+    "form": "disfrute",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "disfrutarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "disfrutaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'espero que' + a different subject takes the subjunctive.",
+  "id": 14023
+ },
+ {
+  "source": "text message",
+  "text": "Espero que mi hermana me ___ pronto.",
+  "infinitive": "llamar",
+  "english": "I hope my sister calls me soon.",
+  "answers": [
+   {
+    "form": "llame",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llama",
+    "tense": "presente"
+   },
+   {
+    "form": "llames",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "llamará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llamó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'espero que' + a different subject takes the subjunctive.",
+  "id": 14024
+ },
+ {
+  "source": "diary entry",
+  "text": "Espero que Luis no ___ enfermo.",
+  "infinitive": "estar",
+  "english": "I hope Luis is not sick.",
+  "answers": [
+   {
+    "form": "esté",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "está",
+    "tense": "presente"
+   },
+   {
+    "form": "estés",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "estará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estuvo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'espero que' + a different subject takes the subjunctive.",
+  "id": 14025
+ },
+ {
+  "source": "dialogue",
+  "text": "Espero que te ___ el regalo, Marta.",
+  "infinitive": "gustar",
+  "english": "I hope you like the gift, Marta.",
+  "answers": [
+   {
+    "form": "guste",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "gusta",
+    "tense": "presente"
+   },
+   {
+    "form": "gusten",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "gustará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "gustó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'espero que' + a different subject takes the subjunctive.",
+  "id": 14026
+ },
+ {
+  "source": "weather forecast comment",
+  "text": "Ojalá que mañana ___ sol en la montaña.",
+  "infinitive": "hacer",
+  "english": "I hope it is sunny in the mountains tomorrow.",
+  "answers": [
+   {
+    "form": "haga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hace",
+    "tense": "presente"
+   },
+   {
+    "form": "hagan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "hará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hizo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14027
+ },
+ {
+  "source": "news comment",
+  "text": "Ojalá que ustedes ___ pronto una casa.",
+  "infinitive": "comprar",
+  "english": "I hope you (pl.) buy a house soon.",
+  "answers": [
+   {
+    "form": "compren",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "compran",
+    "tense": "presente"
+   },
+   {
+    "form": "compre",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "comprarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "compraron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14028
+ },
+ {
+  "source": "sports chat",
+  "text": "¡Ojalá mi equipo ___ el partido!",
+  "infinitive": "ganar",
+  "english": "I hope my team wins the match!",
+  "answers": [
+   {
+    "form": "gane",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "gana",
+    "tense": "presente"
+   },
+   {
+    "form": "ganes",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "ganará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "ganó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14029
+ },
+ {
+  "source": "email",
+  "text": "Ojalá que tú ___ nuestro mensaje a tiempo.",
+  "infinitive": "recibir",
+  "english": "I hope you get our message in time.",
+  "answers": [
+   {
+    "form": "recibas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "recibes",
+    "tense": "presente"
+   },
+   {
+    "form": "reciba",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "recibirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "recibiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14030
+ },
+ {
+  "source": "travel blog",
+  "text": "Ojalá que nosotros ___ billetes baratos.",
+  "infinitive": "conseguir",
+  "english": "I hope we get cheap tickets.",
+  "answers": [
+   {
+    "form": "consigamos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conseguimos",
+    "tense": "presente"
+   },
+   {
+    "form": "consigan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "conseguiremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "consiguieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14031
+ },
+ {
+  "source": "text message",
+  "text": "Ojalá que Pedro ___ mi llamada.",
+  "infinitive": "contestar",
+  "english": "I hope Pedro answers my call.",
+  "answers": [
+   {
+    "form": "conteste",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contesta",
+    "tense": "presente"
+   },
+   {
+    "form": "contestes",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "contestará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "contestó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14032
+ },
+ {
+  "source": "diary entry",
+  "text": "Ojalá que mi madre ___ bien de la operación.",
+  "infinitive": "salir",
+  "english": "I hope my mother comes out of the operation well.",
+  "answers": [
+   {
+    "form": "salga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sale",
+    "tense": "presente"
+   },
+   {
+    "form": "salgas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "saldrá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "salió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14033
+ },
+ {
+  "source": "health leaflet",
+  "text": "Es importante que tú ___ agua todos los días.",
+  "infinitive": "beber",
+  "english": "It is important that you drink water every day.",
+  "answers": [
+   {
+    "form": "bebas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bebes",
+    "tense": "presente"
+   },
+   {
+    "form": "beba",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "beberás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "bebiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14034
+ },
+ {
+  "source": "school notice",
+  "text": "Es necesario que los alumnos ___ el libro para el lunes.",
+  "infinitive": "leer",
+  "english": "It is necessary for the students to read the book by Monday.",
+  "answers": [
+   {
+    "form": "lean",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "leen",
+    "tense": "presente"
+   },
+   {
+    "form": "lea",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "leerán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "leyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14035
+ },
+ {
+  "source": "work chat",
+  "text": "Es posible que Marta ___ tarde a la reunión.",
+  "infinitive": "llegar",
+  "english": "It is possible that Marta will arrive late to the meeting.",
+  "answers": [
+   {
+    "form": "llegue",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llega",
+    "tense": "presente"
+   },
+   {
+    "form": "llegues",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "llegará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llegó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14036
+ },
+ {
+  "source": "dialogue",
+  "text": "Es mejor que nosotros ___ ahora mismo.",
+  "infinitive": "empezar",
+  "english": "It is better for us to start right now.",
+  "answers": [
+   {
+    "form": "empecemos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "empezamos",
+    "tense": "presente"
+   },
+   {
+    "form": "empiecen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "empezaremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "empezaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14037
+ },
+ {
+  "source": "instructions",
+  "text": "Es importante que usted ___ las instrucciones.",
+  "infinitive": "seguir",
+  "english": "It is important that you (usted) follow the instructions.",
+  "answers": [
+   {
+    "form": "siga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sigue",
+    "tense": "presente"
+   },
+   {
+    "form": "sigas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "seguirá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "siguió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14038
+ },
+ {
+  "source": "airport sign",
+  "text": "Es necesario que ustedes ___ el pasaporte en el control.",
+  "infinitive": "mostrar",
+  "english": "It is necessary that you (pl.) show your passport at the checkpoint.",
+  "answers": [
+   {
+    "form": "muestren",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "muestran",
+    "tense": "presente"
+   },
+   {
+    "form": "muestre",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "mostrarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "mostraron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14039
+ },
+ {
+  "source": "text message",
+  "text": "Es posible que yo ___ ir a tu fiesta.",
+  "infinitive": "poder",
+  "english": "It is possible that I can go to your party.",
+  "answers": [
+   {
+    "form": "pueda",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "puedo",
+    "tense": "presente"
+   },
+   {
+    "form": "puedas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "podré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pude",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14040
+ },
+ {
+  "source": "dialogue",
+  "text": "Es mejor que tú ___ un taxi; hay mucho tráfico.",
+  "infinitive": "pedir",
+  "english": "It is better for you to order a taxi; there is a lot of traffic.",
+  "answers": [
+   {
+    "form": "pidas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pides",
+    "tense": "presente"
+   },
+   {
+    "form": "pida",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "pedirás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pediste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14041
+ },
+ {
+  "source": "health leaflet",
+  "text": "Es importante que los niños ___ ocho horas.",
+  "infinitive": "dormir",
+  "english": "It is important that children sleep eight hours.",
+  "answers": [
+   {
+    "form": "duerman",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "duermen",
+    "tense": "presente"
+   },
+   {
+    "form": "duerma",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "dormirán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "durmieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14042
+ },
+ {
+  "source": "travel blog",
+  "text": "Es necesario que tú ___ otro hotel; este está lleno.",
+  "infinitive": "buscar",
+  "english": "It is necessary that you look for another hotel; this one is full.",
+  "answers": [
+   {
+    "form": "busques",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "buscas",
+    "tense": "presente"
+   },
+   {
+    "form": "busque",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "buscarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "buscaste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14043
+ },
+ {
+  "source": "travel email",
+  "text": "Es posible que ellos ___ a Lima este verano.",
+  "infinitive": "viajar",
+  "english": "It is possible that they will travel to Lima this summer.",
+  "answers": [
+   {
+    "form": "viajen",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viajan",
+    "tense": "presente"
+   },
+   {
+    "form": "viaje",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "viajarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "viajaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14044
+ },
+ {
+  "source": "recipe",
+  "text": "Es importante que tú ___ la mesa antes de servir.",
+  "infinitive": "poner",
+  "english": "It is important that you set the table before serving.",
+  "answers": [
+   {
+    "form": "pongas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pones",
+    "tense": "presente"
+   },
+   {
+    "form": "ponga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "pondrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pusiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'es importante/necesario/posible/mejor que' takes the subjunctive.",
+  "id": 14045
+ },
+ {
+  "source": "classroom",
+  "text": "Te explico la regla para que tú la ___ bien.",
+  "infinitive": "entender",
+  "english": "I explain the rule to you so that you understand it well.",
+  "answers": [
+   {
+    "form": "entiendas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "entiendes",
+    "tense": "presente"
+   },
+   {
+    "form": "entienda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "entenderás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "entendiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'para que' + a different subject takes the subjunctive.",
+  "id": 14046
+ },
+ {
+  "source": "diary entry",
+  "text": "Mi madre trabaja mucho para que nosotros ___ a la universidad.",
+  "infinitive": "ir",
+  "english": "My mother works a lot so that we can go to university.",
+  "answers": [
+   {
+    "form": "vayamos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vamos",
+    "tense": "presente"
+   },
+   {
+    "form": "vayan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "iremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "fuimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'para que' + a different subject takes the subjunctive.",
+  "id": 14047
+ },
+ {
+  "source": "note",
+  "text": "Te dejo la llave para que tú ___ entrar.",
+  "infinitive": "poder",
+  "english": "I leave you the key so that you can get in.",
+  "answers": [
+   {
+    "form": "puedas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "puedes",
+    "tense": "presente"
+   },
+   {
+    "form": "pueda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "podrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pudiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'para que' + a different subject takes the subjunctive.",
+  "id": 14048
+ },
+ {
+  "source": "dialogue",
+  "text": "Abro la ventana para que ___ el aire.",
+  "infinitive": "entrar",
+  "english": "I open the window so that the air comes in.",
+  "answers": [
+   {
+    "form": "entre",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "entra",
+    "tense": "presente"
+   },
+   {
+    "form": "entres",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "entrará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "entró",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'para que' + a different subject takes the subjunctive.",
+  "id": 14049
+ },
+ {
+  "source": "classroom",
+  "text": "El profesor repite la frase para que los alumnos la ___.",
+  "infinitive": "escribir",
+  "english": "The teacher repeats the sentence so that the students write it down.",
+  "answers": [
+   {
+    "form": "escriban",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "escriben",
+    "tense": "presente"
+   },
+   {
+    "form": "escriba",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "escribirán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "escribieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'para que' + a different subject takes the subjunctive.",
+  "id": 14050
+ },
+ {
+  "source": "text message",
+  "text": "Te doy mi número para que tú me ___ si hay problemas.",
+  "infinitive": "llamar",
+  "english": "I give you my number so that you call me if there are problems.",
+  "answers": [
+   {
+    "form": "llames",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llamas",
+    "tense": "presente"
+   },
+   {
+    "form": "llame",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "llamarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llamaste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'para que' + a different subject takes the subjunctive.",
+  "id": 14051
+ },
+ {
+  "source": "customer service",
+  "text": "Hablo despacio para que usted me ___ bien.",
+  "infinitive": "oír",
+  "english": "I speak slowly so that you (usted) can hear me well.",
+  "answers": [
+   {
+    "form": "oiga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "oye",
+    "tense": "presente"
+   },
+   {
+    "form": "oigas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "oirá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "oyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'para que' + a different subject takes the subjunctive.",
+  "id": 14052
+ },
+ {
+  "source": "text message",
+  "text": "Cuando tú ___ a Madrid, yo te esperaré en la estación.",
+  "infinitive": "llegar",
+  "english": "When you get to Madrid, I will wait for you at the station.",
+  "answers": [
+   {
+    "form": "llegues",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llegas",
+    "tense": "presente"
+   },
+   {
+    "form": "llegue",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "llegarás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llegaste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14053
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando ___ el curso, viajaré a Chile.",
+  "infinitive": "terminar",
+  "english": "When the course ends, I will travel to Chile.",
+  "answers": [
+   {
+    "form": "termine",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "termina",
+    "tense": "presente"
+   },
+   {
+    "form": "termines",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "terminará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "terminó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14054
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando yo ___ dinero, compraré una moto.",
+  "infinitive": "tener",
+  "english": "When I have money, I will buy a motorbike.",
+  "answers": [
+   {
+    "form": "tenga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tengo",
+    "tense": "presente"
+   },
+   {
+    "form": "tengas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14055
+ },
+ {
+  "source": "hotel email",
+  "text": "Cuando ustedes ___ al hotel, yo les daré las llaves.",
+  "infinitive": "llegar",
+  "english": "When you (pl.) get to the hotel, I will give you the keys.",
+  "answers": [
+   {
+    "form": "lleguen",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llegan",
+    "tense": "presente"
+   },
+   {
+    "form": "llegue",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "llegarán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llegaron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14056
+ },
+ {
+  "source": "dialogue",
+  "text": "Cuando Ana ___ la tarea, jugará con sus amigos.",
+  "infinitive": "hacer",
+  "english": "When Ana does her homework, she will play with her friends.",
+  "answers": [
+   {
+    "form": "haga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hace",
+    "tense": "presente"
+   },
+   {
+    "form": "hagas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "hará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "hizo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14057
+ },
+ {
+  "source": "text message",
+  "text": "Cuando nosotros ___ a casa, te escribiremos.",
+  "infinitive": "volver",
+  "english": "When we get back home, we will write to you.",
+  "answers": [
+   {
+    "form": "volvamos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "volvemos",
+    "tense": "presente"
+   },
+   {
+    "form": "vuelvan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "volveremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "volvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14058
+ },
+ {
+  "source": "travel tips",
+  "text": "Cuando tú ___ a Bogotá, yo te enseñaré el museo del oro.",
+  "infinitive": "ir",
+  "english": "When you go to Bogotá, I will show you the gold museum.",
+  "answers": [
+   {
+    "form": "vayas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vas",
+    "tense": "presente"
+   },
+   {
+    "form": "vaya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "irás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "fuiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14059
+ },
+ {
+  "source": "note",
+  "text": "Cuando tú ___ a tu hermano, él se alegrará mucho.",
+  "infinitive": "ver",
+  "english": "When you see your brother, he will be very happy.",
+  "answers": [
+   {
+    "form": "veas",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ves",
+    "tense": "presente"
+   },
+   {
+    "form": "vea",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "verás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "viste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14060
+ },
+ {
+  "source": "dialogue",
+  "text": "Cuando el cartero ___, yo abriré la puerta.",
+  "infinitive": "venir",
+  "english": "When the mailman comes, I will open the door.",
+  "answers": [
+   {
+    "form": "venga",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viene",
+    "tense": "presente"
+   },
+   {
+    "form": "vengas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "vendrá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "vino",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'cuando' about a future event takes the subjunctive, not the future.",
+  "id": 14061
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando yo ___ a casa, mi madre siempre cocina.",
+  "infinitive": "llegar",
+  "english": "When I get home, my mother always cooks.",
+  "answers": [
+   {
+    "form": "llego",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llegue",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "llegaré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "llegué",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "llegas",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14062
+ },
+ {
+  "source": "dialogue",
+  "text": "Cuando hace calor, mis hijos siempre ___ helado.",
+  "infinitive": "pedir",
+  "english": "When it is hot, my children always ask for ice cream.",
+  "answers": [
+   {
+    "form": "piden",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pidan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "pedirán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "pidieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pide",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14063
+ },
+ {
+  "source": "travel blog",
+  "text": "Cuando nosotros ___ en Sevilla, siempre visitamos la catedral.",
+  "infinitive": "estar",
+  "english": "When we are in Seville, we always visit the cathedral.",
+  "answers": [
+   {
+    "form": "estamos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estemos",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "estaremos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estuvimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estoy",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14064
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando Luis ___ el autobús, siempre lee el periódico.",
+  "infinitive": "tomar",
+  "english": "When Luis takes the bus, he always reads the newspaper.",
+  "answers": [
+   {
+    "form": "toma",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tome",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tomará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tomó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tomas",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14065
+ },
+ {
+  "source": "family chat",
+  "text": "Cuando mis abuelos ___ a la playa, siempre llevan sombrilla.",
+  "infinitive": "ir",
+  "english": "When my grandparents go to the beach, they always bring an umbrella.",
+  "answers": [
+   {
+    "form": "van",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vayan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "irán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "fueron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vas",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14066
+ },
+ {
+  "source": "dialogue",
+  "text": "Cuando tú ___ con prisa, siempre olvidas algo.",
+  "infinitive": "salir",
+  "english": "When you leave in a hurry, you always forget something.",
+  "answers": [
+   {
+    "form": "sales",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "salgas",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "saldrás",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "saliste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "salgo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14067
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando mi hermana ___ cansada, duerme una siesta.",
+  "infinitive": "estar",
+  "english": "When my sister is tired, she takes a nap.",
+  "answers": [
+   {
+    "form": "está",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "esté",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "estará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "estuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estás",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14068
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando yo ___ mucho trabajo, no salgo con mis amigos.",
+  "infinitive": "tener",
+  "english": "When I have a lot of work, I do not go out with my friends.",
+  "answers": [
+   {
+    "form": "tengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tendré",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tienes",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14069
+ },
+ {
+  "source": "family chat",
+  "text": "Cuando mi padre ___ en el jardín, siempre canta.",
+  "infinitive": "trabajar",
+  "english": "When my father works in the garden, he always sings.",
+  "answers": [
+   {
+    "form": "trabaja",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "trabaje",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "trabajará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "trabajó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "trabajas",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14070
+ },
+ {
+  "source": "school",
+  "text": "Cuando los niños ___ hambre, abren la nevera.",
+  "infinitive": "tener",
+  "english": "When the children are hungry, they open the fridge.",
+  "answers": [
+   {
+    "form": "tienen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tengan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tendrán",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "tuvieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tiene",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14071
+ },
+ {
+  "source": "dialogue",
+  "text": "Cuando nosotros ___ café, siempre hablamos de fútbol.",
+  "infinitive": "beber",
+  "english": "When we drink coffee, we always talk about football.",
+  "answers": [
+   {
+    "form": "bebemos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bebamos",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "beberemos",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "bebimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "bebo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14072
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando Carmen ___ por teléfono, siempre sonríe.",
+  "infinitive": "hablar",
+  "english": "When Carmen talks on the phone, she always smiles.",
+  "answers": [
+   {
+    "form": "habla",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hable",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "hablará",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "habló",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hablas",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "'cuando' with a habitual, repeated action takes the indicative present.",
+  "id": 14073
+ },
+ {
+  "source": "dialogue",
+  "text": "Sé que tú ___ muy bien el piano.",
+  "infinitive": "tocar",
+  "english": "I know you play the piano very well.",
+  "answers": [
+   {
+    "form": "tocas",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "toca",
+    "tense": "presente"
+   },
+   {
+    "form": "toco",
+    "tense": "presente"
+   },
+   {
+    "form": "tocan",
+    "tense": "presente"
+   },
+   {
+    "form": "toques",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "'Sé que' states a fact, so it takes the indicative (never the subjunctive).",
+  "id": 14074
+ },
+ {
+  "source": "neighbourhood chat",
+  "text": "Es verdad que mis vecinos ___ muy ruidosos.",
+  "infinitive": "ser",
+  "english": "It is true that my neighbours are very noisy.",
+  "answers": [
+   {
+    "form": "son",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es",
+    "tense": "presente"
+   },
+   {
+    "form": "somos",
+    "tense": "presente"
+   },
+   {
+    "form": "eres",
+    "tense": "presente"
+   },
+   {
+    "form": "sean",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "'Es verdad que' states a fact, so it takes the indicative (never the subjunctive).",
+  "id": 14075
+ },
+ {
+  "source": "work chat",
+  "text": "Ya sé que usted ___ en un banco.",
+  "infinitive": "trabajar",
+  "english": "I already know that you (usted) work in a bank.",
+  "answers": [
+   {
+    "form": "trabaja",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "trabajas",
+    "tense": "presente"
+   },
+   {
+    "form": "trabajo",
+    "tense": "presente"
+   },
+   {
+    "form": "trabajan",
+    "tense": "presente"
+   },
+   {
+    "form": "trabaje",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "'Ya sé que' states a fact, so it takes the indicative (never the subjunctive).",
+  "id": 14076
+ },
+ {
+  "source": "email",
+  "text": "Sabemos que Pedro ___ en Lima desde marzo.",
+  "infinitive": "vivir",
+  "english": "We know that Pedro has been living in Lima since March.",
+  "answers": [
+   {
+    "form": "vive",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viven",
+    "tense": "presente"
+   },
+   {
+    "form": "vivo",
+    "tense": "presente"
+   },
+   {
+    "form": "vives",
+    "tense": "presente"
+   },
+   {
+    "form": "viva",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "'Sabemos que' states a fact, so it takes the indicative (never the subjunctive).",
+  "id": 14077
+ },
+ {
+  "source": "school",
+  "text": "Es obvio que ustedes ___ mucho para el examen.",
+  "infinitive": "estudiar",
+  "english": "It is obvious that you (pl.) study a lot for the exam.",
+  "answers": [
+   {
+    "form": "estudian",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "estudia",
+    "tense": "presente"
+   },
+   {
+    "form": "estudias",
+    "tense": "presente"
+   },
+   {
+    "form": "estudiamos",
+    "tense": "presente"
+   },
+   {
+    "form": "estudien",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "'Es obvio que' states a fact, so it takes the indicative (never the subjunctive).",
+  "id": 14078
+ },
+ {
+  "source": "dialogue",
+  "text": "Es cierto que nosotros ___ mucho en clase.",
+  "infinitive": "aprender",
+  "english": "It is true that we learn a lot in class.",
+  "answers": [
+   {
+    "form": "aprendemos",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aprenden",
+    "tense": "presente"
+   },
+   {
+    "form": "aprendo",
+    "tense": "presente"
+   },
+   {
+    "form": "aprendes",
+    "tense": "presente"
+   },
+   {
+    "form": "aprendamos",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "'Es cierto que' states a fact, so it takes the indicative (never the subjunctive).",
+  "id": 14079
+ },
+ {
+  "source": "text message",
+  "text": "Ojalá que Sofía ___ venir con nosotros al lago.",
+  "infinitive": "querer",
+  "english": "I hope Sofía wants to come with us to the lake.",
+  "answers": [
+   {
+    "form": "quiera",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "quiere",
+    "tense": "presente"
+   },
+   {
+    "form": "quieras",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "querrá",
+    "tense": "futuro simple"
+   },
+   {
+    "form": "quiso",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "'ojalá' is always followed by the subjunctive.",
+  "id": 14080
+ }
+]

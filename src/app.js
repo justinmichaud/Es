@@ -1,16 +1,17 @@
 import { BLANK, normalize } from './types.js';
-import { review, pickNext, nextDue, isDue, isSeen, isMastered, formatWait, RECENT } from './srs.js';
+import { pickNext, nextDue, isDue, isSeen, isMastered, formatWait, RECENT, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from './srs.js';
+import { RIGHT, WRONG, MISSPELLED, isRight, todayStats } from './history.js';
 import { createStore } from './store.js';
 
 const $ = id => document.getElementById(id);
-const el = Object.fromEntries(['challenge', 'due-btn', 'card', 'source', 'tag', 'sentence', 'context', 'feedback', 'verdict', 'note',
-  'english', 'glossary', 'options-wrap', 'prompt', 'options', 'action', 'sheet', 'sheet-body', 'sheet-close'].map(id => [id, $(id)]));
+const el = Object.fromEntries(['challenge', 'due-btn', 'card', 'source', 'tag', 'sentence', 'context', 'feedback', 'verdict', 'note', 'english',
+  'mark', 'glossary', 'options-wrap', 'prompt', 'options', 'action', 'sheet', 'sheet-body', 'sheet-close',
+  'history', 'history-body', 'history-close', 'wrong-only'].map(id => [id, $(id)]));
 const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
 
 const store = createStore(window.localStorage);
-const recs = store.data.items;
-let challenges = [];           // [{id, title, items:[normalized]}]
-let current, item, phase, selected, shuffled;
+let challenges = [], byId = new Map();   // challenges: [{id, title, items:[normalized]}]; byId: itemId -> {item, challenge}
+let current, item, phase, selected, shuffled, askedAt, lastAttempt, learnMore = false;
 const recent = [];
 
 // ---- loading ---------------------------------------------------------------
@@ -20,22 +21,25 @@ async function load() {
     const raw = await (await fetch('data/' + c.file)).json();
     return { id: c.id, title: c.title, items: raw.map(r => normalize(c.type, r)) };
   }));
-  for (const c of challenges) el.challenge.append(new Option(c.title, c.id));
+  for (const c of challenges) { el.challenge.append(new Option(c.title, c.id)); for (const i of c.items) byId.set(i.id, { item: i, challenge: c }); }
   select(challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id);
 }
 
 function select(id) {
   current = challenges.find(c => c.id === id);
-  store.data.challenge = id; store.save();
-  el.challenge.value = id;
-  recent.length = 0;
+  store.setChallenge(id);
+  el.challenge.value = id; recent.length = 0; learnMore = false;
   ask();
 }
 
 // ---- one card: ask -> choose -> graded -------------------------------------
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const allItems = () => challenges.flatMap(c => c.items);
+const dueIn = items => items.filter(i => isDue(store.records[i.id], Date.now())).length;
+const renderDue = () => { el['due-btn'].textContent = dueIn(current.items) + ' due'; };
 
-function renderDue() { el['due-btn'].textContent = current.items.filter(i => isDue(recs[i.id], Date.now())).length + ' due'; }
+// New items are throttled (daily cap + backlog rule) unless the learner asks to continue.
+const newAllowed = () => learnMore || (todayStats(store.data.attempts, store.records, Date.now()).newItems < NEW_PER_DAY && dueIn(allItems()) < MAX_DUE_FOR_NEW);
 
 function renderText(solved) {
   const s = el.sentence;
@@ -48,22 +52,24 @@ function renderText(solved) {
 
 function ask() {
   phase = 'ask'; selected = new Set(); renderDue();
-  item = pickNext(current.items, recs, recent, Date.now());
+  item = pickNext(current.items, store.records, recent, Date.now(), Math.random, newAllowed());
   el['options-wrap'].hidden = true; el.feedback.hidden = true; el.card.scrollTop = 0;
-  if (!item) {
-    phase = 'idle';
-    const t = nextDue(current.items, recs);
-    el.source.textContent = 'all caught up'; el.tag.textContent = ''; el.context.hidden = true;
-    el.sentence.className = 'sentence';
-    el.sentence.textContent = 'Nothing due here. Next review in ' + (t ? formatWait(t - Date.now()) : '—') + '.';
-    el.action.textContent = 'Nothing due'; el.action.disabled = true;
-    return;
-  }
+  if (!item) { idle(); return; }
   shuffled = shuffle([...item.options]);
   el.source.textContent = item.source; el.tag.textContent = item.tag;
   el.context.hidden = !item.context; el.context.textContent = item.context;
   renderText(false);
   el.action.textContent = 'I know the answer'; el.action.disabled = false;
+  askedAt = Date.now();
+}
+
+function idle() {
+  phase = 'idle';
+  const t = nextDue(current.items, store.records), more = current.items.some(i => !isSeen(store.records[i.id]));
+  el.source.textContent = more ? 'done for today' : 'all caught up'; el.tag.textContent = ''; el.context.hidden = true;
+  el.sentence.className = 'sentence';
+  el.sentence.textContent = (more ? 'Daily limit of new items reached. ' : 'Nothing due here. ') + 'Next review in ' + (t ? formatWait(t - Date.now()) : '—') + '.';
+  el.action.textContent = more ? 'Learn new items anyway' : 'Nothing due'; el.action.disabled = !more;
 }
 
 function choose() {
@@ -71,11 +77,11 @@ function choose() {
   el.prompt.textContent = item.multi ? 'Select all correct options' : 'Pick one';
   el.options.textContent = '';
   shuffled.forEach((o, i) => {
-    const b = make('button', 'opt'); b.type = 'button'; b.dataset.i = i; b.setAttribute('aria-pressed', 'false');
+    const b = make('button', 'opt'); b.type = 'button'; b.setAttribute('aria-pressed', 'false');
     const text = make('span'); text.append(make('span', 'form', o.text), make('span', 'label', o.label));
     b.append(make('span', 'box', '✓'), text);
     b.onclick = () => toggle(i, b);
-    el.options.append(make('li')); el.options.lastChild.append(b);
+    const li = make('li'); li.append(b); el.options.append(li);
   });
   el['options-wrap'].hidden = false;
   el.action.textContent = 'Check'; el.action.disabled = true;
@@ -90,6 +96,14 @@ function toggle(i, button) {
   el.action.disabled = selected.size === 0;
 }
 
+function renderVerdict() {
+  const attempt = store.data.attempts[lastAttempt], r = store.records[item.id], result = attempt[2];
+  el.verdict.className = 'verdict ' + (result === RIGHT ? 'ok' : 'bad');
+  el.verdict.textContent = result === RIGHT ? 'Correct · next review in ' + formatWait(r.due - Date.now())
+    : result === MISSPELLED ? 'Marked for review (spelling) · coming back soon' : 'Not quite · coming back soon';
+  el.mark.hidden = result !== RIGHT;
+}
+
 function grade() {
   phase = 'graded';
   const ok = shuffled.every((o, i) => o.correct === selected.has(i));
@@ -99,12 +113,10 @@ function grade() {
     if (o.correct) { b.classList.add(picked ? 'ok' : 'miss'); if (!picked) box.textContent = '!'; }
     else if (picked) { b.classList.add('bad'); box.textContent = '✕'; }
   });
-  recs[item.id] = review(recs[item.id], ok, Date.now()); store.save();
+  store.addAttempt(item.id, Date.now(), ok ? RIGHT : WRONG, Math.min(90, Math.round((Date.now() - askedAt) / 1000)));
+  lastAttempt = store.data.attempts.length - 1;
   recent.push(item.id); if (recent.length > RECENT) recent.shift();
-  renderText(true); renderDue();
-  const r = recs[item.id];
-  el.verdict.className = 'verdict ' + (ok ? 'ok' : 'bad');
-  el.verdict.textContent = (ok ? 'Correct' : 'Not quite') + ' · next review ' + (ok ? 'in ' + formatWait(r.due - Date.now()) : 'soon');
+  renderText(true); renderDue(); renderVerdict();
   el.note.textContent = item.note; el.note.hidden = !item.note;
   el.english.textContent = item.english;
   el.glossary.textContent = '';
@@ -115,41 +127,78 @@ function grade() {
   el.action.textContent = 'Next';
 }
 
-el.action.onclick = () => { if (phase === 'ask') choose(); else if (phase === 'choose') grade(); else if (phase === 'graded') ask(); };
+el.mark.onclick = () => { store.setResult(lastAttempt, MISSPELLED); renderVerdict(); renderDue(); };
+el.action.onclick = () => {
+  if (phase === 'ask') choose();
+  else if (phase === 'choose') grade();
+  else if (phase === 'idle') { learnMore = true; ask(); }
+  else if (phase === 'graded') ask();
+};
 el.challenge.onchange = () => select(el.challenge.value);
 
 // ---- progress sheet --------------------------------------------------------
 const row = (a, b) => { const d = make('div', 'row'); d.append(make('span', '', a), make('small', '', b)); return d; };
+const button = (text, onclick, cls = '') => { const b = make('button', 'btn ' + cls, text); b.type = 'button'; b.onclick = onclick; return b; };
 
 function openSheet() {
-  const body = el['sheet-body'], now = Date.now();
+  const body = el['sheet-body'], now = Date.now(), recs = store.records;
   body.textContent = '';
+  const t = todayStats(store.data.attempts, recs, now);
+  body.append(make('h3', '', 'Today'), row(`${t.answers} answers · ${t.minutes} min`, `${t.newItems}/${NEW_PER_DAY} new items · goal ${Math.round(DAILY_BUDGET)} cards`));
   body.append(make('h3', '', 'Challenges'));
-  const all = challenges.flatMap(c => c.items);
   for (const c of challenges) {
     const seen = c.items.filter(i => isSeen(recs[i.id])).length;
-    body.append(row(c.title, `${seen}/${c.items.length} seen · ${c.items.filter(i => isDue(recs[i.id], now)).length} due · ${c.items.filter(i => isMastered(recs[i.id])).length} mastered`));
+    body.append(row(c.title, `${seen}/${c.items.length} seen · ${dueIn(c.items)} due · ${c.items.filter(i => isMastered(recs[i.id])).length} mastered`));
   }
-  const total = Object.values(recs).reduce((n, r) => n + r.seen, 0), right = Object.values(recs).reduce((n, r) => n + r.right, 0);
-  body.append(row('Accuracy', total ? Math.round(100 * right / total) + '% of ' + total + ' answers' : '–'));
+  const att = store.data.attempts, right = att.filter(a => isRight(a[2])).length;
+  body.append(row('Accuracy', att.length ? Math.round(100 * right / att.length) + '% of ' + att.length + ' answers' : '–'));
 
-  body.append(make('h3', '', 'Mistakes to review'));
-  const wrong = all.filter(i => recs[i.id] && recs[i.id].wrong).sort((a, b) => recs[b.id].lastWrong - recs[a.id].lastWrong).slice(0, 25);
-  if (!wrong.length) body.append(row('No mistakes recorded yet', ''));
-  for (const i of wrong) {
-    const d = make('div', 'mistake'), p = make('div'), r = recs[i.id], ans = make('span', 'ans', i.answer);
-    if (i.text.includes(BLANK)) { const [a, b] = i.text.split(BLANK); p.append(a, ans, b); } else p.append(i.text + ' = ', ans);
-    d.append(p, make('small', '', `${i.source} · missed ${r.wrong}× · next review ${r.due <= now ? 'now' : 'in ' + formatWait(r.due - now)}`));
-    body.append(d);
-  }
-  const reset = make('button', 'btn', 'Reset all progress'); reset.type = 'button'; reset.id = 'reset';
-  reset.onclick = () => { if (confirm('Erase all progress and mistakes?')) { store.reset(); location.reload(); } };
-  body.append(reset);
+  body.append(make('h3', '', 'Your data'));
+  body.append(button('History', () => { el.sheet.hidden = true; openHistory(); }));
+  const ta = make('textarea'); ta.placeholder = 'Paste a backup here, then tap Import'; ta.id = 'backup-text';
+  body.append(button('Copy backup', async () => { const j = JSON.stringify(store.exportBackup()); ta.value = j; try { await navigator.clipboard.writeText(j); } catch { ta.select(); } }));
+  body.append(button('Import backup', () => {
+    if (!ta.value.trim() || !confirm('Replace ALL current progress with this backup?')) return;
+    try { const r = store.importBackup(ta.value); alert(`Imported ${r.attempts} answers.`); closeSheet(); select(store.data.challenge && challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id); }
+    catch (e) { alert('Could not import: ' + e.message); }
+  }));
+  body.append(button('Reset all progress', () => { if (confirm('Erase all progress and history?')) { store.reset(); location.reload(); } }, 'danger'));
+  body.lastChild.id = 'reset';
+  body.append(ta);
+  if (store.locked) body.append(row('⚠ Saved data comes from a newer version of the app', 'Nothing will be saved until you update.'));
   el.sheet.hidden = false;
 }
 const closeSheet = () => { el.sheet.hidden = true; renderDue(); };
 el['due-btn'].onclick = openSheet; el['sheet-close'].onclick = closeSheet;
 el.sheet.onclick = e => { if (e.target === el.sheet) closeSheet(); };
+
+// ---- history page ------------------------------------------------------------
+const MARKS = { [RIGHT]: ['✓', 'r1'], [WRONG]: ['✗', 'r0'], [MISSPELLED]: ['✎', 'r2'] };
+let shown = 100;
+
+function renderHistory() {
+  const body = el['history-body'], att = store.data.attempts, now = Date.now();
+  body.textContent = '';
+  const idx = att.map((a, i) => i).reverse().filter(i => !el['wrong-only'].checked || att[i][2] !== RIGHT);
+  if (!idx.length) body.append(row('Nothing here yet', ''));
+  for (const i of idx.slice(0, shown)) {
+    const [id, ts, result] = att[i], hit = byId.get(id), d = make('div', 'hrow');
+    const [sym, cls] = MARKS[result], line = make('div');
+    line.append(make('span', 'mark ' + cls, sym));
+    if (!hit) line.append(`Item #${id} (no longer in the app)`);
+    else if (hit.item.text.includes(BLANK)) { const [a, b] = hit.item.text.split(BLANK); line.append(a, make('b', '', hit.item.answer), b); }
+    else line.append(hit.item.text + ' = ', make('b', '', hit.item.answer));
+    d.append(line, make('small', '', (hit ? hit.challenge.title + ' · ' : '') + new Date(ts).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })));
+    if (result === RIGHT) d.append(button('Mark for review', () => { store.setResult(i, MISSPELLED); renderHistory(); }));
+    if (result === MISSPELLED) d.append(button('Unmark', () => { store.setResult(i, RIGHT); renderHistory(); }));
+    d.append(button('Delete', () => { if (confirm('Remove this answer from your history? Your schedule is recalculated without it.')) { store.remove(i); renderHistory(); } }, 'danger'));
+    body.append(d);
+  }
+  if (idx.length > shown) body.append(button('Show more', () => { shown += 100; renderHistory(); }));
+}
+function openHistory() { shown = 100; renderHistory(); el.history.hidden = false; }
+el['wrong-only'].onchange = () => { shown = 100; renderHistory(); };
+el['history-close'].onclick = () => { el.history.hidden = true; renderDue(); };
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});

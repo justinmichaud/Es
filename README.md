@@ -19,3 +19,9 @@ A new item *shape* needs one adapter in `src/types.js`.
 ## Test
 `npm install && npx playwright install chromium && npm test` (unit + data + coverage + browser end-to-end).
 `npm run validate` checks only the data.
+
+## More docs
+* `docs/data-format.md` – storage and backup format, migration, future-proofing
+* `docs/scheduler.md` – review intervals and daily load for a 30-minute habit
+* `docs/pedagogy.md` – what to include at A2→B1
+* Tests: `npm test` (unit, data, coverage, ids, end-to-end in a browser); data check: `node tools/validate.mjs`
