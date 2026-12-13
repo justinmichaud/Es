@@ -9,7 +9,7 @@ const T = 1_700_000_000_000;
 
 test('starts empty at the current version', () => {
   const s = createStore(fake());
-  assert.deepEqual(s.data, { version: VERSION, challenge: null, base: {}, attempts: [], sync: { outbox: {}, since: null, uid: null, cAt: 0, cDirty: false } }); assert.deepEqual(s.records, {});
+  assert.deepEqual(s.data, { version: VERSION, challenge: null, base: {}, attempts: [], sync: { outbox: {}, dels: {}, since: null, uid: null, fresh: false, cAt: 0, cDirty: false } }); assert.deepEqual(s.records, {});
 });
 
 test('attempts are persisted and records are derived from them after reload', () => {
@@ -38,7 +38,7 @@ test('removing an attempt recomputes the schedule as if it never happened', () =
 test('v1 documents (the old format) migrate: records become the base snapshot, junk is dropped, progress survives', () => {
   const v1 = { items: { 3: { box: 2, seen: 2, right: 2, wrong: 0, due: T } }, streak: 4, log: [1], set: 'books', challenge: 'past' };
   const d = migrate(v1);
-  assert.deepEqual(d, { version: 3, challenge: 'past', base: v1.items, attempts: [], sync: { outbox: {}, since: null, uid: null, cAt: 0, cDirty: false } });
+  assert.deepEqual(d, { version: 3, challenge: 'past', base: v1.items, attempts: [], sync: { outbox: {}, dels: {}, since: null, uid: null, fresh: false, cAt: 0, cDirty: false } });
   const s = createStore(fake({ [KEY]: JSON.stringify(v1) }));
   assert.equal(s.records[3].box, 2);
   s.addAttempt(3, T + DAY, RIGHT, 9); assert.equal(s.records[3].box, 3, 'new attempts build on the legacy snapshot');
@@ -128,10 +128,10 @@ test('import queues every imported attempt for upload and forces a re-read of th
   let clock = 500; const s = createStore(fake(), KEY, () => clock); s.track = true;
   s.data.sync.uid = 'u1'; s.data.sync.since = 'x'; s.addAttempt(9, T, RIGHT, 1); s.data.sync.outbox = {};
   s.importBackup(JSON.stringify({ format: FORMAT, app: KEY, version: 2, base: {}, attempts: [[1, T, 1, 2], [2, T + 1, 0, 3]], challenge: 'p' }));
-  assert.deepEqual(s.data.sync, { outbox: { [`1:${T}`]: 500, [`2:${T + 1}`]: 500 }, since: null, uid: 'u1', cAt: 500, cDirty: true });
+  assert.deepEqual(s.data.sync, { outbox: { [`1:${T}`]: 500, [`2:${T + 1}`]: 500 }, dels: {}, since: null, uid: 'u1', fresh: false, cAt: 500, cDirty: true });
 });
 
 test('without sync the outbox is not filled (no extra storage for people who never enable it)', () => {
   const s = createStore(fake()); s.addAttempt(1, T, RIGHT, 1); s.setResult(0, WRONG); s.setChallenge('x');
-  assert.deepEqual(s.data.sync, { outbox: {}, since: null, uid: null, cAt: 0, cDirty: false });
+  assert.deepEqual(s.data.sync, { outbox: {}, dels: {}, since: null, uid: null, fresh: false, cAt: 0, cDirty: false });
 });
