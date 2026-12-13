@@ -1,78 +1,101 @@
 (() => {
   'use strict';
   const SETS = { everyday: window.SENTENCES || [], books: window.BOOK_SENTENCES || [] };
+  const ALL = [...SETS.everyday, ...SETS.books];
+  const BY_ID = Object.fromEntries(ALL.map(i => [i.id, i]));
   let ITEMS = SETS.everyday;
   const $ = id => document.getElementById(id);
   const el = { source: $('source'), remaining: $('remaining'), sentence: $('sentence'),
     wrap: $('options-wrap'), options: $('options'), feedback: $('feedback'), verdict: $('verdict'),
     explanation: $('explanation'), english: $('english'), glossary: $('glossary'), action: $('action'), card: $('card'),
-    streak: $('stat-streak'), acc: $('stat-acc') };
+    streak: $('stat-streak'), due: $('stat-due') };
 
   // ---- persistence -------------------------------------------------------
+  // items[id] = { box, seen, right, wrong, due (ms), last (ms), lastWrong (ms) }
   const KEY = 'pasado.v1';
-  let store = { items: {}, streak: 0, right: 0, total: 0, set: 'everyday' };
+  const MIN = 60e3, DAY = 864e5;
+  const INTERVALS = [10 * MIN, 1 * DAY, 3 * DAY, 7 * DAY, 16 * DAY, 35 * DAY]; // by box 0..5
+  let store = { items: {}, streak: 0, right: 0, total: 0, set: 'everyday', tense: {}, mix: {}, log: [] };
   try { Object.assign(store, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  const rec = id => store.items[id] || (store.items[id] = { box: 0, seen: 0, right: 0, wrong: 0, due: 0 });
+  for (const r of Object.values(store.items)) if (r.seen && !r.due) r.due = Date.now(); // migrate v1 records
 
-  // ---- queue -------------------------------------------------------------
-  const recent = [];           // ids shown lately
-  const retry = [];            // {id, wait} missed items to repeat soon
-  const rec = id => store.items[id] || (store.items[id] = { box: 0, seen: 0 });
+  // ---- scheduler ---------------------------------------------------------
+  const recent = [];     // ids shown lately (avoid immediate repeats)
+  const retry = [];      // {id, wait} missed this session: come back after a few cards
+  const isNew = i => !(store.items[i.id] && store.items[i.id].seen);
+  const dueList = (items, now) => items.filter(i => !isNew(i) && store.items[i.id].due <= now)
+    .sort((a, b) => store.items[a.id].due - store.items[b.id].due);
 
   function pickNext() {
+    const now = Date.now();
     for (const r of retry) r.wait--;
-    const due = retry.findIndex(r => r.wait <= 0);
-    if (due >= 0) return ITEMS.find(i => i.id === retry.splice(due, 1)[0].id);
-    const pool = ITEMS.filter(i => !recent.includes(i.id));
-    const cand = pool.length ? pool : ITEMS;
-    // weight: unseen highest, then low boxes
-    const w = cand.map(i => { const r = store.items[i.id]; return !r || !r.seen ? 6 : Math.max(1, 5 - r.box); });
-    let x = Math.random() * w.reduce((a, b) => a + b, 0);
-    for (let k = 0; k < cand.length; k++) { x -= w[k]; if (x <= 0) return cand[k]; }
-    return cand[cand.length - 1];
+    const ri = retry.findIndex(r => r.wait <= 0);
+    if (ri >= 0) return BY_ID[retry.splice(ri, 1)[0].id];
+    const due = dueList(ITEMS, now), dueFresh = due.filter(i => !recent.includes(i.id));
+    const fresh = ITEMS.filter(i => isNew(i));
+    if (dueFresh.length && (!fresh.length || Math.random() < 0.75)) return dueFresh[0];
+    if (fresh.length) return fresh[Math.random() * fresh.length | 0];
+    if (due.length) return due[0];
+    return null; // caught up
   }
+  function practiceAnyway() { // weakest items first, ignoring due dates
+    const pool = ITEMS.filter(i => !recent.includes(i.id));
+    const w = pool.map(i => 6 - store.items[i.id].box);
+    let x = Math.random() * w.reduce((a, b) => a + b, 0);
+    for (let k = 0; k < pool.length; k++) { x -= w[k]; if (x <= 0) return pool[k]; }
+    return pool[0];
+  }
+  const fmtIn = ms => ms < 90 * MIN ? Math.max(1, Math.round(ms / MIN)) + ' min' : ms < 36 * 60 * MIN ? Math.round(ms / 60 / MIN) + ' h' : Math.round(ms / DAY) + ' days';
 
   // ---- state machine -----------------------------------------------------
   let cur = null, phase = 'ask', selected = new Set(), opts = [];
-
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const keyOf = o => o.form + '|' + o.tense;
 
-  function renderSentence(fill, wrong) {
+  function renderSentence(fill) {
     el.sentence.textContent = '';
     const [a, b = ''] = cur.text.split('___');
     const gap = document.createElement('span');
-    gap.className = 'gap' + (fill ? ' filled' + (wrong ? ' wrong' : '') : '');
+    gap.className = 'gap' + (fill ? ' filled' : '');
     gap.textContent = fill || '      ';
     el.sentence.append(a, gap, b);
   }
-
   function renderStats() {
     el.streak.textContent = '🔥 ' + store.streak;
-    el.acc.textContent = (store.total ? Math.round(100 * store.right / store.total) : 0) + '%';
+    el.due.textContent = dueList(ALL, Date.now()).length + ' due';
   }
 
-  function showAsk() {
+  function showAsk(forcePractice) {
     phase = 'ask'; selected = new Set();
-    cur = pickNext();
+    cur = forcePractice ? practiceAnyway() : pickNext();
+    renderStats();
+    el.wrap.hidden = true; el.feedback.hidden = true; el.card.scrollTop = 0;
+    if (!cur) { // nothing due, nothing new
+      phase = 'idle';
+      const nexts = ITEMS.map(i => store.items[i.id] && store.items[i.id].due).filter(Boolean);
+      const wait = nexts.length ? Math.max(0, Math.min(...nexts) - Date.now()) : 0;
+      el.source.textContent = 'all caught up'; el.remaining.textContent = '';
+      el.sentence.textContent = '🎉 Nothing due in this set. Next review in ' + fmtIn(wait) + '.';
+      el.action.textContent = 'Practice anyway'; el.action.disabled = false;
+      return;
+    }
     opts = shuffle([...cur.answers.map(o => ({ ...o, correct: true })), ...cur.distractors.map(o => ({ ...o, correct: false }))]);
-    el.source.textContent = cur.source;
+    const r = store.items[cur.id];
+    el.source.textContent = cur.source + (r && r.seen ? (r.due <= Date.now() && r.wrong ? ' · review' : '') : ' · new');
     el.remaining.textContent = cur.infinitive;
     renderSentence();
-    el.wrap.hidden = true; el.feedback.hidden = true;
     el.action.textContent = 'I know the answer'; el.action.disabled = false;
-    el.card.scrollTop = 0;
-    renderStats();
   }
 
   function showChoose() {
     phase = 'choose';
     el.options.textContent = '';
     opts.forEach(o => {
-      const li = document.createElement('li');
-      const b = document.createElement('button');
-      b.type = 'button'; b.className = 'opt'; b.dataset.k = keyOf(o);
-      b.setAttribute('aria-pressed', 'false');
+      const li = document.createElement('li'), b = document.createElement('button');
+      b.type = 'button'; b.className = 'opt'; b.setAttribute('aria-pressed', 'false');
       b.innerHTML = '<span class="box">✓</span><span><span class="form"></span><span class="tense"></span></span>';
       b.querySelector('.form').textContent = o.form;
       b.querySelector('.tense').textContent = o.tense;
@@ -93,32 +116,55 @@
     el.action.disabled = selected.size === 0;
   }
 
+  function record(ok) {
+    const now = Date.now(), r = rec(cur.id);
+    r.seen++; r.last = now; store.total++;
+    const tk = cur.answers[0].tense, t = store.tense[tk] || (store.tense[tk] = { right: 0, total: 0 });
+    t.total++;
+    if (ok) {
+      store.right++; store.streak++; r.right++; t.right++;
+      r.box = Math.min(5, r.box + 1);
+    } else {
+      store.streak = 0; r.wrong++; r.lastWrong = now;
+      r.box = Math.max(0, r.box - 2);
+      if (!retry.some(x => x.id === cur.id)) retry.push({ id: cur.id, wait: 4 });
+      // which confusions did the learner make?
+      for (const o of opts) if (!o.correct && selected.has(keyOf(o))) {
+        const k = o.tense === tk ? tk + ' · wrong person/form' : tk + ' → ' + o.tense;
+        store.mix[k] = (store.mix[k] || 0) + 1;
+      }
+      for (const o of opts) if (o.correct && !selected.has(keyOf(o))) {
+        const k = tk + ' · missed option';
+        store.mix[k] = (store.mix[k] || 0) + 1;
+      }
+    }
+    r.due = now + (ok ? INTERVALS[r.box] : INTERVALS[0]);
+    store.log.push({ id: cur.id, t: now, ok, sel: [...selected] });
+    if (store.log.length > 300) store.log.splice(0, store.log.length - 300);
+    recent.push(cur.id); if (recent.length > 12) recent.shift();
+    save();
+  }
+
   function grade() {
     phase = 'graded';
     const ok = opts.every(o => o.correct === selected.has(keyOf(o)));
     [...el.options.querySelectorAll('.opt')].forEach((b, i) => {
       const o = opts[i], sel = selected.has(keyOf(o));
       b.disabled = true; b.classList.remove('sel');
-      if (o.correct && sel) { b.classList.add('ok'); }
+      if (o.correct && sel) b.classList.add('ok');
       else if (o.correct) { b.classList.add('miss'); b.querySelector('.box').textContent = '!'; }
       else if (sel) { b.classList.add('bad'); b.querySelector('.box').textContent = '✕'; }
     });
     renderSentence(cur.answers.map(a => a.form).join(' / '));
-    const r = rec(cur.id); r.seen++;
-    store.total++;
-    if (ok) { store.right++; store.streak++; r.box = Math.min(5, r.box + 1); }
-    else {
-      store.streak = 0; r.box = 0;
-      if (!retry.some(x => x.id === cur.id)) retry.push({ id: cur.id, wait: 4 });
-    }
-    recent.push(cur.id); if (recent.length > 12) recent.shift();
-    save(); renderStats();
+    record(ok); renderStats();
     const missed = opts.filter(o => o.correct && !selected.has(keyOf(o))).length;
     const extra = opts.filter(o => !o.correct && selected.has(keyOf(o))).length;
     el.verdict.className = 'verdict ' + (ok ? 'ok' : 'bad');
-    el.verdict.textContent = ok ? 'Correct!' :
+    const r = store.items[cur.id];
+    el.verdict.textContent = (ok ? 'Correct!' :
       missed && !extra ? 'Almost – you missed ' + (cur.answers.length > 1 ? 'a correct option' : 'the answer') :
-      extra && !missed ? 'Not quite – that option doesn’t fit' : 'Not quite';
+      extra && !missed ? 'Not quite – that option doesn’t fit' : 'Not quite') +
+      ' · next review ' + (ok ? 'in ' + fmtIn(r.due - Date.now()) : 'soon');
     el.explanation.textContent = cur.explanation;
     el.english.textContent = cur.english;
     el.glossary.textContent = '';
@@ -133,10 +179,11 @@
   el.action.onclick = () => {
     if (phase === 'ask') showChoose();
     else if (phase === 'choose') grade();
+    else if (phase === 'idle') showAsk(true);
     else showAsk();
   };
 
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+  // ---- sets --------------------------------------------------------------
   function useSet(name) {
     if (!SETS[name] || !SETS[name].length) name = 'everyday';
     store.set = name; ITEMS = SETS[name]; retry.length = 0; recent.length = 0; save();
@@ -147,5 +194,61 @@
   }
   $('set-everyday').onclick = () => useSet('everyday');
   $('set-books').onclick = () => useSet('books');
+
+  // ---- progress sheet ----------------------------------------------------
+  const sheet = $('sheet'), body = $('sheet-body');
+  const h3 = t => { const e = document.createElement('h3'); e.textContent = t; return e; };
+  const row = (a, b) => { const d = document.createElement('div'); d.className = 'row'; const x = document.createElement('span'), y = document.createElement('small'); x.textContent = a; y.textContent = b; d.append(x, y); return d; };
+  const btn = (t, f, cls) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn ' + (cls || ''); b.textContent = t; b.onclick = f; return b; };
+
+  function openSheet() {
+    body.textContent = '';
+    const now = Date.now(), seen = ALL.filter(i => !isNew(i));
+    const tiles = document.createElement('div'); tiles.className = 'tiles';
+    [[seen.length + '/' + ALL.length, 'seen'], [dueList(ALL, now).length, 'due now'],
+     [seen.filter(i => store.items[i.id].box >= 4).length, 'mastered'],
+     [store.total ? Math.round(100 * store.right / store.total) + '%' : '–', 'accuracy'],
+     [store.total, 'answers'], [store.streak, 'streak']].forEach(([v, l]) => {
+      const t = document.createElement('div'); t.className = 'tile'; const b = document.createElement('b'), s = document.createElement('span');
+      b.textContent = v; s.textContent = l; t.append(b, s); tiles.append(t); });
+    body.append(tiles);
+
+    body.append(h3('By tense'));
+    const tenses = Object.entries(store.tense).sort((a, b) => a[0].localeCompare(b[0]));
+    if (!tenses.length) body.append(row('No answers yet', ''));
+    tenses.forEach(([k, v]) => body.append(row(k.replace('pretérito ', ''), Math.round(100 * v.right / v.total) + '% of ' + v.total)));
+
+    const mix = Object.entries(store.mix).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    if (mix.length) { body.append(h3('Common mix-ups (answer → what you picked)')); mix.forEach(([k, n]) => body.append(row(k.replace(/pretérito /g, ''), n + '×'))); }
+
+    body.append(h3('Mistakes to review'));
+    const wrong = ALL.filter(i => store.items[i.id] && store.items[i.id].wrong)
+      .sort((a, b) => (store.items[b.id].lastWrong || 0) - (store.items[a.id].lastWrong || 0)).slice(0, 25);
+    if (!wrong.length) body.append(row('No mistakes recorded yet', ''));
+    wrong.forEach(i => {
+      const r = store.items[i.id], d = document.createElement('div'); d.className = 'mistake';
+      const [a, b = ''] = i.text.split('___'), ans = document.createElement('span'); ans.className = 'ans'; ans.textContent = i.answers.map(x => x.form).join(' / ');
+      const p = document.createElement('div'); p.append(a, ans, b);
+      const s = document.createElement('small'); s.textContent = i.answers[0].tense.replace('pretérito ', '') + ' · missed ' + r.wrong + '× · next review ' + (r.due <= now ? 'now' : 'in ' + fmtIn(r.due - now));
+      d.append(p, s); body.append(d);
+    });
+
+    body.append(h3('Backup'));
+    const ta = document.createElement('textarea'); ta.placeholder = 'Paste a backup here to import';
+    const btns = document.createElement('div'); btns.className = 'btns';
+    btns.append(
+      btn('Copy backup', async () => { const j = JSON.stringify(store); ta.value = j; try { await navigator.clipboard.writeText(j); } catch (e) { ta.select(); } }),
+      btn('Import', () => { try { const o = JSON.parse(ta.value); if (!o.items) throw 0; store = Object.assign(store, o); save(); closeSheet(); useSet(store.set); } catch (e) { alert('That doesn’t look like a Pasado backup.'); } }),
+      btn('Reset progress', () => { if (confirm('Erase all progress and mistakes?')) { try { localStorage.removeItem(KEY); } catch (e) {} location.reload(); } }, 'danger'));
+    body.append(ta, btns);
+    sheet.hidden = false;
+  }
+  function closeSheet() { sheet.hidden = true; renderStats(); }
+  $('stats-btn').onclick = openSheet;
+  $('sheet-close').onclick = closeSheet;
+  sheet.onclick = e => { if (e.target === sheet) closeSheet(); };
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) renderStats(); });
+
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
   useSet(store.set);
 })();

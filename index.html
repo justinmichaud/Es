@@ -21,10 +21,9 @@
   <header class="top">
     <div class="brand">Pasado</div>
     <div class="seg" role="tablist" aria-label="Question set"><button id="set-everyday" role="tab" type="button">Everyday</button><button id="set-books" title="Dune &amp; Cien años de soledad" role="tab" type="button">Books</button></div>
-    <div class="stats" aria-live="polite">
-      <span id="stat-streak" title="Racha">🔥 0</span>
-      <span id="stat-acc" title="Precisión">0%</span>
-    </div>
+    <button id="stats-btn" class="stats" type="button" aria-label="Progress and mistakes">
+      <span id="stat-streak">🔥 0</span><span id="stat-due">0 due</span>
+    </button>
   </header>
 
   <main id="card" class="card" aria-live="polite">
@@ -48,6 +47,12 @@
   <footer class="actions">
     <button id="action" class="primary" type="button"></button>
   </footer>
+</div>
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Progress">
+  <div class="sheet-inner">
+    <div class="sheet-head"><b>Progress</b><button id="sheet-close" type="button" class="link">Done</button></div>
+    <div id="sheet-body"></div>
+  </div>
 </div>
 <script src="data/sentences.js"></script>
 <script src="data/books.js"></script>
