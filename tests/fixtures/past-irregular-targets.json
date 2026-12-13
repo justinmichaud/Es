@@ -1,0 +1,898 @@
+{
+ "description": "Every (infinitive, tense, form) must appear as an answer in the 'past' challenge; participles need >= minForms distinct forms per tense.",
+ "forms": [
+  {
+   "infinitive": "ser",
+   "tense": "pretérito indefinido",
+   "form": "fui"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito indefinido",
+   "form": "fuiste"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito indefinido",
+   "form": "fue"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito indefinido",
+   "form": "fuimos"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito indefinido",
+   "form": "fuisteis"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito indefinido",
+   "form": "fueron"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito indefinido",
+   "form": "fui"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito indefinido",
+   "form": "fuiste"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito indefinido",
+   "form": "fue"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito indefinido",
+   "form": "fuimos"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito indefinido",
+   "form": "fuisteis"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito indefinido",
+   "form": "fueron"
+  },
+  {
+   "infinitive": "dar",
+   "tense": "pretérito indefinido",
+   "form": "di"
+  },
+  {
+   "infinitive": "dar",
+   "tense": "pretérito indefinido",
+   "form": "diste"
+  },
+  {
+   "infinitive": "dar",
+   "tense": "pretérito indefinido",
+   "form": "dio"
+  },
+  {
+   "infinitive": "dar",
+   "tense": "pretérito indefinido",
+   "form": "dimos"
+  },
+  {
+   "infinitive": "dar",
+   "tense": "pretérito indefinido",
+   "form": "disteis"
+  },
+  {
+   "infinitive": "dar",
+   "tense": "pretérito indefinido",
+   "form": "dieron"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito indefinido",
+   "form": "vi"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito indefinido",
+   "form": "viste"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito indefinido",
+   "form": "vio"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito indefinido",
+   "form": "vimos"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito indefinido",
+   "form": "visteis"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito indefinido",
+   "form": "vieron"
+  },
+  {
+   "infinitive": "estar",
+   "tense": "pretérito indefinido",
+   "form": "estuve"
+  },
+  {
+   "infinitive": "estar",
+   "tense": "pretérito indefinido",
+   "form": "estuviste"
+  },
+  {
+   "infinitive": "estar",
+   "tense": "pretérito indefinido",
+   "form": "estuvo"
+  },
+  {
+   "infinitive": "estar",
+   "tense": "pretérito indefinido",
+   "form": "estuvimos"
+  },
+  {
+   "infinitive": "estar",
+   "tense": "pretérito indefinido",
+   "form": "estuvisteis"
+  },
+  {
+   "infinitive": "estar",
+   "tense": "pretérito indefinido",
+   "form": "estuvieron"
+  },
+  {
+   "infinitive": "tener",
+   "tense": "pretérito indefinido",
+   "form": "tuve"
+  },
+  {
+   "infinitive": "tener",
+   "tense": "pretérito indefinido",
+   "form": "tuviste"
+  },
+  {
+   "infinitive": "tener",
+   "tense": "pretérito indefinido",
+   "form": "tuvo"
+  },
+  {
+   "infinitive": "tener",
+   "tense": "pretérito indefinido",
+   "form": "tuvimos"
+  },
+  {
+   "infinitive": "tener",
+   "tense": "pretérito indefinido",
+   "form": "tuvisteis"
+  },
+  {
+   "infinitive": "tener",
+   "tense": "pretérito indefinido",
+   "form": "tuvieron"
+  },
+  {
+   "infinitive": "hacer",
+   "tense": "pretérito indefinido",
+   "form": "hice"
+  },
+  {
+   "infinitive": "hacer",
+   "tense": "pretérito indefinido",
+   "form": "hiciste"
+  },
+  {
+   "infinitive": "hacer",
+   "tense": "pretérito indefinido",
+   "form": "hizo"
+  },
+  {
+   "infinitive": "hacer",
+   "tense": "pretérito indefinido",
+   "form": "hicimos"
+  },
+  {
+   "infinitive": "hacer",
+   "tense": "pretérito indefinido",
+   "form": "hicisteis"
+  },
+  {
+   "infinitive": "hacer",
+   "tense": "pretérito indefinido",
+   "form": "hicieron"
+  },
+  {
+   "infinitive": "poder",
+   "tense": "pretérito indefinido",
+   "form": "pude"
+  },
+  {
+   "infinitive": "poder",
+   "tense": "pretérito indefinido",
+   "form": "pudiste"
+  },
+  {
+   "infinitive": "poder",
+   "tense": "pretérito indefinido",
+   "form": "pudo"
+  },
+  {
+   "infinitive": "poder",
+   "tense": "pretérito indefinido",
+   "form": "pudimos"
+  },
+  {
+   "infinitive": "poder",
+   "tense": "pretérito indefinido",
+   "form": "pudisteis"
+  },
+  {
+   "infinitive": "poder",
+   "tense": "pretérito indefinido",
+   "form": "pudieron"
+  },
+  {
+   "infinitive": "poner",
+   "tense": "pretérito indefinido",
+   "form": "puse"
+  },
+  {
+   "infinitive": "poner",
+   "tense": "pretérito indefinido",
+   "form": "pusiste"
+  },
+  {
+   "infinitive": "poner",
+   "tense": "pretérito indefinido",
+   "form": "puso"
+  },
+  {
+   "infinitive": "poner",
+   "tense": "pretérito indefinido",
+   "form": "pusimos"
+  },
+  {
+   "infinitive": "poner",
+   "tense": "pretérito indefinido",
+   "form": "pusisteis"
+  },
+  {
+   "infinitive": "poner",
+   "tense": "pretérito indefinido",
+   "form": "pusieron"
+  },
+  {
+   "infinitive": "saber",
+   "tense": "pretérito indefinido",
+   "form": "supe"
+  },
+  {
+   "infinitive": "saber",
+   "tense": "pretérito indefinido",
+   "form": "supiste"
+  },
+  {
+   "infinitive": "saber",
+   "tense": "pretérito indefinido",
+   "form": "supo"
+  },
+  {
+   "infinitive": "saber",
+   "tense": "pretérito indefinido",
+   "form": "supimos"
+  },
+  {
+   "infinitive": "saber",
+   "tense": "pretérito indefinido",
+   "form": "supisteis"
+  },
+  {
+   "infinitive": "saber",
+   "tense": "pretérito indefinido",
+   "form": "supieron"
+  },
+  {
+   "infinitive": "querer",
+   "tense": "pretérito indefinido",
+   "form": "quise"
+  },
+  {
+   "infinitive": "querer",
+   "tense": "pretérito indefinido",
+   "form": "quisiste"
+  },
+  {
+   "infinitive": "querer",
+   "tense": "pretérito indefinido",
+   "form": "quiso"
+  },
+  {
+   "infinitive": "querer",
+   "tense": "pretérito indefinido",
+   "form": "quisimos"
+  },
+  {
+   "infinitive": "querer",
+   "tense": "pretérito indefinido",
+   "form": "quisisteis"
+  },
+  {
+   "infinitive": "querer",
+   "tense": "pretérito indefinido",
+   "form": "quisieron"
+  },
+  {
+   "infinitive": "venir",
+   "tense": "pretérito indefinido",
+   "form": "vine"
+  },
+  {
+   "infinitive": "venir",
+   "tense": "pretérito indefinido",
+   "form": "viniste"
+  },
+  {
+   "infinitive": "venir",
+   "tense": "pretérito indefinido",
+   "form": "vino"
+  },
+  {
+   "infinitive": "venir",
+   "tense": "pretérito indefinido",
+   "form": "vinimos"
+  },
+  {
+   "infinitive": "venir",
+   "tense": "pretérito indefinido",
+   "form": "vinisteis"
+  },
+  {
+   "infinitive": "venir",
+   "tense": "pretérito indefinido",
+   "form": "vinieron"
+  },
+  {
+   "infinitive": "decir",
+   "tense": "pretérito indefinido",
+   "form": "dije"
+  },
+  {
+   "infinitive": "decir",
+   "tense": "pretérito indefinido",
+   "form": "dijiste"
+  },
+  {
+   "infinitive": "decir",
+   "tense": "pretérito indefinido",
+   "form": "dijo"
+  },
+  {
+   "infinitive": "decir",
+   "tense": "pretérito indefinido",
+   "form": "dijimos"
+  },
+  {
+   "infinitive": "decir",
+   "tense": "pretérito indefinido",
+   "form": "dijisteis"
+  },
+  {
+   "infinitive": "decir",
+   "tense": "pretérito indefinido",
+   "form": "dijeron"
+  },
+  {
+   "infinitive": "traer",
+   "tense": "pretérito indefinido",
+   "form": "traje"
+  },
+  {
+   "infinitive": "traer",
+   "tense": "pretérito indefinido",
+   "form": "trajiste"
+  },
+  {
+   "infinitive": "traer",
+   "tense": "pretérito indefinido",
+   "form": "trajo"
+  },
+  {
+   "infinitive": "traer",
+   "tense": "pretérito indefinido",
+   "form": "trajimos"
+  },
+  {
+   "infinitive": "traer",
+   "tense": "pretérito indefinido",
+   "form": "trajisteis"
+  },
+  {
+   "infinitive": "traer",
+   "tense": "pretérito indefinido",
+   "form": "trajeron"
+  },
+  {
+   "infinitive": "conducir",
+   "tense": "pretérito indefinido",
+   "form": "conduje"
+  },
+  {
+   "infinitive": "conducir",
+   "tense": "pretérito indefinido",
+   "form": "condujiste"
+  },
+  {
+   "infinitive": "conducir",
+   "tense": "pretérito indefinido",
+   "form": "condujo"
+  },
+  {
+   "infinitive": "conducir",
+   "tense": "pretérito indefinido",
+   "form": "condujimos"
+  },
+  {
+   "infinitive": "conducir",
+   "tense": "pretérito indefinido",
+   "form": "condujisteis"
+  },
+  {
+   "infinitive": "conducir",
+   "tense": "pretérito indefinido",
+   "form": "condujeron"
+  },
+  {
+   "infinitive": "andar",
+   "tense": "pretérito indefinido",
+   "form": "anduve"
+  },
+  {
+   "infinitive": "andar",
+   "tense": "pretérito indefinido",
+   "form": "anduviste"
+  },
+  {
+   "infinitive": "andar",
+   "tense": "pretérito indefinido",
+   "form": "anduvo"
+  },
+  {
+   "infinitive": "andar",
+   "tense": "pretérito indefinido",
+   "form": "anduvimos"
+  },
+  {
+   "infinitive": "andar",
+   "tense": "pretérito indefinido",
+   "form": "anduvisteis"
+  },
+  {
+   "infinitive": "andar",
+   "tense": "pretérito indefinido",
+   "form": "anduvieron"
+  },
+  {
+   "infinitive": "caber",
+   "tense": "pretérito indefinido",
+   "form": "cupe"
+  },
+  {
+   "infinitive": "caber",
+   "tense": "pretérito indefinido",
+   "form": "cupiste"
+  },
+  {
+   "infinitive": "caber",
+   "tense": "pretérito indefinido",
+   "form": "cupo"
+  },
+  {
+   "infinitive": "caber",
+   "tense": "pretérito indefinido",
+   "form": "cupimos"
+  },
+  {
+   "infinitive": "caber",
+   "tense": "pretérito indefinido",
+   "form": "cupisteis"
+  },
+  {
+   "infinitive": "caber",
+   "tense": "pretérito indefinido",
+   "form": "cupieron"
+  },
+  {
+   "infinitive": "haber",
+   "tense": "pretérito indefinido",
+   "form": "hubo"
+  },
+  {
+   "infinitive": "pedir",
+   "tense": "pretérito indefinido",
+   "form": "pidió"
+  },
+  {
+   "infinitive": "pedir",
+   "tense": "pretérito indefinido",
+   "form": "pidieron"
+  },
+  {
+   "infinitive": "seguir",
+   "tense": "pretérito indefinido",
+   "form": "siguió"
+  },
+  {
+   "infinitive": "seguir",
+   "tense": "pretérito indefinido",
+   "form": "siguieron"
+  },
+  {
+   "infinitive": "servir",
+   "tense": "pretérito indefinido",
+   "form": "sirvió"
+  },
+  {
+   "infinitive": "servir",
+   "tense": "pretérito indefinido",
+   "form": "sirvieron"
+  },
+  {
+   "infinitive": "repetir",
+   "tense": "pretérito indefinido",
+   "form": "repitió"
+  },
+  {
+   "infinitive": "repetir",
+   "tense": "pretérito indefinido",
+   "form": "repitieron"
+  },
+  {
+   "infinitive": "sentir",
+   "tense": "pretérito indefinido",
+   "form": "sintió"
+  },
+  {
+   "infinitive": "sentir",
+   "tense": "pretérito indefinido",
+   "form": "sintieron"
+  },
+  {
+   "infinitive": "preferir",
+   "tense": "pretérito indefinido",
+   "form": "prefirió"
+  },
+  {
+   "infinitive": "preferir",
+   "tense": "pretérito indefinido",
+   "form": "prefirieron"
+  },
+  {
+   "infinitive": "dormir",
+   "tense": "pretérito indefinido",
+   "form": "durmió"
+  },
+  {
+   "infinitive": "dormir",
+   "tense": "pretérito indefinido",
+   "form": "durmieron"
+  },
+  {
+   "infinitive": "morir",
+   "tense": "pretérito indefinido",
+   "form": "murió"
+  },
+  {
+   "infinitive": "morir",
+   "tense": "pretérito indefinido",
+   "form": "murieron"
+  },
+  {
+   "infinitive": "divertir",
+   "tense": "pretérito indefinido",
+   "form": "divirtió"
+  },
+  {
+   "infinitive": "divertir",
+   "tense": "pretérito indefinido",
+   "form": "divirtieron"
+  },
+  {
+   "infinitive": "vestir",
+   "tense": "pretérito indefinido",
+   "form": "vistió"
+  },
+  {
+   "infinitive": "vestir",
+   "tense": "pretérito indefinido",
+   "form": "vistieron"
+  },
+  {
+   "infinitive": "mentir",
+   "tense": "pretérito indefinido",
+   "form": "mintió"
+  },
+  {
+   "infinitive": "mentir",
+   "tense": "pretérito indefinido",
+   "form": "mintieron"
+  },
+  {
+   "infinitive": "reír",
+   "tense": "pretérito indefinido",
+   "form": "rio"
+  },
+  {
+   "infinitive": "reír",
+   "tense": "pretérito indefinido",
+   "form": "rieron"
+  },
+  {
+   "infinitive": "elegir",
+   "tense": "pretérito indefinido",
+   "form": "eligió"
+  },
+  {
+   "infinitive": "elegir",
+   "tense": "pretérito indefinido",
+   "form": "eligieron"
+  },
+  {
+   "infinitive": "leer",
+   "tense": "pretérito indefinido",
+   "form": "leyó"
+  },
+  {
+   "infinitive": "leer",
+   "tense": "pretérito indefinido",
+   "form": "leyeron"
+  },
+  {
+   "infinitive": "caer",
+   "tense": "pretérito indefinido",
+   "form": "cayó"
+  },
+  {
+   "infinitive": "caer",
+   "tense": "pretérito indefinido",
+   "form": "cayeron"
+  },
+  {
+   "infinitive": "creer",
+   "tense": "pretérito indefinido",
+   "form": "creyó"
+  },
+  {
+   "infinitive": "creer",
+   "tense": "pretérito indefinido",
+   "form": "creyeron"
+  },
+  {
+   "infinitive": "oír",
+   "tense": "pretérito indefinido",
+   "form": "oyó"
+  },
+  {
+   "infinitive": "oír",
+   "tense": "pretérito indefinido",
+   "form": "oyeron"
+  },
+  {
+   "infinitive": "construir",
+   "tense": "pretérito indefinido",
+   "form": "construyó"
+  },
+  {
+   "infinitive": "construir",
+   "tense": "pretérito indefinido",
+   "form": "construyeron"
+  },
+  {
+   "infinitive": "destruir",
+   "tense": "pretérito indefinido",
+   "form": "destruyó"
+  },
+  {
+   "infinitive": "destruir",
+   "tense": "pretérito indefinido",
+   "form": "destruyeron"
+  },
+  {
+   "infinitive": "huir",
+   "tense": "pretérito indefinido",
+   "form": "huyó"
+  },
+  {
+   "infinitive": "huir",
+   "tense": "pretérito indefinido",
+   "form": "huyeron"
+  },
+  {
+   "infinitive": "incluir",
+   "tense": "pretérito indefinido",
+   "form": "incluyó"
+  },
+  {
+   "infinitive": "incluir",
+   "tense": "pretérito indefinido",
+   "form": "incluyeron"
+  },
+  {
+   "infinitive": "buscar",
+   "tense": "pretérito indefinido",
+   "form": "busqué"
+  },
+  {
+   "infinitive": "llegar",
+   "tense": "pretérito indefinido",
+   "form": "llegué"
+  },
+  {
+   "infinitive": "empezar",
+   "tense": "pretérito indefinido",
+   "form": "empecé"
+  },
+  {
+   "infinitive": "comenzar",
+   "tense": "pretérito indefinido",
+   "form": "comencé"
+  },
+  {
+   "infinitive": "sacar",
+   "tense": "pretérito indefinido",
+   "form": "saqué"
+  },
+  {
+   "infinitive": "pagar",
+   "tense": "pretérito indefinido",
+   "form": "pagué"
+  },
+  {
+   "infinitive": "jugar",
+   "tense": "pretérito indefinido",
+   "form": "jugué"
+  },
+  {
+   "infinitive": "tocar",
+   "tense": "pretérito indefinido",
+   "form": "toqué"
+  },
+  {
+   "infinitive": "almorzar",
+   "tense": "pretérito indefinido",
+   "form": "almorcé"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito imperfecto",
+   "form": "era"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito imperfecto",
+   "form": "eras"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito imperfecto",
+   "form": "era"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito imperfecto",
+   "form": "éramos"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito imperfecto",
+   "form": "erais"
+  },
+  {
+   "infinitive": "ser",
+   "tense": "pretérito imperfecto",
+   "form": "eran"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito imperfecto",
+   "form": "iba"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito imperfecto",
+   "form": "ibas"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito imperfecto",
+   "form": "iba"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito imperfecto",
+   "form": "íbamos"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito imperfecto",
+   "form": "ibais"
+  },
+  {
+   "infinitive": "ir",
+   "tense": "pretérito imperfecto",
+   "form": "iban"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito imperfecto",
+   "form": "veía"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito imperfecto",
+   "form": "veías"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito imperfecto",
+   "form": "veía"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito imperfecto",
+   "form": "veíamos"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito imperfecto",
+   "form": "veíais"
+  },
+  {
+   "infinitive": "ver",
+   "tense": "pretérito imperfecto",
+   "form": "veían"
+  }
+ ],
+ "participles": {
+  "verbs": [
+   "abrir",
+   "cubrir",
+   "descubrir",
+   "decir",
+   "escribir",
+   "describir",
+   "hacer",
+   "deshacer",
+   "satisfacer",
+   "poner",
+   "componer",
+   "romper",
+   "ver",
+   "prever",
+   "volver",
+   "devolver",
+   "resolver",
+   "morir",
+   "leer",
+   "traer",
+   "creer",
+   "oír",
+   "caer",
+   "reír"
+  ],
+  "tenses": [
+   "pretérito perfecto",
+   "pretérito pluscuamperfecto"
+  ],
+  "minForms": 2
+ }
+}

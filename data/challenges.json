@@ -1,0 +1,41 @@
+[
+ {
+  "id": "past",
+  "title": "Past tenses",
+  "type": "cloze",
+  "file": "past.json",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple"
+  ],
+  "description": "Indefinido, imperfecto, perfecto, pluscuamperfecto, incl. every irregular form"
+ },
+ {
+  "id": "books",
+  "title": "Books: past tenses",
+  "type": "cloze",
+  "file": "books.json",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple"
+  ],
+  "description": "Past tenses in the worlds of Dune and Cien años de soledad"
+ },
+ {
+  "id": "vocab",
+  "title": "Books: words",
+  "type": "vocab",
+  "file": "vocab.json",
+  "description": "Vocabulary from Dune and Cien años de soledad"
+ }
+]

@@ -1,275 +1,156 @@
-(() => {
-  'use strict';
-  const SETS = { everyday: window.SENTENCES || [], books: window.BOOK_SENTENCES || [], words: window.VOCAB || [] };
-  const ALL = [...SETS.everyday, ...SETS.books, ...SETS.words];
-  const isV = i => !!i && i.es !== undefined;
-  const BY_ID = Object.fromEntries(ALL.map(i => [i.id, i]));
-  let ITEMS = SETS.everyday;
-  const $ = id => document.getElementById(id);
-  const el = { source: $('source'), remaining: $('remaining'), sentence: $('sentence'),
-    wrap: $('options-wrap'), options: $('options'), feedback: $('feedback'), verdict: $('verdict'),
-    explanation: $('explanation'), english: $('english'), hint: $('hint'), prompt: $('prompt'), glossary: $('glossary'), action: $('action'), card: $('card'),
-    streak: $('stat-streak'), due: $('stat-due') };
+import { BLANK, normalize } from './types.js';
+import { review, pickNext, nextDue, isDue, isSeen, isMastered, formatWait, RECENT } from './srs.js';
+import { createStore } from './store.js';
 
-  // ---- persistence -------------------------------------------------------
-  // items[id] = { box, seen, right, wrong, due (ms), last (ms), lastWrong (ms) }
-  const KEY = 'pasado.v1';
-  const MIN = 60e3, DAY = 864e5;
-  const INTERVALS = [10 * MIN, 1 * DAY, 3 * DAY, 7 * DAY, 16 * DAY, 35 * DAY]; // by box 0..5
-  let store = { items: {}, streak: 0, right: 0, total: 0, set: 'everyday', tense: {}, mix: {}, log: [] };
-  try { Object.assign(store, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
-  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-  const rec = id => store.items[id] || (store.items[id] = { box: 0, seen: 0, right: 0, wrong: 0, due: 0 });
-  for (const r of Object.values(store.items)) if (r.seen && !r.due) r.due = Date.now(); // migrate v1 records
+const $ = id => document.getElementById(id);
+const el = Object.fromEntries(['challenge', 'due-btn', 'card', 'source', 'tag', 'sentence', 'context', 'feedback', 'verdict', 'note',
+  'english', 'glossary', 'options-wrap', 'prompt', 'options', 'action', 'sheet', 'sheet-body', 'sheet-close'].map(id => [id, $(id)]));
+const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
 
-  // ---- scheduler ---------------------------------------------------------
-  const recent = [];     // ids shown lately (avoid immediate repeats)
-  const retry = [];      // {id, wait} missed this session: come back after a few cards
-  const isNew = i => !(store.items[i.id] && store.items[i.id].seen);
-  const dueList = (items, now) => items.filter(i => !isNew(i) && store.items[i.id].due <= now)
-    .sort((a, b) => store.items[a.id].due - store.items[b.id].due);
+const store = createStore(window.localStorage);
+const recs = store.data.items;
+let challenges = [];           // [{id, title, items:[normalized]}]
+let current, item, phase, selected, shuffled;
+const recent = [];
 
-  function pickNext() {
-    const now = Date.now();
-    for (const r of retry) r.wait--;
-    const ri = retry.findIndex(r => r.wait <= 0);
-    if (ri >= 0) return BY_ID[retry.splice(ri, 1)[0].id];
-    const due = dueList(ITEMS, now), dueFresh = due.filter(i => !recent.includes(i.id));
-    const fresh = ITEMS.filter(i => isNew(i));
-    if (dueFresh.length && (!fresh.length || Math.random() < 0.75)) return dueFresh[0];
-    if (fresh.length) return fresh[Math.random() * fresh.length | 0];
-    if (due.length) return due[0];
-    return null; // caught up
-  }
-  function practiceAnyway() { // weakest items first, ignoring due dates
-    const pool = ITEMS.filter(i => !recent.includes(i.id));
-    const w = pool.map(i => 6 - store.items[i.id].box);
-    let x = Math.random() * w.reduce((a, b) => a + b, 0);
-    for (let k = 0; k < pool.length; k++) { x -= w[k]; if (x <= 0) return pool[k]; }
-    return pool[0];
-  }
-  const fmtIn = ms => ms < 90 * MIN ? Math.max(1, Math.round(ms / MIN)) + ' min' : ms < 36 * 60 * MIN ? Math.round(ms / 60 / MIN) + ' h' : Math.round(ms / DAY) + ' days';
+// ---- loading ---------------------------------------------------------------
+async function load() {
+  const manifest = await (await fetch('data/challenges.json')).json();
+  challenges = await Promise.all(manifest.map(async c => {
+    const raw = await (await fetch('data/' + c.file)).json();
+    return { id: c.id, title: c.title, items: raw.map(r => normalize(c.type, r)) };
+  }));
+  for (const c of challenges) el.challenge.append(new Option(c.title, c.id));
+  select(challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id);
+}
 
-  // ---- state machine -----------------------------------------------------
-  let cur = null, phase = 'ask', selected = new Set(), opts = [];
-  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const keyOf = o => o.form + '|' + o.tense;
+function select(id) {
+  current = challenges.find(c => c.id === id);
+  store.data.challenge = id; store.save();
+  el.challenge.value = id;
+  recent.length = 0;
+  ask();
+}
 
-  function renderSentence(fill) {
-    el.sentence.textContent = '';
-    if (isV(cur)) {
-      el.sentence.className = 'sentence word';
-      el.sentence.textContent = cur.es + (fill ? ' = ' + fill : '');
-      if (fill) el.sentence.classList.add('revealed');
-      return;
-    }
+// ---- one card: ask -> choose -> graded -------------------------------------
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+function renderDue() { el['due-btn'].textContent = current.items.filter(i => isDue(recs[i.id], Date.now())).length + ' due'; }
+
+function renderText(solved) {
+  const s = el.sentence;
+  s.textContent = '';
+  if (!item.text.includes(BLANK)) { s.className = 'sentence word'; s.textContent = item.text + (solved ? ' = ' + item.answer : ''); return; }
+  s.className = 'sentence';
+  const [a, b] = item.text.split(BLANK);
+  s.append(a, make('span', 'gap' + (solved ? ' filled' : ''), solved ? item.answer : '(' + item.cue + ')'), b);
+}
+
+function ask() {
+  phase = 'ask'; selected = new Set(); renderDue();
+  item = pickNext(current.items, recs, recent, Date.now());
+  el['options-wrap'].hidden = true; el.feedback.hidden = true; el.card.scrollTop = 0;
+  if (!item) {
+    phase = 'idle';
+    const t = nextDue(current.items, recs);
+    el.source.textContent = 'all caught up'; el.tag.textContent = ''; el.context.hidden = true;
     el.sentence.className = 'sentence';
-    const [a, b = ''] = cur.text.split('___');
-    const gap = document.createElement('span');
-    gap.className = 'gap' + (fill ? ' filled' : ' verb');
-    gap.textContent = fill || '(' + cur.infinitive + ')';
-    el.sentence.append(a, gap, b);
+    el.sentence.textContent = 'Nothing due here. Next review in ' + (t ? formatWait(t - Date.now()) : '—') + '.';
+    el.action.textContent = 'Nothing due'; el.action.disabled = true;
+    return;
   }
-  function renderStats() {
-    el.streak.textContent = '🔥 ' + store.streak;
-    el.due.textContent = dueList(ALL, Date.now()).length + ' due';
+  shuffled = shuffle([...item.options]);
+  el.source.textContent = item.source; el.tag.textContent = item.tag;
+  el.context.hidden = !item.context; el.context.textContent = item.context;
+  renderText(false);
+  el.action.textContent = 'I know the answer'; el.action.disabled = false;
+}
+
+function choose() {
+  phase = 'choose';
+  el.prompt.textContent = item.multi ? 'Select all correct options' : 'Pick one';
+  el.options.textContent = '';
+  shuffled.forEach((o, i) => {
+    const b = make('button', 'opt'); b.type = 'button'; b.dataset.i = i; b.setAttribute('aria-pressed', 'false');
+    const text = make('span'); text.append(make('span', 'form', o.text), make('span', 'label', o.label));
+    b.append(make('span', 'box', '✓'), text);
+    b.onclick = () => toggle(i, b);
+    el.options.append(make('li')); el.options.lastChild.append(b);
+  });
+  el['options-wrap'].hidden = false;
+  el.action.textContent = 'Check'; el.action.disabled = true;
+  el['options-wrap'].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+
+function toggle(i, button) {
+  if (phase !== 'choose') return;
+  if (!item.multi) { selected.clear(); el.options.querySelectorAll('.opt').forEach(b => { b.classList.remove('sel'); b.setAttribute('aria-pressed', 'false'); }); }
+  selected.has(i) ? selected.delete(i) : selected.add(i);
+  button.classList.toggle('sel', selected.has(i)); button.setAttribute('aria-pressed', String(selected.has(i)));
+  el.action.disabled = selected.size === 0;
+}
+
+function grade() {
+  phase = 'graded';
+  const ok = shuffled.every((o, i) => o.correct === selected.has(i));
+  el.options.querySelectorAll('.opt').forEach((b, i) => {
+    const o = shuffled[i], picked = selected.has(i), box = b.querySelector('.box');
+    b.disabled = true; b.classList.remove('sel');
+    if (o.correct) { b.classList.add(picked ? 'ok' : 'miss'); if (!picked) box.textContent = '!'; }
+    else if (picked) { b.classList.add('bad'); box.textContent = '✕'; }
+  });
+  recs[item.id] = review(recs[item.id], ok, Date.now()); store.save();
+  recent.push(item.id); if (recent.length > RECENT) recent.shift();
+  renderText(true); renderDue();
+  const r = recs[item.id];
+  el.verdict.className = 'verdict ' + (ok ? 'ok' : 'bad');
+  el.verdict.textContent = (ok ? 'Correct' : 'Not quite') + ' · next review ' + (ok ? 'in ' + formatWait(r.due - Date.now()) : 'soon');
+  el.note.textContent = item.note; el.note.hidden = !item.note;
+  el.english.textContent = item.english;
+  el.glossary.textContent = '';
+  const g = Object.entries(item.glossary);
+  for (const [w, m] of g) { const d = make('div'); d.append(make('dt', '', w), make('dd', '', '– ' + m)); el.glossary.append(d); }
+  el.glossary.hidden = !g.length;
+  el.feedback.hidden = false; el.card.scrollTo({ top: 0, behavior: 'smooth' });
+  el.action.textContent = 'Next';
+}
+
+el.action.onclick = () => { if (phase === 'ask') choose(); else if (phase === 'choose') grade(); else if (phase === 'graded') ask(); };
+el.challenge.onchange = () => select(el.challenge.value);
+
+// ---- progress sheet --------------------------------------------------------
+const row = (a, b) => { const d = make('div', 'row'); d.append(make('span', '', a), make('small', '', b)); return d; };
+
+function openSheet() {
+  const body = el['sheet-body'], now = Date.now();
+  body.textContent = '';
+  body.append(make('h3', '', 'Challenges'));
+  const all = challenges.flatMap(c => c.items);
+  for (const c of challenges) {
+    const seen = c.items.filter(i => isSeen(recs[i.id])).length;
+    body.append(row(c.title, `${seen}/${c.items.length} seen · ${c.items.filter(i => isDue(recs[i.id], now)).length} due · ${c.items.filter(i => isMastered(recs[i.id])).length} mastered`));
   }
+  const total = Object.values(recs).reduce((n, r) => n + r.seen, 0), right = Object.values(recs).reduce((n, r) => n + r.right, 0);
+  body.append(row('Accuracy', total ? Math.round(100 * right / total) + '% of ' + total + ' answers' : '–'));
 
-  function showAsk(forcePractice) {
-    phase = 'ask'; selected = new Set();
-    cur = forcePractice ? practiceAnyway() : pickNext();
-    renderStats();
-    el.wrap.hidden = true; el.feedback.hidden = true; el.card.scrollTop = 0;
-    if (!cur) { // nothing due, nothing new
-      phase = 'idle';
-      const nexts = ITEMS.map(i => store.items[i.id] && store.items[i.id].due).filter(Boolean);
-      const wait = nexts.length ? Math.max(0, Math.min(...nexts) - Date.now()) : 0;
-      el.source.textContent = 'all caught up'; el.remaining.textContent = ''; el.hint.hidden = true; el.sentence.className = 'sentence';
-      el.sentence.textContent = '🎉 Nothing due in this set. Next review in ' + fmtIn(wait) + '.';
-      el.action.textContent = 'Practice anyway'; el.action.disabled = false;
-      return;
-    }
-    const r = store.items[cur.id], tag = r && r.seen ? (r.due <= Date.now() && r.wrong ? ' · review' : '') : ' · new';
-    if (isV(cur)) {
-      opts = shuffle([{ form: cur.en, tense: '', correct: true }, ...cur.distractors.slice(0, 3).map(d => ({ form: d, tense: '', correct: false }))]);
-      el.source.textContent = cur.book + tag; el.remaining.textContent = cur.pos;
-      el.hint.textContent = cur.example; el.hint.className = 'example'; el.hint.hidden = false;
-      el.prompt.textContent = 'What does it mean?';
-    } else {
-      opts = shuffle([...cur.answers.map(o => ({ ...o, correct: true })), ...cur.distractors.map(o => ({ ...o, correct: false }))]);
-      el.source.textContent = cur.source + tag; el.remaining.textContent = '';
-      el.hint.hidden = true; el.prompt.innerHTML = 'Select <b>all</b> correct options';
-    }
-    renderSentence();
-    el.action.textContent = 'I know the answer'; el.action.disabled = false;
+  body.append(make('h3', '', 'Mistakes to review'));
+  const wrong = all.filter(i => recs[i.id] && recs[i.id].wrong).sort((a, b) => recs[b.id].lastWrong - recs[a.id].lastWrong).slice(0, 25);
+  if (!wrong.length) body.append(row('No mistakes recorded yet', ''));
+  for (const i of wrong) {
+    const d = make('div', 'mistake'), p = make('div'), r = recs[i.id], ans = make('span', 'ans', i.answer);
+    if (i.text.includes(BLANK)) { const [a, b] = i.text.split(BLANK); p.append(a, ans, b); } else p.append(i.text + ' = ', ans);
+    d.append(p, make('small', '', `${i.source} · missed ${r.wrong}× · next review ${r.due <= now ? 'now' : 'in ' + formatWait(r.due - now)}`));
+    body.append(d);
   }
+  const reset = make('button', 'btn', 'Reset all progress'); reset.type = 'button'; reset.id = 'reset';
+  reset.onclick = () => { if (confirm('Erase all progress and mistakes?')) { store.reset(); location.reload(); } };
+  body.append(reset);
+  el.sheet.hidden = false;
+}
+const closeSheet = () => { el.sheet.hidden = true; renderDue(); };
+el['due-btn'].onclick = openSheet; el['sheet-close'].onclick = closeSheet;
+el.sheet.onclick = e => { if (e.target === el.sheet) closeSheet(); };
 
-  function showChoose() {
-    phase = 'choose';
-    el.options.textContent = '';
-    opts.forEach(o => {
-      const li = document.createElement('li'), b = document.createElement('button');
-      b.type = 'button'; b.className = 'opt'; b.setAttribute('aria-pressed', 'false');
-      b.innerHTML = '<span class="box">✓</span><span><span class="form"></span><span class="tense"></span></span>';
-      b.querySelector('.form').textContent = o.form;
-      b.querySelector('.tense').textContent = o.tense;
-      b.onclick = () => toggle(b, o);
-      li.append(b); el.options.append(li);
-    });
-    el.wrap.hidden = false;
-    el.action.textContent = 'Check'; el.action.disabled = true;
-    el.wrap.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  }
-
-  function toggle(b, o) {
-    if (phase !== 'choose') return;
-    const k = keyOf(o);
-    if (isV(cur)) { selected.clear(); el.options.querySelectorAll('.opt').forEach(x => { x.classList.remove('sel'); x.setAttribute('aria-pressed', 'false'); }); selected.add(k); }
-    else selected.has(k) ? selected.delete(k) : selected.add(k);
-    b.classList.toggle('sel', selected.has(k));
-    b.setAttribute('aria-pressed', selected.has(k));
-    el.action.disabled = selected.size === 0;
-  }
-
-  function record(ok) {
-    const now = Date.now(), r = rec(cur.id);
-    r.seen++; r.last = now; store.total++;
-    const tk = isV(cur) ? 'vocabulary' : cur.answers[0].tense, t = store.tense[tk] || (store.tense[tk] = { right: 0, total: 0 });
-    t.total++;
-    if (ok) {
-      store.right++; store.streak++; r.right++; t.right++;
-      r.box = Math.min(5, r.box + 1);
-    } else {
-      store.streak = 0; r.wrong++; r.lastWrong = now;
-      r.box = Math.max(0, r.box - 2);
-      if (!retry.some(x => x.id === cur.id)) retry.push({ id: cur.id, wait: 4 });
-      // which confusions did the learner make?
-      if (!isV(cur)) for (const o of opts) if (!o.correct && selected.has(keyOf(o))) {
-        const k = o.tense === tk ? tk + ' · wrong person/form' : tk + ' → ' + o.tense;
-        store.mix[k] = (store.mix[k] || 0) + 1;
-      }
-      if (!isV(cur)) for (const o of opts) if (o.correct && !selected.has(keyOf(o))) {
-        const k = tk + ' · missed option';
-        store.mix[k] = (store.mix[k] || 0) + 1;
-      }
-    }
-    r.due = now + (ok ? INTERVALS[r.box] : INTERVALS[0]);
-    store.log.push({ id: cur.id, t: now, ok, sel: [...selected] });
-    if (store.log.length > 300) store.log.splice(0, store.log.length - 300);
-    recent.push(cur.id); if (recent.length > 12) recent.shift();
-    save();
-  }
-
-  function grade() {
-    phase = 'graded';
-    const ok = opts.every(o => o.correct === selected.has(keyOf(o)));
-    [...el.options.querySelectorAll('.opt')].forEach((b, i) => {
-      const o = opts[i], sel = selected.has(keyOf(o));
-      b.disabled = true; b.classList.remove('sel');
-      if (o.correct && sel) b.classList.add('ok');
-      else if (o.correct) { b.classList.add('miss'); b.querySelector('.box').textContent = '!'; }
-      else if (sel) { b.classList.add('bad'); b.querySelector('.box').textContent = '✕'; }
-    });
-    renderSentence(isV(cur) ? cur.en : cur.answers.map(a => a.form).join(' / '));
-    record(ok); renderStats();
-    const missed = opts.filter(o => o.correct && !selected.has(keyOf(o))).length;
-    const extra = opts.filter(o => !o.correct && selected.has(keyOf(o))).length;
-    el.verdict.className = 'verdict ' + (ok ? 'ok' : 'bad');
-    const r = store.items[cur.id];
-    el.verdict.textContent = (ok ? 'Correct!' :
-      isV(cur) ? 'Not quite' :
-      missed && !extra ? 'Almost – you missed ' + (cur.answers.length > 1 ? 'a correct option' : 'the answer') :
-      extra && !missed ? 'Not quite – that option doesn’t fit' : 'Not quite') +
-      ' · next review ' + (ok ? 'in ' + fmtIn(r.due - Date.now()) : 'soon');
-    el.explanation.textContent = isV(cur) ? '' : cur.explanation;
-    el.english.textContent = isV(cur) ? cur.example_en : cur.english;
-    el.glossary.textContent = '';
-    const g = isV(cur) ? [] : Object.entries(cur.glossary || {});
-    g.forEach(([w, m]) => { const d = document.createElement('div'), t = document.createElement('dt'), n = document.createElement('dd'); t.textContent = w; n.textContent = '– ' + m; d.append(t, n); el.glossary.append(d); });
-    el.glossary.hidden = !g.length;
-    el.feedback.hidden = false;
-    el.action.textContent = 'Next';
-    el.card.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
-  el.action.onclick = () => {
-    if (phase === 'ask') showChoose();
-    else if (phase === 'choose') grade();
-    else if (phase === 'idle') showAsk(true);
-    else showAsk();
-  };
-
-  // ---- sets --------------------------------------------------------------
-  function useSet(name) {
-    if (!SETS[name] || !SETS[name].length) name = 'everyday';
-    store.set = name; ITEMS = SETS[name]; retry.length = 0; recent.length = 0; save();
-    $('set-everyday').setAttribute('aria-selected', name === 'everyday');
-    $('set-books').setAttribute('aria-selected', name === 'books');
-    $('set-words').setAttribute('aria-selected', name === 'words');
-    if (!ITEMS.length) { el.sentence.textContent = 'No sentences loaded.'; el.action.disabled = true; return; }
-    showAsk();
-  }
-  $('set-everyday').onclick = () => useSet('everyday');
-  $('set-books').onclick = () => useSet('books');
-  $('set-words').onclick = () => useSet('words');
-
-  // ---- progress sheet ----------------------------------------------------
-  const sheet = $('sheet'), body = $('sheet-body');
-  const h3 = t => { const e = document.createElement('h3'); e.textContent = t; return e; };
-  const row = (a, b) => { const d = document.createElement('div'); d.className = 'row'; const x = document.createElement('span'), y = document.createElement('small'); x.textContent = a; y.textContent = b; d.append(x, y); return d; };
-  const btn = (t, f, cls) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn ' + (cls || ''); b.textContent = t; b.onclick = f; return b; };
-
-  function openSheet() {
-    body.textContent = '';
-    const now = Date.now(), seen = ALL.filter(i => !isNew(i));
-    const tiles = document.createElement('div'); tiles.className = 'tiles';
-    [[seen.length + '/' + ALL.length, 'seen'], [dueList(ALL, now).length, 'due now'],
-     [seen.filter(i => store.items[i.id].box >= 4).length, 'mastered'],
-     [store.total ? Math.round(100 * store.right / store.total) + '%' : '–', 'accuracy'],
-     [store.total, 'answers'], [store.streak, 'streak']].forEach(([v, l]) => {
-      const t = document.createElement('div'); t.className = 'tile'; const b = document.createElement('b'), s = document.createElement('span');
-      b.textContent = v; s.textContent = l; t.append(b, s); tiles.append(t); });
-    body.append(tiles);
-
-    body.append(h3('By tense'));
-    const tenses = Object.entries(store.tense).sort((a, b) => a[0].localeCompare(b[0]));
-    if (!tenses.length) body.append(row('No answers yet', ''));
-    tenses.forEach(([k, v]) => body.append(row(k.replace('pretérito ', ''), Math.round(100 * v.right / v.total) + '% of ' + v.total)));
-
-    const mix = Object.entries(store.mix).sort((a, b) => b[1] - a[1]).slice(0, 6);
-    if (mix.length) { body.append(h3('Common mix-ups (answer → what you picked)')); mix.forEach(([k, n]) => body.append(row(k.replace(/pretérito /g, ''), n + '×'))); }
-
-    body.append(h3('Mistakes to review'));
-    const wrong = ALL.filter(i => store.items[i.id] && store.items[i.id].wrong)
-      .sort((a, b) => (store.items[b.id].lastWrong || 0) - (store.items[a.id].lastWrong || 0)).slice(0, 25);
-    if (!wrong.length) body.append(row('No mistakes recorded yet', ''));
-    wrong.forEach(i => {
-      const r = store.items[i.id], d = document.createElement('div'); d.className = 'mistake';
-      const p = document.createElement('div'), s = document.createElement('small');
-      const ans = document.createElement('span'); ans.className = 'ans';
-      if (isV(i)) { ans.textContent = i.en; p.append(i.es + ' = ', ans); }
-      else { const [a, b = ''] = i.text.split('___'); ans.textContent = i.answers.map(x => x.form).join(' / '); p.append(a, ans, b); }
-      s.textContent = (isV(i) ? 'word · ' + i.book : i.answers[0].tense.replace('pretérito ', '')) + ' · missed ' + r.wrong + '× · next review ' + (r.due <= now ? 'now' : 'in ' + fmtIn(r.due - now));
-      d.append(p, s); body.append(d);
-    });
-
-    body.append(h3('Backup'));
-    const ta = document.createElement('textarea'); ta.placeholder = 'Paste a backup here to import';
-    const btns = document.createElement('div'); btns.className = 'btns';
-    btns.append(
-      btn('Copy backup', async () => { const j = JSON.stringify(store); ta.value = j; try { await navigator.clipboard.writeText(j); } catch (e) { ta.select(); } }),
-      btn('Import', () => { try { const o = JSON.parse(ta.value); if (!o.items) throw 0; store = Object.assign(store, o); save(); closeSheet(); useSet(store.set); } catch (e) { alert('That doesn’t look like a Pasado backup.'); } }),
-      btn('Reset progress', () => { if (confirm('Erase all progress and mistakes?')) { try { localStorage.removeItem(KEY); } catch (e) {} location.reload(); } }, 'danger'));
-    body.append(ta, btns);
-    sheet.hidden = false;
-  }
-  function closeSheet() { sheet.hidden = true; renderStats(); }
-  $('stats-btn').onclick = openSheet;
-  $('sheet-close').onclick = closeSheet;
-  sheet.onclick = e => { if (e.target === sheet) closeSheet(); };
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) renderStats(); });
-
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
-  useSet(store.set);
-})();
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+load();

@@ -19,44 +19,37 @@
 <body>
 <div id="app">
   <header class="top">
-    <div class="brand">Pasado</div>
-    <div class="seg" role="tablist" aria-label="Question set"><button id="set-everyday" role="tab" type="button">Everyday</button><button id="set-books" title="Dune &amp; Cien años de soledad" role="tab" type="button">Books</button><button id="set-words" role="tab" type="button">Words</button></div>
-    <button id="stats-btn" class="stats" type="button" aria-label="Progress and mistakes">
-      <span id="stat-streak">🔥 0</span><span id="stat-due">0 due</span>
-    </button>
+    <select id="challenge" aria-label="Challenge"></select>
+    <button id="due-btn" class="due" type="button" aria-label="Progress and mistakes">0 due</button>
   </header>
 
-  <main id="card" class="card" aria-live="polite">
-    <div class="meta"><span id="source" class="chip"></span><span id="remaining" class="dim"></span></div>
+  <main id="card" class="card">
+    <div class="meta"><span id="source" class="chip"></span><span id="tag" class="dim"></span></div>
     <p id="sentence" class="sentence"></p>
-    <p id="hint" class="hint" hidden></p>
+    <p id="context" class="context" hidden></p>
 
     <section id="feedback" class="feedback" hidden>
       <div id="verdict" class="verdict"></div>
-      <p id="explanation" class="explanation"></p>
+      <p id="note" class="note"></p>
       <p id="english" class="english"></p>
       <dl id="glossary" class="glossary" hidden></dl>
     </section>
-    <section id="options-wrap" hidden>
-      <p class="prompt" id="prompt">Select <b>all</b> correct options</p>
-      <ul id="options" class="options" role="group" aria-label="Opciones"></ul>
-    </section>
 
+    <section id="options-wrap" hidden>
+      <p id="prompt" class="prompt"></p>
+      <ul id="options" class="options"></ul>
+    </section>
   </main>
 
-  <footer class="actions">
-    <button id="action" class="primary" type="button"></button>
-  </footer>
+  <footer class="actions"><button id="action" class="primary" type="button"></button></footer>
 </div>
+
 <div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Progress">
   <div class="sheet-inner">
     <div class="sheet-head"><b>Progress</b><button id="sheet-close" type="button" class="link">Done</button></div>
     <div id="sheet-body"></div>
   </div>
 </div>
-<script src="data/sentences.js"></script>
-<script src="data/books.js"></script>
-<script src="data/vocab.js"></script>
-<script src="src/app.js"></script>
+<script type="module" src="src/app.js"></script>
 </body>
 </html>

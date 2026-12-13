@@ -315,7 +315,7 @@
    },
    {
     "form": "pondré",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Ayer' marks a completed action → indefinido.",
@@ -387,7 +387,7 @@
    },
    {
     "form": "celebrará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'El domingo pasado' is a specific finished time → indefinido.",
@@ -860,7 +860,7 @@
    },
    {
     "form": "reciclaré",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Siempre' shows a habit in the past → imperfecto.",
@@ -896,7 +896,7 @@
    },
    {
     "form": "asomarán",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Todos los días' signals a repeated past habit → imperfecto.",
@@ -1142,7 +1142,7 @@
    },
    {
     "form": "estará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "estaban",
@@ -1402,7 +1402,7 @@
    },
    {
     "form": "desperdiciarán",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'En aquellos tiempos' with a habitual situation → imperfecto.",
@@ -1474,7 +1474,7 @@
    },
    {
     "form": "sentirá",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Cada vez que' + 'aquellos días' = repeated past → imperfecto.",
@@ -1510,7 +1510,7 @@
    },
    {
     "form": "duraré",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Cuando era niño' and 'cada día' → habitual past → imperfecto.",
@@ -1869,11 +1869,11 @@
    },
    {
     "form": "veré",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "vería",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Desde que llegué' with a period that continues to now → perfecto.",
@@ -1905,7 +1905,7 @@
    },
    {
     "form": "será",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Este año' is an unfinished period → perfecto.",
@@ -2037,7 +2037,7 @@
    },
    {
     "form": "pondremos",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Ya' with a result relevant now ('podemos despegar') → perfecto.",
@@ -2139,7 +2139,7 @@
    },
    {
     "form": "cerrarían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando llegamos': an action completed before another past one → pluscuamperfecto.",
@@ -2175,7 +2175,7 @@
    },
    {
     "form": "huiría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Antes de que... ya' places the escape before another past event → pluscuamperfecto.",
@@ -2212,7 +2212,7 @@
    },
    {
     "form": "sacaría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando': earlier past action → pluscuamperfecto.",
@@ -2285,7 +2285,7 @@
    },
    {
     "form": "rodearían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando recibió': earlier past action → pluscuamperfecto.",
@@ -2322,7 +2322,7 @@
    },
    {
     "form": "beberían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya... cuando encontraron': earlier past action → pluscuamperfecto.",
@@ -2357,7 +2357,7 @@
    },
    {
     "form": "volvería",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando recibí' → action completed before another past one → pluscuamperfecto.",
@@ -2392,7 +2392,7 @@
    },
    {
     "form": "pondría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando llegamos' → earlier past action → pluscuamperfecto.",
@@ -2428,7 +2428,7 @@
    },
    {
     "form": "desaparecería",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando despertó' → pluscuamperfecto.",
@@ -2464,7 +2464,7 @@
    },
    {
     "form": "romperían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando empezó' → earlier past action → pluscuamperfecto.",
@@ -2501,7 +2501,7 @@
    },
    {
     "form": "escribiría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + 'cuando partimos' → earlier past action → pluscuamperfecto.",
@@ -2578,7 +2578,7 @@
    },
    {
     "form": "regará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Cuando yo era niña' and 'siempre' → habitual past → imperfecto.",
@@ -2614,7 +2614,7 @@
    },
    {
     "form": "terminará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Ya' with an action before another past event ('cuando llegamos') → pluscuamperfecto.",
@@ -2622,7 +2622,7 @@
    "cementerio": "cemetery",
    "funeral": "funeral"
   },
-  "id": 1075
+  "id": 1074
  },
  {
   "source": "Cien años de soledad",
@@ -2658,7 +2658,7 @@
    "techo de zinc": "zinc roof",
    "casa grande": "big family house"
   },
-  "id": 1076
+  "id": 1075
  },
  {
   "source": "Cien años de soledad",
@@ -2695,7 +2695,7 @@
    "hamaca": "hammock",
    "soldados": "soldiers"
   },
-  "id": 1077
+  "id": 1076
  },
  {
   "source": "Cien años de soledad",
@@ -2723,7 +2723,7 @@
    },
    {
     "form": "vendería",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Antes de que empezara' + 'ya' → earlier past action → pluscuamperfecto.",
@@ -2731,7 +2731,7 @@
    "guerra civil": "civil war",
    "tierras": "land"
   },
-  "id": 1078
+  "id": 1077
  },
  {
   "source": "Cien años de soledad",
@@ -2763,7 +2763,7 @@
    "pergaminos": "parchments",
    "antiguos": "ancient"
   },
-  "id": 1079
+  "id": 1078
  },
  {
   "source": "Cien años de soledad",
@@ -2799,7 +2799,7 @@
    "compañía bananera": "banana company",
    "plantaciones": "plantations"
   },
-  "id": 1080
+  "id": 1079
  },
  {
   "source": "Cien años de soledad",
@@ -2835,7 +2835,7 @@
    "plantación de bananos": "banana plantation",
    "polvo": "dust"
   },
-  "id": 1081
+  "id": 1080
  },
  {
   "source": "Cien años de soledad",
@@ -2872,7 +2872,7 @@
    "obreros": "workers",
    "tren": "train"
   },
-  "id": 1082
+  "id": 1081
  },
  {
   "source": "Cien años de soledad",
@@ -2900,7 +2900,7 @@
    },
    {
     "form": "anunciará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "anunciaron",
@@ -2912,7 +2912,7 @@
    "huelga": "strike",
    "costa": "coast"
   },
-  "id": 1083
+  "id": 1082
  },
  {
   "source": "Cien años de soledad",
@@ -2948,7 +2948,7 @@
    "humedad": "dampness",
    "paredes": "walls"
   },
-  "id": 1084
+  "id": 1083
  },
  {
   "source": "Cien años de soledad",
@@ -2984,7 +2984,7 @@
    "puentes": "bridges",
    "de golpe": "suddenly"
   },
-  "id": 1085
+  "id": 1084
  },
  {
   "source": "Cien años de soledad",
@@ -3017,7 +3017,7 @@
    "olvido": "forgetfulness",
    "media familia": "half the family"
   },
-  "id": 1086
+  "id": 1085
  },
  {
   "source": "Cien años de soledad",
@@ -3049,14 +3049,14 @@
    },
    {
     "form": "podrá",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "General ongoing situation, with 'tomaban' → imperfecto.",
   "glossary": {
    "peste": "plague"
   },
-  "id": 1087
+  "id": 1086
  },
  {
   "source": "Cien años de soledad",
@@ -3084,7 +3084,7 @@
    },
    {
     "form": "encontrarán",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "encontraron",
@@ -3096,7 +3096,7 @@
    "mariposa amarilla": "yellow butterfly",
    "suerte": "luck"
   },
-  "id": 1088
+  "id": 1087
  },
  {
   "source": "Cien años de soledad",
@@ -3133,7 +3133,7 @@
    "mariposas amarillas": "yellow butterflies",
    "taller": "workshop"
   },
-  "id": 1089
+  "id": 1088
  },
  {
   "source": "Cien años de soledad",
@@ -3170,7 +3170,7 @@
    "bisabuela": "great-grandmother",
    "sábana": "sheet"
   },
-  "id": 1090
+  "id": 1089
  },
  {
   "source": "Cien años de soledad",
@@ -3206,7 +3206,7 @@
    "globo": "balloon",
    "cielo": "sky"
   },
-  "id": 1091
+  "id": 1090
  },
  {
   "source": "Cien años de soledad",
@@ -3230,14 +3230,14 @@
    },
    {
     "form": "saldrían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Hasta hoy' + 'nunca' → period reaching the present → perfecto.",
   "glossary": {
    "casa grande": "big family house"
   },
-  "id": 1092
+  "id": 1091
  },
  {
   "source": "Cien años de soledad",
@@ -3265,7 +3265,7 @@
    },
    {
     "form": "comerían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + action before 'descubrimos' → pluscuamperfecto.",
@@ -3274,7 +3274,7 @@
    "baúl": "trunk",
    "pergaminos": "parchments"
   },
-  "id": 1093
+  "id": 1092
  },
  {
   "source": "Cien años de soledad",
@@ -3310,7 +3310,7 @@
    "muchacha": "young woman",
    "costa": "coast"
   },
-  "id": 1094
+  "id": 1093
  },
  {
   "source": "Cien años de soledad",
@@ -3347,7 +3347,7 @@
    "vecinos": "neighbours",
    "confundían": "mixed up"
   },
-  "id": 1095
+  "id": 1094
  },
  {
   "source": "Cien años de soledad",
@@ -3379,14 +3379,14 @@
    },
    {
     "form": "guardarán",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Todavía no' → perfecto (first person, to the grandfather).",
   "glossary": {
    "lupa": "magnifying glass"
   },
-  "id": 1096
+  "id": 1095
  },
  {
   "source": "Cien años de soledad",
@@ -3418,7 +3418,7 @@
    },
    {
     "form": "dará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Ayer' → finished event → indefinido.",
@@ -3427,7 +3427,7 @@
    "guerra civil": "civil war",
    "coronel": "colonel"
   },
-  "id": 1097
+  "id": 1096
  },
  {
   "source": "Cien años de soledad",
@@ -3459,7 +3459,7 @@
    },
    {
     "form": "pondría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'De niño' and 'siempre' signal a habitual past → imperfecto.",
@@ -3468,7 +3468,7 @@
    "lengua": "tongue",
    "trozo": "piece"
   },
-  "id": 1098
+  "id": 1097
  },
  {
   "source": "Cien años de soledad",
@@ -3504,7 +3504,7 @@
    "fábrica de hielo": "ice factory",
    "heladas": "frozen"
   },
-  "id": 1099
+  "id": 1098
  },
  {
   "source": "Cien años de soledad",
@@ -3536,7 +3536,7 @@
    "inventos": "inventions",
    "piezas": "parts"
   },
-  "id": 1100
+  "id": 1099
  },
  {
   "source": "Cien años de soledad",
@@ -3564,7 +3564,7 @@
    },
    {
     "form": "convertiría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + earlier than 'entendió' → pluscuamperfecto.",
@@ -3573,7 +3573,7 @@
    "laboratorio": "laboratory",
    "ruinas": "ruins"
   },
-  "id": 1101
+  "id": 1100
  },
  {
   "source": "Cien años de soledad",
@@ -3609,7 +3609,7 @@
    "alquimista": "alchemist",
    "trapo": "rag"
   },
-  "id": 1102
+  "id": 1101
  },
  {
   "source": "Cien años de soledad",
@@ -3645,7 +3645,7 @@
    "fusilaron": "they executed by firing squad",
    "por error": "by mistake"
   },
-  "id": 1103
+  "id": 1102
  },
  {
   "source": "Cien años de soledad",
@@ -3673,14 +3673,14 @@
    },
    {
     "form": "verá",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Nunca' + present result ('siguen hablando') → perfecto.",
   "glossary": {
    "fusilamiento": "execution by firing squad"
   },
-  "id": 1104
+  "id": 1103
  },
  {
   "source": "Cien años de soledad",
@@ -3716,7 +3716,7 @@
    "soldados": "soldiers",
    "atrevía": "dared (atreverse: to dare)"
   },
-  "id": 1105
+  "id": 1104
  },
  {
   "source": "Cien años de soledad",
@@ -3740,14 +3740,14 @@
    },
    {
     "form": "entrarían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "Two consecutive finished events ('cerraron') → indefinido.",
   "glossary": {
    "soldados": "soldiers"
   },
-  "id": 1106
+  "id": 1105
  },
  {
   "source": "Cien años de soledad",
@@ -3784,7 +3784,7 @@
    "retraso": "delay",
    "se pudrieron": "rotted"
   },
-  "id": 1107
+  "id": 1106
  },
  {
   "source": "Cien años de soledad",
@@ -3821,7 +3821,7 @@
    "hamaca": "hammock",
    "abanicaba": "fanned"
   },
-  "id": 1108
+  "id": 1107
  },
  {
   "source": "Cien años de soledad",
@@ -3857,7 +3857,7 @@
    "barro": "mud",
    "descalzos": "barefoot"
   },
-  "id": 1109
+  "id": 1108
  },
  {
   "source": "Cien años de soledad",
@@ -3893,7 +3893,7 @@
    "castañar": "chestnut grove",
    "cura": "priest"
   },
-  "id": 1110
+  "id": 1109
  },
  {
   "source": "Cien años de soledad",
@@ -3921,14 +3921,14 @@
    },
    {
     "form": "florecerá",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Todavía no' + 'este año' → perfecto.",
   "glossary": {
    "jazmín": "jasmine"
   },
-  "id": 1111
+  "id": 1110
  },
  {
   "source": "Cien años de soledad",
@@ -3952,7 +3952,7 @@
    },
    {
     "form": "habrá",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "hay",
@@ -3964,7 +3964,7 @@
    "casa grande": "big family house",
    "humo de leña": "firewood smoke"
   },
-  "id": 1112
+  "id": 1111
  },
  {
   "source": "Cien años de soledad",
@@ -4000,7 +4000,7 @@
    "cenizas": "ashes",
    "cementerio": "cemetery"
   },
-  "id": 1113
+  "id": 1112
  },
  {
   "source": "Cien años de soledad",
@@ -4024,18 +4024,18 @@
    },
    {
     "form": "visitarás",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "visitarías",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Alguna vez' in a question about life experience up to now (tú form) → perfecto.",
   "glossary": {
    "cementerio": "cemetery"
   },
-  "id": 1114
+  "id": 1113
  },
  {
   "source": "Cien años de soledad",
@@ -4072,7 +4072,7 @@
    "memoria": "memory",
    "extranjeros": "foreigners"
   },
-  "id": 1115
+  "id": 1114
  },
  {
   "source": "Cien años de soledad",
@@ -4108,7 +4108,7 @@
    "habitantes": "inhabitants",
    "sombra": "shade"
   },
-  "id": 1116
+  "id": 1115
  },
  {
   "source": "Cien años de soledad",
@@ -4136,7 +4136,7 @@
    },
    {
     "form": "serán",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "Description of how things were in the past → imperfecto.",
@@ -4145,7 +4145,7 @@
    "calurosas": "hot",
    "juventud": "youth"
   },
-  "id": 1117
+  "id": 1116
  },
  {
   "source": "Cien años de soledad",
@@ -4173,14 +4173,14 @@
    },
    {
     "form": "sabrá",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Hasta hoy' → period reaching the present → perfecto.",
   "glossary": {
    "patriarca": "patriarch"
   },
-  "id": 1118
+  "id": 1117
  },
  {
   "source": "Cien años de soledad",
@@ -4216,7 +4216,7 @@
    "calor": "heat",
    "hamaca": "hammock"
   },
-  "id": 1119
+  "id": 1118
  },
  {
   "source": "Cien años de soledad",
@@ -4251,7 +4251,7 @@
   "glossary": {
    "polvo": "dust"
   },
-  "id": 1120
+  "id": 1119
  },
  {
   "source": "Cien años de soledad",
@@ -4279,7 +4279,7 @@
    },
    {
     "form": "borraría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + earlier than 'encontró' → pluscuamperfecto.",
@@ -4287,7 +4287,7 @@
    "humedad": "damp",
    "diario": "diary"
   },
-  "id": 1121
+  "id": 1120
  },
  {
   "source": "Cien años de soledad",
@@ -4319,7 +4319,7 @@
    },
    {
     "form": "sufriría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'De joven' + 'cada primavera' → habitual past → imperfecto.",
@@ -4327,7 +4327,7 @@
    "penas de amor": "heartache (unrequited love)",
    "enviaba": "sent"
   },
-  "id": 1122
+  "id": 1121
  },
  {
   "source": "Cien años de soledad",
@@ -4355,14 +4355,14 @@
    },
    {
     "form": "llegará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "'Todavía no' (now) → perfecto.",
   "glossary": {
    "casa grande": "big family house"
   },
-  "id": 1123
+  "id": 1122
  },
  {
   "source": "Cien años de soledad",
@@ -4399,7 +4399,7 @@
    "susto": "fright",
    "pasillo": "hallway"
   },
-  "id": 1124
+  "id": 1123
  },
  {
   "source": "Cien años de soledad",
@@ -4431,7 +4431,7 @@
    },
    {
     "form": "estará",
-    "tense": "futuro"
+    "tense": "futuro simple"
    }
   ],
   "explanation": "Descriptive background with 'vivía' and 'reconocía' → imperfecto.",
@@ -4439,7 +4439,7 @@
    "bisabuelo": "great-grandfather",
    "soledad": "solitude"
   },
-  "id": 1125
+  "id": 1124
  },
  {
   "source": "Cien años de soledad",
@@ -4467,18 +4467,18 @@
    },
    {
     "form": "venderé",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "vendería",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Desde que... todavía no' → period up to now → perfecto.",
   "glossary": {
    "herramientas": "tools"
   },
-  "id": 1126
+  "id": 1125
  },
  {
   "source": "Cien años de soledad",
@@ -4514,7 +4514,7 @@
    "abanico": "fan",
    "vecina": "neighbour"
   },
-  "id": 1127
+  "id": 1126
  },
  {
   "source": "Cien años de soledad",
@@ -4538,7 +4538,7 @@
    },
    {
     "form": "diría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    },
    {
     "form": "dijeron",
@@ -4549,7 +4549,7 @@
   "glossary": {
    "muertos": "the dead"
   },
-  "id": 1128
+  "id": 1127
  },
  {
   "source": "Cien años de soledad",
@@ -4581,7 +4581,7 @@
    "mapa": "map",
    "tesoro": "treasure"
   },
-  "id": 1129
+  "id": 1128
  },
  {
   "source": "Cien años de soledad",
@@ -4609,18 +4609,18 @@
    },
    {
     "form": "sentiré",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "sentiría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Nunca en mi vida' + 'hoy' → perfecto.",
   "glossary": {
    "calor": "heat"
   },
-  "id": 1130
+  "id": 1129
  },
  {
   "source": "Cien años de soledad",
@@ -4652,7 +4652,7 @@
    "soldados": "soldiers",
    "huelga": "strike"
   },
-  "id": 1131
+  "id": 1130
  },
  {
   "source": "Cien años de soledad",
@@ -4680,7 +4680,7 @@
    },
    {
     "form": "despediría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + earlier than 'llegó' → pluscuamperfecto.",
@@ -4688,7 +4688,7 @@
    "compañía": "company",
    "plantación": "plantation"
   },
-  "id": 1133
+  "id": 1131
  },
  {
   "source": "Cien años de soledad",
@@ -4724,7 +4724,7 @@
    "carta": "letter",
    "río": "river"
   },
-  "id": 1134
+  "id": 1132
  },
  {
   "source": "Cien años de soledad",
@@ -4761,7 +4761,7 @@
    "lupa": "magnifying glass",
    "hormigas": "ants"
   },
-  "id": 1135
+  "id": 1133
  },
  {
   "source": "Cien años de soledad",
@@ -4785,11 +4785,11 @@
    },
    {
     "form": "reunirán",
-    "tense": "futuro"
+    "tense": "futuro simple"
    },
    {
     "form": "reunirían",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + earlier than 'llegó' → pluscuamperfecto.",
@@ -4797,7 +4797,7 @@
    "vecinos": "neighbours",
    "iglesia": "church"
   },
-  "id": 1136
+  "id": 1134
  },
  {
   "source": "Cien años de soledad",
@@ -4833,7 +4833,7 @@
    "loro": "parrot",
    "maleta": "suitcase"
   },
-  "id": 1137
+  "id": 1135
  },
  {
   "source": "Cien años de soledad",
@@ -4868,7 +4868,7 @@
   "glossary": {
    "río": "river"
   },
-  "id": 1138
+  "id": 1136
  },
  {
   "source": "Cien años de soledad",
@@ -4900,7 +4900,7 @@
    },
    {
     "form": "comería",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Casi todos los días' → habitual → imperfecto.",
@@ -4908,7 +4908,7 @@
    "miseria": "poverty",
    "plátano": "plantain"
   },
-  "id": 1139
+  "id": 1137
  },
  {
   "source": "Cien años de soledad",
@@ -4936,7 +4936,7 @@
    },
    {
     "form": "montaría",
-    "tense": "condicional"
+    "tense": "condicional simple"
    }
   ],
   "explanation": "'Ya' + earlier than 'volvieron' → pluscuamperfecto.",
@@ -4944,7 +4944,7 @@
    "gitanos": "Romani travellers (gitanos)",
    "laboratorio": "laboratory"
   },
-  "id": 1140
+  "id": 1138
  },
  {
   "source": "Dune",
@@ -4981,7 +4981,7 @@
    "atreverse": "to dare",
    "dunas": "dunes"
   },
-  "id": 2001
+  "id": 1139
  },
  {
   "source": "Dune",
@@ -5018,7 +5018,7 @@
    "anciana": "old woman",
    "tribu": "tribe"
   },
-  "id": 2002
+  "id": 1140
  },
  {
   "source": "Dune",
@@ -5054,7 +5054,7 @@
    "a cambio de": "in exchange for",
    "duque": "duke"
   },
-  "id": 2003
+  "id": 1141
  },
  {
   "source": "Dune",
@@ -5091,7 +5091,7 @@
    "paredes": "walls",
    "cueva": "cave"
   },
-  "id": 2004
+  "id": 1142
  },
  {
   "source": "Dune",
@@ -5127,7 +5127,7 @@
    "tumba": "grave",
    "venganza": "revenge"
   },
-  "id": 2005
+  "id": 1143
  },
  {
   "source": "Cien años de soledad",
@@ -5164,7 +5164,7 @@
    "clavos": "nails",
    "suelo": "floor"
   },
-  "id": 2006
+  "id": 1144
  },
  {
   "source": "Cien años de soledad",
@@ -5200,7 +5200,7 @@
    "junto a": "next to",
    "familias": "families"
   },
-  "id": 2007
+  "id": 1145
  },
  {
   "source": "Cien años de soledad",
@@ -5238,7 +5238,7 @@
    "nube": "cloud",
    "cielo": "sky, heaven"
   },
-  "id": 2008
+  "id": 1146
  },
  {
   "source": "Cien años de soledad",
@@ -5274,6 +5274,6 @@
    "viuda": "widow",
    "soledad": "solitude"
   },
-  "id": 2009
+  "id": 1147
  }
 ]

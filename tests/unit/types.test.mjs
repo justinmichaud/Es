@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { normalize, BLANK } from '../../src/types.js';
+
+const cloze = { id: 1, source: 'diary', text: 'Ayer ___ al mercado.', infinitive: 'ir', english: 'Yesterday I went.', explanation: 'Ayer → indefinido.',
+  answers: [{ form: 'fui', tense: 'pretérito indefinido' }], distractors: [{ form: 'iba', tense: 'pretérito imperfecto' }, { form: 'voy', tense: 'presente' }] };
+const vocab = { id: 5001, book: 'Dune', es: 'la duna', pos: 'noun', en: 'dune', distractors: ['dust', 'dune buggy', 'dawn'], example: 'Subimos la duna.', example_en: 'We climbed the dune.' };
+
+test('cloze: normalises to the uniform shape', () => {
+  const n = normalize('cloze', cloze);
+  assert.equal(n.id, 1); assert.equal(n.cue, 'ir'); assert.equal(n.multi, true); assert.equal(n.answer, 'fui');
+  assert.ok(n.text.includes(BLANK));
+  assert.deepEqual(n.options.map(o => [o.text, o.label, o.correct]), [
+    ['fui', 'pretérito indefinido', true], ['iba', 'pretérito imperfecto', false], ['voy', 'presente', false]]);
+  assert.equal(n.note, 'Ayer → indefinido.'); assert.deepEqual(n.glossary, {});
+});
+
+test('cloze: several answers are all marked correct and joined in `answer`', () => {
+  const n = normalize('cloze', { ...cloze, answers: [{ form: 'llamaré', tense: 'futuro simple' }, { form: 'voy a llamar', tense: 'ir a + infinitivo' }] });
+  assert.equal(n.options.filter(o => o.correct).length, 2); assert.equal(n.answer, 'llamaré / voy a llamar');
+});
+
+test('vocab: word shown alone, one correct option, single select', () => {
+  const n = normalize('vocab', vocab);
+  assert.equal(n.text, 'la duna'); assert.ok(!n.text.includes(BLANK)); assert.equal(n.multi, false);
+  assert.equal(n.options.length, 4); assert.equal(n.options.filter(o => o.correct).length, 1);
+  assert.equal(n.answer, 'dune'); assert.equal(n.context, 'Subimos la duna.'); assert.equal(n.tag, 'noun'); assert.equal(n.source, 'Dune');
+});
+
+test('unknown type throws', () => assert.throws(() => normalize('nope', {}), /unknown item type/));

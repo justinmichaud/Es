@@ -1,0 +1,63 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { review, pickNext, nextDue, isDue, isMastered, formatWait, INTERVALS, MIN, DAY } from '../../src/srs.js';
+
+const NOW = 1_000_000_000_000;
+
+test('review: first correct answer -> box 1, due in 1 day', () => {
+  const r = review(undefined, true, NOW);
+  assert.deepEqual([r.box, r.seen, r.right, r.wrong, r.due], [1, 1, 1, 0, NOW + INTERVALS[1]]);
+});
+test('review: correct answers climb to the top box and stay there', () => {
+  let r; for (let i = 0; i < 9; i++) r = review(r, true, NOW);
+  assert.equal(r.box, INTERVALS.length - 1); assert.equal(r.due, NOW + INTERVALS[INTERVALS.length - 1]); assert.ok(isMastered(r));
+});
+test('review: wrong answer drops two boxes, is due immediately and is remembered', () => {
+  let r = { box: 4, seen: 5, right: 5, wrong: 0, due: NOW + DAY };
+  r = review(r, false, NOW);
+  assert.deepEqual([r.box, r.wrong, r.due, r.lastWrong], [2, 1, NOW, NOW]);
+  assert.equal(review({ box: 1, seen: 1, right: 1, wrong: 0, due: 0 }, false, NOW).box, 0); // never below 0
+});
+test('review does not mutate its input', () => {
+  const rec = { box: 1, seen: 1, right: 1, wrong: 0, due: 5 }; review(rec, true, NOW); assert.equal(rec.box, 1);
+});
+test('isDue / isMastered', () => {
+  assert.ok(!isDue(undefined, NOW)); assert.ok(!isDue({ seen: 0, due: 0 }, NOW));
+  assert.ok(isDue({ seen: 1, due: NOW }, NOW)); assert.ok(!isDue({ seen: 1, due: NOW + 1 }, NOW));
+  assert.ok(!isMastered({ seen: 1, box: 3 })); assert.ok(isMastered({ seen: 1, box: 4 }));
+});
+
+const items = ['a', 'b', 'c', 'd'].map((x, i) => ({ id: i + 1 }));
+test('pickNext: oldest-due item first when due items exist (rand < .75)', () => {
+  const recs = { 1: { seen: 1, due: NOW - 10 }, 2: { seen: 1, due: NOW - 50 }, 3: { seen: 1, due: NOW + 1000 } };
+  assert.equal(pickNext(items, recs, [], NOW, () => 0.5).id, 2);
+});
+test('pickNext: sometimes serves a new item even when due ones exist (rand >= .75)', () => {
+  const recs = { 1: { seen: 1, due: NOW - 10 }, 2: { seen: 1, due: NOW - 50 }, 3: { seen: 1, due: NOW + 1000 } };
+  assert.equal(pickNext(items, recs, [], NOW, () => 0.9).id, 4);
+});
+test('pickNext: new items when nothing is due', () => {
+  assert.equal(pickNext(items, { 1: { seen: 1, due: NOW + 5 } }, [], NOW, () => 0).id, 2);
+});
+test('pickNext: skips recent ids, but falls back to a due recent one rather than nothing', () => {
+  const recs = { 1: { seen: 1, due: NOW - 1 }, 2: { seen: 1, due: NOW + 9 }, 3: { seen: 1, due: NOW + 9 }, 4: { seen: 1, due: NOW + 9 } };
+  assert.equal(pickNext(items, recs, [1], NOW, () => 0.5)?.id, 1);
+  assert.equal(pickNext(items, { ...recs, 1: { seen: 1, due: NOW - 1 }, 2: { seen: 1, due: NOW - 2 } }, [2], NOW, () => 0.5).id, 1);
+});
+test('pickNext: null when everything is seen and not due', () => {
+  const recs = Object.fromEntries(items.map(i => [i.id, { seen: 1, due: NOW + DAY }]));
+  assert.equal(pickNext(items, recs, [], NOW), null);
+});
+test('pickNext: a missed item comes back after the recent window', () => {
+  const recs = {}; recs[1] = review(undefined, false, NOW);
+  assert.notEqual(pickNext(items, recs, [1], NOW, () => 0.5)?.id, 1); // still in the recent window
+  assert.equal(pickNext(items, recs, [], NOW, () => 0.5).id, 1);
+});
+test('nextDue', () => {
+  assert.equal(nextDue(items, {}), null);
+  assert.equal(nextDue(items, { 1: { seen: 1, due: 50 }, 2: { seen: 1, due: 20 } }), 20);
+});
+test('formatWait', () => {
+  assert.equal(formatWait(10 * MIN), '10 min'); assert.equal(formatWait(0), '1 min');
+  assert.equal(formatWait(5 * 60 * MIN), '5 h'); assert.equal(formatWait(3 * DAY), '3 days');
+});

@@ -1,10 +1,21 @@
-# Pasado – Spanish past-tense practice (iOS web app)
+# Pasado – Spanish practice (iOS home-screen web app)
 
-Static PWA, no build step. Flow: read sentence with a blank → think of the answer → tap
-"I know the answer" → options appear → select **all** correct conjugation+tense options → Check.
-Missed items come back after a few cards; stats are kept in localStorage.
+Static PWA, no build step. Flow: read the sentence (the verb's infinitive sits in the blank) → think of the answer →
+tap "I know the answer" → options appear → select **all** correct options → Check. Misses return soon; answers are
+scheduled with spaced repetition and stored on the device.
 
-- Run locally: `python3 -m http.server` and open on a phone (or Safari → Share → Add to Home Screen once hosted over HTTPS).
-- Content: `data/sentences.verified.json` (243 everyday A2/B1 items) and `data/books.verified.json` (147 items in the worlds of Dune and Cien años de soledad, with glossaries; harder vocabulary is intentional). Rebuild: `python3 tools/build_data.py data/sentences.js data/sentences.verified.json` and `python3 tools/build_data.py --var BOOK_SENTENCES --offset 1000 data/books.js data/books.verified.json`.
+## Layout
+- `index.html`, `src/` – the app. `types.js` (item types), `srs.js` (scheduling), `store.js` (persistence), `app.js` (UI).
+- `data/` – **all content**, plain JSON. `challenges.json` is the manifest (id, title, type, file, allowed tense labels).
+- `tools/validate.mjs` – data validation. `tests/` – unit, data, coverage and end-to-end tests.
+- `docs/pedagogy.md` – what is in and out of scope for A2→B1 (sources in it are unverified).
 
-Irregular-form coverage: `python3 tools/targets.py` checks that every irregular indefinido (all persons for the fully irregular verbs, 3rd persons for stem/y-changers, yo spelling changes), imperfecto (ser/ir/ver, all persons) and irregular participle (perfecto + pluscuamperfecto, ≥2 persons each) appears as an answer. Extra items live in `data/irregular.verified.json`.
+## Add a challenge
+1. Put items in `data/<name>.json` (shapes: see `tests/data.test.mjs` fixtures / existing files; ids must be unique across all files).
+2. Add an entry to `data/challenges.json` (`type`: `cloze` or `vocab`; cloze challenges list their allowed `labels`).
+3. `npm test`. Nothing else changes — the selector, progress sheet and offline cache read the manifest.
+A new item *shape* needs one adapter in `src/types.js`.
+
+## Test
+`npm install && npx playwright install chromium && npm test` (unit + data + coverage + browser end-to-end).
+`npm run validate` checks only the data.
