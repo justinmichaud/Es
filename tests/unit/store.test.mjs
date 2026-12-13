@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, migrate, VERSION, FORMAT, KEY } from '../../src/store.js';
+import { createStore, migrate, VERSION, FORMAT, DEFAULT_KEY as KEY } from '../../src/store.js';
 import { RIGHT, WRONG, MISSPELLED } from '../../src/history.js';
 import { DAY } from '../../src/srs.js';
 
@@ -71,7 +71,7 @@ test('corrupt JSON is set aside, not silently destroyed', () => {
 test('backup round-trip: export has a header and re-imports to identical state', () => {
   const st = fake(); const a = createStore(st); a.addAttempt(5, T, WRONG, 9); a.addAttempt(5, T + 2, RIGHT, 4); a.setChallenge('imperative');
   const backup = a.exportBackup(new Date(T));
-  assert.equal(backup.format, FORMAT); assert.equal(backup.version, VERSION); assert.equal(backup.exportedAt, new Date(T).toISOString());
+  assert.equal(backup.app, KEY); assert.equal(backup.format, FORMAT); assert.equal(backup.version, VERSION); assert.equal(backup.exportedAt, new Date(T).toISOString());
   const b = createStore(fake()); const r = b.importBackup(JSON.stringify(backup));
   assert.deepEqual(r, { attempts: 2, items: 1 });
   assert.deepEqual(b.data.attempts, a.data.attempts); assert.deepEqual(b.records, a.records); assert.equal(b.data.challenge, 'imperative');
@@ -93,4 +93,14 @@ test('reset clears data and storage; storage failures are swallowed', () => {
   assert.deepEqual(s.records, {}); assert.equal(st.getItem(KEY), null);
   const broken = { getItem() { throw new Error('x'); }, setItem() { throw new Error('x'); }, removeItem() { throw new Error('x'); } };
   const b = createStore(broken); b.addAttempt(1, T, RIGHT, 1); b.reset();
+});
+
+test('two apps keep separate data in the same storage, and a backup cannot be imported into the other app', () => {
+  const st = fake(); const es = createStore(st), fr = createStore(st, 'pasado.fr.v1');
+  es.addAttempt(1, T, RIGHT, 1); fr.addAttempt(20001, T, WRONG, 2);
+  assert.deepEqual(createStore(st).data.attempts, [[1, T, 1, 1]]);
+  assert.deepEqual(createStore(st, 'pasado.fr.v1').data.attempts, [[20001, T, 0, 2]]);
+  const backup = JSON.stringify(fr.exportBackup());
+  assert.throws(() => es.importBackup(backup), /different app/);
+  assert.deepEqual(createStore(st, 'pasado.fr.v1').importBackup(backup), { attempts: 1, items: 1 });
 });

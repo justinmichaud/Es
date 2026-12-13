@@ -6,10 +6,11 @@ import { createStore } from './store.js';
 const $ = id => document.getElementById(id);
 const el = Object.fromEntries(['challenge', 'due-btn', 'card', 'source', 'tag', 'sentence', 'context', 'feedback', 'verdict', 'note', 'english',
   'mark', 'glossary', 'options-wrap', 'prompt', 'options', 'action', 'sheet', 'sheet-body', 'sheet-close',
-  'history', 'history-body', 'history-close', 'wrong-only'].map(id => [id, $(id)]));
+  'history', 'history-body', 'history-close', 'wrong-only', 'menu-btn', 'menu'].map(id => [id, $(id)]));
 const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
 
-const store = createStore(window.localStorage);
+const CFG = window.APP || {};                    // set by each app's index.html: { id, key }
+const store = createStore(window.localStorage, CFG.key);
 let challenges = [], byId = new Map();   // challenges: [{id, title, items:[normalized]}]; byId: itemId -> {item, challenge}
 let current, item, phase, selected, shuffled, askedAt, lastAttempt, learnMore = false;
 const recent = [];
@@ -201,6 +202,8 @@ function openHistory() { shown = 100; renderHistory(); el.history.hidden = false
 el['wrong-only'].onchange = () => { shown = 100; renderHistory(); };
 el['history-close'].onclick = () => { el.history.hidden = true; renderDue(); };
 
-if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register(new URL('../sw.js?app=' + (CFG.id || ''), import.meta.url).href, { scope: './' }).catch(() => {});
+
+el['menu-btn'].onclick = () => { el.menu.hidden = !el.menu.hidden; };
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 load();

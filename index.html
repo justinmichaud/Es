@@ -19,10 +19,12 @@
 <body>
 <div id="app">
   <header class="top">
+    <button id="menu-btn" class="menu-btn" type="button" aria-label="Apps">☰</button>
     <select id="challenge" aria-label="Challenge"></select>
     <button id="due-btn" class="due" type="button" aria-label="Progress and mistakes">0 due</button>
   </header>
 
+  <nav id="menu" class="menu" hidden aria-label="Apps"><a href="./">Español · Pasado</a><a href="fr/">Français · Paris</a></nav>
   <main id="card" class="card">
     <div class="meta"><span id="source" class="chip"></span><span id="tag" class="dim"></span></div>
     <p id="sentence" class="sentence"></p>
@@ -58,6 +60,7 @@
     <div id="history-body"></div>
   </div>
 </div>
+<script>window.APP = { id: '', key: 'pasado.v1' };</script>
 <script type="module" src="src/app.js"></script>
 </body>
 </html>

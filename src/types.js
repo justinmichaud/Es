@@ -22,7 +22,7 @@ const vocab = it => ({
   text: it.es, cue: '', context: it.example, multi: false,
   options: [{ text: it.en, label: '', correct: true }, ...it.distractors.map(d => ({ text: d, label: '', correct: false }))],
   answer: it.en,
-  note: '', english: it.example_en, glossary: {},
+  note: it.note || '', english: it.example_en, glossary: {},
 });
 
 // Spanish sentence with a blank and four Spanish words; translations are revealed after grading.

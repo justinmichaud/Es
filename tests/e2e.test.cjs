@@ -217,6 +217,14 @@ test('words in context: choosing a wrong word marks it, still reveals all transl
   assert.equal(await page.textContent('#due-btn'), '1 due');
 });
 
+test('app menu lists both apps; the root URL stays the Spanish app', async t => {
+  const page = await open(t);
+  assert.equal(await page.isVisible('#menu'), false);
+  await page.click('#menu-btn'); assert.equal(await page.isVisible('#menu'), true);
+  assert.deepEqual(await page.$$eval('#menu a', a => a.map(x => x.getAttribute('href'))), ['./', 'fr/']);
+  await page.click('#menu-btn'); assert.equal(await page.isVisible('#menu'), false);
+}) ;
+
 test('history page: lists answers, filters to mistakes, marks/unmarks and deletes (schedule follows)', async t => {
   const page = await open(t, { challenge: 'Past tenses', random: 0.5 });
   const good = await answer(page, true);

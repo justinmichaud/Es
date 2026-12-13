@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Paris</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Paris">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="stylesheet" href="../src/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <button id="menu-btn" class="menu-btn" type="button" aria-label="Apps">☰</button>
+    <select id="challenge" aria-label="Challenge"></select>
+    <button id="due-btn" class="due" type="button" aria-label="Progress and mistakes">0 due</button>
+  </header>
+
+  <nav id="menu" class="menu" hidden aria-label="Apps"><a href="../">Español · Pasado</a><a href="./">Français · Paris</a></nav>
+  <main id="card" class="card">
+    <div class="meta"><span id="source" class="chip"></span><span id="tag" class="dim"></span></div>
+    <p id="sentence" class="sentence"></p>
+    <p id="context" class="context" hidden></p>
+
+    <section id="feedback" class="feedback" hidden>
+      <div id="verdict" class="verdict"></div>
+      <p id="note" class="note"></p>
+      <p id="english" class="english"></p>
+      <button id="mark" class="btn" type="button" hidden>Misspelled it? Mark for review</button>
+      <dl id="glossary" class="glossary" hidden></dl>
+    </section>
+
+    <section id="options-wrap" hidden>
+      <p id="prompt" class="prompt"></p>
+      <ul id="options" class="options"></ul>
+    </section>
+  </main>
+
+  <footer class="actions"><button id="action" class="primary" type="button"></button></footer>
+</div>
+
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Progress">
+  <div class="sheet-inner">
+    <div class="sheet-head"><b>Progress</b><button id="sheet-close" type="button" class="link">Done</button></div>
+    <div id="sheet-body"></div>
+  </div>
+</div>
+<div id="history" class="sheet" hidden role="dialog" aria-modal="true" aria-label="History">
+  <div class="sheet-inner">
+    <div class="sheet-head"><b>History</b><button id="history-close" type="button" class="link">Back</button></div>
+    <label class="filter"><input id="wrong-only" type="checkbox"> Wrong or misspelled only</label>
+    <div id="history-body"></div>
+  </div>
+</div>
+<script>window.APP = { id: 'fr', key: 'pasado.fr.v1' };</script>
+<script type="module" src="../src/app.js"></script>
+</body>
+</html>

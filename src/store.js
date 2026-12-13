@@ -8,7 +8,7 @@
 //   * Item ids are immutable and never reused (enforced by tests/ids.test.mjs).
 import { derive } from './history.js';
 
-export const VERSION = 2, FORMAT = 'pasado-backup', KEY = 'pasado.v1';
+export const VERSION = 2, FORMAT = 'pasado-backup', DEFAULT_KEY = 'pasado.v1';
 const isAttempt = a => Array.isArray(a) && a.length >= 3 && Number.isFinite(a[0]) && Number.isFinite(a[1]) && [0, 1, 2].includes(a[2]);
 
 export function migrate(raw) {
@@ -19,7 +19,7 @@ export function migrate(raw) {
   const base = v === 1 ? raw.items : raw.base;                       // v1 stored per-item records under `items`
   if (v === 1 && !base) throw new Error('not a Pasado document');
   const d = v === 1 ? {} : { ...raw };                               // v1 carried only junk besides items/challenge
-  delete d.format; delete d.exportedAt;
+  delete d.format; delete d.exportedAt; delete d.app;
   d.version = VERSION;
   d.base = base && typeof base === 'object' ? base : {};
   d.attempts = Array.isArray(raw.attempts) ? raw.attempts.filter(isAttempt) : [];
@@ -27,7 +27,7 @@ export function migrate(raw) {
   return d;
 }
 
-export function createStore(storage) {
+export function createStore(storage, KEY = DEFAULT_KEY) {
   let data = { version: VERSION, challenge: null, base: {}, attempts: [] };
   let locked = false;
   try {
@@ -52,10 +52,11 @@ export function createStore(storage) {
     remove(index) { data.attempts.splice(index, 1); s.rebuild(); s.save(); },
     setChallenge(id) { data.challenge = id; s.save(); },
     reset() { data = { version: VERSION, challenge: null, base: {}, attempts: [] }; locked = false; s.rebuild(); try { storage.removeItem(KEY); } catch { /* ignore */ } },
-    exportBackup(now = new Date()) { return { format: FORMAT, exportedAt: now.toISOString(), ...data }; },
+    exportBackup(now = new Date()) { return { format: FORMAT, app: KEY, exportedAt: now.toISOString(), ...data }; },
     importBackup(text) {
       const raw = JSON.parse(text);
       if (raw.format !== undefined && raw.format !== FORMAT) throw new Error('not a Pasado backup');
+      if (raw.app !== undefined && raw.app !== KEY) throw new Error('this backup belongs to a different app');
       data = migrate(raw); locked = false; s.rebuild(); s.save();
       return { attempts: data.attempts.length, items: Object.keys(s.records).length };
     },
