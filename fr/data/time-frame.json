@@ -1,0 +1,2374 @@
+[
+ {
+  "id": 20601,
+  "source": "Introductions",
+  "text": "Cette année, le dimanche, je ___ au parc avec mes amis.",
+  "infinitive": "marcher",
+  "english": "This year, on Sundays, I walk in the park with my friends.",
+  "answers": [
+   {
+    "form": "marche",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ai marché",
+    "tense": "passé composé"
+   },
+   {
+    "form": "marchais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais marcher",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Cette année' + a habit → présent: je marche."
+ },
+ {
+  "id": 20602,
+  "source": "Directions",
+  "text": "Regardez ! Maintenant, vous ___ la tour Eiffel.",
+  "infinitive": "voir",
+  "english": "Look! Now you can see the Eiffel Tower.",
+  "answers": [
+   {
+    "form": "voyez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avez vu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "voyiez",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez voir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Maintenant' → présent: vous voyez = ven."
+ },
+ {
+  "id": 20603,
+  "source": "Pasta dinner",
+  "text": "Maintenant, j'___ très faim !",
+  "infinitive": "avoir",
+  "english": "Now I am very hungry!",
+  "answers": [
+   {
+    "form": "ai",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ai eu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "avais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais avoir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "avoir faim → j'ai faim. 'Maintenant' → présent."
+ },
+ {
+  "id": 20604,
+  "source": "Café",
+  "text": "Maintenant, elle ___ du café avec du lait.",
+  "infinitive": "boire",
+  "english": "Now she is drinking coffee with milk.",
+  "answers": [
+   {
+    "form": "boit",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a bu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "buvait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va boire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "elle boit. French has no gerund here: elle boit = bebe / está bebiendo."
+ },
+ {
+  "id": 20605,
+  "source": "Weather",
+  "text": "En ce moment, il ___ très froid à Paris.",
+  "infinitive": "faire",
+  "english": "At the moment it is very cold in Paris.",
+  "answers": [
+   {
+    "form": "fait",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a fait",
+    "tense": "passé composé"
+   },
+   {
+    "form": "faisait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va faire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il fait froid (weather). 'En ce moment' → présent."
+ },
+ {
+  "id": 20606,
+  "source": "Introductions",
+  "text": "Maintenant, j'___ à Madrid et je travaille à l'hôpital.",
+  "infinitive": "habiter",
+  "english": "Now I live in Madrid and I work at the hospital.",
+  "answers": [
+   {
+    "form": "habite",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ai habité",
+    "tense": "passé composé"
+   },
+   {
+    "form": "habitais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais habiter",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Maintenant' → présent: j'habite."
+ },
+ {
+  "id": 20607,
+  "source": "Pasta dinner",
+  "text": "Maintenant, tu ___ quoi ? Je ne comprends pas.",
+  "infinitive": "dire",
+  "english": "Now what are you saying? I do not understand.",
+  "answers": [
+   {
+    "form": "dis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "as dit",
+    "tense": "passé composé"
+   },
+   {
+    "form": "disais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vas dire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "tu dis. 'Maintenant' → présent."
+ },
+ {
+  "id": 20608,
+  "source": "Arrival",
+  "text": "En ce moment, nous ___ nos valises à l'aéroport.",
+  "infinitive": "attendre",
+  "english": "At the moment we are waiting for our suitcases at the airport.",
+  "answers": [
+   {
+    "form": "attendons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avons attendu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "attendions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons attendre",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "attendre = esperar (NOT 'atender'): nous attendons."
+ },
+ {
+  "id": 20609,
+  "source": "Hotel",
+  "text": "Tom et moi, hier matin à huit heures, nous ___ à l'hôtel.",
+  "infinitive": "arriver",
+  "english": "Tom and I arrived at the hotel yesterday morning at eight o'clock.",
+  "answers": [
+   {
+    "form": "sommes arrivés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "arrivons",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons arriver",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "passé composé with ÊTRE: nous sommes arrivés (masculine plural)."
+ },
+ {
+  "id": 20610,
+  "source": "Pasta dinner",
+  "text": "Hier soir, Léa ___ des pâtes avec ses amis.",
+  "infinitive": "manger",
+  "english": "Last night Léa ate pasta with her friends.",
+  "answers": [
+   {
+    "form": "a mangé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mange",
+    "tense": "présent"
+   },
+   {
+    "form": "mangeait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va manger",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Hier soir' → passé composé: elle a mangé."
+ },
+ {
+  "id": 20611,
+  "source": "Hotel",
+  "text": "La semaine dernière, j'___ une chambre d'hôtel.",
+  "infinitive": "réserver",
+  "english": "Last week I booked a hotel room.",
+  "answers": [
+   {
+    "form": "ai réservé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "réserve",
+    "tense": "présent"
+   },
+   {
+    "form": "réservais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais réserver",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'La semaine dernière' → passé composé: j'ai réservé."
+ },
+ {
+  "id": 20612,
+  "source": "Arrival",
+  "text": "Il y a deux jours, Marc ___ de Madrid.",
+  "infinitive": "partir",
+  "english": "Two days ago Marc left Madrid.",
+  "answers": [
+   {
+    "form": "est parti",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "part",
+    "tense": "présent"
+   },
+   {
+    "form": "partait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va partir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Il y a deux jours' = hace dos días → passé composé: il est parti."
+ },
+ {
+  "id": 20613,
+  "source": "Tourism",
+  "text": "Hier, Sofia ___ au Louvre.",
+  "infinitive": "aller",
+  "english": "Yesterday Sofia went to the Louvre.",
+  "answers": [
+   {
+    "form": "est allée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "va",
+    "tense": "présent"
+   },
+   {
+    "form": "allait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Hier' → passé composé with ÊTRE: elle est allée (feminine)."
+ },
+ {
+  "id": 20614,
+  "source": "Shopping",
+  "text": "Hier, j'___ un souvenir pour ma mère.",
+  "infinitive": "acheter",
+  "english": "Yesterday I bought a souvenir for my mother.",
+  "answers": [
+   {
+    "form": "ai acheté",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "achète",
+    "tense": "présent"
+   },
+   {
+    "form": "achetais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais acheter",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "j'ai acheté. 'Hier' → passé composé."
+ },
+ {
+  "id": 20615,
+  "source": "Pasta dinner",
+  "text": "Hier soir, Tom et moi, nous ___ au restaurant.",
+  "infinitive": "sortir",
+  "english": "Last night Tom and I went out to a restaurant.",
+  "answers": [
+   {
+    "form": "sommes sortis",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sortons",
+    "tense": "présent"
+   },
+   {
+    "form": "sortions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons sortir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous sommes sortis (ÊTRE, masculine plural)."
+ },
+ {
+  "id": 20616,
+  "source": "Tourism",
+  "text": "Samedi dernier, j'___ la tour Eiffel de près.",
+  "infinitive": "voir",
+  "english": "Last Saturday I saw the Eiffel Tower up close.",
+  "answers": [
+   {
+    "form": "ai vu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vois",
+    "tense": "présent"
+   },
+   {
+    "form": "voyais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais voir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "j'ai vu = vi."
+ },
+ {
+  "id": 20617,
+  "source": "Arrival",
+  "text": "Hier, tu ___ ton passeport à l'aéroport ?",
+  "infinitive": "perdre",
+  "english": "Yesterday did you lose your passport at the airport?",
+  "answers": [
+   {
+    "form": "as perdu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "perds",
+    "tense": "présent"
+   },
+   {
+    "form": "perdais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vas perdre",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "tu as perdu = perdiste."
+ },
+ {
+  "id": 20618,
+  "source": "Shopping",
+  "text": "Il y a une semaine, nous ___ un billet d'avion.",
+  "infinitive": "acheter",
+  "english": "A week ago we bought a plane ticket.",
+  "answers": [
+   {
+    "form": "avons acheté",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "achetons",
+    "tense": "présent"
+   },
+   {
+    "form": "achetions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons acheter",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous avons acheté. 'Il y a une semaine' = hace una semana."
+ },
+ {
+  "id": 20619,
+  "source": "Tourism",
+  "text": "Hier, vous ___ une photo de la tour Eiffel ?",
+  "infinitive": "faire",
+  "english": "Yesterday did you take a photo of the Eiffel Tower?",
+  "answers": [
+   {
+    "form": "avez fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "faites",
+    "tense": "présent"
+   },
+   {
+    "form": "faisiez",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez faire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "vous avez fait. faire une photo = sacar una foto."
+ },
+ {
+  "id": 20620,
+  "source": "Arrival",
+  "text": "Hier, ils ___ à Paris par le train.",
+  "infinitive": "arriver",
+  "english": "Yesterday they arrived in Paris by train.",
+  "answers": [
+   {
+    "form": "sont arrivés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "arrivent",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivaient",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vont arriver",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "ils sont arrivés (ÊTRE, masculine plural)."
+ },
+ {
+  "id": 20621,
+  "source": "Tourism",
+  "text": "L'année dernière, Léa ___ pour la première fois à Paris.",
+  "infinitive": "venir",
+  "english": "Last year Léa came to Paris for the first time.",
+  "answers": [
+   {
+    "form": "est venue",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vient",
+    "tense": "présent"
+   },
+   {
+    "form": "venait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va venir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "elle est venue (feminine)."
+ },
+ {
+  "id": 20622,
+  "source": "Hotel",
+  "text": "La semaine dernière, nous ___ nos valises avec soin.",
+  "infinitive": "faire",
+  "english": "Last week we packed our suitcases carefully.",
+  "answers": [
+   {
+    "form": "avons fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "faisons",
+    "tense": "présent"
+   },
+   {
+    "form": "faisions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons faire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous avons fait nos valises = hicimos las maletas."
+ },
+ {
+  "id": 20623,
+  "source": "Tourism",
+  "text": "Hier, j'___ un message à ma mère.",
+  "infinitive": "écrire",
+  "english": "Yesterday I wrote a message to my mother.",
+  "answers": [
+   {
+    "form": "ai écrit",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "écris",
+    "tense": "présent"
+   },
+   {
+    "form": "écrivais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais écrire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "j'ai écrit."
+ },
+ {
+  "id": 20624,
+  "source": "Café",
+  "text": "Hier matin, tu ___ un café au lait ?",
+  "infinitive": "prendre",
+  "english": "Did you have a white coffee yesterday morning?",
+  "answers": [
+   {
+    "form": "as pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prends",
+    "tense": "présent"
+   },
+   {
+    "form": "prenais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vas prendre",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "tu as pris. 'Hier matin' in the afternoon is already past."
+ },
+ {
+  "id": 20625,
+  "source": "Childhood",
+  "text": "Quand j'étais petit, j'___ tous les dimanches au parc.",
+  "infinitive": "aller",
+  "english": "When I was little, I went to the park every Sunday.",
+  "answers": [
+   {
+    "form": "allais",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vais",
+    "tense": "présent"
+   },
+   {
+    "form": "suis allé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "vais aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Quand j'étais petit' + 'tous les dimanches' → imparfait: j'allais."
+ },
+ {
+  "id": 20626,
+  "source": "Childhood",
+  "text": "Autrefois, nous ___ à Barcelone.",
+  "infinitive": "habiter",
+  "english": "In the past we lived in Barcelona.",
+  "answers": [
+   {
+    "form": "habitions",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "habitons",
+    "tense": "présent"
+   },
+   {
+    "form": "avons habité",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allons habiter",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Autrefois' = antes → imparfait: nous habitions."
+ },
+ {
+  "id": 20627,
+  "source": "Childhood",
+  "text": "Quand elle était jeune, elle ___ très vite.",
+  "infinitive": "courir",
+  "english": "When she was young, she ran very fast.",
+  "answers": [
+   {
+    "form": "courait",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "court",
+    "tense": "présent"
+   },
+   {
+    "form": "a couru",
+    "tense": "passé composé"
+   },
+   {
+    "form": "va courir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "elle courait. The 'quand elle était jeune' frame calls for the imparfait."
+ },
+ {
+  "id": 20628,
+  "source": "Childhood",
+  "text": "À l'époque, mes parents ___ en vélo au travail.",
+  "infinitive": "aller",
+  "english": "Back then, my parents went to work by bike.",
+  "answers": [
+   {
+    "form": "allaient",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vont",
+    "tense": "présent"
+   },
+   {
+    "form": "sont allés",
+    "tense": "passé composé"
+   },
+   {
+    "form": "vont aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "ils allaient. 'À l'époque' = en aquel entonces."
+ },
+ {
+  "id": 20629,
+  "source": "Childhood",
+  "text": "Quand j'étais enfant, je ___ du lait tous les matins.",
+  "infinitive": "boire",
+  "english": "When I was a child, I drank milk every morning.",
+  "answers": [
+   {
+    "form": "buvais",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bois",
+    "tense": "présent"
+   },
+   {
+    "form": "ai bu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "vais boire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "je buvais. Habit in the past → imparfait."
+ },
+ {
+  "id": 20630,
+  "source": "Childhood",
+  "text": "Autrefois, tu ___ souvent à Paris ?",
+  "infinitive": "venir",
+  "english": "In the past did you often come to Paris?",
+  "answers": [
+   {
+    "form": "venais",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viens",
+    "tense": "présent"
+   },
+   {
+    "form": "es venu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "vas venir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "tu venais. 'Souvent' + 'autrefois' → imparfait."
+ },
+ {
+  "id": 20631,
+  "source": "Childhood",
+  "text": "Quand nous étions petits, nous ___ souvent des pâtes.",
+  "infinitive": "manger",
+  "english": "When we were little, we often ate pasta.",
+  "answers": [
+   {
+    "form": "mangions",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mangeons",
+    "tense": "présent"
+   },
+   {
+    "form": "avons mangé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allons manger",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous mangions. Repeated action in the past."
+ },
+ {
+  "id": 20632,
+  "source": "Childhood",
+  "text": "Quand j'étais étudiant, je ___ dans un café.",
+  "infinitive": "travailler",
+  "english": "When I was a student, I worked in a café.",
+  "answers": [
+   {
+    "form": "travaillais",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "travaille",
+    "tense": "présent"
+   },
+   {
+    "form": "ai travaillé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "vais travailler",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "je travaillais = trabajaba. Imparfait for a past period."
+ },
+ {
+  "id": 20633,
+  "source": "Childhood",
+  "text": "À l'époque, vous ___ courir le matin ?",
+  "infinitive": "aimer",
+  "english": "Back then, did you like running in the morning?",
+  "answers": [
+   {
+    "form": "aimiez",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aimez",
+    "tense": "présent"
+   },
+   {
+    "form": "avez aimé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allez aimer",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "vous aimiez = les gustaba."
+ },
+ {
+  "id": 20634,
+  "source": "Childhood",
+  "text": "Quand il était petit, il ___ à la plage chaque été.",
+  "infinitive": "aller",
+  "english": "When he was little, he went to the beach every summer.",
+  "answers": [
+   {
+    "form": "allait",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "va",
+    "tense": "présent"
+   },
+   {
+    "form": "est allé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "va aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il allait. 'Chaque été' + past → imparfait."
+ },
+ {
+  "id": 20635,
+  "source": "Childhood",
+  "text": "Quand j'étais jeune, il y ___ moins de touristes ici.",
+  "infinitive": "avoir",
+  "english": "When I was young, there were fewer tourists here.",
+  "answers": [
+   {
+    "form": "avait",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a",
+    "tense": "présent"
+   },
+   {
+    "form": "a eu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "va avoir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il y avait = había. Description of the past → imparfait."
+ },
+ {
+  "id": 20636,
+  "source": "Childhood",
+  "text": "Quand nous étions enfants, nous ___ la télé le soir.",
+  "infinitive": "regarder",
+  "english": "When we were children, we watched TV in the evening.",
+  "answers": [
+   {
+    "form": "regardions",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "regardons",
+    "tense": "présent"
+   },
+   {
+    "form": "avons regardé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allons regarder",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous regardions. Habit → imparfait."
+ },
+ {
+  "id": 20637,
+  "source": "Childhood",
+  "text": "Quand j'étais petit, je ___ un petit pain chaque matin.",
+  "infinitive": "prendre",
+  "english": "When I was little, I had a bread roll every morning.",
+  "answers": [
+   {
+    "form": "prenais",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prends",
+    "tense": "présent"
+   },
+   {
+    "form": "ai pris",
+    "tense": "passé composé"
+   },
+   {
+    "form": "vais prendre",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "je prenais. 'Chaque matin' + past → imparfait."
+ },
+ {
+  "id": 20638,
+  "source": "Childhood",
+  "text": "À l'époque, nous ___ à vélo.",
+  "infinitive": "aller",
+  "english": "Back then, we went by bike.",
+  "answers": [
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "allons",
+    "tense": "présent"
+   },
+   {
+    "form": "sommes allés",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allons aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous allions = íbamos. 'À l'époque' → imparfait."
+ },
+ {
+  "id": 20639,
+  "source": "Pasta dinner",
+  "text": "Demain soir, nous ___ des pâtes.",
+  "infinitive": "manger",
+  "english": "Tomorrow evening we are going to eat pasta.",
+  "answers": [
+   {
+    "form": "allons manger",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avons mangé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "mangions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez manger",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont manger",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous allons manger = vamos a comer."
+ },
+ {
+  "id": 20640,
+  "source": "Arrival",
+  "text": "Demain matin, Léa ___ à six heures.",
+  "infinitive": "partir",
+  "english": "Tomorrow morning Léa is going to leave at six o'clock.",
+  "answers": [
+   {
+    "form": "va partir",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est parti",
+    "tense": "passé composé"
+   },
+   {
+    "form": "partait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons partir",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez partir",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elle va partir."
+ },
+ {
+  "id": 20641,
+  "source": "Hotel",
+  "text": "Dans une heure, vous ___ à l'hôtel.",
+  "infinitive": "arriver",
+  "english": "In an hour you are going to arrive at the hotel.",
+  "answers": [
+   {
+    "form": "allez arriver",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes arrivé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "arriviez",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vont arriver",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vais arriver",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous allez arriver. 'Dans une heure' = en una hora (from now)."
+ },
+ {
+  "id": 20642,
+  "source": "Tourism",
+  "text": "La semaine prochaine, nous ___ le Louvre.",
+  "infinitive": "visiter",
+  "english": "Next week we are going to visit the Louvre.",
+  "answers": [
+   {
+    "form": "allons visiter",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avons visité",
+    "tense": "passé composé"
+   },
+   {
+    "form": "visitions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez visiter",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont visiter",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous allons visiter."
+ },
+ {
+  "id": 20643,
+  "source": "Arrival",
+  "text": "Après-demain, je ___ à Madrid.",
+  "infinitive": "rentrer",
+  "english": "The day after tomorrow I am going back to Madrid.",
+  "answers": [
+   {
+    "form": "vais rentrer",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis rentré",
+    "tense": "passé composé"
+   },
+   {
+    "form": "rentrais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vas rentrer",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "va rentrer",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je vais rentrer. 'Après-demain' = pasado mañana."
+ },
+ {
+  "id": 20644,
+  "source": "Shopping",
+  "text": "Demain soir, Marc ___ un gâteau.",
+  "infinitive": "acheter",
+  "english": "Tomorrow evening Marc is going to buy a cake.",
+  "answers": [
+   {
+    "form": "va acheter",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a acheté",
+    "tense": "passé composé"
+   },
+   {
+    "form": "achetait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons acheter",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez acheter",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il va acheter."
+ },
+ {
+  "id": 20645,
+  "source": "Pasta dinner",
+  "text": "Demain, vous ___ une pause ?",
+  "infinitive": "faire",
+  "english": "Tomorrow are you going to take a break?",
+  "answers": [
+   {
+    "form": "allez faire",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avez fait",
+    "tense": "passé composé"
+   },
+   {
+    "form": "faisiez",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vont faire",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vais faire",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous allez faire."
+ },
+ {
+  "id": 20646,
+  "source": "Weather",
+  "text": "Dimanche prochain, il ___ très chaud.",
+  "infinitive": "faire",
+  "english": "Next Sunday it is going to be very hot.",
+  "answers": [
+   {
+    "form": "va faire",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a fait",
+    "tense": "passé composé"
+   },
+   {
+    "form": "faisait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons faire",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez faire",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il va faire chaud = va a hacer calor."
+ },
+ {
+  "id": 20647,
+  "source": "Tourism",
+  "text": "Samedi prochain, nous ___ à Montmartre.",
+  "infinitive": "aller",
+  "english": "Next Saturday we are going to go to Montmartre.",
+  "answers": [
+   {
+    "form": "allons aller",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes allés",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez aller",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont aller",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous allons aller: both verbs are 'aller' (≈ vamos a ir)."
+ },
+ {
+  "id": 20648,
+  "source": "Pasta dinner",
+  "text": "Demain soir, ils ___ au restaurant avec nous.",
+  "infinitive": "venir",
+  "english": "Tomorrow evening they are going to come to the restaurant with us.",
+  "answers": [
+   {
+    "form": "vont venir",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont venus",
+    "tense": "passé composé"
+   },
+   {
+    "form": "venaient",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais venir",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vas venir",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils vont venir."
+ },
+ {
+  "id": 20649,
+  "source": "Pasta dinner",
+  "text": "Demain, tu ___ un restaurant ?",
+  "infinitive": "choisir",
+  "english": "Tomorrow, are you going to choose a restaurant?",
+  "answers": [
+   {
+    "form": "vas choisir",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "as choisi",
+    "tense": "passé composé"
+   },
+   {
+    "form": "choisissais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va choisir",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allons choisir",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu vas choisir."
+ },
+ {
+  "id": 20650,
+  "source": "Arrival",
+  "text": "Demain, Sofia et Léa ___ à Paris.",
+  "infinitive": "arriver",
+  "english": "Tomorrow Sofia and Léa are going to arrive in Paris.",
+  "answers": [
+   {
+    "form": "vont arriver",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont arrivés",
+    "tense": "passé composé"
+   },
+   {
+    "form": "arrivaient",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais arriver",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vas arriver",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elles vont arriver."
+ },
+ {
+  "id": 20651,
+  "source": "Café",
+  "text": "En ce moment, je ___ un café à la terrasse.",
+  "infinitive": "boire",
+  "english": "At the moment I am drinking a coffee on the terrace.",
+  "answers": [
+   {
+    "form": "bois",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ai bu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "buvais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais boire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'En ce moment' → présent: je bois = bebo / estoy bebiendo."
+ },
+ {
+  "id": 20652,
+  "source": "Restaurant",
+  "text": "Maintenant, nous ___ la carte.",
+  "infinitive": "regarder",
+  "english": "Now we are looking at the menu.",
+  "answers": [
+   {
+    "form": "regardons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avons regardé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "regardions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons regarder",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Maintenant' → présent."
+ },
+ {
+  "id": 20653,
+  "source": "Café",
+  "text": "En ce moment, Léa ___ un croissant.",
+  "infinitive": "manger",
+  "english": "At the moment Léa is eating a croissant.",
+  "answers": [
+   {
+    "form": "mange",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a mangé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "mangeait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va manger",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'En ce moment' → présent: elle mange."
+ },
+ {
+  "id": 20654,
+  "source": "Café",
+  "text": "Maintenant, tu ___ ton café ?",
+  "infinitive": "boire",
+  "english": "Now are you drinking your coffee?",
+  "answers": [
+   {
+    "form": "bois",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "as bu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "buvais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vas boire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "tu bois (-s)."
+ },
+ {
+  "id": 20655,
+  "source": "Hotel",
+  "text": "En ce moment, vous ___ à l'hôtel ?",
+  "infinitive": "rester",
+  "english": "Are you staying at the hotel at the moment?",
+  "answers": [
+   {
+    "form": "restez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes resté",
+    "tense": "passé composé"
+   },
+   {
+    "form": "restiez",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez rester",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "vous restez = se queda usted (NOT 'restar')."
+ },
+ {
+  "id": 20656,
+  "source": "Bakery",
+  "text": "Maintenant, la boulangerie ___.",
+  "infinitive": "fermer",
+  "english": "Now the bakery is closing.",
+  "answers": [
+   {
+    "form": "ferme",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a fermé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "fermait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va fermer",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Maintenant' → présent: elle ferme."
+ },
+ {
+  "id": 20657,
+  "source": "Bakery",
+  "text": "En ce moment, ils ___ du pain.",
+  "infinitive": "acheter",
+  "english": "At the moment they are buying bread.",
+  "answers": [
+   {
+    "form": "achètent",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ont acheté",
+    "tense": "passé composé"
+   },
+   {
+    "form": "achetaient",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vont acheter",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "ils achètent (è)."
+ },
+ {
+  "id": 20658,
+  "source": "Restaurant",
+  "text": "Maintenant, nous ___ l'addition.",
+  "infinitive": "payer",
+  "english": "Now we are paying the bill.",
+  "answers": [
+   {
+    "form": "payons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avons payé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "payions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons payer",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous payons."
+ },
+ {
+  "id": 20659,
+  "source": "Restaurant",
+  "text": "En ce moment, je ___ le menu.",
+  "infinitive": "lire",
+  "english": "At the moment I am reading the menu.",
+  "answers": [
+   {
+    "form": "lis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ai lu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "lisais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais lire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "je lis."
+ },
+ {
+  "id": 20660,
+  "source": "Hotel",
+  "text": "Maintenant, il ___ la porte.",
+  "infinitive": "ouvrir",
+  "english": "Now he is opening the door.",
+  "answers": [
+   {
+    "form": "ouvre",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a ouvert",
+    "tense": "passé composé"
+   },
+   {
+    "form": "ouvrait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va ouvrir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il ouvre."
+ },
+ {
+  "id": 20661,
+  "source": "Restaurant",
+  "text": "Hier soir, Tom et moi, nous ___ au café.",
+  "infinitive": "aller",
+  "english": "Last night Tom and I went to the café.",
+  "answers": [
+   {
+    "form": "sommes allés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "allons",
+    "tense": "présent"
+   },
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous sommes allés (ÊTRE, masculine plural)."
+ },
+ {
+  "id": 20662,
+  "source": "Café",
+  "text": "Hier matin, j'___ un croissant au café.",
+  "infinitive": "manger",
+  "english": "Yesterday morning I ate a croissant at the café.",
+  "answers": [
+   {
+    "form": "ai mangé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mange",
+    "tense": "présent"
+   },
+   {
+    "form": "mangeais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais manger",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "j'ai mangé."
+ },
+ {
+  "id": 20663,
+  "source": "Café",
+  "text": "Hier, tu ___ un thé ?",
+  "infinitive": "boire",
+  "english": "Did you drink a tea yesterday?",
+  "answers": [
+   {
+    "form": "as bu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bois",
+    "tense": "présent"
+   },
+   {
+    "form": "buvais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vas boire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "tu as bu."
+ },
+ {
+  "id": 20664,
+  "source": "Restaurant",
+  "text": "La semaine dernière, nous ___ une table pour six.",
+  "infinitive": "réserver",
+  "english": "Last week we booked a table for six.",
+  "answers": [
+   {
+    "form": "avons réservé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "réservons",
+    "tense": "présent"
+   },
+   {
+    "form": "réservions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons réserver",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous avons réservé."
+ },
+ {
+  "id": 20665,
+  "source": "Shopping",
+  "text": "Hier, Marc ___ sa carte bancaire.",
+  "infinitive": "perdre",
+  "english": "Yesterday Marc lost his bank card.",
+  "answers": [
+   {
+    "form": "a perdu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "perd",
+    "tense": "présent"
+   },
+   {
+    "form": "perdait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va perdre",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il a perdu."
+ },
+ {
+  "id": 20666,
+  "source": "Bakery",
+  "text": "Samedi dernier, Léa ___ au marché.",
+  "infinitive": "aller",
+  "english": "Last Saturday Léa went to the market.",
+  "answers": [
+   {
+    "form": "est allée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "va",
+    "tense": "présent"
+   },
+   {
+    "form": "allait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "elle est allée (ÊTRE, feminine)."
+ },
+ {
+  "id": 20667,
+  "source": "Restaurant",
+  "text": "Hier matin, le serveur ___ « Bonjour ! » à tout le monde.",
+  "infinitive": "dire",
+  "english": "Yesterday morning the waiter said 'Hello!' to everybody.",
+  "answers": [
+   {
+    "form": "a dit",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dit",
+    "tense": "présent"
+   },
+   {
+    "form": "disait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va dire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il a dit."
+ },
+ {
+  "id": 20668,
+  "source": "Café",
+  "text": "Hier, j'___ trois euros pour un café.",
+  "infinitive": "payer",
+  "english": "Yesterday I paid three euros for a coffee.",
+  "answers": [
+   {
+    "form": "ai payé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "paie",
+    "tense": "présent"
+   },
+   {
+    "form": "payais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vais payer",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "j'ai payé."
+ },
+ {
+  "id": 20669,
+  "source": "Station",
+  "text": "Il y a une heure, le train ___.",
+  "infinitive": "partir",
+  "english": "An hour ago the train left.",
+  "answers": [
+   {
+    "form": "est parti",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "part",
+    "tense": "présent"
+   },
+   {
+    "form": "partait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "va partir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il est parti (ÊTRE)."
+ },
+ {
+  "id": 20670,
+  "source": "Restaurant",
+  "text": "Hier soir, vous ___ du fromage ?",
+  "infinitive": "manger",
+  "english": "Did you eat cheese last night?",
+  "answers": [
+   {
+    "form": "avez mangé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mangez",
+    "tense": "présent"
+   },
+   {
+    "form": "mangiez",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez manger",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "vous avez mangé."
+ },
+ {
+  "id": 20671,
+  "source": "Café",
+  "text": "Quand j'étais petit, je ___ du chocolat chaud le matin.",
+  "infinitive": "boire",
+  "english": "When I was little, I drank hot chocolate in the morning.",
+  "answers": [
+   {
+    "form": "buvais",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bois",
+    "tense": "présent"
+   },
+   {
+    "form": "ai bu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "vais boire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "je buvais. 'Quand j'étais petit' → imparfait."
+ },
+ {
+  "id": 20672,
+  "source": "Café",
+  "text": "Autrefois, ce café ___ moins cher.",
+  "infinitive": "être",
+  "english": "In the past this café was cheaper.",
+  "answers": [
+   {
+    "form": "était",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est",
+    "tense": "présent"
+   },
+   {
+    "form": "a été",
+    "tense": "passé composé"
+   },
+   {
+    "form": "va être",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "il était."
+ },
+ {
+  "id": 20673,
+  "source": "Restaurant",
+  "text": "À l'époque, nous ___ au restaurant le samedi.",
+  "infinitive": "aller",
+  "english": "Back then, we went to the restaurant on Saturdays.",
+  "answers": [
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "allons",
+    "tense": "présent"
+   },
+   {
+    "form": "sommes allés",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allons aller",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "nous allions."
+ },
+ {
+  "id": 20674,
+  "source": "Café",
+  "text": "Quand elle était jeune, elle ___ le journal au café.",
+  "infinitive": "lire",
+  "english": "When she was young, she read the newspaper at the café.",
+  "answers": [
+   {
+    "form": "lisait",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lit",
+    "tense": "présent"
+   },
+   {
+    "form": "a lu",
+    "tense": "passé composé"
+   },
+   {
+    "form": "va lire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "elle lisait."
+ },
+ {
+  "id": 20675,
+  "source": "Bakery",
+  "text": "Autrefois, la boulangerie ___ à sept heures.",
+  "infinitive": "ouvrir",
+  "english": "In the past the bakery opened at seven o'clock.",
+  "answers": [
+   {
+    "form": "ouvrait",
+    "tense": "imparfait"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ouvre",
+    "tense": "présent"
+   },
+   {
+    "form": "a ouvert",
+    "tense": "passé composé"
+   },
+   {
+    "form": "va ouvrir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "elle ouvrait."
+ },
+ {
+  "id": 20676,
+  "source": "Café",
+  "text": "Demain, je ___ un café crème.",
+  "infinitive": "prendre",
+  "english": "Tomorrow I am going to have a white coffee.",
+  "answers": [
+   {
+    "form": "vais prendre",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ai pris",
+    "tense": "passé composé"
+   },
+   {
+    "form": "prenais",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vas prendre",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "va prendre",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je vais prendre."
+ },
+ {
+  "id": 20677,
+  "source": "Bakery",
+  "text": "Demain matin, nous ___ un croissant.",
+  "infinitive": "manger",
+  "english": "Tomorrow morning we are going to eat a croissant.",
+  "answers": [
+   {
+    "form": "allons manger",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avons mangé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "mangions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez manger",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont manger",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous allons manger."
+ },
+ {
+  "id": 20678,
+  "source": "Restaurant",
+  "text": "Dans cinq minutes, le serveur ___ l'addition.",
+  "infinitive": "apporter",
+  "english": "In five minutes the waiter is going to bring the bill.",
+  "answers": [
+   {
+    "form": "va apporter",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a apporté",
+    "tense": "passé composé"
+   },
+   {
+    "form": "apportait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons apporter",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez apporter",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il va apporter."
+ },
+ {
+  "id": 20679,
+  "source": "Restaurant",
+  "text": "La semaine prochaine, nous ___ au restaurant avec Léa.",
+  "infinitive": "aller",
+  "english": "Next week we are going to go to the restaurant with Léa.",
+  "answers": [
+   {
+    "form": "allons aller",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes allés",
+    "tense": "passé composé"
+   },
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allez aller",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont aller",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous allons aller."
+ },
+ {
+  "id": 20680,
+  "source": "Bakery",
+  "text": "Demain, la boulangerie ___ à sept heures.",
+  "infinitive": "ouvrir",
+  "english": "Tomorrow the bakery is going to open at seven o'clock.",
+  "answers": [
+   {
+    "form": "va ouvrir",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a ouvert",
+    "tense": "passé composé"
+   },
+   {
+    "form": "ouvrait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons ouvrir",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez ouvrir",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elle va ouvrir."
+ },
+ {
+  "id": 20681,
+  "source": "Station",
+  "text": "Bientôt, le train ___.",
+  "infinitive": "partir",
+  "english": "Soon the train is going to leave.",
+  "answers": [
+   {
+    "form": "va partir",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est parti",
+    "tense": "passé composé"
+   },
+   {
+    "form": "partait",
+    "tense": "imparfait"
+   },
+   {
+    "form": "allons partir",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez partir",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il va partir."
+ },
+ {
+  "id": 20682,
+  "source": "Shopping",
+  "text": "Demain, vous ___ en espèces ou par carte ?",
+  "infinitive": "payer",
+  "english": "Tomorrow, are you going to pay in cash or by card?",
+  "answers": [
+   {
+    "form": "allez payer",
+    "tense": "futur proche"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avez payé",
+    "tense": "passé composé"
+   },
+   {
+    "form": "payiez",
+    "tense": "imparfait"
+   },
+   {
+    "form": "vont payer",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vais payer",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous allez payer."
+ }
+]

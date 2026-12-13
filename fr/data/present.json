@@ -1,0 +1,4802 @@
+[
+ {
+  "id": 20001,
+  "source": "Hotel",
+  "text": "Marc ___ fatigué après le long vol.",
+  "infinitive": "être",
+  "english": "Marc is tired after the long flight.",
+  "answers": [
+   {
+    "form": "est",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "êtes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "suis",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "être also does the job of 'estar': Marc est fatigué = Marc está cansado."
+ },
+ {
+  "id": 20002,
+  "source": "Arrival",
+  "text": "Nous ___ à l'aéroport et nous attendons les valises.",
+  "infinitive": "être",
+  "english": "We are at the airport and we are waiting for the suitcases.",
+  "answers": [
+   {
+    "form": "sommes",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "suis",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "es",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous sommes = somos / estamos. Irregular: the stem is som-, not 'ét-'."
+ },
+ {
+  "id": 20003,
+  "source": "Hotel",
+  "text": "Vous ___ au quatrième étage, madame.",
+  "infinitive": "être",
+  "english": "You are on the fourth floor, madam.",
+  "answers": [
+   {
+    "form": "êtes",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "suis",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "es",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "est",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous êtes = es usted / están ustedes. The ending -es (not -ez) is an exception, like vous dites and vous faites."
+ },
+ {
+  "id": 20004,
+  "source": "Introductions",
+  "text": "J'___ trente-quatre ans.",
+  "infinitive": "avoir",
+  "english": "I am thirty-four years old.",
+  "answers": [
+   {
+    "form": "ai",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "as",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "a",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "French says 'I have 34 years' exactly like Spanish: j'ai 34 ans = tengo 34 años. Never 'je suis 34 ans'."
+ },
+ {
+  "id": 20005,
+  "source": "Pasta dinner",
+  "text": "Tu ___ faim ? Il y a une boulangerie ici.",
+  "infinitive": "avoir",
+  "english": "Are you hungry? There is a bakery here.",
+  "answers": [
+   {
+    "form": "as",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "a",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ont",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "avoir faim = tener hambre. tu as (not 'tu a')."
+ },
+ {
+  "id": 20006,
+  "source": "Hotel",
+  "text": "Nous ___ une réservation pour deux personnes.",
+  "infinitive": "avoir",
+  "english": "We have a reservation for two people.",
+  "answers": [
+   {
+    "form": "avons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ai",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "as",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous avons = tenemos; ≈ Spanish 'habemos' in shape, but it means 'we have'."
+ },
+ {
+  "id": 20007,
+  "source": "Hotel",
+  "text": "Vous ___ une chambre avec salle de bain ?",
+  "infinitive": "avoir",
+  "english": "Do you have a room with a bathroom?",
+  "answers": [
+   {
+    "form": "avez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ai",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "as",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "a",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous avez = tiene usted / tienen. Avoir is also the verb for 'tener'."
+ },
+ {
+  "id": 20008,
+  "source": "Metro",
+  "text": "Dans le métro, il y ___ beaucoup de monde le samedi.",
+  "infinitive": "avoir",
+  "english": "In the metro there are a lot of people on Saturdays.",
+  "answers": [
+   {
+    "form": "a",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est",
+    "tense": "mauvais verbe"
+   },
+   {
+    "form": "ont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "as",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il y a = hay (note: a form of avoir, not être). Not 'il y est'."
+ },
+ {
+  "id": 20009,
+  "source": "Directions",
+  "text": "Excusez-moi, il y ___ une pharmacie près d'ici ?",
+  "infinitive": "avoir",
+  "english": "Excuse me, is there a pharmacy near here?",
+  "answers": [
+   {
+    "form": "a",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est",
+    "tense": "mauvais verbe"
+   },
+   {
+    "form": "ont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "as",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il y a une pharmacie = hay una farmacia. The same words ask and state."
+ },
+ {
+  "id": 20010,
+  "source": "Pasta dinner",
+  "text": "Nous ___ au restaurant ce soir.",
+  "infinitive": "aller",
+  "english": "We are going to the restaurant tonight.",
+  "answers": [
+   {
+    "form": "allons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "allez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vais",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous allons = vamos. Like Spanish 'vamos a ...', 'nous allons' can also announce the future."
+ },
+ {
+  "id": 20011,
+  "source": "Metro",
+  "text": "Vous ___ à la gare du Nord ?",
+  "infinitive": "aller",
+  "english": "Are you going to the Gare du Nord?",
+  "answers": [
+   {
+    "form": "allez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vais",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "va",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous allez = va usted / van ustedes. Aller is regular here: -ez, like most verbs."
+ },
+ {
+  "id": 20012,
+  "source": "Weather",
+  "text": "Il ___ froid ce matin : cinq degrés.",
+  "infinitive": "faire",
+  "english": "It is cold this morning: five degrees.",
+  "answers": [
+   {
+    "form": "fait",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "faisons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "font",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fais",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "Weather uses faire, like Spanish 'hacer': il fait froid = hace frío."
+ },
+ {
+  "id": 20013,
+  "source": "Pasta dinner",
+  "text": "Qu'est-ce que vous ___ demain ?",
+  "infinitive": "faire",
+  "english": "What are you doing tomorrow?",
+  "answers": [
+   {
+    "form": "faites",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "font",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fais",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fait",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faisons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous faites (not 'faisez'): an exception with -tes, like vous dites."
+ },
+ {
+  "id": 20014,
+  "source": "Café",
+  "text": "Je ___ un café, s'il vous plaît.",
+  "infinitive": "vouloir",
+  "english": "I want a coffee, please.",
+  "answers": [
+   {
+    "form": "veux",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "veut",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voulons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voulez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veulent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je veux = quiero. For orders, 'je voudrais' (quisiera) is more polite."
+ },
+ {
+  "id": 20015,
+  "source": "Café",
+  "text": "Tu ___ de l'eau ou du jus ?",
+  "infinitive": "vouloir",
+  "english": "Do you want water or juice?",
+  "answers": [
+   {
+    "form": "veux",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "veut",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voulons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voulez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veulent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu veux = quieres. Vouloir has an irregular stem veu- / voul-."
+ },
+ {
+  "id": 20016,
+  "source": "Café",
+  "text": "Elle ___ une glace au chocolat.",
+  "infinitive": "vouloir",
+  "english": "She wants a chocolate ice cream.",
+  "answers": [
+   {
+    "form": "veut",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "voulons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voulez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veulent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veux",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elle veut = quiere. A 'glace' is an ice cream (also a mirror or ice)."
+ },
+ {
+  "id": 20017,
+  "source": "Pasta dinner",
+  "text": "Nous ___ une table près de la fenêtre.",
+  "infinitive": "vouloir",
+  "english": "We want a table near the window.",
+  "answers": [
+   {
+    "form": "voulons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "voulez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veulent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veux",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veut",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous voulons = queremos. The stem goes back to 'voul-' for nous and vous."
+ },
+ {
+  "id": 20018,
+  "source": "Shopping",
+  "text": "Vous ___ un sac, monsieur ?",
+  "infinitive": "vouloir",
+  "english": "Do you want a bag, sir?",
+  "answers": [
+   {
+    "form": "voulez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "veulent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veux",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veut",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voulons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous voulez = quiere usted. A typical question at the till."
+ },
+ {
+  "id": 20019,
+  "source": "Pharmacy",
+  "text": "Je ___ courir : j'ai mal au genou.",
+  "infinitive": "pouvoir",
+  "english": "I cannot run: my knee hurts.",
+  "answers": [
+   {
+    "form": "ne peux pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne peut pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne pouvons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne pouvez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne peuvent pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je ne peux pas = no puedo. Irregular: peux, not 'pouve'."
+ },
+ {
+  "id": 20020,
+  "source": "Directions",
+  "text": "Tu ___ répéter, s'il te plaît ?",
+  "infinitive": "pouvoir",
+  "english": "Can you repeat, please?",
+  "answers": [
+   {
+    "form": "peux",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "peut",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "pouvons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "pouvez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "peuvent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu peux = puedes. Useful to ask people to speak slowly."
+ },
+ {
+  "id": 20021,
+  "source": "Shopping",
+  "text": "On ___ payer par carte ici ?",
+  "infinitive": "pouvoir",
+  "english": "Can we pay by card here?",
+  "answers": [
+   {
+    "form": "peut",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pouvons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "pouvez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "peuvent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "peux",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "'on' takes the il/elle form: on peut = se puede / podemos."
+ },
+ {
+  "id": 20022,
+  "source": "Directions",
+  "text": "Vous ___ m'aider, s'il vous plaît ?",
+  "infinitive": "pouvoir",
+  "english": "Can you help me, please?",
+  "answers": [
+   {
+    "form": "pouvez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "peuvent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "peux",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "peut",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "pouvons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous pouvez = puede usted. Polite request, like 'puede ayudarme'."
+ },
+ {
+  "id": 20023,
+  "source": "Bakery",
+  "text": "Tu ___ une baguette ou un croissant ?",
+  "infinitive": "prendre",
+  "english": "Are you having a baguette or a croissant?",
+  "answers": [
+   {
+    "form": "prends",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prend",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prennent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "prendre also means 'to have' (food/drink): tu prends = tomas."
+ },
+ {
+  "id": 20024,
+  "source": "Arrival",
+  "text": "Léa ___ un taxi pour aller à l'aéroport.",
+  "infinitive": "prendre",
+  "english": "Léa takes a taxi to get to the airport.",
+  "answers": [
+   {
+    "form": "prend",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prenons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prennent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prends",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il/elle prend (with -d): the d is silent but must be written."
+ },
+ {
+  "id": 20025,
+  "source": "Metro",
+  "text": "Nous ___ le RER B à Châtelet.",
+  "infinitive": "prendre",
+  "english": "We take the RER B at Châtelet.",
+  "answers": [
+   {
+    "form": "prenons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prenez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prennent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prends",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prend",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous prenons: the double n only appears in the plural 3rd person (ils prennent)."
+ },
+ {
+  "id": 20026,
+  "source": "Hotel",
+  "text": "Vous ___ le petit-déjeuner à quelle heure ?",
+  "infinitive": "prendre",
+  "english": "What time do you have breakfast?",
+  "answers": [
+   {
+    "form": "prenez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prennent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prends",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prend",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous prenez = toman. prendre le petit-déjeuner = tomar el desayuno."
+ },
+ {
+  "id": 20027,
+  "source": "Café",
+  "text": "Elle ___ de sucre dans son café.",
+  "infinitive": "prendre",
+  "english": "She does not take sugar in her coffee.",
+  "answers": [
+   {
+    "form": "ne prend pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne prenons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne prenez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne prennent pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne prends pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ne ... pas de: after a negation 'du/de la' becomes de. elle ne prend pas."
+ },
+ {
+  "id": 20028,
+  "source": "Introductions",
+  "text": "Je ___ d'Espagne.",
+  "infinitive": "venir",
+  "english": "I come from Spain.",
+  "answers": [
+   {
+    "form": "viens",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vient",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "venons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "venez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "viennent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je viens de = vengo de. Same preposition de as Spanish."
+ },
+ {
+  "id": 20029,
+  "source": "Pasta dinner",
+  "text": "Tu ___ au dîner de pâtes ce soir ?",
+  "infinitive": "venir",
+  "english": "Are you coming to the pasta dinner tonight?",
+  "answers": [
+   {
+    "form": "viens",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vient",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "venons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "venez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "viennent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu viens = vienes. venir is the model for 'devenir' and 'revenir'."
+ },
+ {
+  "id": 20030,
+  "source": "Introductions",
+  "text": "Marc ___ de Madrid.",
+  "infinitive": "venir",
+  "english": "Marc comes from Madrid.",
+  "answers": [
+   {
+    "form": "vient",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "venons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "venez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "viennent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "viens",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il vient = viene. Irregular stem vien- in the singular and 3rd plural."
+ },
+ {
+  "id": 20031,
+  "source": "Introductions",
+  "text": "Vous ___ d'où ?",
+  "infinitive": "venir",
+  "english": "Where are you from?",
+  "answers": [
+   {
+    "form": "venez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "viennent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "viens",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vient",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "venons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous venez = viene usted. 'Vous venez d'où ?' = ¿de dónde viene?"
+ },
+ {
+  "id": 20032,
+  "source": "Directions",
+  "text": "Je ___ le panneau.",
+  "infinitive": "voir",
+  "english": "I cannot see the sign.",
+  "answers": [
+   {
+    "form": "ne vois pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne voit pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne voyons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne voyez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne voient pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je ne vois pas = no veo. French uses 'ne ... pas' around the verb."
+ },
+ {
+  "id": 20033,
+  "source": "Directions",
+  "text": "Tu ___ la tour Eiffel là-bas ?",
+  "infinitive": "voir",
+  "english": "Do you see the Eiffel Tower over there?",
+  "answers": [
+   {
+    "form": "vois",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "voit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voyons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voyez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voient",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu vois = ves. ≈ Spanish 'ver', same idea."
+ },
+ {
+  "id": 20034,
+  "source": "Directions",
+  "text": "Je ___ où est le métro.",
+  "infinitive": "savoir",
+  "english": "I do not know where the metro is.",
+  "answers": [
+   {
+    "form": "ne sais pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne sait pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne savons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne savez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne savent pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "savoir = saber: je sais. French has separate 'connaître' for people/places."
+ },
+ {
+  "id": 20035,
+  "source": "Directions",
+  "text": "Tu ___ où est la station de métro ?",
+  "infinitive": "savoir",
+  "english": "Do you know where the metro station is?",
+  "answers": [
+   {
+    "form": "sais",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sait",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "savons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "savez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "savent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu sais = sabes. Use savoir + question word (où, quand)."
+ },
+ {
+  "id": 20036,
+  "source": "Introductions",
+  "text": "Il ___ parler français.",
+  "infinitive": "savoir",
+  "english": "He cannot speak French.",
+  "answers": [
+   {
+    "form": "ne sait pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne savons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne savez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne savent pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne sais pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "savoir + infinitive = saber + infinitivo: 'saber hablar'."
+ },
+ {
+  "id": 20037,
+  "source": "Directions",
+  "text": "Nous ___ l'adresse.",
+  "infinitive": "savoir",
+  "english": "We do not know the address.",
+  "answers": [
+   {
+    "form": "ne savons pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne savez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne savent pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne sais pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne sait pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous savons. Here 'savoir' is used for information (not for people)."
+ },
+ {
+  "id": 20038,
+  "source": "Weather",
+  "text": "Elle ___ un pull car il fait froid.",
+  "infinitive": "mettre",
+  "english": "She puts on a sweater because it is cold.",
+  "answers": [
+   {
+    "form": "met",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mettons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mettez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mettent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mets",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il/elle met (with -t). mettre un pull = ponerse un jersey."
+ },
+ {
+  "id": 20039,
+  "source": "Hotel",
+  "text": "Nous ___ les valises dans la chambre.",
+  "infinitive": "mettre",
+  "english": "We put the suitcases in the room.",
+  "answers": [
+   {
+    "form": "mettons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mettez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mettent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mets",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "met",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous mettons: double t again in the plural."
+ },
+ {
+  "id": 20040,
+  "source": "Shopping",
+  "text": "Vous ___ les souvenirs dans le sac, madame ?",
+  "infinitive": "mettre",
+  "english": "Are you putting the souvenirs in the bag, madam?",
+  "answers": [
+   {
+    "form": "mettez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mettent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mets",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "met",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mettons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous mettez. Verbs like mettre are also behind 'permettre' and 'promettre'."
+ },
+ {
+  "id": 20041,
+  "source": "Directions",
+  "text": "Ils ___ au bord de la Seine.",
+  "infinitive": "courir",
+  "english": "They run along the banks of the Seine.",
+  "answers": [
+   {
+    "form": "courent",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cours",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "court",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "courons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "courez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils courent = corren. A famous running route in Paris."
+ },
+ {
+  "id": 20042,
+  "source": "Café",
+  "text": "Je ___ merci au serveur.",
+  "infinitive": "dire",
+  "english": "I say thank you to the waiter.",
+  "answers": [
+   {
+    "form": "dis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "disons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "disent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "dire = decir; je dis. 'Dire merci' = decir gracias."
+ },
+ {
+  "id": 20043,
+  "source": "Introductions",
+  "text": "Tu ___ quoi ? Je ne comprends pas.",
+  "infinitive": "dire",
+  "english": "What are you saying? I do not understand.",
+  "answers": [
+   {
+    "form": "dis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "disons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "disent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu dis (with -s). 'Tu dis quoi ?' = ¿qué dices?"
+ },
+ {
+  "id": 20044,
+  "source": "Arrival",
+  "text": "Il ___ bonjour à tout le monde.",
+  "infinitive": "dire",
+  "english": "He says hello to everybody.",
+  "answers": [
+   {
+    "form": "dit",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "disons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "disent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dis",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il dit (with -t). 'Tout le monde' = todo el mundo."
+ },
+ {
+  "id": 20045,
+  "source": "Hotel",
+  "text": "Vous ___ « bonjour » le matin et « bonsoir » le soir.",
+  "infinitive": "dire",
+  "english": "You say 'bonjour' in the morning and 'bonsoir' in the evening.",
+  "answers": [
+   {
+    "form": "dites",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "disent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dis",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "disons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous dites (not 'disez'): an exception, like vous faites and vous êtes."
+ },
+ {
+  "id": 20046,
+  "source": "Introductions",
+  "text": "Je ___ un peu français.",
+  "infinitive": "parler",
+  "english": "I speak a little French.",
+  "answers": [
+   {
+    "form": "parle",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "parles",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "parler = hablar. je parle. 'Un peu' = un poco."
+ },
+ {
+  "id": 20047,
+  "source": "Introductions",
+  "text": "Tu ___ anglais ?",
+  "infinitive": "parler",
+  "english": "Do you speak English?",
+  "answers": [
+   {
+    "form": "parles",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "parle",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu parles. The -s of the tu form is silent."
+ },
+ {
+  "id": 20048,
+  "source": "Introductions",
+  "text": "Mon ami ___ très vite.",
+  "infinitive": "parler",
+  "english": "My friend speaks very fast.",
+  "answers": [
+   {
+    "form": "parle",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "parlons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parles",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il parle (no ending): vite = rápido."
+ },
+ {
+  "id": 20049,
+  "source": "Introductions",
+  "text": "Nous ___ espagnol avec lui.",
+  "infinitive": "parler",
+  "english": "We speak Spanish with him.",
+  "answers": [
+   {
+    "form": "parlons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "parlez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parlent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parle",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "parles",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous parlons = hablamos. No capital for languages: espagnol."
+ },
+ {
+  "id": 20050,
+  "source": "Pasta dinner",
+  "text": "Nous ___ des pâtes au restaurant ce soir.",
+  "infinitive": "manger",
+  "english": "We eat at the restaurant tonight.",
+  "answers": [
+   {
+    "form": "mangeons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mangez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mangent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mange",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "manges",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous mangeons: keep the 'e' after g so it stays soft (nous mangeons, like 'protegemos')."
+ },
+ {
+  "id": 20051,
+  "source": "Pasta dinner",
+  "text": "Vous ___ ici ou à emporter ?",
+  "infinitive": "manger",
+  "english": "Are you eating here or taking away?",
+  "answers": [
+   {
+    "form": "mangez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mangent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mange",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "manges",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mangeons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous mangez. 'À emporter' = para llevar."
+ },
+ {
+  "id": 20052,
+  "source": "Café",
+  "text": "Les touristes ___ des croissants au petit-déjeuner.",
+  "infinitive": "manger",
+  "english": "The tourists eat croissants for breakfast.",
+  "answers": [
+   {
+    "form": "mangent",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mange",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "manges",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mangeons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mangez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils mangent: the -ent is silent."
+ },
+ {
+  "id": 20053,
+  "source": "Arrival",
+  "text": "Nous ___ à Paris à dix heures.",
+  "infinitive": "arriver",
+  "english": "We arrive in Paris at ten o'clock.",
+  "answers": [
+   {
+    "form": "arrivons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "arrivez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrivent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrive",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrives",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous arrivons. 'Arriver à' = llegar a."
+ },
+ {
+  "id": 20054,
+  "source": "Metro",
+  "text": "Le train ___ à midi.",
+  "infinitive": "arriver",
+  "english": "The train arrives at noon.",
+  "answers": [
+   {
+    "form": "arrive",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "arrivons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrivez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrivent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrives",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "le train arrive (-e). À midi = a mediodía."
+ },
+ {
+  "id": 20055,
+  "source": "Arrival",
+  "text": "Tu ___ à quelle heure demain ?",
+  "infinitive": "arriver",
+  "english": "What time are you arriving tomorrow?",
+  "answers": [
+   {
+    "form": "arrives",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "arrive",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrivons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrivez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "arrivent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu arrives. Present can talk about the near future."
+ },
+ {
+  "id": 20056,
+  "source": "Hotel",
+  "text": "Je ___ vers l'hôtel avec ma valise.",
+  "infinitive": "marcher",
+  "english": "I walk towards the hotel with my suitcase.",
+  "answers": [
+   {
+    "form": "marche",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "marches",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "marchons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "marchez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "marchent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "marcher = caminar (Spanish 'marchar' means to march/leave). je marche."
+ },
+ {
+  "id": 20057,
+  "source": "Directions",
+  "text": "Les touristes ___ sur le pont.",
+  "infinitive": "marcher",
+  "english": "The tourists walk on the bridge.",
+  "answers": [
+   {
+    "form": "marchent",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "marche",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "marches",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "marchons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "marchez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils marchent. French 'marcher' = andar/caminar."
+ },
+ {
+  "id": 20058,
+  "source": "Introductions",
+  "text": "J'___ la cuisine française.",
+  "infinitive": "aimer",
+  "english": "I like French cooking.",
+  "answers": [
+   {
+    "form": "aime",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aimes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "aimons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "aimez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "aiment",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "aimer = querer/gustar: j'aime. J' because of the vowel (elision)."
+ },
+ {
+  "id": 20059,
+  "source": "Pasta dinner",
+  "text": "Tu ___ le fromage ?",
+  "infinitive": "aimer",
+  "english": "Do you like cheese?",
+  "answers": [
+   {
+    "form": "aimes",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aime",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "aimons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "aimez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "aiment",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu aimes. Aimer + article: j'aime le fromage = me gusta el queso."
+ },
+ {
+  "id": 20060,
+  "source": "Introductions",
+  "text": "J'___ à Madrid.",
+  "infinitive": "habiter",
+  "english": "I live in Madrid.",
+  "answers": [
+   {
+    "form": "habite",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "habites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "habitons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "habitez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "habitent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "habiter = vivir (the h is silent). j'habite."
+ },
+ {
+  "id": 20061,
+  "source": "Introductions",
+  "text": "Vous ___ où ?",
+  "infinitive": "habiter",
+  "english": "Where do you live?",
+  "answers": [
+   {
+    "form": "habitez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "habitent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "habite",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "habites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "habitons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous habitez = vive usted. 'À' with cities: à Madrid."
+ },
+ {
+  "id": 20062,
+  "source": "Directions",
+  "text": "Je ___ le plan du métro.",
+  "infinitive": "regarder",
+  "english": "I look at the metro map.",
+  "answers": [
+   {
+    "form": "regarde",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "regardes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "regarder = mirar (not 'regardar'): je regarde."
+ },
+ {
+  "id": 20063,
+  "source": "Directions",
+  "text": "Tu ___ la carte ?",
+  "infinitive": "regarder",
+  "english": "Are you looking at the map?",
+  "answers": [
+   {
+    "form": "regardes",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "regarde",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu regardes. 'La carte' = el mapa or the menu."
+ },
+ {
+  "id": 20064,
+  "source": "Shopping",
+  "text": "J'___ un souvenir pour ma mère.",
+  "infinitive": "acheter",
+  "english": "I am buying a souvenir for my mother.",
+  "answers": [
+   {
+    "form": "achète",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "achètes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "achetons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "achetez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "achètent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "acheter = comprar. j'achète (grave accent: è)."
+ },
+ {
+  "id": 20065,
+  "source": "Bakery",
+  "text": "Nous ___ du pain à la boulangerie.",
+  "infinitive": "acheter",
+  "english": "We buy bread at the bakery.",
+  "answers": [
+   {
+    "form": "achetons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "achetez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "achètent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "achète",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "achètes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous achetons: no accent in the nous/vous forms. La boulangerie = panadería."
+ },
+ {
+  "id": 20066,
+  "source": "Arrival",
+  "text": "Je ___ mon sac sur le tapis roulant.",
+  "infinitive": "chercher",
+  "english": "I look for my bag on the conveyor belt.",
+  "answers": [
+   {
+    "form": "cherche",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cherches",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "chercher = buscar, not 'cherchar'. Note: no preposition ('buscar' needs none either)."
+ },
+ {
+  "id": 20067,
+  "source": "Arrival",
+  "text": "Tu ___ le métro ? Il est là.",
+  "infinitive": "chercher",
+  "english": "Are you looking for the metro? It is there.",
+  "answers": [
+   {
+    "form": "cherches",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cherche",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu cherches. chercher = buscar."
+ },
+ {
+  "id": 20068,
+  "source": "Pasta dinner",
+  "text": "Elle ___ une table pour quatre.",
+  "infinitive": "réserver",
+  "english": "She reserves a table for four.",
+  "answers": [
+   {
+    "form": "réserve",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "réservons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "réservez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "réservent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "réserves",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "réserver = reservar. Elle réserve."
+ },
+ {
+  "id": 20069,
+  "source": "Café",
+  "text": "Je ___ le thé au café.",
+  "infinitive": "préférer",
+  "english": "I prefer tea to coffee.",
+  "answers": [
+   {
+    "form": "préfère",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "préfères",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préférons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préférez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préfèrent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "préférer = preferir; je préfère (è before the silent e). Nous préférons (é)."
+ },
+ {
+  "id": 20070,
+  "source": "Café",
+  "text": "Nous ___ le café au lait.",
+  "infinitive": "préférer",
+  "english": "We prefer coffee with milk.",
+  "answers": [
+   {
+    "form": "préférons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "préférez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préfèrent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préfère",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préfères",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous préférons: accent é in nous/vous."
+ },
+ {
+  "id": 20071,
+  "source": "Metro",
+  "text": "Tu ___ le métro au taxi ?",
+  "infinitive": "préférer",
+  "english": "Do you prefer the metro to the taxi?",
+  "answers": [
+   {
+    "form": "préfères",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "préfère",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préférons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préférez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "préfèrent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu préfères. préférer A à B = preferir A a B."
+ },
+ {
+  "id": 20072,
+  "source": "Pasta dinner",
+  "text": "Tu ___ ton assiette de pâtes ?",
+  "infinitive": "finir",
+  "english": "Do you finish your plate of pasta?",
+  "answers": [
+   {
+    "form": "finis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "finit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "finissons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "finissez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "finissent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu finis. Une assiette = un plato."
+ },
+ {
+  "id": 20073,
+  "source": "Pasta dinner",
+  "text": "Je ___ les pâtes au saumon.",
+  "infinitive": "choisir",
+  "english": "I choose the salmon pasta.",
+  "answers": [
+   {
+    "form": "choisis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "choisit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisissons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisissez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisissent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "choisir = elegir. je choisis."
+ },
+ {
+  "id": 20074,
+  "source": "Pasta dinner",
+  "text": "Nous ___ une table à l'intérieur.",
+  "infinitive": "choisir",
+  "english": "We choose a table inside.",
+  "answers": [
+   {
+    "form": "choisissons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "choisissez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisissent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisis",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisit",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous choisissons. À l'intérieur = dentro."
+ },
+ {
+  "id": 20075,
+  "source": "Hotel",
+  "text": "Il ___ dans la chambre douze.",
+  "infinitive": "dormir",
+  "english": "He sleeps in room twelve.",
+  "answers": [
+   {
+    "form": "dort",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dormons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dormez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dorment",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "dors",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il dort. (nous dormons with m.)"
+ },
+ {
+  "id": 20076,
+  "source": "Arrival",
+  "text": "Le train ___ à huit heures.",
+  "infinitive": "partir",
+  "english": "The train leaves at eight o'clock.",
+  "answers": [
+   {
+    "form": "part",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "partons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "pars",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "partir = salir/irse. il part (the t is silent)."
+ },
+ {
+  "id": 20077,
+  "source": "Hotel",
+  "text": "Je ___ de l'hôtel à sept heures.",
+  "infinitive": "partir",
+  "english": "I leave the hotel at seven o'clock.",
+  "answers": [
+   {
+    "form": "pars",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "part",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je pars. 'Partir de' = salir de."
+ },
+ {
+  "id": 20078,
+  "source": "Arrival",
+  "text": "Nous ___ à Paris demain.",
+  "infinitive": "partir",
+  "english": "We are leaving for Paris tomorrow.",
+  "answers": [
+   {
+    "form": "partons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "partez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "pars",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "part",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous partons. Present for the near future."
+ },
+ {
+  "id": 20079,
+  "source": "Pasta dinner",
+  "text": "Tu ___ ce soir ?",
+  "infinitive": "sortir",
+  "english": "Are you going out tonight?",
+  "answers": [
+   {
+    "form": "sors",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sort",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sortons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sortez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sortent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "sortir = salir. tu sors. Like 'partir' with -s."
+ },
+ {
+  "id": 20080,
+  "source": "Introductions",
+  "text": "Je ___ Sofia.",
+  "infinitive": "s'appeler",
+  "english": "My name is Sofia.",
+  "answers": [
+   {
+    "form": "m'appelle",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "t'appelles",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "s'appelle",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "nous appelons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous appelez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "Je m'appelle = me llamo. Reflexive pronoun me + verb: m' before a vowel."
+ },
+ {
+  "id": 20081,
+  "source": "Introductions",
+  "text": "Comment tu ___ ?",
+  "infinitive": "s'appeler",
+  "english": "What is your name?",
+  "answers": [
+   {
+    "form": "t'appelles",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "s'appelle",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "nous appelons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous appelez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "s'appellent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu t'appelles = te llamas. Double -ll- in the singular."
+ },
+ {
+  "id": 20082,
+  "source": "Introductions",
+  "text": "Il ___ Marc.",
+  "infinitive": "s'appeler",
+  "english": "His name is Marc.",
+  "answers": [
+   {
+    "form": "s'appelle",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "nous appelons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous appelez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "s'appellent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "m'appelle",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il s'appelle = se llama."
+ },
+ {
+  "id": 20083,
+  "source": "Introductions",
+  "text": "Comment vous ___ ?",
+  "infinitive": "s'appeler",
+  "english": "What is your name? (formal)",
+  "answers": [
+   {
+    "form": "vous appelez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "s'appellent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "m'appelle",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "t'appelles",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "s'appelle",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous vous appelez: usted se llama, with a single l."
+ },
+ {
+  "id": 20084,
+  "source": "Pasta dinner",
+  "text": "Je ___ faim.",
+  "infinitive": "avoir",
+  "english": "I am not hungry.",
+  "answers": [
+   {
+    "form": "n'ai pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "n'as pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'a pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'avons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'avez pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ne ... pas surrounds the verb: je n'ai pas faim = no tengo hambre. ne -> n' before a vowel."
+ },
+ {
+  "id": 20085,
+  "source": "Pasta dinner",
+  "text": "Elle ___ de monnaie.",
+  "infinitive": "avoir",
+  "english": "She has no change.",
+  "answers": [
+   {
+    "form": "n'a pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "n'avons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'avez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'ont pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'ai pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "'ne ... pas de' = no ... (any). elle n'a pas de monnaie = no tiene cambio."
+ },
+ {
+  "id": 20086,
+  "source": "Metro",
+  "text": "Nous ___ de billet.",
+  "infinitive": "avoir",
+  "english": "We do not have a ticket.",
+  "answers": [
+   {
+    "form": "n'avons pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "n'avez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'ont pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'ai pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'as pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous n'avons pas de billet. After a negation: de."
+ },
+ {
+  "id": 20087,
+  "source": "Café",
+  "text": "Elle ___ de lait dans son thé.",
+  "infinitive": "mettre",
+  "english": "She does not put milk in her tea.",
+  "answers": [
+   {
+    "form": "ne met pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne mettons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mettez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mettent pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mets pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elle ne met pas de lait = no pone leche. Negation: ne before the verb, pas after it."
+ },
+ {
+  "id": 20088,
+  "source": "Arrival",
+  "text": "Marc ___ le taxi.",
+  "infinitive": "prendre",
+  "english": "Marc does not take the taxi.",
+  "answers": [
+   {
+    "form": "ne prend pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne prenons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne prenez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne prennent pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne prends pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il ne prend pas le taxi. Négation: ne before the verb and pas after it."
+ },
+ {
+  "id": 20089,
+  "source": "Metro",
+  "text": "La ligne 1, ___ rapide.",
+  "infinitive": "être",
+  "english": "Line 1, it is fast.",
+  "answers": [
+   {
+    "form": "c'est",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ce sont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "c'était",
+    "tense": "imparfait"
+   },
+   {
+    "form": "je suis",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous êtes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "c'est + adjective gives an opinion about something: c'est rapide = es rápido."
+ },
+ {
+  "id": 20090,
+  "source": "Café",
+  "text": "Je ___ un café crème, s'il vous plaît.",
+  "infinitive": "prendre",
+  "english": "I will have a white coffee, please.",
+  "answers": [
+   {
+    "form": "prends",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prend",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prennent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "When you order, 'je prends' = tomo / quiero. Prendre also means 'to have' food or drink."
+ },
+ {
+  "id": 20091,
+  "source": "Restaurant",
+  "text": "Vous ___ un dessert, madame ?",
+  "infinitive": "prendre",
+  "english": "Are you having a dessert, madam?",
+  "answers": [
+   {
+    "form": "prenez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prennent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prends",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prend",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "The waiter's question: vous prenez ... ? = ¿toma usted ...?"
+ },
+ {
+  "id": 20092,
+  "source": "Restaurant",
+  "text": "Le serveur ___ la carte à notre table.",
+  "infinitive": "apporter",
+  "english": "The waiter brings the menu to our table.",
+  "answers": [
+   {
+    "form": "apporte",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "apportons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "apportez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "apportent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "apportes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "apporter = traer (llevar a donde está quien habla). il apporte."
+ },
+ {
+  "id": 20093,
+  "source": "Restaurant",
+  "text": "Nous ___ deux cafés et un thé, s'il vous plaît.",
+  "infinitive": "commander",
+  "english": "We order two coffees and a tea, please.",
+  "answers": [
+   {
+    "form": "commandons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "commandez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "commandent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "commande",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "commandes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "commander = pedir (in a restaurant). Not 'comandar'. nous commandons."
+ },
+ {
+  "id": 20094,
+  "source": "Restaurant",
+  "text": "Qu'est-ce que vous ___ comme boisson ?",
+  "infinitive": "vouloir",
+  "english": "What would you like to drink?",
+  "answers": [
+   {
+    "form": "voulez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "veulent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veux",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "veut",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "voulons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous voulez = quiere usted. 'Comme boisson' = de bebida."
+ },
+ {
+  "id": 20095,
+  "source": "Café",
+  "text": "Tu ___ ton café avec du sucre ?",
+  "infinitive": "prendre",
+  "english": "Do you take your coffee with sugar?",
+  "answers": [
+   {
+    "form": "prends",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prend",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prenez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "prennent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu prends (with -s). 'Du sucre' = azúcar."
+ },
+ {
+  "id": 20096,
+  "source": "Café",
+  "text": "Je ___ de lait dans mon café.",
+  "infinitive": "mettre",
+  "english": "I do not put milk in my coffee.",
+  "answers": [
+   {
+    "form": "ne mets pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne met pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mettons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mettez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mettent pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je ne mets pas de lait = no pongo leche. After a negation, du/de la becomes de."
+ },
+ {
+  "id": 20097,
+  "source": "Restaurant",
+  "text": "Combien ___ le menu ? — Quinze euros.",
+  "infinitive": "coûter",
+  "english": "How much does the set menu cost? — Fifteen euros.",
+  "answers": [
+   {
+    "form": "coûte",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "coûtons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "coûtez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "coûtent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "coûtes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "coûter = costar. il coûte (one thing), ils coûtent (several)."
+ },
+ {
+  "id": 20098,
+  "source": "Metro",
+  "text": "Les billets ___ deux euros.",
+  "infinitive": "coûter",
+  "english": "The tickets cost two euros.",
+  "answers": [
+   {
+    "form": "coûtent",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "coûte",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "coûtes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "coûtons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "coûtez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils coûtent: the -ent ending is silent."
+ },
+ {
+  "id": 20099,
+  "source": "Shopping",
+  "text": "Je ___ avec ma carte bancaire.",
+  "infinitive": "payer",
+  "english": "I pay with my bank card.",
+  "answers": [
+   {
+    "form": "paie",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "paies",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "payons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "payez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "paient",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "payer = pagar. je paie (also written 'paye'). Par carte = con tarjeta."
+ },
+ {
+  "id": 20100,
+  "source": "Shopping",
+  "text": "Vous ___ en espèces ou par carte ?",
+  "infinitive": "payer",
+  "english": "Are you paying in cash or by card?",
+  "answers": [
+   {
+    "form": "payez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "paient",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "paie",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "paies",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "payons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous payez. 'En espèces' = en efectivo."
+ },
+ {
+  "id": 20101,
+  "source": "Restaurant",
+  "text": "Nous ___ l'addition, s'il vous plaît.",
+  "infinitive": "demander",
+  "english": "We ask for the bill, please.",
+  "answers": [
+   {
+    "form": "demandons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "demandez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "demandent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "demande",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "demandes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "demander = pedir / preguntar (NOT 'demandar'). nous demandons."
+ },
+ {
+  "id": 20102,
+  "source": "Restaurant",
+  "text": "Elle ___ une salade et un poisson.",
+  "infinitive": "choisir",
+  "english": "She chooses a salad and a fish.",
+  "answers": [
+   {
+    "form": "choisit",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "choisissons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisissez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisissent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "choisis",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "choisir = elegir. elle choisit (-it)."
+ },
+ {
+  "id": 20103,
+  "source": "Restaurant",
+  "text": "Ils ___ une table pour quatre personnes.",
+  "infinitive": "réserver",
+  "english": "They book a table for four people.",
+  "answers": [
+   {
+    "form": "réservent",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "réserve",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "réserves",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "réservons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "réservez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "réserver = reservar. ils réservent."
+ },
+ {
+  "id": 20104,
+  "source": "Restaurant",
+  "text": "Je ___ de viande : je suis végétarien.",
+  "infinitive": "manger",
+  "english": "I do not eat meat: I am vegetarian.",
+  "answers": [
+   {
+    "form": "ne mange pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne manges pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mangeons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mangez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne mangent pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je ne mange pas de viande. 'Végétarien' ≈ vegetariano."
+ },
+ {
+  "id": 20105,
+  "source": "Restaurant",
+  "text": "Tu ___ le fromage ? Il est très bon !",
+  "infinitive": "aimer",
+  "english": "Don't you like the cheese? It is very good!",
+  "answers": [
+   {
+    "form": "n'aimes pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "n'aime pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'aimons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'aimez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "n'aiment pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu n'aimes pas = no te gusta. Aimer + definite article: le fromage."
+ },
+ {
+  "id": 20106,
+  "source": "Bakery",
+  "text": "La boulangerie ___ à sept heures le matin.",
+  "infinitive": "ouvrir",
+  "english": "The bakery opens at seven o'clock in the morning.",
+  "answers": [
+   {
+    "form": "ouvre",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ouvrons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ouvrez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ouvrent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ouvres",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ouvrir = abrir. il/elle ouvre: -e, like an -er verb. (Opposite: fermer.)"
+ },
+ {
+  "id": 20107,
+  "source": "Restaurant",
+  "text": "Le restaurant ___ à dix heures le soir.",
+  "infinitive": "fermer",
+  "english": "The restaurant closes at ten o'clock in the evening.",
+  "answers": [
+   {
+    "form": "ferme",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fermons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fermez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ferment",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fermes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "fermer = cerrar. Sign: 'Fermé' = cerrado."
+ },
+ {
+  "id": 20108,
+  "source": "Shopping",
+  "text": "Ce magasin ___ du pain et des gâteaux.",
+  "infinitive": "vendre",
+  "english": "This shop sells bread and cakes.",
+  "answers": [
+   {
+    "form": "vend",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vendons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vendez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vendent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vends",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vendre = vender. il vend (-d is silent)."
+ },
+ {
+  "id": 20109,
+  "source": "Bakery",
+  "text": "Vous ___ des sandwichs ?",
+  "infinitive": "vendre",
+  "english": "Do you sell sandwiches?",
+  "answers": [
+   {
+    "form": "vendez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vendent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vends",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vend",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vendons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous vendez. A typical question at a counter."
+ },
+ {
+  "id": 20110,
+  "source": "Café",
+  "text": "Mon ami ___ un grand verre d'eau.",
+  "infinitive": "boire",
+  "english": "My friend drinks a big glass of water.",
+  "answers": [
+   {
+    "form": "boit",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "buvons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "buvez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "boivent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "bois",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "boire = beber. il boit. (Irregular: nous buvons, ils boivent.)"
+ },
+ {
+  "id": 20111,
+  "source": "Restaurant",
+  "text": "Nous ___ du vin rouge avec le fromage.",
+  "infinitive": "boire",
+  "english": "We drink red wine with the cheese.",
+  "answers": [
+   {
+    "form": "buvons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "buvez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "boivent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "bois",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "boit",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous buvons: the stem changes from boi- to buv-."
+ },
+ {
+  "id": 20112,
+  "source": "Café",
+  "text": "Je ___ d'alcool.",
+  "infinitive": "boire",
+  "english": "I do not drink alcohol.",
+  "answers": [
+   {
+    "form": "ne bois pas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne boit pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne buvons pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne buvez pas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ne boivent pas",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je ne bois pas d'alcool = no bebo alcohol. 'd'' = de before a vowel."
+ },
+ {
+  "id": 20113,
+  "source": "Signs",
+  "text": "Sur la porte, on ___ « Tirez ».",
+  "infinitive": "lire",
+  "english": "On the door you read 'Pull'.",
+  "answers": [
+   {
+    "form": "lit",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lisons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lisez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lisent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lis",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "lire = leer. on lit (on takes the il form). Signs often use the imperative: Tirez / Poussez."
+ },
+ {
+  "id": 20114,
+  "source": "Metro",
+  "text": "Je ___ le plan du métro sur le mur.",
+  "infinitive": "lire",
+  "english": "I read the metro map on the wall.",
+  "answers": [
+   {
+    "form": "lis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lisons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lisez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lisent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je lis (with -s). lire → lis, lis, lit, lisons, lisez, lisent."
+ },
+ {
+  "id": 20115,
+  "source": "Signs",
+  "text": "Nous ___ le panneau : « Sortie ».",
+  "infinitive": "lire",
+  "english": "We read the sign: 'Exit'.",
+  "answers": [
+   {
+    "form": "lisons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "lisez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lisent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lis",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "lit",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous lisons. Un panneau = a sign."
+ },
+ {
+  "id": 20116,
+  "source": "Signs",
+  "text": "Vous ___ la porte, s'il vous plaît ?",
+  "infinitive": "fermer",
+  "english": "Can you close the door, please?",
+  "answers": [
+   {
+    "form": "fermez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ferment",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ferme",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fermes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fermons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous fermez. Polite request: Vous fermez la porte ?"
+ },
+ {
+  "id": 20117,
+  "source": "Hotel",
+  "text": "J'___ la porte avec la clé.",
+  "infinitive": "ouvrir",
+  "english": "I open the door with the key.",
+  "answers": [
+   {
+    "form": "ouvre",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ouvres",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ouvrons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ouvrez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ouvrent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "j'ouvre (like -er). ouvrir → participle ouvert."
+ },
+ {
+  "id": 20118,
+  "source": "Signs",
+  "text": "Tu ___ la porte : c'est écrit « Poussez ».",
+  "infinitive": "pousser",
+  "english": "You push the door: it says 'Push'.",
+  "answers": [
+   {
+    "form": "pousses",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pousse",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "poussons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "poussez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "poussent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "pousser = empujar. 'Poussez' on a sign is the vous imperative."
+ },
+ {
+  "id": 20119,
+  "source": "Signs",
+  "text": "Elle ___ la porte : c'est écrit « Tirez ».",
+  "infinitive": "tirer",
+  "english": "She pulls the door: it says 'Pull'.",
+  "answers": [
+   {
+    "form": "tire",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tirons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "tirez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "tirent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "tires",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tirer = tirar (de). elle tire. Pousser / tirer are the two door signs."
+ },
+ {
+  "id": 20120,
+  "source": "Metro",
+  "text": "Le métro ___ toutes les cinq minutes.",
+  "infinitive": "partir",
+  "english": "The metro leaves every five minutes.",
+  "answers": [
+   {
+    "form": "part",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "partons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "partent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "pars",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il part (partir = salir). 'Toutes les cinq minutes' = cada cinco minutos."
+ },
+ {
+  "id": 20121,
+  "source": "Everyday",
+  "text": "Je ___ dans le parc le dimanche matin.",
+  "infinitive": "courir",
+  "english": "I run in the park on Sunday mornings.",
+  "answers": [
+   {
+    "form": "cours",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "court",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "courons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "courez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "courent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "courir = correr. je cours. 'Le dimanche matin' = habit."
+ },
+ {
+  "id": 20122,
+  "source": "Metro",
+  "text": "Elle ___ vite : elle est en retard pour le train.",
+  "infinitive": "courir",
+  "english": "She runs fast: she is late for the train.",
+  "answers": [
+   {
+    "form": "court",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "courons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "courez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "courent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cours",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elle court (the t is silent). En retard = tarde."
+ },
+ {
+  "id": 20123,
+  "source": "Hotel",
+  "text": "Ils ___ une semaine à Paris.",
+  "infinitive": "rester",
+  "english": "They stay a week in Paris.",
+  "answers": [
+   {
+    "form": "restent",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reste",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "restes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "restons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "restez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "rester = quedarse (NOT restar). ils restent."
+ },
+ {
+  "id": 20124,
+  "source": "Hotel",
+  "text": "Je ___ à l'hôtel après le dîner.",
+  "infinitive": "rentrer",
+  "english": "I go back to the hotel after dinner.",
+  "answers": [
+   {
+    "form": "rentre",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "rentres",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "rentrons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "rentrez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "rentrent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "rentrer = volver a casa / al hotel. je rentre."
+ },
+ {
+  "id": 20125,
+  "source": "Station",
+  "text": "Je ___ mon billet : il est dans le sac ?",
+  "infinitive": "chercher",
+  "english": "I am looking for my ticket: is it in the bag?",
+  "answers": [
+   {
+    "form": "cherche",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cherches",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "cherchent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "chercher = buscar. je cherche. (No preposition.)"
+ },
+ {
+  "id": 20126,
+  "source": "Shopping",
+  "text": "Vous ___ à quelle heure demain ?",
+  "infinitive": "travailler",
+  "english": "What time do you work tomorrow?",
+  "answers": [
+   {
+    "form": "travaillez",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "travaillent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "travaille",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "travailles",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "travaillons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous travaillez = trabaja usted / trabajan."
+ },
+ {
+  "id": 20127,
+  "source": "Restaurant",
+  "text": "Il ___ beaucoup de fromage.",
+  "infinitive": "manger",
+  "english": "He eats a lot of cheese.",
+  "answers": [
+   {
+    "form": "mange",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mangeons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mangez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "mangent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "manges",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il mange. Beaucoup de = mucho (no 'très' here)."
+ },
+ {
+  "id": 20128,
+  "source": "Everyday",
+  "text": "Léa ___ une carte postale à sa mère.",
+  "infinitive": "écrire",
+  "english": "Léa writes a postcard to her mother.",
+  "answers": [
+   {
+    "form": "écrit",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "écrivons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écrivez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écrivent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écris",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "écrire = escribir. elle écrit (-t)."
+ },
+ {
+  "id": 20129,
+  "source": "Everyday",
+  "text": "J'___ un message à mon ami.",
+  "infinitive": "écrire",
+  "english": "I write a message to my friend.",
+  "answers": [
+   {
+    "form": "écris",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "écrit",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écrivons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écrivez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écrivent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "j'écris (-s). Plural: nous écrivons."
+ },
+ {
+  "id": 20130,
+  "source": "Everyday",
+  "text": "Nous ___ la télé le soir.",
+  "infinitive": "regarder",
+  "english": "We watch TV in the evening.",
+  "answers": [
+   {
+    "form": "regardons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "regardez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regarde",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "regardes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "regarder = mirar / ver. nous regardons."
+ },
+ {
+  "id": 20131,
+  "source": "Everyday",
+  "text": "Tu ___ de la musique ?",
+  "infinitive": "écouter",
+  "english": "Do you listen to music?",
+  "answers": [
+   {
+    "form": "écoutes",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "écoute",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écoutons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écoutez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "écoutent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "écouter = escuchar. tu écoutes. No preposition: écouter de la musique."
+ },
+ {
+  "id": 20132,
+  "source": "Station",
+  "text": "Bonjour, je ___ espagnol et je cherche la gare.",
+  "infinitive": "être",
+  "english": "Hello, I am Spanish and I am looking for the station.",
+  "answers": [
+   {
+    "form": "suis",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "est",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sommes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "êtes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je suis = soy / estoy. French uses one verb (être) for both."
+ },
+ {
+  "id": 20133,
+  "source": "Station",
+  "text": "Tu ___ prêt ? Le train part dans cinq minutes.",
+  "infinitive": "être",
+  "english": "Are you ready? The train leaves in five minutes.",
+  "answers": [
+   {
+    "form": "es",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sommes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "êtes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sont",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu es = estás. Do not confuse tu es with il est."
+ },
+ {
+  "id": 20134,
+  "source": "Signs",
+  "text": "Les magasins ___ fermés le dimanche.",
+  "infinitive": "être",
+  "english": "The shops are closed on Sundays.",
+  "answers": [
+   {
+    "form": "sont",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "es",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "est",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "sommes",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils sont = están. A sign you will see often: Fermé le dimanche."
+ },
+ {
+  "id": 20135,
+  "source": "Restaurant",
+  "text": "Léa ___ très faim : elle commande un grand plat.",
+  "infinitive": "avoir",
+  "english": "Léa is very hungry: she orders a big dish.",
+  "answers": [
+   {
+    "form": "a",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "avons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "ai",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "avoir faim = tener hambre. elle a faim (not 'est faim')."
+ },
+ {
+  "id": 20136,
+  "source": "Café",
+  "text": "Les enfants ___ soif : ils boivent de l'eau.",
+  "infinitive": "avoir",
+  "english": "The children are thirsty: they drink water.",
+  "answers": [
+   {
+    "form": "ont",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ai",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "as",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "a",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "avons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "avoir soif = tener sed. ils ont (not 'ils sont')."
+ },
+ {
+  "id": 20137,
+  "source": "Bakery",
+  "text": "Je ___ à la boulangerie pour acheter du pain.",
+  "infinitive": "aller",
+  "english": "I go to the bakery to buy bread.",
+  "answers": [
+   {
+    "form": "vais",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "va",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "je vais = voy. 'Pour' + infinitive = para + infinitivo."
+ },
+ {
+  "id": 20138,
+  "source": "Café",
+  "text": "Tu ___ au café avec Léa ?",
+  "infinitive": "aller",
+  "english": "Are you going to the café with Léa?",
+  "answers": [
+   {
+    "form": "vas",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "va",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu vas = vas. aller à + place."
+ },
+ {
+  "id": 20139,
+  "source": "Station",
+  "text": "Marc ___ à la gare en bus.",
+  "infinitive": "aller",
+  "english": "Marc goes to the station by bus.",
+  "answers": [
+   {
+    "form": "va",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "allons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vont",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vais",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il va = va. 'En bus' = en autobús."
+ },
+ {
+  "id": 20140,
+  "source": "Metro",
+  "text": "Les touristes ___ au musée en métro.",
+  "infinitive": "aller",
+  "english": "The tourists go to the museum by metro.",
+  "answers": [
+   {
+    "form": "vont",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vais",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vas",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "va",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "allons",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils vont = van. Irregular 3rd plural."
+ },
+ {
+  "id": 20141,
+  "source": "Bakery",
+  "text": "Je ___ la queue devant la boulangerie.",
+  "infinitive": "faire",
+  "english": "I queue in front of the bakery.",
+  "answers": [
+   {
+    "form": "fais",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fait",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faisons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "font",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "faire la queue = hacer cola. je fais."
+ },
+ {
+  "id": 20142,
+  "source": "Café",
+  "text": "Tu ___ quoi ce soir ?",
+  "infinitive": "faire",
+  "english": "What are you doing tonight?",
+  "answers": [
+   {
+    "form": "fais",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fait",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faisons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "font",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu fais (with -s). 'Tu fais quoi ?' is the casual form of ¿qué haces?"
+ },
+ {
+  "id": 20143,
+  "source": "Metro",
+  "text": "Ils ___ la queue devant le musée.",
+  "infinitive": "faire",
+  "english": "They queue in front of the museum.",
+  "answers": [
+   {
+    "form": "font",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fais",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fait",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faisons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "faites",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils font. Irregular, like 'ils vont' and 'ils sont'."
+ },
+ {
+  "id": 20144,
+  "source": "Hotel",
+  "text": "Je ___ à sept heures pour aller au marché.",
+  "infinitive": "se lever",
+  "english": "I get up at seven o'clock to go to the market.",
+  "answers": [
+   {
+    "form": "me lève",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te lèves",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "se lève",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "nous levons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous levez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "se lever = levantarse. je me lève (grave accent)."
+ },
+ {
+  "id": 20145,
+  "source": "Hotel",
+  "text": "Nous ___ tôt demain pour prendre le train.",
+  "infinitive": "se lever",
+  "english": "We get up early tomorrow to take the train.",
+  "answers": [
+   {
+    "form": "nous levons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vous levez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "se lèvent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "me lève",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "te lèves",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous nous levons."
+ },
+ {
+  "id": 20146,
+  "source": "Hotel",
+  "text": "Après le dîner, je ___ à l'hôtel.",
+  "infinitive": "se reposer",
+  "english": "After dinner I rest at the hotel.",
+  "answers": [
+   {
+    "form": "me repose",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "te reposes",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "se repose",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "nous reposons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous reposez",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "se reposer = descansar. je me repose."
+ },
+ {
+  "id": 20147,
+  "source": "Hotel",
+  "text": "Tu ___ un peu avant le dîner ?",
+  "infinitive": "se reposer",
+  "english": "Are you resting a bit before dinner?",
+  "answers": [
+   {
+    "form": "te reposes",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "se repose",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "nous reposons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous reposez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "se reposent",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu te reposes."
+ },
+ {
+  "id": 20148,
+  "source": "Hotel",
+  "text": "Elle ___ sur le canapé.",
+  "infinitive": "se reposer",
+  "english": "She rests on the sofa.",
+  "answers": [
+   {
+    "form": "se repose",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "nous reposons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous reposez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "se reposent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "me repose",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elle se repose."
+ },
+ {
+  "id": 20149,
+  "source": "Hotel",
+  "text": "Il ___ tôt le soir.",
+  "infinitive": "se coucher",
+  "english": "He goes to bed early in the evening.",
+  "answers": [
+   {
+    "form": "se couche",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "nous couchons",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "vous couchez",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "se couchent",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "me couche",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "se coucher = acostarse. il se couche."
+ },
+ {
+  "id": 20150,
+  "source": "Café",
+  "text": "Nous ___ une pause au café.",
+  "infinitive": "faire",
+  "english": "We take a break at the café.",
+  "answers": [
+   {
+    "form": "faisons",
+    "tense": "présent"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "faites",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "font",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fais",
+    "tense": "mauvaise personne"
+   },
+   {
+    "form": "fait",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous faisons (the 'ai' sounds like 'e'). faire une pause = hacer una pausa."
+ }
+]

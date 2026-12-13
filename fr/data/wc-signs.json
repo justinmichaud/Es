@@ -1,0 +1,782 @@
+[
+ {
+  "id": 22101,
+  "target": "pousser",
+  "source": "Signs",
+  "text": "Ce n'est pas « Tirez » ! Il faut ___ la porte.",
+  "english": "It does not say 'Pull'! You have to push the door.",
+  "options": [
+   {
+    "term": "dormir",
+    "en": "to sleep",
+    "correct": false
+   },
+   {
+    "term": "pousser",
+    "en": "to push",
+    "correct": true
+   },
+   {
+    "term": "gagner",
+    "en": "to win",
+    "correct": false
+   },
+   {
+    "term": "tirer",
+    "en": "to pull",
+    "correct": false
+   }
+  ],
+  "explanation": "Pousser (empujar) is the opposite of tirer."
+ },
+ {
+  "id": 22102,
+  "target": "Défense",
+  "source": "Signs",
+  "text": "« ___ de fumer. » Le panneau est sur le mur.",
+  "english": "'No smoking.' The sign is on the wall.",
+  "options": [
+   {
+    "term": "Attention",
+    "en": "Careful",
+    "correct": false
+   },
+   {
+    "term": "Complet",
+    "en": "Full",
+    "correct": false
+   },
+   {
+    "term": "Défense",
+    "en": "Ban",
+    "correct": true
+   },
+   {
+    "term": "Ouvert",
+    "en": "Open",
+    "correct": false
+   }
+  ],
+  "explanation": "'Défense de fumer' = prohibido fumar (défense is NOT 'defensa')."
+ },
+ {
+  "id": 22103,
+  "target": "interdit",
+  "source": "Signs",
+  "text": "Il est ___ de fumer ici : regardez le panneau.",
+  "english": "It is forbidden to smoke here: look at the sign.",
+  "options": [
+   {
+    "term": "gratuit",
+    "en": "free",
+    "correct": false
+   },
+   {
+    "term": "complet",
+    "en": "full",
+    "correct": false
+   },
+   {
+    "term": "libre",
+    "en": "free",
+    "correct": false
+   },
+   {
+    "term": "interdit",
+    "en": "forbidden",
+    "correct": true
+   }
+  ],
+  "explanation": "'Il est interdit de' + infinitive = está prohibido."
+ },
+ {
+  "id": 22104,
+  "target": "Fermé",
+  "source": "Signs",
+  "text": "Le musée n'est pas ouvert le lundi : sur la porte, on lit « ___ le lundi ».",
+  "english": "The museum is not open on Mondays: on the door it says 'Closed on Mondays'.",
+  "options": [
+   {
+    "term": "Ouvert",
+    "en": "Open",
+    "correct": false
+   },
+   {
+    "term": "Fermé",
+    "en": "Closed",
+    "correct": true
+   },
+   {
+    "term": "Gratuit",
+    "en": "Free",
+    "correct": false
+   },
+   {
+    "term": "Complet",
+    "en": "Full",
+    "correct": false
+   }
+  ],
+  "explanation": "Not open = fermé."
+ },
+ {
+  "id": 22105,
+  "target": "Complet",
+  "source": "Signs",
+  "text": "Le restaurant est plein : sur la porte, on lit « ___ ».",
+  "english": "The restaurant is full: on the door it says 'Full'.",
+  "options": [
+   {
+    "term": "Gratuit",
+    "en": "Free",
+    "correct": false
+   },
+   {
+    "term": "Soldes",
+    "en": "Sales",
+    "correct": false
+   },
+   {
+    "term": "Complet",
+    "en": "Full",
+    "correct": true
+   },
+   {
+    "term": "Poussez",
+    "en": "Push",
+    "correct": false
+   }
+  ],
+  "explanation": "'Complet' = no more places (completo)."
+ },
+ {
+  "id": 22106,
+  "target": "gratuite",
+  "source": "Signs",
+  "text": "Le musée est gratuit : sur le panneau, on lit « Entrée ___ ».",
+  "english": "The museum is free: the sign says 'Free entry'.",
+  "options": [
+   {
+    "term": "complète",
+    "en": "full",
+    "correct": false
+   },
+   {
+    "term": "gratuite",
+    "en": "free",
+    "correct": true
+   },
+   {
+    "term": "interdite",
+    "en": "forbidden",
+    "correct": false
+   },
+   {
+    "term": "fermée",
+    "en": "closed",
+    "correct": false
+   }
+  ],
+  "explanation": "Gratuit means free of charge (gratuito); 'entrée' is feminine."
+ },
+ {
+  "id": 22107,
+  "target": "panne",
+  "source": "Signs",
+  "text": "L'ascenseur ne marche pas : sur la porte, on lit « En ___ ».",
+  "english": "The lift does not work: on the door it says 'Out of order'.",
+  "options": [
+   {
+    "term": "retard",
+    "en": "delay",
+    "correct": false
+   },
+   {
+    "term": "sortie",
+    "en": "exit",
+    "correct": false
+   },
+   {
+    "term": "caisse",
+    "en": "cash desk",
+    "correct": false
+   },
+   {
+    "term": "panne",
+    "en": "breakdown",
+    "correct": true
+   }
+  ],
+  "explanation": "'En panne' = averiado / fuera de servicio."
+ },
+ {
+  "id": 22108,
+  "target": "occupées",
+  "source": "Signs",
+  "text": "Les toilettes sont ___ : une personne est dedans.",
+  "english": "The toilets are occupied: someone is inside.",
+  "options": [
+   {
+    "term": "gratuites",
+    "en": "free of charge",
+    "correct": false
+   },
+   {
+    "term": "ouvertes",
+    "en": "open",
+    "correct": false
+   },
+   {
+    "term": "libres",
+    "en": "free",
+    "correct": false
+   },
+   {
+    "term": "occupées",
+    "en": "occupied",
+    "correct": true
+   }
+  ],
+  "explanation": "'Occupé' = ocupado; opposite: libre."
+ },
+ {
+  "id": 22109,
+  "target": "réservée",
+  "source": "Signs",
+  "text": "La table est ___ : un client a téléphoné hier.",
+  "english": "The table is reserved: a customer phoned yesterday.",
+  "options": [
+   {
+    "term": "lente",
+    "en": "slow",
+    "correct": false
+   },
+   {
+    "term": "réservée",
+    "en": "reserved",
+    "correct": true
+   },
+   {
+    "term": "fermée",
+    "en": "closed",
+    "correct": false
+   },
+   {
+    "term": "gratuite",
+    "en": "free of charge",
+    "correct": false
+   }
+  ],
+  "explanation": "A phone call the day before → the table is reserved (reservada)."
+ },
+ {
+  "id": 22110,
+  "target": "escalier",
+  "source": "Signs",
+  "text": "Pour aller au quai trois, prenez l'___ ou l'ascenseur.",
+  "english": "To get to platform three, take the stairs or the lift.",
+  "options": [
+   {
+    "term": "avion",
+    "en": "plane",
+    "correct": false
+   },
+   {
+    "term": "église",
+    "en": "church",
+    "correct": false
+   },
+   {
+    "term": "eau",
+    "en": "water",
+    "correct": false
+   },
+   {
+    "term": "escalier",
+    "en": "stairs",
+    "correct": true
+   }
+  ],
+  "explanation": "Stairs are the alternative to a lift (l'escalier)."
+ },
+ {
+  "id": 22111,
+  "target": "Sortie",
+  "source": "Signs",
+  "text": "Pour sortir de la gare, suivez les panneaux « ___ ».",
+  "english": "To leave the station, follow the signs 'Exit'.",
+  "options": [
+   {
+    "term": "Sortie",
+    "en": "Exit",
+    "correct": true
+   },
+   {
+    "term": "Entrée",
+    "en": "Entrance",
+    "correct": false
+   },
+   {
+    "term": "Départs",
+    "en": "Departures",
+    "correct": false
+   },
+   {
+    "term": "Soldes",
+    "en": "Sales",
+    "correct": false
+   }
+  ],
+  "explanation": "To go out, follow 'Sortie' (salida)."
+ },
+ {
+  "id": 22112,
+  "target": "Entrée",
+  "source": "Signs",
+  "text": "Pour entrer dans le musée, suivez les panneaux « ___ ».",
+  "english": "To go into the museum, follow the signs 'Entrance'.",
+  "options": [
+   {
+    "term": "Sortie",
+    "en": "Exit",
+    "correct": false
+   },
+   {
+    "term": "Soldes",
+    "en": "Sales",
+    "correct": false
+   },
+   {
+    "term": "Danger",
+    "en": "Danger",
+    "correct": false
+   },
+   {
+    "term": "Entrée",
+    "en": "Entrance",
+    "correct": true
+   }
+  ],
+  "explanation": "To go in, follow 'Entrée' (entrada)."
+ },
+ {
+  "id": 22113,
+  "target": "départ",
+  "source": "Signs",
+  "text": "Le prochain ___ pour Lyon est à dix heures.",
+  "english": "The next departure for Lyon is at ten o'clock.",
+  "options": [
+   {
+    "term": "départ",
+    "en": "departure",
+    "correct": true
+   },
+   {
+    "term": "sac",
+    "en": "bag",
+    "correct": false
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   }
+  ],
+  "explanation": "'Prochain départ' = next departure, a very common station sign."
+ },
+ {
+  "id": 22114,
+  "target": "retour",
+  "source": "Signs",
+  "text": "Je voudrais un aller-___ pour Lyon : je reviens demain.",
+  "english": "I would like a return ticket to Lyon: I come back tomorrow.",
+  "options": [
+   {
+    "term": "retour",
+    "en": "return",
+    "correct": true
+   },
+   {
+    "term": "quai",
+    "en": "platform",
+    "correct": false
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "départ",
+    "en": "departure",
+    "correct": false
+   }
+  ],
+  "explanation": "'Aller-retour' = ida y vuelta; 'je reviens demain' gives the clue."
+ },
+ {
+  "id": 22115,
+  "target": "billet",
+  "source": "Signs",
+  "text": "Validez votre ___ avant de monter dans le train.",
+  "english": "Validate your ticket before getting on the train.",
+  "options": [
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": false
+   },
+   {
+    "term": "billet",
+    "en": "ticket",
+    "correct": true
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "dos",
+    "en": "back",
+    "correct": false
+   }
+  ],
+  "explanation": "You validate (valider) a ticket (billete) before boarding."
+ },
+ {
+  "id": 22116,
+  "target": "horaires",
+  "source": "Signs",
+  "text": "Les ___ de la gare sont sur le mur : on voit les départs.",
+  "english": "The station timetables are on the wall: you can see the departures.",
+  "options": [
+   {
+    "term": "frites",
+    "en": "chips",
+    "correct": false
+   },
+   {
+    "term": "médecins",
+    "en": "doctors",
+    "correct": false
+   },
+   {
+    "term": "glaces",
+    "en": "ice creams",
+    "correct": false
+   },
+   {
+    "term": "horaires",
+    "en": "timetables",
+    "correct": true
+   }
+  ],
+  "explanation": "A wall with departures = timetables (horarios)."
+ },
+ {
+  "id": 22117,
+  "target": "soldes",
+  "source": "Signs",
+  "text": "Les magasins ont des ___ en janvier : tout est moins cher.",
+  "english": "Shops have sales in January: everything is cheaper.",
+  "options": [
+   {
+    "term": "soldes",
+    "en": "sales",
+    "correct": true
+   },
+   {
+    "term": "pieds",
+    "en": "feet",
+    "correct": false
+   },
+   {
+    "term": "pluies",
+    "en": "rains",
+    "correct": false
+   },
+   {
+    "term": "vents",
+    "en": "winds",
+    "correct": false
+   }
+  ],
+  "explanation": "'Les soldes' = rebajas; 'moins cher' = cheaper."
+ },
+ {
+  "id": 22118,
+  "target": "tarif",
+  "source": "Signs",
+  "text": "Le ___ du billet est de dix euros.",
+  "english": "The fare of the ticket is ten euros.",
+  "options": [
+   {
+    "term": "tarif",
+    "en": "fare",
+    "correct": true
+   },
+   {
+    "term": "quai",
+    "en": "platform",
+    "correct": false
+   },
+   {
+    "term": "retard",
+    "en": "delay",
+    "correct": false
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   }
+  ],
+  "explanation": "'Le tarif' = the fare or the rate (tarifa)."
+ },
+ {
+  "id": 22119,
+  "target": "quai",
+  "source": "Signs",
+  "text": "Je ne trouve pas mon train : où est le ___ numéro quatre ?",
+  "english": "I cannot find my train: where is platform number four?",
+  "options": [
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": false
+   },
+   {
+    "term": "quai",
+    "en": "platform",
+    "correct": true
+   },
+   {
+    "term": "poisson",
+    "en": "fish",
+    "correct": false
+   }
+  ],
+  "explanation": "Trains leave from a numbered platform (le quai)."
+ },
+ {
+  "id": 22120,
+  "target": "fermeture",
+  "source": "Signs",
+  "text": "La boulangerie ouvre à sept heures : la ___ est à huit heures du soir.",
+  "english": "The bakery opens at seven: closing time is eight in the evening.",
+  "options": [
+   {
+    "term": "caisse",
+    "en": "cash desk",
+    "correct": false
+   },
+   {
+    "term": "douleur",
+    "en": "pain",
+    "correct": false
+   },
+   {
+    "term": "fermeture",
+    "en": "closing",
+    "correct": true
+   },
+   {
+    "term": "ouverture",
+    "en": "opening",
+    "correct": false
+   }
+  ],
+  "explanation": "Opening is already mentioned, so the blank is the closing (fermeture)."
+ },
+ {
+  "id": 22121,
+  "target": "renseignements",
+  "source": "Signs",
+  "text": "Pour avoir des ___ sur les trains, allez à l'accueil.",
+  "english": "For information about the trains, go to the information desk.",
+  "options": [
+   {
+    "term": "soldes",
+    "en": "sales",
+    "correct": false
+   },
+   {
+    "term": "renseignements",
+    "en": "information",
+    "correct": true
+   },
+   {
+    "term": "pieds",
+    "en": "feet",
+    "correct": false
+   },
+   {
+    "term": "frites",
+    "en": "chips",
+    "correct": false
+   }
+  ],
+  "explanation": "'Des renseignements' = información (always plural)."
+ },
+ {
+  "id": 22122,
+  "target": "Attention",
+  "source": "Signs",
+  "text": "___ : la porte est lourde. Poussez fort.",
+  "english": "Careful: the door is heavy. Push hard.",
+  "options": [
+   {
+    "term": "Gratuit",
+    "en": "Free",
+    "correct": false
+   },
+   {
+    "term": "Complet",
+    "en": "Full",
+    "correct": false
+   },
+   {
+    "term": "Attention",
+    "en": "Careful",
+    "correct": true
+   },
+   {
+    "term": "Soldes",
+    "en": "Sales",
+    "correct": false
+   }
+  ],
+  "explanation": "'Attention' = ¡cuidado! as a warning sign."
+ },
+ {
+  "id": 22123,
+  "target": "jours",
+  "source": "Signs",
+  "text": "Ouvert tous les ___, même le dimanche.",
+  "english": "Open every day, even on Sunday.",
+  "options": [
+   {
+    "term": "ans",
+    "en": "years",
+    "correct": false
+   },
+   {
+    "term": "pieds",
+    "en": "feet",
+    "correct": false
+   },
+   {
+    "term": "prix",
+    "en": "prices",
+    "correct": false
+   },
+   {
+    "term": "jours",
+    "en": "days",
+    "correct": true
+   }
+  ],
+  "explanation": "'Tous les jours' = todos los días; 'même le dimanche' fits days."
+ },
+ {
+  "id": 22124,
+  "target": "vendredi",
+  "source": "Signs",
+  "text": "Ouvert du lundi au ___, de neuf à dix-huit heures.",
+  "english": "Open Monday to Friday, from nine to six.",
+  "options": [
+   {
+    "term": "vendredi",
+    "en": "Friday",
+    "correct": true
+   },
+   {
+    "term": "semaine",
+    "en": "week",
+    "correct": false
+   },
+   {
+    "term": "avril",
+    "en": "April",
+    "correct": false
+   },
+   {
+    "term": "matin",
+    "en": "morning",
+    "correct": false
+   }
+  ],
+  "explanation": "'Du lundi au vendredi' = de lunes a viernes: the end of the range must be a day."
+ },
+ {
+  "id": 22125,
+  "target": "fériés",
+  "source": "Signs",
+  "text": "Fermé les jours ___ : le premier mai et le quatorze juillet.",
+  "english": "Closed on public holidays: the first of May and the fourteenth of July.",
+  "options": [
+   {
+    "term": "fériés",
+    "en": "public holidays",
+    "correct": true
+   },
+   {
+    "term": "chauds",
+    "en": "hot",
+    "correct": false
+   },
+   {
+    "term": "rapides",
+    "en": "fast",
+    "correct": false
+   },
+   {
+    "term": "longs",
+    "en": "long",
+    "correct": false
+   }
+  ],
+  "explanation": "'Les jours fériés' = días festivos."
+ },
+ {
+  "id": 22126,
+  "target": "entrée",
+  "source": "Signs",
+  "text": "L'___ est à gauche : le restaurant est ouvert, entrez ici.",
+  "english": "The entrance is on the left: the restaurant is open, come in here.",
+  "options": [
+   {
+    "term": "allure",
+    "en": "pace",
+    "correct": false
+   },
+   {
+    "term": "amie",
+    "en": "friend",
+    "correct": false
+   },
+   {
+    "term": "arrivée",
+    "en": "arrival",
+    "correct": false
+   },
+   {
+    "term": "entrée",
+    "en": "entrance",
+    "correct": true
+   }
+  ],
+  "explanation": "You come in through the entrance (la entrada)."
+ }
+]

@@ -1,0 +1,1592 @@
+[
+ {
+  "id": 22201,
+  "target": "gare",
+  "source": "Arrival",
+  "text": "Le train pour Lyon part de la ___ du Nord.",
+  "english": "The train for Lyon leaves from the Gare du Nord.",
+  "options": [
+   {
+    "term": "gare",
+    "en": "train station",
+    "correct": true
+   },
+   {
+    "term": "fièvre",
+    "en": "fever",
+    "correct": false
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "banane",
+    "en": "banana",
+    "correct": false
+   }
+  ],
+  "explanation": "'La gare du Nord' is a Paris train station (gare = estación de tren)."
+ },
+ {
+  "id": 22202,
+  "target": "vol",
+  "source": "Airport",
+  "text": "Mon ___ part à huit heures : je dois être à l'aéroport à six heures.",
+  "english": "My flight leaves at eight: I must be at the airport at six.",
+  "options": [
+   {
+    "term": "lait",
+    "en": "milk",
+    "correct": false
+   },
+   {
+    "term": "vol",
+    "en": "flight",
+    "correct": true
+   },
+   {
+    "term": "pont",
+    "en": "bridge",
+    "correct": false
+   },
+   {
+    "term": "menu",
+    "en": "set menu",
+    "correct": false
+   }
+  ],
+  "explanation": "Airport + leaves at eight → vol (vuelo)."
+ },
+ {
+  "id": 22203,
+  "target": "passeport",
+  "source": "Airport",
+  "text": "J'ai perdu mon ___ ! Je ne peux pas entrer dans l'avion.",
+  "english": "I have lost my passport! I cannot get on the plane.",
+  "options": [
+   {
+    "term": "gâteau",
+    "en": "cake",
+    "correct": false
+   },
+   {
+    "term": "maillot",
+    "en": "shirt",
+    "correct": false
+   },
+   {
+    "term": "passeport",
+    "en": "passport",
+    "correct": true
+   },
+   {
+    "term": "parc",
+    "en": "park",
+    "correct": false
+   }
+  ],
+  "explanation": "A passport is what you need to board a plane."
+ },
+ {
+  "id": 22204,
+  "target": "retard",
+  "source": "Arrival",
+  "text": "Le train a du ___ : il arrive à dix heures et non à neuf heures.",
+  "english": "The train is late: it arrives at ten, not at nine.",
+  "options": [
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   },
+   {
+    "term": "dessert",
+    "en": "dessert",
+    "correct": false
+   },
+   {
+    "term": "retard",
+    "en": "delay",
+    "correct": true
+   }
+  ],
+  "explanation": "Avoir du retard = llegar tarde / con retraso."
+ },
+ {
+  "id": 22205,
+  "target": "avion",
+  "source": "Airport",
+  "text": "Pour aller à Paris, je prends l'___.",
+  "english": "To go to Paris I take the plane.",
+  "options": [
+   {
+    "term": "église",
+    "en": "church",
+    "correct": false
+   },
+   {
+    "term": "addition",
+    "en": "bill",
+    "correct": false
+   },
+   {
+    "term": "avion",
+    "en": "plane",
+    "correct": true
+   },
+   {
+    "term": "eau",
+    "en": "water",
+    "correct": false
+   }
+  ],
+  "explanation": "After 'prendre l'' a means of transport is needed."
+ },
+ {
+  "id": 22206,
+  "target": "bus",
+  "source": "Metro",
+  "text": "Nous attendons le ___ à l'arrêt : il arrive dans cinq minutes.",
+  "english": "We are waiting for the bus at the stop: it arrives in five minutes.",
+  "options": [
+   {
+    "term": "vin",
+    "en": "wine",
+    "correct": false
+   },
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": false
+   },
+   {
+    "term": "bus",
+    "en": "bus",
+    "correct": true
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   }
+  ],
+  "explanation": "You wait for a bus, not for bread or wine."
+ },
+ {
+  "id": 22207,
+  "target": "taxi",
+  "source": "Arrival",
+  "text": "Je prends un ___ pour aller à l'hôtel : c'est loin.",
+  "english": "I take a taxi to go to the hotel: it is far.",
+  "options": [
+   {
+    "term": "musée",
+    "en": "museum",
+    "correct": false
+   },
+   {
+    "term": "gâteau",
+    "en": "cake",
+    "correct": false
+   },
+   {
+    "term": "dos",
+    "en": "back",
+    "correct": false
+   },
+   {
+    "term": "taxi",
+    "en": "taxi",
+    "correct": true
+   }
+  ],
+  "explanation": "A taxi takes you to a hotel."
+ },
+ {
+  "id": 22208,
+  "target": "clé",
+  "source": "Hotel",
+  "text": "À l'hôtel, je demande ma ___ à la réception.",
+  "english": "At the hotel I ask for my key at the front desk.",
+  "options": [
+   {
+    "term": "jambe",
+    "en": "leg",
+    "correct": false
+   },
+   {
+    "term": "clé",
+    "en": "key",
+    "correct": true
+   },
+   {
+    "term": "médaille",
+    "en": "medal",
+    "correct": false
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   }
+  ],
+  "explanation": "Reception hands out the room key (la clé)."
+ },
+ {
+  "id": 22209,
+  "target": "chambre",
+  "source": "Hotel",
+  "text": "Dans la ___, il y a deux lits et une petite table.",
+  "english": "In the room there are two beds and a small table.",
+  "options": [
+   {
+    "term": "douleur",
+    "en": "pain",
+    "correct": false
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "course",
+    "en": "race",
+    "correct": false
+   },
+   {
+    "term": "chambre",
+    "en": "room",
+    "correct": true
+   }
+  ],
+  "explanation": "Beds and a table: a bedroom (la chambre)."
+ },
+ {
+  "id": 22210,
+  "target": "restaurant",
+  "source": "Hotel",
+  "text": "Le petit-déjeuner est à sept heures dans le ___ de l'hôtel.",
+  "english": "Breakfast is at seven o'clock in the hotel restaurant.",
+  "options": [
+   {
+    "term": "restaurant",
+    "en": "restaurant",
+    "correct": true
+   },
+   {
+    "term": "retard",
+    "en": "delay",
+    "correct": false
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   },
+   {
+    "term": "souvenir",
+    "en": "souvenir",
+    "correct": false
+   }
+  ],
+  "explanation": "Breakfast is served in a restaurant."
+ },
+ {
+  "id": 22211,
+  "target": "tout droit",
+  "source": "Directions",
+  "text": "Pour aller au musée, allez ___, puis tournez à gauche.",
+  "english": "To get to the museum, go straight ahead, then turn left.",
+  "options": [
+   {
+    "term": "tout droit",
+    "en": "straight ahead",
+    "correct": true
+   },
+   {
+    "term": "demain",
+    "en": "tomorrow",
+    "correct": false
+   },
+   {
+    "term": "beaucoup",
+    "en": "a lot",
+    "correct": false
+   },
+   {
+    "term": "hier",
+    "en": "yesterday",
+    "correct": false
+   }
+  ],
+  "explanation": "Direction words: 'tout droit' = todo recto."
+ },
+ {
+  "id": 22212,
+  "target": "près",
+  "source": "Directions",
+  "text": "Le musée est ___ de l'hôtel : on y va à pied en cinq minutes.",
+  "english": "The museum is near the hotel: you walk there in five minutes.",
+  "options": [
+   {
+    "term": "près",
+    "en": "near",
+    "correct": true
+   },
+   {
+    "term": "sous",
+    "en": "under",
+    "correct": false
+   },
+   {
+    "term": "sans",
+    "en": "without",
+    "correct": false
+   },
+   {
+    "term": "pendant",
+    "en": "during",
+    "correct": false
+   }
+  ],
+  "explanation": "'Près de' = cerca de; the pattern 'X est ___ de Y' needs près (or loin)."
+ },
+ {
+  "id": 22213,
+  "target": "pont",
+  "source": "Directions",
+  "text": "Pour traverser la Seine, il y a un ___ devant l'église.",
+  "english": "To cross the Seine, there is a bridge in front of the church.",
+  "options": [
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": false
+   },
+   {
+    "term": "pont",
+    "en": "bridge",
+    "correct": true
+   },
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   }
+  ],
+  "explanation": "You cross a river on a bridge (≈ puente)."
+ },
+ {
+  "id": 22214,
+  "target": "fermé",
+  "source": "Shopping",
+  "text": "Le magasin est ___ le dimanche : on ne peut pas acheter de souvenirs.",
+  "english": "The shop is closed on Sundays: you cannot buy souvenirs.",
+  "options": [
+   {
+    "term": "ouvert",
+    "en": "open",
+    "correct": false
+   },
+   {
+    "term": "lent",
+    "en": "slow",
+    "correct": false
+   },
+   {
+    "term": "jeune",
+    "en": "young",
+    "correct": false
+   },
+   {
+    "term": "fermé",
+    "en": "closed",
+    "correct": true
+   }
+  ],
+  "explanation": "'On ne peut pas acheter' tells you it is closed."
+ },
+ {
+  "id": 22215,
+  "target": "tourner",
+  "source": "Directions",
+  "text": "Il faut ___ à gauche après l'église.",
+  "english": "You have to turn left after the church.",
+  "options": [
+   {
+    "term": "écrire",
+    "en": "to write",
+    "correct": false
+   },
+   {
+    "term": "gagner",
+    "en": "to win",
+    "correct": false
+   },
+   {
+    "term": "tourner",
+    "en": "to turn",
+    "correct": true
+   },
+   {
+    "term": "dormir",
+    "en": "to sleep",
+    "correct": false
+   }
+  ],
+  "explanation": "'Il faut' + infinitive; 'tourner à gauche' = girar a la izquierda."
+ },
+ {
+  "id": 22216,
+  "target": "traversons",
+  "source": "Directions",
+  "text": "Nous ___ la rue et nous arrivons devant le musée.",
+  "english": "We cross the street and we arrive in front of the museum.",
+  "options": [
+   {
+    "term": "traversons",
+    "en": "we cross",
+    "correct": true
+   },
+   {
+    "term": "dormons",
+    "en": "we sleep",
+    "correct": false
+   },
+   {
+    "term": "écrivons",
+    "en": "we write",
+    "correct": false
+   },
+   {
+    "term": "gagnons",
+    "en": "we win",
+    "correct": false
+   }
+  ],
+  "explanation": "nous + -ons: traversons. You cross a street; you do not sleep or win one."
+ },
+ {
+  "id": 22217,
+  "target": "vent",
+  "source": "Weather",
+  "text": "Il y a beaucoup de ___ aujourd'hui : prenez un pull.",
+  "english": "There is a lot of wind today: take a sweater.",
+  "options": [
+   {
+    "term": "vin",
+    "en": "wine",
+    "correct": false
+   },
+   {
+    "term": "vent",
+    "en": "wind",
+    "correct": true
+   },
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": false
+   },
+   {
+    "term": "riz",
+    "en": "rice",
+    "correct": false
+   }
+  ],
+  "explanation": "Il y a du vent = hay viento."
+ },
+ {
+  "id": 22218,
+  "target": "chaud",
+  "source": "Weather",
+  "text": "Il fait très ___ aujourd'hui : trente degrés !",
+  "english": "It is very hot today: thirty degrees!",
+  "options": [
+   {
+    "term": "prêt",
+    "en": "ready",
+    "correct": false
+   },
+   {
+    "term": "chaud",
+    "en": "hot",
+    "correct": true
+   },
+   {
+    "term": "froid",
+    "en": "cold",
+    "correct": false
+   },
+   {
+    "term": "lent",
+    "en": "slow",
+    "correct": false
+   }
+  ],
+  "explanation": "Thirty degrees → il fait chaud (hace calor)."
+ },
+ {
+  "id": 22219,
+  "target": "temps",
+  "source": "Weather",
+  "text": "Quel ___ fait-il à Paris en avril ?",
+  "english": "What is the weather like in Paris in April?",
+  "options": [
+   {
+    "term": "pas",
+    "en": "step",
+    "correct": false
+   },
+   {
+    "term": "temps",
+    "en": "weather",
+    "correct": true
+   },
+   {
+    "term": "nom",
+    "en": "name",
+    "correct": false
+   },
+   {
+    "term": "sac",
+    "en": "bag",
+    "correct": false
+   }
+  ],
+  "explanation": "The fixed question 'Quel temps fait-il ?' = ¿qué tiempo hace?"
+ },
+ {
+  "id": 22220,
+  "target": "soleil",
+  "source": "Weather",
+  "text": "Il y a du ___ et il fait très chaud à midi.",
+  "english": "It is sunny and very hot at noon.",
+  "options": [
+   {
+    "term": "vin",
+    "en": "wine",
+    "correct": false
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   },
+   {
+    "term": "soleil",
+    "en": "sun",
+    "correct": true
+   }
+  ],
+  "explanation": "Il y a du soleil = hay sol."
+ },
+ {
+  "id": 22221,
+  "target": "genou",
+  "source": "Pharmacy",
+  "text": "J'ai mal au ___ : je ne peux pas courir.",
+  "english": "My knee hurts: I cannot run.",
+  "options": [
+   {
+    "term": "passeport",
+    "en": "passport",
+    "correct": false
+   },
+   {
+    "term": "marathon",
+    "en": "marathon",
+    "correct": false
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": true
+   },
+   {
+    "term": "dessert",
+    "en": "dessert",
+    "correct": false
+   }
+  ],
+  "explanation": "Avoir mal à + body part. 'Au' = à + le, so a masculine noun."
+ },
+ {
+  "id": 22222,
+  "target": "fièvre",
+  "source": "Pharmacy",
+  "text": "J'ai de la ___ : je vais voir le médecin.",
+  "english": "I have a fever: I am going to see the doctor.",
+  "options": [
+   {
+    "term": "fièvre",
+    "en": "fever",
+    "correct": true
+   },
+   {
+    "term": "monnaie",
+    "en": "change",
+    "correct": false
+   },
+   {
+    "term": "sortie",
+    "en": "exit",
+    "correct": false
+   },
+   {
+    "term": "allure",
+    "en": "pace",
+    "correct": false
+   }
+  ],
+  "explanation": "Avoir de la fièvre = tener fiebre; you go to the doctor when ill."
+ },
+ {
+  "id": 22223,
+  "target": "pharmacie",
+  "source": "Pharmacy",
+  "text": "Je vais à la ___ pour acheter un pansement.",
+  "english": "I am going to the pharmacy to buy a plaster.",
+  "options": [
+   {
+    "term": "librairie",
+    "en": "bookshop",
+    "correct": false
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "boulangerie",
+    "en": "bakery",
+    "correct": false
+   },
+   {
+    "term": "pharmacie",
+    "en": "pharmacy",
+    "correct": true
+   }
+  ],
+  "explanation": "You buy plasters at a pharmacy (≈ farmacia)."
+ },
+ {
+  "id": 22224,
+  "target": "médecin",
+  "source": "Pharmacy",
+  "text": "Le ___ me dit de me reposer deux jours.",
+  "english": "The doctor tells me to rest for two days.",
+  "options": [
+   {
+    "term": "taxi",
+    "en": "taxi",
+    "correct": false
+   },
+   {
+    "term": "mètre",
+    "en": "metre",
+    "correct": false
+   },
+   {
+    "term": "parc",
+    "en": "park",
+    "correct": false
+   },
+   {
+    "term": "médecin",
+    "en": "doctor",
+    "correct": true
+   }
+  ],
+  "explanation": "A doctor gives rest advice."
+ },
+ {
+  "id": 22225,
+  "target": "librairie",
+  "source": "Shopping",
+  "text": "Je vais à la ___ pour acheter un livre sur Paris.",
+  "english": "I am going to the bookshop to buy a book about Paris.",
+  "options": [
+   {
+    "term": "boulangerie",
+    "en": "bakery",
+    "correct": false
+   },
+   {
+    "term": "librairie",
+    "en": "bookshop",
+    "correct": true
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "pharmacie",
+    "en": "pharmacy",
+    "correct": false
+   }
+  ],
+  "explanation": "FALSE FRIEND: librairie = librería (bookshop), not 'library'."
+ },
+ {
+  "id": 22226,
+  "target": "arrivons",
+  "source": "Arrival",
+  "text": "Nous ___ à Paris demain matin à neuf heures.",
+  "english": "We arrive in Paris tomorrow morning at nine o'clock.",
+  "options": [
+   {
+    "term": "oublions",
+    "en": "we forget",
+    "correct": false
+   },
+   {
+    "term": "gagnons",
+    "en": "we win",
+    "correct": false
+   },
+   {
+    "term": "arrivons",
+    "en": "we arrive",
+    "correct": true
+   },
+   {
+    "term": "respirons",
+    "en": "we breathe",
+    "correct": false
+   }
+  ],
+  "explanation": "'Arriver à Paris' = llegar a París."
+ },
+ {
+  "id": 22227,
+  "target": "sais",
+  "source": "Directions",
+  "text": "Je ne ___ pas où est la gare : tu peux m'aider ?",
+  "english": "I do not know where the station is: can you help me?",
+  "options": [
+   {
+    "term": "sais",
+    "en": "know",
+    "correct": true
+   },
+   {
+    "term": "mets",
+    "en": "put",
+    "correct": false
+   },
+   {
+    "term": "vais",
+    "en": "go",
+    "correct": false
+   },
+   {
+    "term": "veux",
+    "en": "want",
+    "correct": false
+   }
+  ],
+  "explanation": "'Je ne sais pas où' = no sé dónde. Savoir + question word."
+ },
+ {
+  "id": 22228,
+  "target": "vois",
+  "source": "Directions",
+  "text": "Tu ___ la tour Eiffel là-bas ?",
+  "english": "Do you see the Eiffel Tower over there?",
+  "options": [
+   {
+    "term": "paies",
+    "en": "pay",
+    "correct": false
+   },
+   {
+    "term": "manges",
+    "en": "eat",
+    "correct": false
+   },
+   {
+    "term": "vois",
+    "en": "see",
+    "correct": true
+   },
+   {
+    "term": "dors",
+    "en": "sleep",
+    "correct": false
+   }
+  ],
+  "explanation": "Voir = ver; 'là-bas' = over there."
+ },
+ {
+  "id": 22229,
+  "target": "réserver",
+  "source": "Hotel",
+  "text": "Je voudrais ___ une chambre pour deux nuits.",
+  "english": "I would like to book a room for two nights.",
+  "options": [
+   {
+    "term": "respirer",
+    "en": "to breathe",
+    "correct": false
+   },
+   {
+    "term": "réserver",
+    "en": "to book",
+    "correct": true
+   },
+   {
+    "term": "gagner",
+    "en": "to win",
+    "correct": false
+   },
+   {
+    "term": "traverser",
+    "en": "to cross",
+    "correct": false
+   }
+  ],
+  "explanation": "'Je voudrais' + infinitive; réserver une chambre = reservar una habitación."
+ },
+ {
+  "id": 22230,
+  "target": "attends",
+  "source": "Metro",
+  "text": "J'___ le bus depuis dix minutes : il est en retard.",
+  "english": "I have been waiting for the bus for ten minutes: it is late.",
+  "options": [
+   {
+    "term": "paie",
+    "en": "pay",
+    "correct": false
+   },
+   {
+    "term": "oublie",
+    "en": "forget",
+    "correct": false
+   },
+   {
+    "term": "perds",
+    "en": "lose",
+    "correct": false
+   },
+   {
+    "term": "attends",
+    "en": "wait for",
+    "correct": true
+   }
+  ],
+  "explanation": "Attendre = esperar (NOT atender). 'En retard' shows you are waiting."
+ },
+ {
+  "id": 22231,
+  "target": "cherche",
+  "source": "Airport",
+  "text": "Où est mon passeport ? Je le ___ partout.",
+  "english": "Where is my passport? I am looking for it everywhere.",
+  "options": [
+   {
+    "term": "dors",
+    "en": "sleep",
+    "correct": false
+   },
+   {
+    "term": "cherche",
+    "en": "look for",
+    "correct": true
+   },
+   {
+    "term": "mange",
+    "en": "eat",
+    "correct": false
+   },
+   {
+    "term": "gagne",
+    "en": "win",
+    "correct": false
+   }
+  ],
+  "explanation": "Chercher = buscar. The sentence asks where it is, so you are searching."
+ },
+ {
+  "id": 22232,
+  "target": "trouve",
+  "source": "Airport",
+  "text": "Je ne ___ pas mon billet : il est peut-être dans le sac.",
+  "english": "I cannot find my ticket: it is perhaps in the bag.",
+  "options": [
+   {
+    "term": "cours",
+    "en": "run",
+    "correct": false
+   },
+   {
+    "term": "écoute",
+    "en": "listen",
+    "correct": false
+   },
+   {
+    "term": "mange",
+    "en": "eat",
+    "correct": false
+   },
+   {
+    "term": "trouve",
+    "en": "find",
+    "correct": true
+   }
+  ],
+  "explanation": "Ne ... pas trouver = no encontrar; 'peut-être' = tal vez."
+ },
+ {
+  "id": 22233,
+  "target": "perdu",
+  "source": "Metro",
+  "text": "Hier, j'ai ___ mes clés dans le métro.",
+  "english": "Yesterday I lost my keys in the metro.",
+  "options": [
+   {
+    "term": "écrit",
+    "en": "written",
+    "correct": false
+   },
+   {
+    "term": "couru",
+    "en": "run",
+    "correct": false
+   },
+   {
+    "term": "perdu",
+    "en": "lost",
+    "correct": true
+   },
+   {
+    "term": "dormi",
+    "en": "slept",
+    "correct": false
+   }
+  ],
+  "explanation": "Perdre → j'ai perdu (passé composé, regular -re verb)."
+ },
+ {
+  "id": 22234,
+  "target": "habite",
+  "source": "Introductions",
+  "text": "J'___ à Madrid : ma maison est près du parc.",
+  "english": "I live in Madrid: my house is near the park.",
+  "options": [
+   {
+    "term": "aide",
+    "en": "help",
+    "correct": false
+   },
+   {
+    "term": "oublie",
+    "en": "forget",
+    "correct": false
+   },
+   {
+    "term": "écoute",
+    "en": "listen",
+    "correct": false
+   },
+   {
+    "term": "habite",
+    "en": "live",
+    "correct": true
+   }
+  ],
+  "explanation": "habiter = vivir (in a place); the 'j'' fits any vowel start."
+ },
+ {
+  "id": 22235,
+  "target": "Où",
+  "source": "Directions",
+  "text": "___ est la station de métro ? Je ne la vois pas.",
+  "english": "Where is the metro station? I cannot see it.",
+  "options": [
+   {
+    "term": "Pourquoi",
+    "en": "why",
+    "correct": false
+   },
+   {
+    "term": "Combien",
+    "en": "how much",
+    "correct": false
+   },
+   {
+    "term": "Où",
+    "en": "where",
+    "correct": true
+   },
+   {
+    "term": "Quand",
+    "en": "when",
+    "correct": false
+   }
+  ],
+  "explanation": "Where is something you cannot see → Où (dónde)."
+ },
+ {
+  "id": 22236,
+  "target": "Combien",
+  "source": "Shopping",
+  "text": "___ coûte ce gâteau ? Je n'ai pas beaucoup d'argent.",
+  "english": "How much does this cake cost? I do not have much money.",
+  "options": [
+   {
+    "term": "Quand",
+    "en": "when",
+    "correct": false
+   },
+   {
+    "term": "Où",
+    "en": "where",
+    "correct": false
+   },
+   {
+    "term": "Combien",
+    "en": "how much",
+    "correct": true
+   },
+   {
+    "term": "Qui",
+    "en": "who",
+    "correct": false
+   }
+  ],
+  "explanation": "Asking about price: combien (cuánto)."
+ },
+ {
+  "id": 22237,
+  "target": "Comment",
+  "source": "Introductions",
+  "text": "___ vous vous appelez ? — Je m'appelle Léa.",
+  "english": "What is your name? — My name is Léa.",
+  "options": [
+   {
+    "term": "Comment",
+    "en": "how",
+    "correct": true
+   },
+   {
+    "term": "Pourquoi",
+    "en": "why",
+    "correct": false
+   },
+   {
+    "term": "Où",
+    "en": "where",
+    "correct": false
+   },
+   {
+    "term": "Combien",
+    "en": "how much",
+    "correct": false
+   }
+  ],
+  "explanation": "'Comment vous appelez-vous ?' = ¿cómo se llama?"
+ },
+ {
+  "id": 22238,
+  "target": "Qui",
+  "source": "Introductions",
+  "text": "___ est ce monsieur ? — C'est mon ami Marc.",
+  "english": "Who is this gentleman? — It is my friend Marc.",
+  "options": [
+   {
+    "term": "Combien",
+    "en": "how much",
+    "correct": false
+   },
+   {
+    "term": "Où",
+    "en": "where",
+    "correct": false
+   },
+   {
+    "term": "Quand",
+    "en": "when",
+    "correct": false
+   },
+   {
+    "term": "Qui",
+    "en": "who",
+    "correct": true
+   }
+  ],
+  "explanation": "The answer names a person → qui (quién)."
+ },
+ {
+  "id": 22239,
+  "target": "entre",
+  "source": "Directions",
+  "text": "Le café est ___ la banque et la gare.",
+  "english": "The café is between the bank and the station.",
+  "options": [
+   {
+    "term": "entre",
+    "en": "between",
+    "correct": true
+   },
+   {
+    "term": "chez",
+    "en": "at the home of",
+    "correct": false
+   },
+   {
+    "term": "pendant",
+    "en": "during",
+    "correct": false
+   },
+   {
+    "term": "sans",
+    "en": "without",
+    "correct": false
+   }
+  ],
+  "explanation": "Two places joined by 'et' → entre (entre)."
+ },
+ {
+  "id": 22240,
+  "target": "sous",
+  "source": "Hotel",
+  "text": "Le sac est ___ la table : regardez en bas.",
+  "english": "The bag is under the table: look down.",
+  "options": [
+   {
+    "term": "sur",
+    "en": "on",
+    "correct": false
+   },
+   {
+    "term": "dans",
+    "en": "in",
+    "correct": false
+   },
+   {
+    "term": "sous",
+    "en": "under",
+    "correct": true
+   },
+   {
+    "term": "avec",
+    "en": "with",
+    "correct": false
+   }
+  ],
+  "explanation": "'Regardez en bas' = look down; so the bag is under it → sous (debajo de)."
+ },
+ {
+  "id": 22241,
+  "target": "devant",
+  "source": "Arrival",
+  "text": "Rendez-vous ___ la gare à midi.",
+  "english": "Meet in front of the station at noon.",
+  "options": [
+   {
+    "term": "sans",
+    "en": "without",
+    "correct": false
+   },
+   {
+    "term": "devant",
+    "en": "in front of",
+    "correct": true
+   },
+   {
+    "term": "pour",
+    "en": "for",
+    "correct": false
+   },
+   {
+    "term": "pendant",
+    "en": "during",
+    "correct": false
+   }
+  ],
+  "explanation": "A meeting place → devant (delante de)."
+ },
+ {
+  "id": 22242,
+  "target": "Hier",
+  "source": "Tourism",
+  "text": "___, j'ai visité le Louvre : c'était magnifique.",
+  "english": "Yesterday I visited the Louvre: it was magnificent.",
+  "options": [
+   {
+    "term": "Demain",
+    "en": "Tomorrow",
+    "correct": false
+   },
+   {
+    "term": "Hier",
+    "en": "Yesterday",
+    "correct": true
+   },
+   {
+    "term": "Toujours",
+    "en": "Always",
+    "correct": false
+   },
+   {
+    "term": "Bientôt",
+    "en": "Soon",
+    "correct": false
+   }
+  ],
+  "explanation": "Passé composé 'j'ai visité' → hier (ayer)."
+ },
+ {
+  "id": 22243,
+  "target": "tard",
+  "source": "Hotel",
+  "text": "Il est déjà minuit : il est très ___ !",
+  "english": "It is already midnight: it is very late!",
+  "options": [
+   {
+    "term": "bien",
+    "en": "well",
+    "correct": false
+   },
+   {
+    "term": "tard",
+    "en": "late",
+    "correct": true
+   },
+   {
+    "term": "pas",
+    "en": "not",
+    "correct": false
+   },
+   {
+    "term": "tôt",
+    "en": "early",
+    "correct": false
+   }
+  ],
+  "explanation": "Midnight → late (tarde / tard)."
+ },
+ {
+  "id": 22244,
+  "target": "sœur",
+  "source": "Introductions",
+  "text": "Ma ___ habite à Paris : j'habite chez elle.",
+  "english": "My sister lives in Paris: I am staying at her place.",
+  "options": [
+   {
+    "term": "table",
+    "en": "table",
+    "correct": false
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "sœur",
+    "en": "sister",
+    "correct": true
+   }
+  ],
+  "explanation": "'Ma' + feminine person who lives in Paris → ma sœur."
+ },
+ {
+  "id": 22245,
+  "target": "madame",
+  "source": "Hotel",
+  "text": "Bonjour, ___ ! Vous êtes la femme de Marc ?",
+  "english": "Good morning, madam! Are you Marc's wife?",
+  "options": [
+   {
+    "term": "monsieur",
+    "en": "sir",
+    "correct": false
+   },
+   {
+    "term": "madame",
+    "en": "madam",
+    "correct": true
+   },
+   {
+    "term": "enfant",
+    "en": "child",
+    "correct": false
+   },
+   {
+    "term": "frère",
+    "en": "brother",
+    "correct": false
+   }
+  ],
+  "explanation": "You address a woman → madame (señora)."
+ },
+ {
+  "id": 22246,
+  "target": "désolé",
+  "source": "Metro",
+  "text": "Je suis en retard, ___ ! Le train est parti.",
+  "english": "I am late, sorry! The train has left.",
+  "options": [
+   {
+    "term": "rapide",
+    "en": "fast",
+    "correct": false
+   },
+   {
+    "term": "désolé",
+    "en": "sorry",
+    "correct": true
+   },
+   {
+    "term": "content",
+    "en": "happy",
+    "correct": false
+   },
+   {
+    "term": "prêt",
+    "en": "ready",
+    "correct": false
+   }
+  ],
+  "explanation": "'Désolé' apologises. Fem: désolée."
+ },
+ {
+  "id": 22247,
+  "target": "Bienvenue",
+  "source": "Hotel",
+  "text": "___ à Paris ! Votre chambre est au troisième étage.",
+  "english": "Welcome to Paris! Your room is on the third floor.",
+  "options": [
+   {
+    "term": "Merci",
+    "en": "Thank you",
+    "correct": false
+   },
+   {
+    "term": "Bonne chance",
+    "en": "Good luck",
+    "correct": false
+   },
+   {
+    "term": "Au revoir",
+    "en": "Goodbye",
+    "correct": false
+   },
+   {
+    "term": "Bienvenue",
+    "en": "Welcome",
+    "correct": true
+   }
+  ],
+  "explanation": "Greeting on arrival → bienvenue (bienvenido)."
+ },
+ {
+  "id": 22248,
+  "target": "cher",
+  "source": "Shopping",
+  "text": "Ce sac est trop ___ : il coûte cent euros.",
+  "english": "This bag is too expensive: it costs a hundred euros.",
+  "options": [
+   {
+    "term": "content",
+    "en": "happy",
+    "correct": false
+   },
+   {
+    "term": "fermé",
+    "en": "closed",
+    "correct": false
+   },
+   {
+    "term": "cher",
+    "en": "expensive",
+    "correct": true
+   },
+   {
+    "term": "long",
+    "en": "long",
+    "correct": false
+   }
+  ],
+  "explanation": "A price of 100 euros makes it cher (caro)."
+ },
+ {
+  "id": 22249,
+  "target": "argent",
+  "source": "Shopping",
+  "text": "J'ai besoin d'___ pour payer : je n'ai pas de monnaie.",
+  "english": "I need money to pay: I have no change.",
+  "options": [
+   {
+    "term": "argent",
+    "en": "money",
+    "correct": true
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "gel",
+    "en": "gel",
+    "correct": false
+   },
+   {
+    "term": "train",
+    "en": "train",
+    "correct": false
+   }
+  ],
+  "explanation": "'Avoir besoin d'argent' = necesitar dinero (plata)."
+ },
+ {
+  "id": 22250,
+  "target": "souvenir",
+  "source": "Shopping",
+  "text": "Je cherche un ___ pour ma mère : une petite chose de Paris.",
+  "english": "I am looking for a souvenir for my mother: a small thing from Paris.",
+  "options": [
+   {
+    "term": "souvenir",
+    "en": "souvenir",
+    "correct": true
+   },
+   {
+    "term": "pansement",
+    "en": "plaster",
+    "correct": false
+   },
+   {
+    "term": "passeport",
+    "en": "passport",
+    "correct": false
+   },
+   {
+    "term": "marathon",
+    "en": "marathon",
+    "correct": false
+   }
+  ],
+  "explanation": "'Une petite chose de Paris' → souvenir (recuerdo)."
+ },
+ {
+  "id": 22251,
+  "target": "prix",
+  "source": "Shopping",
+  "text": "Quel est le ___ de ce gâteau ? Il coûte trois euros.",
+  "english": "What is the price of this cake? It costs three euros.",
+  "options": [
+   {
+    "term": "dos",
+    "en": "back",
+    "correct": false
+   },
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": true
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "pont",
+    "en": "bridge",
+    "correct": false
+   }
+  ],
+  "explanation": "'Quel est le prix ?' = ¿cuál es el precio?"
+ },
+ {
+  "id": 22252,
+  "target": "tête",
+  "source": "Pharmacy",
+  "text": "J'ai mal à la ___ : je prends un médicament.",
+  "english": "I have a headache: I take a medicine.",
+  "options": [
+   {
+    "term": "clé",
+    "en": "key",
+    "correct": false
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "tête",
+    "en": "head",
+    "correct": true
+   }
+  ],
+  "explanation": "Avoir mal à la tête = dolerle a uno la cabeza."
+ },
+ {
+  "id": 22253,
+  "target": "rentrer",
+  "source": "Hotel",
+  "text": "Nous allons ___ à l'hôtel : nous sommes fatigués.",
+  "english": "We are going to go back to the hotel: we are tired.",
+  "options": [
+   {
+    "term": "traverser",
+    "en": "to cross",
+    "correct": false
+   },
+   {
+    "term": "gagner",
+    "en": "to win",
+    "correct": false
+   },
+   {
+    "term": "respirer",
+    "en": "to breathe",
+    "correct": false
+   },
+   {
+    "term": "rentrer",
+    "en": "to go back",
+    "correct": true
+   }
+  ],
+  "explanation": "'Rentrer à l'hôtel' = volver al hotel (not 'entrar')."
+ }
+]

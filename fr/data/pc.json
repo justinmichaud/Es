@@ -1,0 +1,3618 @@
+[
+ {
+  "id": 20201,
+  "source": "Hotel",
+  "text": "Hier soir, j'___ très fatigué après le vol.",
+  "infinitive": "être",
+  "english": "Last night I was very tired after the flight.",
+  "answers": [
+   {
+    "form": "ai été",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis été",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai étu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "suis",
+    "tense": "présent"
+   },
+   {
+    "form": "as été",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "été never changes. être takes AVOIR as auxiliary: j'ai été (= 'he sido / estuve')."
+ },
+ {
+  "id": 20202,
+  "source": "Pharmacy",
+  "text": "Léa ___ malade la semaine dernière.",
+  "infinitive": "être",
+  "english": "Léa was ill last week.",
+  "answers": [
+   {
+    "form": "a été",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est été",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a étu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "est",
+    "tense": "présent"
+   },
+   {
+    "form": "avons été",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "elle a été. 'Malade' = enferma."
+ },
+ {
+  "id": 20203,
+  "source": "Hotel",
+  "text": "Hier, vous ___ très gentil avec nous, monsieur.",
+  "infinitive": "être",
+  "english": "Yesterday you were very kind to us, sir.",
+  "answers": [
+   {
+    "form": "avez été",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes été",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avez étu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "êtes",
+    "tense": "présent"
+   },
+   {
+    "form": "ont été",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous avez été."
+ },
+ {
+  "id": 20204,
+  "source": "Pharmacy",
+  "text": "Samedi dernier, Marc ___ mal au genou.",
+  "infinitive": "avoir",
+  "english": "On Saturday Marc had a sore knee.",
+  "answers": [
+   {
+    "form": "a eu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est eu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a avu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "a",
+    "tense": "présent"
+   },
+   {
+    "form": "avons eu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "il a eu mal = tuvo dolor. The participle 'eu' is irregular."
+ },
+ {
+  "id": 20205,
+  "source": "Hotel",
+  "text": "Hier, nous ___ un problème avec la réservation.",
+  "infinitive": "avoir",
+  "english": "Yesterday we had a problem with the reservation.",
+  "answers": [
+   {
+    "form": "avons eu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes eu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons avu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "avons",
+    "tense": "présent"
+   },
+   {
+    "form": "avez eu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous avons eu. 'Un problème' is masculine (≈ el problema)."
+ },
+ {
+  "id": 20206,
+  "source": "Weather",
+  "text": "Le week-end dernier, vous ___ de la pluie ?",
+  "infinitive": "avoir",
+  "english": "Did you get rain last weekend?",
+  "answers": [
+   {
+    "form": "avez eu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes eu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avez avu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "avez",
+    "tense": "présent"
+   },
+   {
+    "form": "ont eu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vous avez eu. La pluie = la lluvia."
+ },
+ {
+  "id": 20207,
+  "source": "Tourism",
+  "text": "Hier, nous ___ une photo devant la tour Eiffel.",
+  "infinitive": "faire",
+  "english": "Yesterday we took a photo in front of the Eiffel Tower.",
+  "answers": [
+   {
+    "form": "avons fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes fait",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons fais",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "faisons",
+    "tense": "présent"
+   },
+   {
+    "form": "faisions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "faire une photo = hacer / sacar una foto. nous avons fait."
+ },
+ {
+  "id": 20208,
+  "source": "Hotel",
+  "text": "Hier soir, ils ___ leurs valises.",
+  "infinitive": "faire",
+  "english": "Last night they packed their suitcases.",
+  "answers": [
+   {
+    "form": "ont fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont fait",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ont fais",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "font",
+    "tense": "présent"
+   },
+   {
+    "form": "faisaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "faire sa valise = hacer la maleta. ils ont fait."
+ },
+ {
+  "id": 20209,
+  "source": "Tourism",
+  "text": "Sofia : « Hier, je ___ au Louvre. »",
+  "infinitive": "aller",
+  "english": "Sofia: 'Yesterday I went to the Louvre.'",
+  "answers": [
+   {
+    "form": "suis allée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis allé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ai allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "vais",
+    "tense": "présent"
+   },
+   {
+    "form": "allais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "aller takes ÊTRE, and the participle agrees with the subject: Sofia is a woman, so allée."
+ },
+ {
+  "id": 20210,
+  "source": "Pharmacy",
+  "text": "Marc ___ à la pharmacie hier matin.",
+  "infinitive": "aller",
+  "english": "Marc went to the pharmacy yesterday morning.",
+  "answers": [
+   {
+    "form": "est allé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est allée",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "va",
+    "tense": "présent"
+   },
+   {
+    "form": "allait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "il est allé = fue. A masculine subject: no -e."
+ },
+ {
+  "id": 20211,
+  "source": "Tourism",
+  "text": "Léa et Anna : « Hier, nous ___ à Montmartre. »",
+  "infinitive": "aller",
+  "english": "Léa and Anna: 'Yesterday we went to Montmartre.'",
+  "answers": [
+   {
+    "form": "sommes allées",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes allés",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avons allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "allons",
+    "tense": "présent"
+   },
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "Two women: nous sommes allées (feminine plural: -es)."
+ },
+ {
+  "id": 20212,
+  "source": "Pasta dinner",
+  "text": "Samedi dernier, Marc et Tom ___ au restaurant.",
+  "infinitive": "aller",
+  "english": "Marc and Tom went to the restaurant last Saturday.",
+  "answers": [
+   {
+    "form": "sont allés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont allé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ont allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "vont",
+    "tense": "présent"
+   },
+   {
+    "form": "allaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "ils sont allés: masculine plural → -s."
+ },
+ {
+  "id": 20213,
+  "source": "Tourism",
+  "text": "Hier, Sofia et Léa ___ au musée d'Orsay.",
+  "infinitive": "aller",
+  "english": "Sofia and Léa went to the Musée d'Orsay.",
+  "answers": [
+   {
+    "form": "sont allées",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont allés",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ont allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "vont",
+    "tense": "présent"
+   },
+   {
+    "form": "allaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elles sont allées: feminine plural → -es."
+ },
+ {
+  "id": 20214,
+  "source": "Directions",
+  "text": "Paul : « Hier soir, nous ___ à la tour Eiffel. »",
+  "infinitive": "aller",
+  "english": "Paul and friends: 'Last night we went to the Eiffel Tower.'",
+  "answers": [
+   {
+    "form": "sommes allés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes allé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avons allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "allons",
+    "tense": "présent"
+   },
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous sommes allés (masculine plural). Not 'nous avons allé'."
+ },
+ {
+  "id": 20215,
+  "source": "Arrival",
+  "text": "Mon frère ___ me chercher à l'aéroport hier.",
+  "infinitive": "venir",
+  "english": "My brother came to pick me up at the airport yesterday.",
+  "answers": [
+   {
+    "form": "est venu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est venue",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a venu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "vient",
+    "tense": "présent"
+   },
+   {
+    "form": "venait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "venir uses ÊTRE: il est venu. venir chercher = venir a buscar."
+ },
+ {
+  "id": 20216,
+  "source": "Metro",
+  "text": "Anna ___ en métro hier matin.",
+  "infinitive": "venir",
+  "english": "Anna came by metro yesterday morning.",
+  "answers": [
+   {
+    "form": "est venue",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est venu",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a venu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "vient",
+    "tense": "présent"
+   },
+   {
+    "form": "venait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elle est venue: Anna is a woman, so -e. 'Venir' is irregular (venu)."
+ },
+ {
+  "id": 20217,
+  "source": "Pasta dinner",
+  "text": "Tom et moi, nous ___ hier soir au dîner de pâtes.",
+  "infinitive": "venir",
+  "english": "Tom and I came to the pasta dinner last night.",
+  "answers": [
+   {
+    "form": "sommes venus",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes venu",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avons venu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "venons",
+    "tense": "présent"
+   },
+   {
+    "form": "venions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous sommes venus: Tom et moi = masculine plural, so -s."
+ },
+ {
+  "id": 20218,
+  "source": "Arrival",
+  "text": "Sofia : « Hier, je ___ à l'hôtel à minuit. »",
+  "infinitive": "arriver",
+  "english": "Sofia: 'Yesterday I arrived at the hotel at midnight.'",
+  "answers": [
+   {
+    "form": "suis arrivée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis arrivé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ai arrivé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "arrive",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "arriver takes ÊTRE: je suis arrivée (Sofia = woman)."
+ },
+ {
+  "id": 20219,
+  "source": "Arrival",
+  "text": "Le vol ___ à six heures hier matin.",
+  "infinitive": "arriver",
+  "english": "The flight arrived at six o'clock yesterday morning.",
+  "answers": [
+   {
+    "form": "est arrivé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est arrivée",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a arrivé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "arrive",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "le vol est arrivé. 'Le vol' is masculine."
+ },
+ {
+  "id": 20220,
+  "source": "Arrival",
+  "text": "Léa et Anna ___ en taxi hier soir.",
+  "infinitive": "arriver",
+  "english": "Léa and Anna arrived by taxi last night.",
+  "answers": [
+   {
+    "form": "sont arrivées",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont arrivés",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ont arrivé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "arrivent",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elles sont arrivées. Agreement with the subject when the auxiliary is être."
+ },
+ {
+  "id": 20221,
+  "source": "Hotel",
+  "text": "Le vol ___ à huit heures hier.",
+  "infinitive": "partir",
+  "english": "The flight left at eight o'clock yesterday.",
+  "answers": [
+   {
+    "form": "est parti",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est partie",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a parti",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "part",
+    "tense": "présent"
+   },
+   {
+    "form": "partait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "partir takes ÊTRE: il est parti. 'Partir' = salir / irse."
+ },
+ {
+  "id": 20222,
+  "source": "Hotel",
+  "text": "Hier, Tom et moi, nous ___ de l'hôtel à sept heures.",
+  "infinitive": "partir",
+  "english": "Yesterday Tom and I left the hotel at seven o'clock.",
+  "answers": [
+   {
+    "form": "sommes partis",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes parti",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avons parti",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "partons",
+    "tense": "présent"
+   },
+   {
+    "form": "partions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous sommes partis: masculine plural."
+ },
+ {
+  "id": 20223,
+  "source": "Hotel",
+  "text": "Tom : « Hier, je ___ à l'hôtel à midi. »",
+  "infinitive": "rentrer",
+  "english": "Tom: 'Yesterday I came back to the hotel at noon.'",
+  "answers": [
+   {
+    "form": "suis rentré",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis rentrée",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ai rentré",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "rentre",
+    "tense": "présent"
+   },
+   {
+    "form": "rentrais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "rentrer = volver (to a place, home). Uses ÊTRE: je suis rentré."
+ },
+ {
+  "id": 20224,
+  "source": "Pasta dinner",
+  "text": "Hier soir, nous (Tom et moi) ___ au restaurant.",
+  "infinitive": "sortir",
+  "english": "Last night we (Tom and I) went out to a restaurant.",
+  "answers": [
+   {
+    "form": "sommes sortis",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes sorti",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avons sorti",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "sortons",
+    "tense": "présent"
+   },
+   {
+    "form": "sortions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "sortir = salir: nous sommes sortis. Not 'avons sorti' here."
+ },
+ {
+  "id": 20225,
+  "source": "Metro",
+  "text": "Hier matin, Léa ___ du métro à Châtelet.",
+  "infinitive": "sortir",
+  "english": "Yesterday morning Léa got out of the metro at Châtelet.",
+  "answers": [
+   {
+    "form": "est sortie",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est sorti",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a sorti",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "sort",
+    "tense": "présent"
+   },
+   {
+    "form": "sortait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elle est sortie. Sortir de = salir de."
+ },
+ {
+  "id": 20226,
+  "source": "Hotel",
+  "text": "Anna : « Hier, je ___ au lit jusqu'à dix heures. »",
+  "infinitive": "rester",
+  "english": "Anna: 'Yesterday I stayed in bed until ten o'clock.'",
+  "answers": [
+   {
+    "form": "suis restée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis resté",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ai resté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "reste",
+    "tense": "présent"
+   },
+   {
+    "form": "restais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "rester = quedarse (NOT 'restar'). It uses ÊTRE: je suis restée."
+ },
+ {
+  "id": 20227,
+  "source": "Hotel",
+  "text": "L'année dernière, Sofia et Léa ___ trois nuits à Paris.",
+  "infinitive": "rester",
+  "english": "Sofia and Léa stayed three nights in Paris.",
+  "answers": [
+   {
+    "form": "sont restées",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont restés",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ont resté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "restent",
+    "tense": "présent"
+   },
+   {
+    "form": "restaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elles sont restées. Rester = quedarse."
+ },
+ {
+  "id": 20228,
+  "source": "Hotel",
+  "text": "Hier, Marc ___ une heure à la réception.",
+  "infinitive": "rester",
+  "english": "Yesterday Marc stayed an hour at the reception.",
+  "answers": [
+   {
+    "form": "est resté",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est restée",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a resté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "reste",
+    "tense": "présent"
+   },
+   {
+    "form": "restait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "il est resté. Beware: Spanish 'restar' means subtract."
+ },
+ {
+  "id": 20229,
+  "source": "Pharmacy",
+  "text": "Hier matin, elle ___ dans la pharmacie à dix heures.",
+  "infinitive": "entrer",
+  "english": "Yesterday morning she went into the pharmacy at ten o'clock.",
+  "answers": [
+   {
+    "form": "est entrée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est entré",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a entré",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "entre",
+    "tense": "présent"
+   },
+   {
+    "form": "entrait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "entrer takes ÊTRE: elle est entrée = entró."
+ },
+ {
+  "id": 20230,
+  "source": "Metro",
+  "text": "Hier, Marc et Tom ___ à Bastille.",
+  "infinitive": "descendre",
+  "english": "Yesterday Marc and Tom got off at Bastille.",
+  "answers": [
+   {
+    "form": "sont descendus",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont descendu",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ont descendu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "descendent",
+    "tense": "présent"
+   },
+   {
+    "form": "descendaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "descendre (bajar) uses ÊTRE: ils sont descendus."
+ },
+ {
+  "id": 20231,
+  "source": "Arrival",
+  "text": "Hier, j'___ le RER pour aller à l'hôtel.",
+  "infinitive": "prendre",
+  "english": "Yesterday I took the RER to go to the hotel.",
+  "answers": [
+   {
+    "form": "ai pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "prends",
+    "tense": "présent"
+   },
+   {
+    "form": "prenais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "prendre → pris: j'ai pris. Participle ends in -s, not -du."
+ },
+ {
+  "id": 20232,
+  "source": "Arrival",
+  "text": "Hier matin, tu ___ un taxi ?",
+  "infinitive": "prendre",
+  "english": "Did you take a taxi yesterday morning?",
+  "answers": [
+   {
+    "form": "as pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "as prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "prends",
+    "tense": "présent"
+   },
+   {
+    "form": "prenais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "tu as pris."
+ },
+ {
+  "id": 20233,
+  "source": "Tourism",
+  "text": "Hier, j'___ la tour Eiffel de très près.",
+  "infinitive": "voir",
+  "english": "Yesterday I saw the Eiffel Tower up close.",
+  "answers": [
+   {
+    "form": "ai vu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis vu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai voyé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "vois",
+    "tense": "présent"
+   },
+   {
+    "form": "voyais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "voir → vu: j'ai vu = vi."
+ },
+ {
+  "id": 20234,
+  "source": "Hotel",
+  "text": "Hier, nous ___ les valises dans la chambre.",
+  "infinitive": "mettre",
+  "english": "Yesterday we put the suitcases in the room.",
+  "answers": [
+   {
+    "form": "avons mis",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes mis",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons mettu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "mettons",
+    "tense": "présent"
+   },
+   {
+    "form": "mettions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous avons mis."
+ },
+ {
+  "id": 20235,
+  "source": "Shopping",
+  "text": "Hier, Marc ___ payer par carte.",
+  "infinitive": "vouloir",
+  "english": "Yesterday Marc wanted to pay by card.",
+  "answers": [
+   {
+    "form": "a voulu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est voulu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a voulé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "veut",
+    "tense": "présent"
+   },
+   {
+    "form": "avons voulu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "vouloir → voulu: il a voulu = quiso."
+ },
+ {
+  "id": 20236,
+  "source": "Hotel",
+  "text": "Hier soir, je ___ dormir.",
+  "infinitive": "pouvoir",
+  "english": "Last night I could not sleep.",
+  "answers": [
+   {
+    "form": "n'ai pas pu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne suis pas pu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'ai pas pouvu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne peux pas",
+    "tense": "présent"
+   },
+   {
+    "form": "n'as pas pu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "pouvoir → pu: je n'ai pas pu dormir = no pude dormir."
+ },
+ {
+  "id": 20237,
+  "source": "Tourism",
+  "text": "Hier matin, nous ___ visiter le musée.",
+  "infinitive": "pouvoir",
+  "english": "Yesterday morning we could not visit the museum.",
+  "answers": [
+   {
+    "form": "n'avons pas pu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne sommes pas pu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'avons pas pouvu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne pouvons pas",
+    "tense": "présent"
+   },
+   {
+    "form": "n'avez pas pu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous n'avons pas pu. Negation goes around the auxiliary: ne + avoir + pas + participle."
+ },
+ {
+  "id": 20238,
+  "source": "Café",
+  "text": "Hier, j'___ « bonjour » au serveur.",
+  "infinitive": "dire",
+  "english": "Yesterday I said 'bonjour' to the waiter.",
+  "answers": [
+   {
+    "form": "ai dit",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis dit",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai dis",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "dis",
+    "tense": "présent"
+   },
+   {
+    "form": "disais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "dire → dit: j'ai dit = dije."
+ },
+ {
+  "id": 20239,
+  "source": "Café",
+  "text": "Hier soir, j'___ trois verres d'eau.",
+  "infinitive": "boire",
+  "english": "Yesterday evening I drank three glasses of water.",
+  "answers": [
+   {
+    "form": "ai bu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis bu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai boivu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "bois",
+    "tense": "présent"
+   },
+   {
+    "form": "buvais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "boire → bu: j'ai bu = bebí."
+ },
+ {
+  "id": 20240,
+  "source": "Tourism",
+  "text": "Hier, j'___ une carte postale à ma mère.",
+  "infinitive": "écrire",
+  "english": "Yesterday I wrote a postcard to my mother.",
+  "answers": [
+   {
+    "form": "ai écrit",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis écrit",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai écrivé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "écris",
+    "tense": "présent"
+   },
+   {
+    "form": "écrivais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "écrire → écrit: j'ai écrit = escribí."
+ },
+ {
+  "id": 20241,
+  "source": "Hotel",
+  "text": "Hier, Léa ___ son nom sur la liste.",
+  "infinitive": "écrire",
+  "english": "Yesterday Léa wrote her name on the list.",
+  "answers": [
+   {
+    "form": "a écrit",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est écrit",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a écrivé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "écrit",
+    "tense": "présent"
+   },
+   {
+    "form": "écrivait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elle a écrit."
+ },
+ {
+  "id": 20242,
+  "source": "Pasta dinner",
+  "text": "Hier soir, nous ___ des pâtes au restaurant.",
+  "infinitive": "manger",
+  "english": "Last night we ate pasta at the restaurant.",
+  "answers": [
+   {
+    "form": "avons mangé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes mangé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons manger",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "mangeons",
+    "tense": "présent"
+   },
+   {
+    "form": "mangions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "manger → mangé: nous avons mangé. Regular: infinitive ending -er → -é."
+ },
+ {
+  "id": 20243,
+  "source": "Arrival",
+  "text": "Hier, j'___ avec le chauffeur de taxi.",
+  "infinitive": "parler",
+  "english": "Yesterday I talked with the taxi driver.",
+  "answers": [
+   {
+    "form": "ai parlé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis parlé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai parler",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "parle",
+    "tense": "présent"
+   },
+   {
+    "form": "parlais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "parler → parlé: j'ai parlé = hablé."
+ },
+ {
+  "id": 20244,
+  "source": "Shopping",
+  "text": "Hier, Léa ___ un souvenir pour son frère.",
+  "infinitive": "acheter",
+  "english": "Yesterday Léa bought a souvenir for her brother.",
+  "answers": [
+   {
+    "form": "a acheté",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est acheté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a acheter",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "achète",
+    "tense": "présent"
+   },
+   {
+    "form": "achetait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "acheter → acheté: elle a acheté."
+ },
+ {
+  "id": 20245,
+  "source": "Pasta dinner",
+  "text": "Hier soir, nous ___ une table près de la fenêtre.",
+  "infinitive": "choisir",
+  "english": "Last night we chose a table near the window.",
+  "answers": [
+   {
+    "form": "avons choisi",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes choisi",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons choisit",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "choisissons",
+    "tense": "présent"
+   },
+   {
+    "form": "choisissions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "choisir → choisi: nous avons choisi."
+ },
+ {
+  "id": 20246,
+  "source": "Tourism",
+  "text": "Hier, nous ___ le Louvre.",
+  "infinitive": "visiter",
+  "english": "Yesterday we visited the Louvre.",
+  "answers": [
+   {
+    "form": "avons visité",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes visité",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons visiter",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "visitons",
+    "tense": "présent"
+   },
+   {
+    "form": "visitions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "visiter → visité: nous avons visité."
+ },
+ {
+  "id": 20247,
+  "source": "Directions",
+  "text": "Hier, j'___ le plan du métro.",
+  "infinitive": "regarder",
+  "english": "Yesterday I looked at the metro map.",
+  "answers": [
+   {
+    "form": "ai regardé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis regardé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai regarder",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "regarde",
+    "tense": "présent"
+   },
+   {
+    "form": "regardais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "regarder → regardé: j'ai regardé = miré."
+ },
+ {
+  "id": 20248,
+  "source": "Directions",
+  "text": "Hier, nous ___ la station de métro sans problème.",
+  "infinitive": "trouver",
+  "english": "Yesterday we found the metro station with no problem.",
+  "answers": [
+   {
+    "form": "avons trouvé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes trouvé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons trouver",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "trouvons",
+    "tense": "présent"
+   },
+   {
+    "form": "trouvions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "trouver → trouvé: nous avons trouvé = encontramos."
+ },
+ {
+  "id": 20249,
+  "source": "Hotel",
+  "text": "Hier, j'___ une chambre pour deux nuits.",
+  "infinitive": "réserver",
+  "english": "Yesterday I booked a room for two nights.",
+  "answers": [
+   {
+    "form": "ai réservé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis réservé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai réserver",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "réserve",
+    "tense": "présent"
+   },
+   {
+    "form": "réservais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "réserver → réservé: j'ai réservé."
+ },
+ {
+  "id": 20250,
+  "source": "Arrival",
+  "text": "Hier, Sofia ___ son passeport à l'aéroport.",
+  "infinitive": "perdre",
+  "english": "Yesterday Sofia lost her passport at the airport.",
+  "answers": [
+   {
+    "form": "a perdu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est perdu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a perdé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "perd",
+    "tense": "présent"
+   },
+   {
+    "form": "perdait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "perdre → perdu: elle a perdu = perdió."
+ },
+ {
+  "id": 20251,
+  "source": "Metro",
+  "text": "Hier matin, nous ___ le bus pendant vingt minutes.",
+  "infinitive": "attendre",
+  "english": "Yesterday morning we waited for the bus for twenty minutes.",
+  "answers": [
+   {
+    "form": "avons attendu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes attendu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons attendé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "attendons",
+    "tense": "présent"
+   },
+   {
+    "form": "attendions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "attendre → attendu (waiting, NOT 'atender'): nous avons attendu = esperamos."
+ },
+ {
+  "id": 20252,
+  "source": "Tourism",
+  "text": "Dimanche dernier, nous ___ une heure le long de la Seine.",
+  "infinitive": "marcher",
+  "english": "On Sunday we walked for an hour along the Seine.",
+  "answers": [
+   {
+    "form": "avons marché",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes marché",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons marcher",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "marchons",
+    "tense": "présent"
+   },
+   {
+    "form": "marchions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "marcher → marché: nous avons marché = caminamos."
+ },
+ {
+  "id": 20253,
+  "source": "Pasta dinner",
+  "text": "Hier soir, nous ___ de dessert.",
+  "infinitive": "prendre",
+  "english": "Last night we did not have dessert.",
+  "answers": [
+   {
+    "form": "n'avons pas pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne sommes pas pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'avons pas prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne prenons pas",
+    "tense": "présent"
+   },
+   {
+    "form": "ne prenions pas",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous n'avons pas pris de dessert. Remember: de after a negation."
+ },
+ {
+  "id": 20254,
+  "source": "Arrival",
+  "text": "Hier, Marc ___ son sac à la gare.",
+  "infinitive": "perdre",
+  "english": "Yesterday Marc did not lose his bag at the station.",
+  "answers": [
+   {
+    "form": "n'a pas perdu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "n'est pas perdu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'a pas perdé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne perd pas",
+    "tense": "présent"
+   },
+   {
+    "form": "ne perdait pas",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "il n'a pas perdu son sac. Negation around the auxiliary."
+ },
+ {
+  "id": 20255,
+  "source": "Hotel",
+  "text": "Léa ___ hier soir.",
+  "infinitive": "dormir",
+  "english": "Léa did not sleep last night.",
+  "answers": [
+   {
+    "form": "n'a pas dormi",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "n'est pas dormi",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'a pas dort",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne dort pas",
+    "tense": "présent"
+   },
+   {
+    "form": "ne dormait pas",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elle n'a pas dormi. Negation wraps the auxiliary: ne + a + pas + dormi."
+ },
+ {
+  "id": 20256,
+  "source": "Café",
+  "text": "Hier, j'___ un café crème à la terrasse.",
+  "infinitive": "prendre",
+  "english": "Yesterday I had a white coffee on the terrace.",
+  "answers": [
+   {
+    "form": "ai pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "prends",
+    "tense": "présent"
+   },
+   {
+    "form": "prenais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "prendre → pris: j'ai pris = tomé."
+ },
+ {
+  "id": 20257,
+  "source": "Bakery",
+  "text": "Hier matin, nous ___ deux croissants à la boulangerie.",
+  "infinitive": "acheter",
+  "english": "Yesterday morning we bought two croissants at the bakery.",
+  "answers": [
+   {
+    "form": "avons acheté",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes acheté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons acheter",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "achetons",
+    "tense": "présent"
+   },
+   {
+    "form": "achetions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "acheter → acheté: nous avons acheté."
+ },
+ {
+  "id": 20258,
+  "source": "Restaurant",
+  "text": "Hier soir, Léa ___ une salade et un poisson.",
+  "infinitive": "choisir",
+  "english": "Last night Léa chose a salad and a fish.",
+  "answers": [
+   {
+    "form": "a choisi",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est choisi",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a choisit",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "choisit",
+    "tense": "présent"
+   },
+   {
+    "form": "choisissait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "choisir → choisi: elle a choisi = eligió."
+ },
+ {
+  "id": 20259,
+  "source": "Restaurant",
+  "text": "Hier soir, nous ___ une table pour quatre personnes.",
+  "infinitive": "réserver",
+  "english": "Last night we booked a table for four people.",
+  "answers": [
+   {
+    "form": "avons réservé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes réservé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons réserver",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "réservons",
+    "tense": "présent"
+   },
+   {
+    "form": "réservions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "réserver → réservé: nous avons réservé."
+ },
+ {
+  "id": 20260,
+  "source": "Restaurant",
+  "text": "Hier matin, le serveur ___ l'addition à notre table.",
+  "infinitive": "apporter",
+  "english": "Yesterday morning the waiter brought the bill to our table.",
+  "answers": [
+   {
+    "form": "a apporté",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est apporté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a apporter",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "apporte",
+    "tense": "présent"
+   },
+   {
+    "form": "apportait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "apporter → apporté: il a apporté = trajo."
+ },
+ {
+  "id": 20261,
+  "source": "Shopping",
+  "text": "Hier, j'___ avec ma carte bancaire.",
+  "infinitive": "payer",
+  "english": "Yesterday I paid with my bank card.",
+  "answers": [
+   {
+    "form": "ai payé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis payé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai payer",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "paie",
+    "tense": "présent"
+   },
+   {
+    "form": "payais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "payer → payé: j'ai payé = pagué."
+ },
+ {
+  "id": 20262,
+  "source": "Shopping",
+  "text": "Hier matin, tu ___ le pain en espèces ?",
+  "infinitive": "payer",
+  "english": "Did you pay for the bread in cash yesterday morning?",
+  "answers": [
+   {
+    "form": "as payé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es payé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "as payer",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "paies",
+    "tense": "présent"
+   },
+   {
+    "form": "payais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "tu as payé. 'En espèces' = en efectivo."
+ },
+ {
+  "id": 20263,
+  "source": "Restaurant",
+  "text": "Hier soir, nous ___ du vin rouge avec le fromage.",
+  "infinitive": "boire",
+  "english": "Last night we drank red wine with the cheese.",
+  "answers": [
+   {
+    "form": "avons bu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes bu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons boivu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "buvons",
+    "tense": "présent"
+   },
+   {
+    "form": "buvions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "boire → bu: nous avons bu = bebimos."
+ },
+ {
+  "id": 20264,
+  "source": "Café",
+  "text": "Hier, Marc ___ un grand verre d'eau.",
+  "infinitive": "boire",
+  "english": "Yesterday Marc drank a big glass of water.",
+  "answers": [
+   {
+    "form": "a bu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est bu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a boivu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "boit",
+    "tense": "présent"
+   },
+   {
+    "form": "buvait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "il a bu. Participle 'bu' (irregular)."
+ },
+ {
+  "id": 20265,
+  "source": "Signs",
+  "text": "Hier matin, j'___ « Tirez » sur la porte.",
+  "infinitive": "lire",
+  "english": "Yesterday morning I read 'Pull' on the door.",
+  "answers": [
+   {
+    "form": "ai lu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis lu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai lisu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "lis",
+    "tense": "présent"
+   },
+   {
+    "form": "lisais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "lire → lu: j'ai lu = leí."
+ },
+ {
+  "id": 20266,
+  "source": "Restaurant",
+  "text": "Hier, Léa ___ la porte du restaurant.",
+  "infinitive": "ouvrir",
+  "english": "Yesterday Léa opened the restaurant door.",
+  "answers": [
+   {
+    "form": "a ouvert",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est ouvert",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a ouvri",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ouvre",
+    "tense": "présent"
+   },
+   {
+    "form": "ouvrait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "ouvrir → ouvert: elle a ouvert = abrió."
+ },
+ {
+  "id": 20267,
+  "source": "Restaurant",
+  "text": "Hier soir, le restaurant ___ à onze heures.",
+  "infinitive": "fermer",
+  "english": "Last night the restaurant closed at eleven o'clock.",
+  "answers": [
+   {
+    "form": "a fermé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est fermé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a fermer",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ferme",
+    "tense": "présent"
+   },
+   {
+    "form": "fermait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "fermer → fermé: il a fermé = cerró."
+ },
+ {
+  "id": 20268,
+  "source": "Signs",
+  "text": "Hier matin, nous ___ la porte : elle était fermée.",
+  "infinitive": "pousser",
+  "english": "Yesterday morning we pushed the door: it was closed.",
+  "answers": [
+   {
+    "form": "avons poussé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes poussé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons pousser",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "poussons",
+    "tense": "présent"
+   },
+   {
+    "form": "poussions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "pousser → poussé: nous avons poussé. The 'était' in the text is the background (imparfait)."
+ },
+ {
+  "id": 20269,
+  "source": "Restaurant",
+  "text": "Hier, j'___ un sandwich au jambon.",
+  "infinitive": "manger",
+  "english": "Yesterday I ate a ham sandwich.",
+  "answers": [
+   {
+    "form": "ai mangé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis mangé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai manger",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "mange",
+    "tense": "présent"
+   },
+   {
+    "form": "mangeais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "manger → mangé: j'ai mangé."
+ },
+ {
+  "id": 20270,
+  "source": "Restaurant",
+  "text": "Hier, le serveur ___ « Bonne soirée ! »",
+  "infinitive": "dire",
+  "english": "Yesterday the waiter said 'Have a good evening!'",
+  "answers": [
+   {
+    "form": "a dit",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est dit",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a dis",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "dit",
+    "tense": "présent"
+   },
+   {
+    "form": "disait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "dire → dit: il a dit = dijo."
+ },
+ {
+  "id": 20271,
+  "source": "Café",
+  "text": "Anna : « Hier matin, je ___ au café à huit heures. »",
+  "infinitive": "arriver",
+  "english": "Anna: 'Yesterday morning I arrived at the café at eight o'clock.'",
+  "answers": [
+   {
+    "form": "suis arrivée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis arrivé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ai arrivé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "arrive",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "arriver takes ÊTRE: je suis arrivée (Anna = woman)."
+ },
+ {
+  "id": 20272,
+  "source": "Restaurant",
+  "text": "Tom et moi, nous ___ hier au restaurant.",
+  "infinitive": "aller",
+  "english": "Tom and I went to the restaurant yesterday.",
+  "answers": [
+   {
+    "form": "sommes allés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes allé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avons allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "allons",
+    "tense": "présent"
+   },
+   {
+    "form": "allions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous sommes allés (masculine plural)."
+ },
+ {
+  "id": 20273,
+  "source": "Bakery",
+  "text": "Léa et Anna ___ à la boulangerie hier matin.",
+  "infinitive": "aller",
+  "english": "Léa and Anna went to the bakery yesterday morning.",
+  "answers": [
+   {
+    "form": "sont allées",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont allés",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ont allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "vont",
+    "tense": "présent"
+   },
+   {
+    "form": "allaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elles sont allées (feminine plural)."
+ },
+ {
+  "id": 20274,
+  "source": "Station",
+  "text": "Hier, j'___ un billet de métro à la gare.",
+  "infinitive": "acheter",
+  "english": "Yesterday I bought a metro ticket at the station.",
+  "answers": [
+   {
+    "form": "ai acheté",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis acheté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai acheter",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "achète",
+    "tense": "présent"
+   },
+   {
+    "form": "achetais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "j'ai acheté. Un billet de métro = billete de metro."
+ },
+ {
+  "id": 20275,
+  "source": "Metro",
+  "text": "Hier matin, vous ___ le bus de huit heures ?",
+  "infinitive": "prendre",
+  "english": "Did you take the eight o'clock bus yesterday morning?",
+  "answers": [
+   {
+    "form": "avez pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avez prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "prenez",
+    "tense": "présent"
+   },
+   {
+    "form": "preniez",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "vous avez pris."
+ },
+ {
+  "id": 20276,
+  "source": "Station",
+  "text": "Hier, le train ___ à dix heures.",
+  "infinitive": "partir",
+  "english": "Yesterday the train left at ten o'clock.",
+  "answers": [
+   {
+    "form": "est parti",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est partie",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a parti",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "part",
+    "tense": "présent"
+   },
+   {
+    "form": "partait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "le train est parti (ÊTRE, masculine)."
+ },
+ {
+  "id": 20277,
+  "source": "Metro",
+  "text": "Hier matin, le métro ___ très tard.",
+  "infinitive": "arriver",
+  "english": "Yesterday morning the metro arrived very late.",
+  "answers": [
+   {
+    "form": "est arrivé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est arrivée",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a arrivé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "arrive",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "le métro est arrivé (ÊTRE)."
+ },
+ {
+  "id": 20278,
+  "source": "Café",
+  "text": "Hier, ils ___ une glace au chocolat.",
+  "infinitive": "prendre",
+  "english": "Yesterday they had a chocolate ice cream.",
+  "answers": [
+   {
+    "form": "ont pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ont prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "prennent",
+    "tense": "présent"
+   },
+   {
+    "form": "prenaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "ils ont pris."
+ },
+ {
+  "id": 20279,
+  "source": "Restaurant",
+  "text": "Hier, nous ___ le menu du jour : très bon !",
+  "infinitive": "prendre",
+  "english": "Yesterday we had the set menu of the day: very good!",
+  "answers": [
+   {
+    "form": "avons pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "prenons",
+    "tense": "présent"
+   },
+   {
+    "form": "prenions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous avons pris le menu = tomamos el menú."
+ },
+ {
+  "id": 20280,
+  "source": "Restaurant",
+  "text": "Samedi dernier, j'___ une table pour midi.",
+  "infinitive": "réserver",
+  "english": "Last Saturday I booked a table for noon.",
+  "answers": [
+   {
+    "form": "ai réservé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis réservé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai réserver",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "réserve",
+    "tense": "présent"
+   },
+   {
+    "form": "réservais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "j'ai réservé. 'Midi' = mediodía."
+ },
+ {
+  "id": 20281,
+  "source": "Metro",
+  "text": "Hier, tu ___ ton sac dans le bus ?",
+  "infinitive": "perdre",
+  "english": "Yesterday did you lose your bag on the bus?",
+  "answers": [
+   {
+    "form": "as perdu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es perdu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "as perdé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "perds",
+    "tense": "présent"
+   },
+   {
+    "form": "perdais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "tu as perdu."
+ },
+ {
+  "id": 20282,
+  "source": "Shopping",
+  "text": "Hier matin, j'___ le prix de la baguette.",
+  "infinitive": "demander",
+  "english": "Yesterday morning I asked the price of the baguette.",
+  "answers": [
+   {
+    "form": "ai demandé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis demandé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai demander",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "demande",
+    "tense": "présent"
+   },
+   {
+    "form": "demandais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "demander → demandé: j'ai demandé = pregunté."
+ },
+ {
+  "id": 20283,
+  "source": "Restaurant",
+  "text": "Hier, nous ___ l'addition au serveur.",
+  "infinitive": "demander",
+  "english": "Yesterday we asked the waiter for the bill.",
+  "answers": [
+   {
+    "form": "avons demandé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes demandé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons demander",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "demandons",
+    "tense": "présent"
+   },
+   {
+    "form": "demandions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous avons demandé = pedimos."
+ },
+ {
+  "id": 20284,
+  "source": "Station",
+  "text": "Samedi dernier, Tom ___ à la gare à midi.",
+  "infinitive": "arriver",
+  "english": "Last Saturday Tom arrived at the station at noon.",
+  "answers": [
+   {
+    "form": "est arrivé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est arrivée",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a arrivé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "arrive",
+    "tense": "présent"
+   },
+   {
+    "form": "arrivait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "il est arrivé (ÊTRE)."
+ },
+ {
+  "id": 20285,
+  "source": "Hotel",
+  "text": "Hier, ils ___ à la maison après le dîner.",
+  "infinitive": "rentrer",
+  "english": "Yesterday they went home after dinner.",
+  "answers": [
+   {
+    "form": "sont rentrés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont rentré",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "ont rentré",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "rentrent",
+    "tense": "présent"
+   },
+   {
+    "form": "rentraient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "ils sont rentrés (ÊTRE)."
+ },
+ {
+  "id": 20286,
+  "source": "Everyday",
+  "text": "Tom et moi, nous ___ trois heures au musée hier.",
+  "infinitive": "rester",
+  "english": "Tom and I stayed three hours at the museum yesterday.",
+  "answers": [
+   {
+    "form": "sommes restés",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes resté",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avons resté",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "restons",
+    "tense": "présent"
+   },
+   {
+    "form": "restions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous sommes restés = nos quedamos (NOT 'restar')."
+ },
+ {
+  "id": 20287,
+  "source": "Everyday",
+  "text": "Hier, Léa ___ une carte postale à son frère.",
+  "infinitive": "écrire",
+  "english": "Yesterday Léa wrote a postcard to her brother.",
+  "answers": [
+   {
+    "form": "a écrit",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est écrit",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a écrivé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "écrit",
+    "tense": "présent"
+   },
+   {
+    "form": "écrivait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "écrire → écrit: elle a écrit."
+ },
+ {
+  "id": 20288,
+  "source": "Shopping",
+  "text": "Hier, j'___ de la monnaie dans ma poche.",
+  "infinitive": "mettre",
+  "english": "Yesterday I put some change in my pocket.",
+  "answers": [
+   {
+    "form": "ai mis",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis mis",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai mettu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "mets",
+    "tense": "présent"
+   },
+   {
+    "form": "mettais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "mettre → mis: j'ai mis = puse."
+ },
+ {
+  "id": 20289,
+  "source": "Restaurant",
+  "text": "Hier soir, Marc ___ de dessert.",
+  "infinitive": "prendre",
+  "english": "Last night Marc did not have dessert.",
+  "answers": [
+   {
+    "form": "n'a pas pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "n'est pas pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'a pas prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne prend pas",
+    "tense": "présent"
+   },
+   {
+    "form": "ne prenait pas",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "il n'a pas pris de dessert. After a negation: de."
+ },
+ {
+  "id": 20290,
+  "source": "Restaurant",
+  "text": "Hier, nous ___ de table : le restaurant était complet.",
+  "infinitive": "trouver",
+  "english": "Yesterday we did not find a table: the restaurant was full.",
+  "answers": [
+   {
+    "form": "n'avons pas trouvé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne sommes pas trouvé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'avons pas trouver",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne trouvons pas",
+    "tense": "présent"
+   },
+   {
+    "form": "ne trouvions pas",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous n'avons pas trouvé. 'Complet' on a sign = full."
+ },
+ {
+  "id": 20291,
+  "source": "Metro",
+  "text": "Hier matin, je ___ le métro : il y avait trop de monde.",
+  "infinitive": "prendre",
+  "english": "Yesterday morning I did not take the metro: there were too many people.",
+  "answers": [
+   {
+    "form": "n'ai pas pris",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ne suis pas pris",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "n'ai pas prendu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ne prends pas",
+    "tense": "présent"
+   },
+   {
+    "form": "ne prenais pas",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "je n'ai pas pris."
+ },
+ {
+  "id": 20292,
+  "source": "Signs",
+  "text": "Hier, tu ___ le panneau « Sortie » ?",
+  "infinitive": "voir",
+  "english": "Did you see the 'Exit' sign yesterday?",
+  "answers": [
+   {
+    "form": "as vu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es vu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "as voyé",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "vois",
+    "tense": "présent"
+   },
+   {
+    "form": "voyais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "tu as vu. Un panneau = a sign."
+ },
+ {
+  "id": 20293,
+  "source": "Restaurant",
+  "text": "Hier, nous ___ le menu en français.",
+  "infinitive": "lire",
+  "english": "Yesterday we read the menu in French.",
+  "answers": [
+   {
+    "form": "avons lu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes lu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons lisu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "lisons",
+    "tense": "présent"
+   },
+   {
+    "form": "lisions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous avons lu."
+ },
+ {
+  "id": 20294,
+  "source": "Café",
+  "text": "Hier matin, Léa ___ le journal au café.",
+  "infinitive": "lire",
+  "english": "Yesterday morning Léa read the newspaper at the café.",
+  "answers": [
+   {
+    "form": "a lu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est lu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a lisu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "lit",
+    "tense": "présent"
+   },
+   {
+    "form": "lisait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elle a lu."
+ },
+ {
+  "id": 20295,
+  "source": "Café",
+  "text": "Hier, Sofia ___ au café avec Anna.",
+  "infinitive": "aller",
+  "english": "Yesterday Sofia went to the café with Anna.",
+  "answers": [
+   {
+    "form": "est allée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est allé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "a allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "va",
+    "tense": "présent"
+   },
+   {
+    "form": "allait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elle est allée."
+ },
+ {
+  "id": 20296,
+  "source": "Café",
+  "text": "Hier, Léa et Anna ___ du café à la terrasse.",
+  "infinitive": "boire",
+  "english": "Yesterday Léa and Anna drank coffee on the terrace.",
+  "answers": [
+   {
+    "form": "ont bu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont bu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ont boivu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "boivent",
+    "tense": "présent"
+   },
+   {
+    "form": "buvaient",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elles ont bu: avoir, so no agreement."
+ },
+ {
+  "id": 20297,
+  "source": "Restaurant",
+  "text": "Hier, nous ___ le menu : il y avait du poisson.",
+  "infinitive": "regarder",
+  "english": "Yesterday we looked at the menu: there was fish.",
+  "answers": [
+   {
+    "form": "avons regardé",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes regardé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons regarder",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "regardons",
+    "tense": "présent"
+   },
+   {
+    "form": "regardions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "nous avons regardé."
+ },
+ {
+  "id": 20298,
+  "source": "Hotel",
+  "text": "Hier soir, j'___ la porte de l'hôtel.",
+  "infinitive": "ouvrir",
+  "english": "Last night I opened the hotel door.",
+  "answers": [
+   {
+    "form": "ai ouvert",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis ouvert",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai ouvri",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ouvre",
+    "tense": "présent"
+   },
+   {
+    "form": "ouvrais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "j'ai ouvert."
+ },
+ {
+  "id": 20299,
+  "source": "Hotel",
+  "text": "Hier, j'___ très content de mon hôtel.",
+  "infinitive": "être",
+  "english": "Yesterday I was very happy with my hotel.",
+  "answers": [
+   {
+    "form": "ai été",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis été",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai étu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "suis",
+    "tense": "présent"
+   },
+   {
+    "form": "as été",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "être → été (avoir as auxiliary): j'ai été = he estado / estuve."
+ },
+ {
+  "id": 20300,
+  "source": "Tourism",
+  "text": "Samedi dernier, tu ___ au musée avec Léa ?",
+  "infinitive": "être",
+  "english": "Were you at the museum with Léa last Saturday?",
+  "answers": [
+   {
+    "form": "as été",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es été",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "as étu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "es",
+    "tense": "présent"
+   },
+   {
+    "form": "a été",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu as été."
+ },
+ {
+  "id": 20301,
+  "source": "Restaurant",
+  "text": "Hier, nous ___ en retard au restaurant.",
+  "infinitive": "être",
+  "english": "Yesterday we were late at the restaurant.",
+  "answers": [
+   {
+    "form": "avons été",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes été",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons étu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "sommes",
+    "tense": "présent"
+   },
+   {
+    "form": "avez été",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "nous avons été."
+ },
+ {
+  "id": 20302,
+  "source": "Restaurant",
+  "text": "Hier, les serveurs ___ très gentils avec nous.",
+  "infinitive": "être",
+  "english": "Yesterday the waiters were very kind to us.",
+  "answers": [
+   {
+    "form": "ont été",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont été",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ont étu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "sont",
+    "tense": "présent"
+   },
+   {
+    "form": "ai été",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils ont été."
+ },
+ {
+  "id": 20303,
+  "source": "Shopping",
+  "text": "Hier, j'___ un problème avec ma carte bancaire.",
+  "infinitive": "avoir",
+  "english": "Yesterday I had a problem with my bank card.",
+  "answers": [
+   {
+    "form": "ai eu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis eu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai avu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ai",
+    "tense": "présent"
+   },
+   {
+    "form": "as eu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "avoir → eu: j'ai eu."
+ },
+ {
+  "id": 20304,
+  "source": "Restaurant",
+  "text": "Hier, tu ___ de la chance : il y avait une table libre !",
+  "infinitive": "avoir",
+  "english": "Yesterday you were lucky: there was a free table!",
+  "answers": [
+   {
+    "form": "as eu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es eu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "as avu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "as",
+    "tense": "présent"
+   },
+   {
+    "form": "a eu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "tu as eu de la chance = tuviste suerte."
+ },
+ {
+  "id": 20305,
+  "source": "Café",
+  "text": "Hier, ils ___ très froid à la terrasse.",
+  "infinitive": "avoir",
+  "english": "Yesterday they were very cold on the terrace.",
+  "answers": [
+   {
+    "form": "ont eu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sont eu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ont avu",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "ont",
+    "tense": "présent"
+   },
+   {
+    "form": "ai eu",
+    "tense": "mauvaise personne"
+   }
+  ],
+  "explanation": "ils ont eu froid. avoir froid = tener frío."
+ },
+ {
+  "id": 20306,
+  "source": "Shopping",
+  "text": "Marie, hier, tu ___ au marché ?",
+  "infinitive": "aller",
+  "english": "Marie, did you go to the market yesterday?",
+  "answers": [
+   {
+    "form": "es allée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es allé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "as allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "vas",
+    "tense": "présent"
+   },
+   {
+    "form": "allais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "tu es allée (Marie = woman)."
+ },
+ {
+  "id": 20307,
+  "source": "Tourism",
+  "text": "Madame, hier, vous ___ au musée ?",
+  "infinitive": "aller",
+  "english": "Madam, did you go to the museum yesterday?",
+  "answers": [
+   {
+    "form": "êtes allée",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes allé",
+    "tense": "accord incorrect"
+   },
+   {
+    "form": "avez allé",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "allez",
+    "tense": "présent"
+   },
+   {
+    "form": "alliez",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "vous êtes allée (a woman is addressed)."
+ },
+ {
+  "id": 20308,
+  "source": "Bakery",
+  "text": "Hier, j'___ la queue devant la boulangerie.",
+  "infinitive": "faire",
+  "english": "Yesterday I queued in front of the bakery.",
+  "answers": [
+   {
+    "form": "ai fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis fait",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai fais",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "fais",
+    "tense": "présent"
+   },
+   {
+    "form": "faisais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "j'ai fait la queue."
+ },
+ {
+  "id": 20309,
+  "source": "Restaurant",
+  "text": "Hier, tu ___ la cuisine pour nous ?",
+  "infinitive": "faire",
+  "english": "Yesterday did you do the cooking for us?",
+  "answers": [
+   {
+    "form": "as fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "es fait",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "as fais",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "fais",
+    "tense": "présent"
+   },
+   {
+    "form": "faisais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "tu as fait la cuisine = cocinaste."
+ },
+ {
+  "id": 20310,
+  "source": "Bakery",
+  "text": "Hier, Léa ___ un gâteau au chocolat.",
+  "infinitive": "faire",
+  "english": "Yesterday Léa made a chocolate cake.",
+  "answers": [
+   {
+    "form": "a fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "est fait",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "a fais",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "fait",
+    "tense": "présent"
+   },
+   {
+    "form": "faisait",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "elle a fait."
+ },
+ {
+  "id": 20311,
+  "source": "Café",
+  "text": "Hier, vous ___ une pause au café ?",
+  "infinitive": "faire",
+  "english": "Did you take a break at the café yesterday?",
+  "answers": [
+   {
+    "form": "avez fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "êtes fait",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avez fais",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "faites",
+    "tense": "présent"
+   },
+   {
+    "form": "faisiez",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "vous avez fait."
+ },
+ {
+  "id": 20312,
+  "source": "Station",
+  "text": "Hier, nous ___ pour prendre le train.",
+  "infinitive": "courir",
+  "english": "Yesterday we ran to catch the train.",
+  "answers": [
+   {
+    "form": "avons couru",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes couru",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons courru",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "courons",
+    "tense": "présent"
+   },
+   {
+    "form": "courions",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "courir → couru: nous avons couru (avoir, not être)."
+ },
+ {
+  "id": 20313,
+  "source": "Metro",
+  "text": "Hier, j'___ dans le métro pour le train de huit heures.",
+  "infinitive": "courir",
+  "english": "Yesterday I ran in the metro for the eight o'clock train.",
+  "answers": [
+   {
+    "form": "ai couru",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis couru",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai courru",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "cours",
+    "tense": "présent"
+   },
+   {
+    "form": "courais",
+    "tense": "imparfait"
+   }
+  ],
+  "explanation": "j'ai couru."
+ }
+]

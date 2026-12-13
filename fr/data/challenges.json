@@ -1,0 +1,130 @@
+[
+ {
+  "id": "vocab-cafe",
+  "title": "Café & restaurant",
+  "type": "vocab",
+  "file": "vocab-cafe.json",
+  "description": "Ordering food and coffee: drinks, dishes, \"je voudrais\", the bill, paying"
+ },
+ {
+  "id": "wc-cafe",
+  "title": "Café & restaurant in context",
+  "type": "wordcloze",
+  "file": "wc-cafe.json",
+  "description": "Pick the French word that fits an ordering or restaurant sentence; translations appear afterwards"
+ },
+ {
+  "id": "vocab-signs",
+  "title": "Signs & notices",
+  "type": "vocab",
+  "file": "vocab-signs.json",
+  "description": "Signs you will meet: push/pull, exit, closed, full, free, timetables, tickets"
+ },
+ {
+  "id": "wc-signs",
+  "title": "Signs in context",
+  "type": "wordcloze",
+  "file": "wc-signs.json",
+  "description": "Sign-style sentences with a missing word; translations appear afterwards"
+ },
+ {
+  "id": "present",
+  "title": "Présent",
+  "type": "cloze",
+  "file": "present.json",
+  "labels": [
+   "présent",
+   "passé composé",
+   "imparfait",
+   "futur proche",
+   "participe incorrect",
+   "mauvais auxiliaire",
+   "mauvaise personne",
+   "accord incorrect",
+   "mauvais verbe"
+  ],
+  "description": "Present tense in cafés, shops, stations and everyday talk: être, avoir, aller, faire, -er / -ir verbs, reflexives, ne … pas"
+ },
+ {
+  "id": "pc",
+  "title": "Passé composé",
+  "type": "cloze",
+  "file": "pc.json",
+  "labels": [
+   "présent",
+   "passé composé",
+   "imparfait",
+   "futur proche",
+   "participe incorrect",
+   "mauvais auxiliaire",
+   "mauvaise personne",
+   "accord incorrect",
+   "mauvais verbe"
+  ],
+  "description": "Avoir or être + participle, irregular participles, agreement, negation (everyday situations)"
+ },
+ {
+  "id": "imparfait",
+  "title": "Imparfait (easy)",
+  "type": "cloze",
+  "file": "imparfait.json",
+  "labels": [
+   "présent",
+   "passé composé",
+   "imparfait",
+   "futur proche",
+   "participe incorrect",
+   "mauvais auxiliaire",
+   "mauvaise personne",
+   "accord incorrect",
+   "mauvais verbe"
+  ],
+  "description": "c'était, il y avait, il faisait, j'avais; imparfait vs passé composé at A1 level"
+ },
+ {
+  "id": "time-frame",
+  "title": "Present · past · future",
+  "type": "cloze",
+  "file": "time-frame.json",
+  "labels": [
+   "présent",
+   "passé composé",
+   "imparfait",
+   "futur proche",
+   "participe incorrect",
+   "mauvais auxiliaire",
+   "mauvaise personne",
+   "accord incorrect",
+   "mauvais verbe"
+  ],
+  "description": "Pick the tense from the time word: en ce moment, hier, autrefois, demain"
+ },
+ {
+  "id": "vocab-common1",
+  "title": "Common words 1",
+  "type": "vocab",
+  "file": "vocab-common1.json",
+  "description": "Pronouns, determiners, core verbs, prepositions, question words, numbers, days"
+ },
+ {
+  "id": "vocab-common2",
+  "title": "Common words 2",
+  "type": "vocab",
+  "file": "vocab-common2.json",
+  "description": "Everyday verbs, adjectives, people, places, weather and greetings"
+ },
+ {
+  "id": "vocab-common3",
+  "title": "Common words 3",
+  "type": "vocab",
+  "file": "vocab-common3.json",
+  "description": "Frequent little words, travel and transport, body and health"
+ },
+ {
+  "id": "wc-common",
+  "title": "Common words in context",
+  "type": "wordcloze",
+  "file": "wc-common.json",
+  "description": "Pick the French word that fits; translations appear afterwards"
+ }
+]

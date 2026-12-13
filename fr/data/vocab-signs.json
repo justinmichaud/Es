@@ -1,0 +1,707 @@
+[
+ {
+  "id": 21401,
+  "book": "A1 · Signs & notices",
+  "term": "l'entrée",
+  "pos": "noun",
+  "en": "entrance (sign)",
+  "distractors": [
+   "exit",
+   "door",
+   "stairs"
+  ],
+  "example": "Entrée du métro à gauche.",
+  "example_en": "Metro entrance on the left.",
+  "note": "≈ entrada. On signs: Entrée = way in."
+ },
+ {
+  "id": 21402,
+  "book": "A1 · Signs & notices",
+  "term": "la sortie",
+  "pos": "noun",
+  "en": "exit (sign)",
+  "distractors": [
+   "entrance",
+   "door",
+   "stairs"
+  ],
+  "example": "Sortie à droite.",
+  "example_en": "Exit on the right.",
+  "note": "≈ salida. 'Sortie' can also mean an outing."
+ },
+ {
+  "id": 21403,
+  "book": "A1 · Signs & notices",
+  "term": "la sortie de secours",
+  "pos": "noun",
+  "en": "emergency exit",
+  "distractors": [
+   "main entrance",
+   "ticket office",
+   "lift"
+  ],
+  "example": "La sortie de secours est derrière vous.",
+  "example_en": "The emergency exit is behind you.",
+  "note": "≈ salida de emergencia. 'Secours' = help / rescue."
+ },
+ {
+  "id": 21404,
+  "book": "A1 · Signs & notices",
+  "term": "poussez",
+  "pos": "sign",
+  "en": "push",
+  "distractors": [
+   "pull",
+   "open",
+   "close"
+  ],
+  "example": "Poussez la porte.",
+  "example_en": "Push the door.",
+  "note": "Imperative of pousser (≈ empuje). On the door of shops and cafés."
+ },
+ {
+  "id": 21405,
+  "book": "A1 · Signs & notices",
+  "term": "tirez",
+  "pos": "sign",
+  "en": "pull",
+  "distractors": [
+   "push",
+   "open",
+   "close"
+  ],
+  "example": "Tirez la porte.",
+  "example_en": "Pull the door.",
+  "note": "Imperative of tirer (≈ tire). Opposite: poussez."
+ },
+ {
+  "id": 21406,
+  "book": "A1 · Signs & notices",
+  "term": "ouvert",
+  "pos": "adjective",
+  "en": "open",
+  "distractors": [
+   "closed",
+   "free",
+   "full"
+  ],
+  "example": "Le magasin est ouvert jusqu'à huit heures.",
+  "example_en": "The shop is open until eight o'clock.",
+  "note": "≈ abierto. Sign: Ouvert."
+ },
+ {
+  "id": 21407,
+  "book": "A1 · Signs & notices",
+  "term": "fermé",
+  "pos": "adjective",
+  "en": "closed",
+  "distractors": [
+   "open",
+   "free",
+   "full"
+  ],
+  "example": "Le musée est fermé le mardi.",
+  "example_en": "The museum is closed on Tuesdays.",
+  "note": "≈ cerrado. Sign: Fermé."
+ },
+ {
+  "id": 21408,
+  "book": "A1 · Signs & notices",
+  "term": "les toilettes",
+  "pos": "noun",
+  "en": "toilets",
+  "distractors": [
+   "showers",
+   "kitchens",
+   "stairs"
+  ],
+  "example": "Où sont les toilettes, s'il vous plaît ?",
+  "example_en": "Where are the toilets, please?",
+  "note": "Always plural in French: les toilettes (≈ servicios / aseos). Also written WC."
+ },
+ {
+  "id": 21409,
+  "book": "A1 · Signs & notices",
+  "term": "interdit",
+  "pos": "adjective",
+  "en": "forbidden",
+  "distractors": [
+   "free",
+   "full",
+   "open"
+  ],
+  "example": "Il est interdit de fumer ici.",
+  "example_en": "It is forbidden to smoke here.",
+  "note": "≈ prohibido. Il est interdit de + infinitive."
+ },
+ {
+  "id": 21410,
+  "book": "A1 · Signs & notices",
+  "term": "défense de fumer",
+  "pos": "phrase",
+  "en": "no smoking",
+  "distractors": [
+   "smoking area",
+   "no entry",
+   "no parking"
+  ],
+  "example": "Défense de fumer dans le restaurant.",
+  "example_en": "No smoking in the restaurant.",
+  "note": "≈ prohibido fumar. 'Défense de' = prohibición de (NOT 'defensa')."
+ },
+ {
+  "id": 21411,
+  "book": "A1 · Signs & notices",
+  "term": "attention",
+  "pos": "noun",
+  "en": "careful / warning",
+  "distractors": [
+   "free",
+   "exit",
+   "welcome"
+  ],
+  "example": "Attention : la porte est lourde.",
+  "example_en": "Careful: the door is heavy.",
+  "note": "≈ atención. 'Attention !' = ¡cuidado!"
+ },
+ {
+  "id": 21412,
+  "book": "A1 · Signs & notices",
+  "term": "gratuit",
+  "pos": "adjective",
+  "en": "free (no charge)",
+  "distractors": [
+   "cheap",
+   "open",
+   "full"
+  ],
+  "example": "L'entrée est gratuite le dimanche.",
+  "example_en": "Entry is free on Sundays.",
+  "note": "≈ gratuito. Not 'libre' (which means vacant / free of constraint)."
+ },
+ {
+  "id": 21413,
+  "book": "A1 · Signs & notices",
+  "term": "complet",
+  "pos": "adjective",
+  "en": "full / sold out",
+  "distractors": [
+   "empty",
+   "closed",
+   "free"
+  ],
+  "example": "Le restaurant est complet ce soir.",
+  "example_en": "The restaurant is full tonight.",
+  "note": "≈ completo. On signs: Complet = no vacancies / sold out."
+ },
+ {
+  "id": 21414,
+  "book": "A1 · Signs & notices",
+  "term": "libre",
+  "pos": "adjective",
+  "en": "free / vacant",
+  "distractors": [
+   "full",
+   "closed",
+   "forbidden"
+  ],
+  "example": "Cette table est libre.",
+  "example_en": "This table is free.",
+  "note": "≈ libre. Not 'gratuit' (no charge)."
+ },
+ {
+  "id": 21415,
+  "book": "A1 · Signs & notices",
+  "term": "occupé",
+  "pos": "adjective",
+  "en": "occupied / busy",
+  "distractors": [
+   "free",
+   "closed",
+   "open"
+  ],
+  "example": "Les toilettes sont occupées.",
+  "example_en": "The toilets are occupied.",
+  "note": "≈ ocupado. Opposite: libre."
+ },
+ {
+  "id": 21416,
+  "book": "A1 · Signs & notices",
+  "term": "réservé",
+  "pos": "adjective",
+  "en": "reserved",
+  "distractors": [
+   "free",
+   "closed",
+   "full"
+  ],
+  "example": "Cette table est réservée.",
+  "example_en": "This table is reserved.",
+  "note": "≈ reservado. It agrees: réservée, réservés."
+ },
+ {
+  "id": 21417,
+  "book": "A1 · Signs & notices",
+  "term": "en panne",
+  "pos": "phrase",
+  "en": "out of order",
+  "distractors": [
+   "open",
+   "free",
+   "full"
+  ],
+  "example": "L'ascenseur est en panne.",
+  "example_en": "The lift is out of order.",
+  "note": "No cognate; ≈ averiado / fuera de servicio."
+ },
+ {
+  "id": 21418,
+  "book": "A1 · Signs & notices",
+  "term": "le billet",
+  "pos": "noun",
+  "en": "ticket",
+  "distractors": [
+   "passport",
+   "key",
+   "price"
+  ],
+  "example": "Un billet pour Lyon, s'il vous plaît.",
+  "example_en": "A ticket for Lyon, please.",
+  "note": "≈ billete. Also banknote."
+ },
+ {
+  "id": 21419,
+  "book": "A1 · Signs & notices",
+  "term": "l'horaire",
+  "pos": "noun",
+  "en": "timetable / schedule",
+  "distractors": [
+   "price",
+   "platform",
+   "ticket"
+  ],
+  "example": "Les horaires sont sur le mur.",
+  "example_en": "The timetables are on the wall.",
+  "note": "≈ horario. Usually plural on signs: Horaires."
+ },
+ {
+  "id": 21420,
+  "book": "A1 · Signs & notices",
+  "term": "les départs",
+  "pos": "noun",
+  "en": "departures",
+  "distractors": [
+   "arrivals",
+   "tickets",
+   "platforms"
+  ],
+  "example": "Regardez le panneau des départs.",
+  "example_en": "Look at the departures board.",
+  "note": "≈ salidas (flights/trains). Opposite: les arrivées."
+ },
+ {
+  "id": 21421,
+  "book": "A1 · Signs & notices",
+  "term": "les arrivées",
+  "pos": "noun",
+  "en": "arrivals",
+  "distractors": [
+   "departures",
+   "tickets",
+   "platforms"
+  ],
+  "example": "Les arrivées sont à gauche.",
+  "example_en": "Arrivals are on the left.",
+  "note": "≈ llegadas."
+ },
+ {
+  "id": 21422,
+  "book": "A1 · Signs & notices",
+  "term": "le prochain départ",
+  "pos": "phrase",
+  "en": "next departure",
+  "distractors": [
+   "last departure",
+   "first arrival",
+   "next stop"
+  ],
+  "example": "Le prochain départ est à dix heures.",
+  "example_en": "The next departure is at ten o'clock.",
+  "note": "'Prochain' = próximo. Typical on bus and train boards."
+ },
+ {
+  "id": 21423,
+  "book": "A1 · Signs & notices",
+  "term": "le quai",
+  "pos": "noun",
+  "en": "platform",
+  "distractors": [
+   "ticket",
+   "track",
+   "station"
+  ],
+  "example": "Le train est au quai trois.",
+  "example_en": "The train is at platform three.",
+  "note": "No cognate; ≈ andén. Un quai is also a river embankment (quais de la Seine)."
+ },
+ {
+  "id": 21424,
+  "book": "A1 · Signs & notices",
+  "term": "la voie",
+  "pos": "noun",
+  "en": "track / platform number",
+  "distractors": [
+   "road",
+   "sign",
+   "door"
+  ],
+  "example": "Le train part voie cinq.",
+  "example_en": "The train leaves from track five.",
+  "note": "In France stations often show 'voie' for the platform number. ≈ vía."
+ },
+ {
+  "id": 21425,
+  "book": "A1 · Signs & notices",
+  "term": "la correspondance",
+  "pos": "noun",
+  "en": "connection / change (of train)",
+  "distractors": [
+   "ticket",
+   "delay",
+   "platform"
+  ],
+  "example": "La correspondance est à la station Châtelet.",
+  "example_en": "The connection is at Châtelet station.",
+  "note": "≈ correspondencia (in the metro: a transfer to another line)."
+ },
+ {
+  "id": 21426,
+  "book": "A1 · Signs & notices",
+  "term": "l'ascenseur",
+  "pos": "noun",
+  "en": "lift / elevator",
+  "distractors": [
+   "stairs",
+   "door",
+   "exit"
+  ],
+  "example": "L'ascenseur est à droite.",
+  "example_en": "The lift is on the right.",
+  "note": "≈ ascensor."
+ },
+ {
+  "id": 21427,
+  "book": "A1 · Signs & notices",
+  "term": "l'escalier",
+  "pos": "noun",
+  "en": "stairs",
+  "distractors": [
+   "lift",
+   "door",
+   "exit"
+  ],
+  "example": "L'escalier est à gauche.",
+  "example_en": "The stairs are on the left.",
+  "note": "≈ escalera (stairs)."
+ },
+ {
+  "id": 21428,
+  "book": "A1 · Signs & notices",
+  "term": "le guichet",
+  "pos": "noun",
+  "en": "ticket office / counter",
+  "distractors": [
+   "machine",
+   "platform",
+   "exit"
+  ],
+  "example": "Le guichet ouvre à huit heures.",
+  "example_en": "The ticket office opens at eight o'clock.",
+  "note": "No cognate: ≈ taquilla / ventanilla."
+ },
+ {
+  "id": 21429,
+  "book": "A1 · Signs & notices",
+  "term": "la caisse",
+  "pos": "noun",
+  "en": "cash desk / till",
+  "distractors": [
+   "bag",
+   "door",
+   "ticket"
+  ],
+  "example": "Payez à la caisse, s'il vous plaît.",
+  "example_en": "Pay at the cash desk, please.",
+  "note": "≈ caja."
+ },
+ {
+  "id": 21430,
+  "book": "A1 · Signs & notices",
+  "term": "les soldes",
+  "pos": "noun",
+  "en": "sales (discounts)",
+  "distractors": [
+   "prices",
+   "tickets",
+   "doors"
+  ],
+  "example": "Les soldes commencent demain.",
+  "example_en": "The sales start tomorrow.",
+  "note": "No cognate; ≈ rebajas. Always plural. Not 'soldados' (soldiers)."
+ },
+ {
+  "id": 21431,
+  "book": "A1 · Signs & notices",
+  "term": "le tarif",
+  "pos": "noun",
+  "en": "fare / price list",
+  "distractors": [
+   "ticket",
+   "timetable",
+   "door"
+  ],
+  "example": "Le tarif est affiché à la caisse.",
+  "example_en": "The fare is displayed at the cash desk.",
+  "note": "≈ tarifa."
+ },
+ {
+  "id": 21432,
+  "book": "A1 · Signs & notices",
+  "term": "le tarif réduit",
+  "pos": "phrase",
+  "en": "reduced fare",
+  "distractors": [
+   "full price",
+   "free entry",
+   "group ticket"
+  ],
+  "example": "Le tarif réduit est de cinq euros.",
+  "example_en": "The reduced fare is five euros.",
+  "note": "≈ tarifa reducida. For students, children, seniors."
+ },
+ {
+  "id": 21433,
+  "book": "A1 · Signs & notices",
+  "term": "aller simple",
+  "pos": "phrase",
+  "en": "one-way ticket",
+  "distractors": [
+   "return ticket",
+   "first class",
+   "day ticket"
+  ],
+  "example": "Un aller simple pour Lyon, s'il vous plaît.",
+  "example_en": "A one-way ticket to Lyon, please.",
+  "note": "≈ ida (sencillo)."
+ },
+ {
+  "id": 21434,
+  "book": "A1 · Signs & notices",
+  "term": "aller-retour",
+  "pos": "phrase",
+  "en": "return ticket",
+  "distractors": [
+   "one-way ticket",
+   "first class",
+   "day ticket"
+  ],
+  "example": "Un aller-retour pour Paris, s'il vous plaît.",
+  "example_en": "A return ticket to Paris, please.",
+  "note": "≈ ida y vuelta."
+ },
+ {
+  "id": 21435,
+  "book": "A1 · Signs & notices",
+  "term": "valider",
+  "pos": "verb",
+  "en": "to validate (a ticket)",
+  "distractors": [
+   "to buy",
+   "to cancel",
+   "to lose"
+  ],
+  "example": "Validez votre billet avant de monter.",
+  "example_en": "Validate your ticket before getting on.",
+  "note": "≈ validar. On trains, buses and in the metro you must validate your ticket."
+ },
+ {
+  "id": 21436,
+  "book": "A1 · Signs & notices",
+  "term": "la fermeture",
+  "pos": "noun",
+  "en": "closing",
+  "distractors": [
+   "opening",
+   "exit",
+   "entrance"
+  ],
+  "example": "La fermeture est à huit heures.",
+  "example_en": "Closing time is eight o'clock.",
+  "note": "≈ cierre. Opposite: l'ouverture."
+ },
+ {
+  "id": 21437,
+  "book": "A1 · Signs & notices",
+  "term": "l'ouverture",
+  "pos": "noun",
+  "en": "opening",
+  "distractors": [
+   "closing",
+   "exit",
+   "entrance"
+  ],
+  "example": "L'ouverture est à neuf heures.",
+  "example_en": "Opening is at nine o'clock.",
+  "note": "≈ apertura / abertura."
+ },
+ {
+  "id": 21438,
+  "book": "A1 · Signs & notices",
+  "term": "les heures d'ouverture",
+  "pos": "phrase",
+  "en": "opening hours",
+  "distractors": [
+   "closing time",
+   "prices",
+   "rooms"
+  ],
+  "example": "Les heures d'ouverture sont sur la porte.",
+  "example_en": "The opening hours are on the door.",
+  "note": "≈ horario de apertura."
+ },
+ {
+  "id": 21439,
+  "book": "A1 · Signs & notices",
+  "term": "tous les jours",
+  "pos": "phrase",
+  "en": "every day",
+  "distractors": [
+   "every week",
+   "never",
+   "on Sundays"
+  ],
+  "example": "Ouvert tous les jours.",
+  "example_en": "Open every day.",
+  "note": "≈ todos los días."
+ },
+ {
+  "id": 21440,
+  "book": "A1 · Signs & notices",
+  "term": "du lundi au vendredi",
+  "pos": "phrase",
+  "en": "Monday to Friday",
+  "distractors": [
+   "Saturday to Sunday",
+   "every day",
+   "on Monday"
+  ],
+  "example": "Ouvert du lundi au vendredi.",
+  "example_en": "Open Monday to Friday.",
+  "note": "≈ de lunes a viernes. Days are lower case."
+ },
+ {
+  "id": 21441,
+  "book": "A1 · Signs & notices",
+  "term": "fermé le dimanche",
+  "pos": "phrase",
+  "en": "closed on Sundays",
+  "distractors": [
+   "open on Sundays",
+   "closed every day",
+   "open all night"
+  ],
+  "example": "La boulangerie est fermée le dimanche.",
+  "example_en": "The bakery is closed on Sundays.",
+  "note": "le dimanche = on Sundays (habitually)."
+ },
+ {
+  "id": 21442,
+  "book": "A1 · Signs & notices",
+  "term": "les jours fériés",
+  "pos": "phrase",
+  "en": "public holidays",
+  "distractors": [
+   "working days",
+   "weekdays",
+   "weekends"
+  ],
+  "example": "Fermé les jours fériés.",
+  "example_en": "Closed on public holidays.",
+  "note": "≈ días festivos. Férié ≈ feriado."
+ },
+ {
+  "id": 21443,
+  "book": "A1 · Signs & notices",
+  "term": "les renseignements",
+  "pos": "noun",
+  "en": "information (desk)",
+  "distractors": [
+   "prices",
+   "rooms",
+   "tickets"
+  ],
+  "example": "Les renseignements sont à l'accueil.",
+  "example_en": "Information is at the reception desk.",
+  "note": "No cognate; ≈ información. Always plural."
+ },
+ {
+  "id": 21444,
+  "book": "A1 · Signs & notices",
+  "term": "l'accueil",
+  "pos": "noun",
+  "en": "reception / welcome desk",
+  "distractors": [
+   "exit",
+   "cash desk",
+   "ticket office"
+  ],
+  "example": "L'accueil est ouvert de neuf à dix-huit heures.",
+  "example_en": "Reception is open from nine to six.",
+  "note": "No cognate; ≈ recepción / bienvenida. From 'accueillir' (to welcome)."
+ },
+ {
+  "id": 21445,
+  "book": "A1 · Signs & notices",
+  "term": "le danger",
+  "pos": "noun",
+  "en": "danger",
+  "distractors": [
+   "exit",
+   "warning light",
+   "free entry"
+  ],
+  "example": "Danger : sol mouillé.",
+  "example_en": "Danger: wet floor.",
+  "note": "≈ peligro. Same shape as the English word."
+ },
+ {
+  "id": 21446,
+  "book": "A1 · Signs & notices",
+  "term": "à louer",
+  "pos": "phrase",
+  "en": "for rent",
+  "distractors": [
+   "for sale",
+   "closed",
+   "reserved"
+  ],
+  "example": "Chambre à louer.",
+  "example_en": "Room for rent.",
+  "note": "≈ se alquila. Louer = alquilar."
+ },
+ {
+  "id": 21447,
+  "book": "A1 · Signs & notices",
+  "term": "à vendre",
+  "pos": "phrase",
+  "en": "for sale",
+  "distractors": [
+   "for rent",
+   "closed",
+   "reserved"
+  ],
+  "example": "Maison à vendre.",
+  "example_en": "House for sale.",
+  "note": "≈ se vende."
+ }
+]

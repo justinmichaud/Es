@@ -1,0 +1,1172 @@
+[
+ {
+  "id": 22001,
+  "target": "voudrais",
+  "source": "Café",
+  "text": "Je ___ un café, s'il vous plaît.",
+  "english": "I would like a coffee, please.",
+  "options": [
+   {
+    "term": "sais",
+    "en": "(I) know",
+    "correct": false
+   },
+   {
+    "term": "vais",
+    "en": "(I) go",
+    "correct": false
+   },
+   {
+    "term": "suis",
+    "en": "(I) am",
+    "correct": false
+   },
+   {
+    "term": "voudrais",
+    "en": "(I) would like",
+    "correct": true
+   }
+  ],
+  "explanation": "'Je voudrais' is the polite way to order (≈ quisiera). The other verbs cannot take 'un café' as an object here."
+ },
+ {
+  "id": 22002,
+  "target": "bouteille",
+  "source": "Café",
+  "text": "Une ___ d'eau, s'il vous plaît.",
+  "english": "A bottle of water, please.",
+  "options": [
+   {
+    "term": "chambre",
+    "en": "room",
+    "correct": false
+   },
+   {
+    "term": "pomme",
+    "en": "apple",
+    "correct": false
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "bouteille",
+    "en": "bottle",
+    "correct": true
+   }
+  ],
+  "explanation": "'Une bouteille d'eau' = una botella de agua; the others do not measure water."
+ },
+ {
+  "id": 22003,
+  "target": "verre",
+  "source": "Café",
+  "text": "Un ___ de vin rouge, s'il vous plaît.",
+  "english": "A glass of red wine, please.",
+  "options": [
+   {
+    "term": "chaise",
+    "en": "chair",
+    "correct": false
+   },
+   {
+    "term": "verre",
+    "en": "glass",
+    "correct": true
+   },
+   {
+    "term": "pomme",
+    "en": "apple",
+    "correct": false
+   },
+   {
+    "term": "tasse",
+    "en": "cup",
+    "correct": false
+   }
+  ],
+  "explanation": "Wine comes in a glass (un verre). A cup is for tea or coffee."
+ },
+ {
+  "id": 22004,
+  "target": "tasse",
+  "source": "Café",
+  "text": "Une ___ de thé, s'il vous plaît.",
+  "english": "A cup of tea, please.",
+  "options": [
+   {
+    "term": "tasse",
+    "en": "cup",
+    "correct": true
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "fenêtre",
+    "en": "window",
+    "correct": false
+   },
+   {
+    "term": "pomme",
+    "en": "apple",
+    "correct": false
+   }
+  ],
+  "explanation": "'Une tasse de thé' = una taza de té."
+ },
+ {
+  "id": 22005,
+  "target": "jambon",
+  "source": "Café",
+  "text": "Un sandwich au ___ et un jus d'orange, s'il vous plaît.",
+  "english": "A ham sandwich and an orange juice, please.",
+  "options": [
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "train",
+    "en": "train",
+    "correct": false
+   },
+   {
+    "term": "jambon",
+    "en": "ham",
+    "correct": true
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   }
+  ],
+  "explanation": "A sandwich is filled with food: du jambon (≈ jamón)."
+ },
+ {
+  "id": 22006,
+  "target": "jour",
+  "source": "Restaurant",
+  "text": "Le plat du ___ est le poulet avec des frites.",
+  "english": "The dish of the day is chicken with chips.",
+  "options": [
+   {
+    "term": "nom",
+    "en": "name",
+    "correct": false
+   },
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   },
+   {
+    "term": "jour",
+    "en": "day",
+    "correct": true
+   },
+   {
+    "term": "sac",
+    "en": "bag",
+    "correct": false
+   }
+  ],
+  "explanation": "'Le plat du jour' = the daily special."
+ },
+ {
+  "id": 22007,
+  "target": "soupe",
+  "source": "Restaurant",
+  "text": "Comme entrée, je prends la ___ : il fait froid.",
+  "english": "As a starter I have the soup: it is cold.",
+  "options": [
+   {
+    "term": "glace",
+    "en": "ice cream",
+    "correct": false
+   },
+   {
+    "term": "banane",
+    "en": "banana",
+    "correct": false
+   },
+   {
+    "term": "pomme",
+    "en": "apple",
+    "correct": false
+   },
+   {
+    "term": "soupe",
+    "en": "soup",
+    "correct": true
+   }
+  ],
+  "explanation": "When it is cold you want something hot: la soupe (sopa)."
+ },
+ {
+  "id": 22008,
+  "target": "végétarien",
+  "source": "Restaurant",
+  "text": "Je ne mange pas de viande : je suis ___.",
+  "english": "I do not eat meat: I am vegetarian.",
+  "options": [
+   {
+    "term": "cher",
+    "en": "expensive",
+    "correct": false
+   },
+   {
+    "term": "long",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "term": "prêt",
+    "en": "ready",
+    "correct": false
+   },
+   {
+    "term": "végétarien",
+    "en": "vegetarian",
+    "correct": true
+   }
+  ],
+  "explanation": "No meat → vegetarian (vegetariano)."
+ },
+ {
+  "id": 22009,
+  "target": "à emporter",
+  "source": "Café",
+  "text": "Un café ___, s'il vous plaît : je dois partir.",
+  "english": "A coffee to take away, please: I have to leave.",
+  "options": [
+   {
+    "term": "tout droit",
+    "en": "straight ahead",
+    "correct": false
+   },
+   {
+    "term": "à gauche",
+    "en": "on the left",
+    "correct": false
+   },
+   {
+    "term": "à emporter",
+    "en": "to take away",
+    "correct": true
+   },
+   {
+    "term": "à droite",
+    "en": "on the right",
+    "correct": false
+   }
+  ],
+  "explanation": "À emporter = para llevar."
+ },
+ {
+  "id": 22010,
+  "target": "fait",
+  "source": "Restaurant",
+  "text": "Ça ___ douze euros, madame.",
+  "english": "That comes to twelve euros, madam.",
+  "options": [
+   {
+    "term": "a",
+    "en": "has",
+    "correct": false
+   },
+   {
+    "term": "va",
+    "en": "goes",
+    "correct": false
+   },
+   {
+    "term": "fait",
+    "en": "comes to",
+    "correct": true
+   },
+   {
+    "term": "est",
+    "en": "is",
+    "correct": false
+   }
+  ],
+  "explanation": "'Ça fait + price' is how a waiter gives the total."
+ },
+ {
+  "id": 22011,
+  "target": "espèces",
+  "source": "Restaurant",
+  "text": "Vous payez en ___ ou par carte ?",
+  "english": "Are you paying in cash or by card?",
+  "options": [
+   {
+    "term": "soupe",
+    "en": "soup",
+    "correct": false
+   },
+   {
+    "term": "espèces",
+    "en": "cash",
+    "correct": true
+   },
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": false
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   }
+  ],
+  "explanation": "'En espèces' = en efectivo; the other part of the question is 'par carte'."
+ },
+ {
+  "id": 22012,
+  "target": "bancaire",
+  "source": "Restaurant",
+  "text": "Je paie avec ma carte ___.",
+  "english": "I pay with my bank card.",
+  "options": [
+   {
+    "term": "ouverte",
+    "en": "open",
+    "correct": false
+   },
+   {
+    "term": "bancaire",
+    "en": "bank (adj.)",
+    "correct": true
+   },
+   {
+    "term": "longue",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "term": "chaude",
+    "en": "hot",
+    "correct": false
+   }
+  ],
+  "explanation": "'Une carte bancaire' = una tarjeta bancaria."
+ },
+ {
+  "id": 22013,
+  "target": "pourboire",
+  "source": "Restaurant",
+  "text": "Je laisse un ___ de deux euros au serveur.",
+  "english": "I leave a tip of two euros for the waiter.",
+  "options": [
+   {
+    "term": "pourboire",
+    "en": "tip",
+    "correct": true
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "passeport",
+    "en": "passport",
+    "correct": false
+   },
+   {
+    "term": "pansement",
+    "en": "plaster",
+    "correct": false
+   }
+  ],
+  "explanation": "You leave a tip (un pourboire) for a waiter."
+ },
+ {
+  "id": 22014,
+  "target": "allergie",
+  "source": "Restaurant",
+  "text": "J'ai une ___ au fromage : pas de fromage, s'il vous plaît.",
+  "english": "I have a cheese allergy: no cheese, please.",
+  "options": [
+   {
+    "term": "arrivée",
+    "en": "arrival",
+    "correct": false
+   },
+   {
+    "term": "amie",
+    "en": "friend",
+    "correct": false
+   },
+   {
+    "term": "addition",
+    "en": "bill",
+    "correct": false
+   },
+   {
+    "term": "allergie",
+    "en": "allergy",
+    "correct": true
+   }
+  ],
+  "explanation": "'Avoir une allergie à' = tener una alergia a."
+ },
+ {
+  "id": 22015,
+  "target": "jus",
+  "source": "Café",
+  "text": "Je voudrais un croissant et un ___ d'orange.",
+  "english": "I would like a croissant and an orange juice.",
+  "options": [
+   {
+    "term": "jus",
+    "en": "juice",
+    "correct": true
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   },
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   },
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": false
+   }
+  ],
+  "explanation": "'Un jus d'orange' = un zumo / jugo de naranja."
+ },
+ {
+  "id": 22016,
+  "target": "chaud",
+  "source": "Café",
+  "text": "Un chocolat ___, s'il vous plaît : il fait froid.",
+  "english": "A hot chocolate, please: it is cold.",
+  "options": [
+   {
+    "term": "long",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "term": "fermé",
+    "en": "closed",
+    "correct": false
+   },
+   {
+    "term": "froid",
+    "en": "cold",
+    "correct": false
+   },
+   {
+    "term": "chaud",
+    "en": "hot",
+    "correct": true
+   }
+  ],
+  "explanation": "It is cold, so you ask for a hot chocolate (chocolat chaud)."
+ },
+ {
+  "id": 22017,
+  "target": "serveur",
+  "source": "Restaurant",
+  "text": "Le ___ est très gentil : il apporte le menu et l'eau.",
+  "english": "The waiter is very kind: he brings the menu and the water.",
+  "options": [
+   {
+    "term": "musée",
+    "en": "museum",
+    "correct": false
+   },
+   {
+    "term": "pont",
+    "en": "bridge",
+    "correct": false
+   },
+   {
+    "term": "serveur",
+    "en": "waiter",
+    "correct": true
+   },
+   {
+    "term": "médecin",
+    "en": "doctor",
+    "correct": false
+   }
+  ],
+  "explanation": "Who brings the menu and the water? The waiter (camarero)."
+ },
+ {
+  "id": 22018,
+  "target": "pommes",
+  "source": "Restaurant",
+  "text": "Comme dessert, je choisis une tarte aux ___.",
+  "english": "For dessert I choose an apple tart.",
+  "options": [
+   {
+    "term": "rues",
+    "en": "streets",
+    "correct": false
+   },
+   {
+    "term": "gares",
+    "en": "stations",
+    "correct": false
+   },
+   {
+    "term": "pieds",
+    "en": "feet",
+    "correct": false
+   },
+   {
+    "term": "pommes",
+    "en": "apples",
+    "correct": true
+   }
+  ],
+  "explanation": "'Une tarte aux pommes' = tarta de manzana."
+ },
+ {
+  "id": 22019,
+  "target": "beurre",
+  "source": "Bakery",
+  "text": "Du pain avec du ___, s'il vous plaît.",
+  "english": "Bread with butter, please.",
+  "options": [
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "beurre",
+    "en": "butter",
+    "correct": true
+   },
+   {
+    "term": "vent",
+    "en": "wind",
+    "correct": false
+   }
+  ],
+  "explanation": "'Du pain avec du beurre' = pan con mantequilla."
+ },
+ {
+  "id": 22020,
+  "target": "citron",
+  "source": "Café",
+  "text": "Je prends mon thé avec du ___ et un peu de sucre.",
+  "english": "I have my tea with lemon and a little sugar.",
+  "options": [
+   {
+    "term": "vol",
+    "en": "flight",
+    "correct": false
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   },
+   {
+    "term": "citron",
+    "en": "lemon",
+    "correct": true
+   },
+   {
+    "term": "pont",
+    "en": "bridge",
+    "correct": false
+   }
+  ],
+  "explanation": "Tea goes with lemon (citron)."
+ },
+ {
+  "id": 22021,
+  "target": "boisson",
+  "source": "Café",
+  "text": "Qu'est-ce que vous prenez comme ___ ? — Un jus d'orange.",
+  "english": "What do you have to drink? — An orange juice.",
+  "options": [
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "boisson",
+    "en": "drink",
+    "correct": true
+   },
+   {
+    "term": "rue",
+    "en": "street",
+    "correct": false
+   },
+   {
+    "term": "clé",
+    "en": "key",
+    "correct": false
+   }
+  ],
+  "explanation": "The answer is a drink, so 'comme boisson'."
+ },
+ {
+  "id": 22022,
+  "target": "complets",
+  "source": "Restaurant",
+  "text": "Avez-vous une table pour deux ? — Désolé, nous sommes ___.",
+  "english": "Do you have a table for two? — Sorry, we are full.",
+  "options": [
+   {
+    "term": "libres",
+    "en": "free",
+    "correct": false
+   },
+   {
+    "term": "gratuits",
+    "en": "free of charge",
+    "correct": false
+   },
+   {
+    "term": "ouverts",
+    "en": "open",
+    "correct": false
+   },
+   {
+    "term": "complets",
+    "en": "full",
+    "correct": true
+   }
+  ],
+  "explanation": "'Désolé' shows the answer is no, so the restaurant is full (complet)."
+ },
+ {
+  "id": 22023,
+  "target": "caisse",
+  "source": "Shopping",
+  "text": "Je voudrais payer : où est la ___ ?",
+  "english": "I would like to pay: where is the cash desk?",
+  "options": [
+   {
+    "term": "douleur",
+    "en": "pain",
+    "correct": false
+   },
+   {
+    "term": "caisse",
+    "en": "cash desk",
+    "correct": true
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "clé",
+    "en": "key",
+    "correct": false
+   }
+  ],
+  "explanation": "You pay at the cash desk (la caisse)."
+ },
+ {
+  "id": 22024,
+  "target": "bière",
+  "source": "Restaurant",
+  "text": "Mon ami boit une ___ : il aime la bière belge.",
+  "english": "My friend drinks a beer: he likes Belgian beer.",
+  "options": [
+   {
+    "term": "bière",
+    "en": "beer",
+    "correct": true
+   },
+   {
+    "term": "glace",
+    "en": "ice cream",
+    "correct": false
+   },
+   {
+    "term": "tarte",
+    "en": "tart",
+    "correct": false
+   },
+   {
+    "term": "soupe",
+    "en": "soup",
+    "correct": false
+   }
+  ],
+  "explanation": "You drink beer (boire une bière)."
+ },
+ {
+  "id": 22025,
+  "target": "petit-déjeuner",
+  "source": "Hotel",
+  "text": "Pour le ___, je prends du pain et un café : il est huit heures du matin.",
+  "english": "For breakfast I have bread and a coffee: it is eight in the morning.",
+  "options": [
+   {
+    "term": "musée",
+    "en": "museum",
+    "correct": false
+   },
+   {
+    "term": "dîner",
+    "en": "dinner",
+    "correct": false
+   },
+   {
+    "term": "vol",
+    "en": "flight",
+    "correct": false
+   },
+   {
+    "term": "petit-déjeuner",
+    "en": "breakfast",
+    "correct": true
+   }
+  ],
+  "explanation": "Eight in the morning → breakfast (desayuno)."
+ },
+ {
+  "id": 22026,
+  "target": "sandwich",
+  "source": "Café",
+  "text": "Je voudrais un ___ avec du fromage et du jambon.",
+  "english": "I would like a sandwich with cheese and ham.",
+  "options": [
+   {
+    "term": "musée",
+    "en": "museum",
+    "correct": false
+   },
+   {
+    "term": "pont",
+    "en": "bridge",
+    "correct": false
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   },
+   {
+    "term": "sandwich",
+    "en": "sandwich",
+    "correct": true
+   }
+  ],
+  "explanation": "Cheese and ham between bread: un sandwich."
+ },
+ {
+  "id": 22027,
+  "target": "sucre",
+  "source": "Café",
+  "text": "Je voudrais un café sans ___, s'il vous plaît.",
+  "english": "I would like a coffee without sugar, please.",
+  "options": [
+   {
+    "term": "sucre",
+    "en": "sugar",
+    "correct": true
+   },
+   {
+    "term": "musée",
+    "en": "museum",
+    "correct": false
+   },
+   {
+    "term": "gare",
+    "en": "station",
+    "correct": false
+   },
+   {
+    "term": "voiture",
+    "en": "car",
+    "correct": false
+   }
+  ],
+  "explanation": "Sans + sucre is the usual café request; the other nouns make no sense with a coffee."
+ },
+ {
+  "id": 22028,
+  "target": "pain",
+  "source": "Bakery",
+  "text": "Je mange du ___ avec du fromage à midi.",
+  "english": "I eat bread with cheese at noon.",
+  "options": [
+   {
+    "term": "pain",
+    "en": "bread",
+    "correct": true
+   },
+   {
+    "term": "vent",
+    "en": "wind",
+    "correct": false
+   },
+   {
+    "term": "soleil",
+    "en": "sun",
+    "correct": false
+   },
+   {
+    "term": "prix",
+    "en": "price",
+    "correct": false
+   }
+  ],
+  "explanation": "Bread goes with cheese."
+ },
+ {
+  "id": 22029,
+  "target": "addition",
+  "source": "Café",
+  "text": "Le serveur apporte l'___ : nous payons et nous partons.",
+  "english": "The waiter brings the bill: we pay and we leave.",
+  "options": [
+   {
+    "term": "addition",
+    "en": "bill",
+    "correct": true
+   },
+   {
+    "term": "amie",
+    "en": "friend",
+    "correct": false
+   },
+   {
+    "term": "allure",
+    "en": "pace",
+    "correct": false
+   },
+   {
+    "term": "arrivée",
+    "en": "finish",
+    "correct": false
+   }
+  ],
+  "explanation": "You pay after you receive the bill (la cuenta)."
+ },
+ {
+  "id": 22030,
+  "target": "glace",
+  "source": "Café",
+  "text": "Pour le dessert, je prends une ___ au chocolat.",
+  "english": "For dessert I have a chocolate ice cream.",
+  "options": [
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "glace",
+    "en": "ice cream",
+    "correct": true
+   },
+   {
+    "term": "valise",
+    "en": "suitcase",
+    "correct": false
+   },
+   {
+    "term": "douleur",
+    "en": "pain",
+    "correct": false
+   }
+  ],
+  "explanation": "'Une glace au chocolat' = un helado de chocolate. Feminine noun after 'une'."
+ },
+ {
+  "id": 22031,
+  "target": "chaud",
+  "source": "Café",
+  "text": "Le café est très ___ : je ne peux pas le boire.",
+  "english": "The coffee is very hot: I cannot drink it.",
+  "options": [
+   {
+    "term": "chaud",
+    "en": "hot",
+    "correct": true
+   },
+   {
+    "term": "prêt",
+    "en": "ready",
+    "correct": false
+   },
+   {
+    "term": "long",
+    "en": "long",
+    "correct": false
+   },
+   {
+    "term": "froid",
+    "en": "cold",
+    "correct": false
+   }
+  ],
+  "explanation": "A hot drink you cannot drink yet. (Cold coffee can be drunk.)"
+ },
+ {
+  "id": 22032,
+  "target": "table",
+  "source": "Pasta dinner",
+  "text": "Je voudrais réserver une ___ pour deux personnes à huit heures.",
+  "english": "I would like to book a table for two people at eight o'clock.",
+  "options": [
+   {
+    "term": "jambe",
+    "en": "leg",
+    "correct": false
+   },
+   {
+    "term": "course",
+    "en": "race",
+    "correct": false
+   },
+   {
+    "term": "main",
+    "en": "hand",
+    "correct": false
+   },
+   {
+    "term": "table",
+    "en": "table",
+    "correct": true
+   }
+  ],
+  "explanation": "You book a table at a restaurant (≈ mesa)."
+ },
+ {
+  "id": 22033,
+  "target": "carte",
+  "source": "Café",
+  "text": "Je regarde la ___ : je choisis le poisson.",
+  "english": "I look at the menu: I choose the fish.",
+  "options": [
+   {
+    "term": "fièvre",
+    "en": "fever",
+    "correct": false
+   },
+   {
+    "term": "jambe",
+    "en": "leg",
+    "correct": false
+   },
+   {
+    "term": "pluie",
+    "en": "rain",
+    "correct": false
+   },
+   {
+    "term": "carte",
+    "en": "menu",
+    "correct": true
+   }
+  ],
+  "explanation": "In a restaurant 'la carte' is the menu (carta). Not a hotel menu: 'le menu' is the set meal."
+ },
+ {
+  "id": 22034,
+  "target": "lait",
+  "source": "Café",
+  "text": "Je prends un thé avec du ___, mais sans sucre.",
+  "english": "I have a tea with milk, but without sugar.",
+  "options": [
+   {
+    "term": "lait",
+    "en": "milk",
+    "correct": true
+   },
+   {
+    "term": "vent",
+    "en": "wind",
+    "correct": false
+   },
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   },
+   {
+    "term": "pied",
+    "en": "foot",
+    "correct": false
+   }
+  ],
+  "explanation": "Tea with milk (du lait). Partitive: du + masculine noun."
+ },
+ {
+  "id": 22035,
+  "target": "croissant",
+  "source": "Bakery",
+  "text": "Le matin, je mange un ___ avec mon café.",
+  "english": "In the morning I eat a croissant with my coffee.",
+  "options": [
+   {
+    "term": "genou",
+    "en": "knee",
+    "correct": false
+   },
+   {
+    "term": "marathon",
+    "en": "marathon",
+    "correct": false
+   },
+   {
+    "term": "passeport",
+    "en": "passport",
+    "correct": false
+   },
+   {
+    "term": "croissant",
+    "en": "croissant",
+    "correct": true
+   }
+  ],
+  "explanation": "A croissant goes with coffee."
+ },
+ {
+  "id": 22036,
+  "target": "boulangerie",
+  "source": "Bakery",
+  "text": "Je vais à la ___ pour acheter du pain.",
+  "english": "I am going to the bakery to buy bread.",
+  "options": [
+   {
+    "term": "réception",
+    "en": "front desk",
+    "correct": false
+   },
+   {
+    "term": "librairie",
+    "en": "bookshop",
+    "correct": false
+   },
+   {
+    "term": "boulangerie",
+    "en": "bakery",
+    "correct": true
+   },
+   {
+    "term": "pharmacie",
+    "en": "pharmacy",
+    "correct": false
+   }
+  ],
+  "explanation": "Bread is bought at the boulangerie (panadería)."
+ },
+ {
+  "id": 22037,
+  "target": "avec",
+  "source": "Pasta dinner",
+  "text": "Je mange ___ mes amis ce soir.",
+  "english": "I am eating with my friends tonight.",
+  "options": [
+   {
+    "term": "sous",
+    "en": "under",
+    "correct": false
+   },
+   {
+    "term": "derrière",
+    "en": "behind",
+    "correct": false
+   },
+   {
+    "term": "pendant",
+    "en": "during",
+    "correct": false
+   },
+   {
+    "term": "avec",
+    "en": "with",
+    "correct": true
+   }
+  ],
+  "explanation": "Company → avec (con)."
+ },
+ {
+  "id": 22038,
+  "target": "personnes",
+  "source": "Pasta dinner",
+  "text": "Une table pour trois ___, s'il vous plaît.",
+  "english": "A table for three people, please.",
+  "options": [
+   {
+    "term": "minutes",
+    "en": "minutes",
+    "correct": false
+   },
+   {
+    "term": "pieds",
+    "en": "feet",
+    "correct": false
+   },
+   {
+    "term": "gares",
+    "en": "stations",
+    "correct": false
+   },
+   {
+    "term": "personnes",
+    "en": "people",
+    "correct": true
+   }
+  ],
+  "explanation": "Tables are booked 'pour X personnes'."
+ },
+ {
+  "id": 22039,
+  "target": "s'il vous plaît",
+  "source": "Café",
+  "text": "Un café et un croissant, ___.",
+  "english": "A coffee and a croissant, please.",
+  "options": [
+   {
+    "term": "félicitations",
+    "en": "congratulations",
+    "correct": false
+   },
+   {
+    "term": "s'il vous plaît",
+    "en": "please",
+    "correct": true
+   },
+   {
+    "term": "au revoir",
+    "en": "goodbye",
+    "correct": false
+   },
+   {
+    "term": "bonsoir",
+    "en": "good evening",
+    "correct": false
+   }
+  ],
+  "explanation": "Ordering politely: s'il vous plaît (por favor)."
+ }
+]

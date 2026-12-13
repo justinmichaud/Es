@@ -1,0 +1,1427 @@
+[
+ {
+  "id": 21101,
+  "book": "A1 · Common words 2",
+  "term": "aider",
+  "pos": "verb",
+  "en": "to help",
+  "distractors": [
+   "to give",
+   "to ask",
+   "to explain"
+  ],
+  "example": "Vous pouvez m'aider, s'il vous plaît ?",
+  "example_en": "Can you help me, please?",
+  "note": "≈ ayudar."
+ },
+ {
+  "id": 21102,
+  "book": "A1 · Common words 2",
+  "term": "comprendre",
+  "pos": "verb",
+  "en": "to understand",
+  "distractors": [
+   "to learn",
+   "to speak",
+   "to ask"
+  ],
+  "example": "Je ne comprends pas.",
+  "example_en": "I do not understand.",
+  "note": "≈ comprender."
+ },
+ {
+  "id": 21103,
+  "book": "A1 · Common words 2",
+  "term": "connaître",
+  "pos": "verb",
+  "en": "to know (a person or place)",
+  "distractors": [
+   "to learn",
+   "to ask",
+   "to find"
+  ],
+  "example": "Tu connais Paris ?",
+  "example_en": "Do you know Paris?",
+  "note": "≈ conocer. French: connaître = conocer, savoir = saber."
+ },
+ {
+  "id": 21104,
+  "book": "A1 · Common words 2",
+  "term": "appeler",
+  "pos": "verb",
+  "en": "to call",
+  "distractors": [
+   "to ask",
+   "to answer",
+   "to tell"
+  ],
+  "example": "J'appelle un taxi.",
+  "example_en": "I call a taxi.",
+  "note": "≈ llamar. 'S'appeler' = to be called: je m'appelle Léa."
+ },
+ {
+  "id": 21105,
+  "book": "A1 · Common words 2",
+  "term": "demander",
+  "pos": "verb",
+  "en": "to ask (for)",
+  "distractors": [
+   "to answer",
+   "to give",
+   "to demand"
+  ],
+  "example": "Je demande l'addition.",
+  "example_en": "I ask for the bill.",
+  "note": "FALSE FRIEND: Spanish 'demandar' = to sue; demander = pedir / preguntar."
+ },
+ {
+  "id": 21106,
+  "book": "A1 · Common words 2",
+  "term": "répondre",
+  "pos": "verb",
+  "en": "to answer",
+  "distractors": [
+   "to ask",
+   "to repeat",
+   "to call"
+  ],
+  "example": "Je réponds à la question.",
+  "example_en": "I answer the question.",
+  "note": "≈ responder."
+ },
+ {
+  "id": 21107,
+  "book": "A1 · Common words 2",
+  "term": "écouter",
+  "pos": "verb",
+  "en": "to listen (to)",
+  "distractors": [
+   "to buy",
+   "to speak",
+   "to see"
+  ],
+  "example": "J'écoute de la musique en courant.",
+  "example_en": "I listen to music while running.",
+  "note": "≈ escuchar. No preposition: écouter la musique."
+ },
+ {
+  "id": 21108,
+  "book": "A1 · Common words 2",
+  "term": "écrire",
+  "pos": "verb",
+  "en": "to write",
+  "distractors": [
+   "to read",
+   "to speak",
+   "to draw"
+  ],
+  "example": "J'écris une carte postale.",
+  "example_en": "I am writing a postcard.",
+  "note": "≈ escribir."
+ },
+ {
+  "id": 21109,
+  "book": "A1 · Common words 2",
+  "term": "lire",
+  "pos": "verb",
+  "en": "to read",
+  "distractors": [
+   "to write",
+   "to say",
+   "to hear"
+  ],
+  "example": "Je lis le menu.",
+  "example_en": "I read the menu.",
+  "note": "≈ leer."
+ },
+ {
+  "id": 21110,
+  "book": "A1 · Common words 2",
+  "term": "jouer",
+  "pos": "verb",
+  "en": "to play",
+  "distractors": [
+   "to win",
+   "to run",
+   "to read"
+  ],
+  "example": "Les enfants jouent dans le parc.",
+  "example_en": "The children play in the park.",
+  "note": "≈ jugar. Jouer au football = jugar al fútbol."
+ },
+ {
+  "id": 21111,
+  "book": "A1 · Common words 2",
+  "term": "penser",
+  "pos": "verb",
+  "en": "to think",
+  "distractors": [
+   "to say",
+   "to know",
+   "to forget"
+  ],
+  "example": "Je pense que c'est facile.",
+  "example_en": "I think that it is easy.",
+  "note": "≈ pensar."
+ },
+ {
+  "id": 21112,
+  "book": "A1 · Common words 2",
+  "term": "travailler",
+  "pos": "verb",
+  "en": "to work",
+  "distractors": [
+   "to run",
+   "to rest",
+   "to play"
+  ],
+  "example": "Je travaille à Madrid.",
+  "example_en": "I work in Madrid.",
+  "note": "≈ trabajar."
+ },
+ {
+  "id": 21113,
+  "book": "A1 · Common words 2",
+  "term": "habiter",
+  "pos": "verb",
+  "en": "to live (in a place)",
+  "distractors": [
+   "to visit",
+   "to stay",
+   "to arrive"
+  ],
+  "example": "J'habite à Madrid.",
+  "example_en": "I live in Madrid.",
+  "note": "≈ habitar. French habiter = vivir in a place. 'Vivre' is to be alive."
+ },
+ {
+  "id": 21114,
+  "book": "A1 · Common words 2",
+  "term": "dormir",
+  "pos": "verb",
+  "en": "to sleep",
+  "distractors": [
+   "to rest",
+   "to wake up",
+   "to lie down"
+  ],
+  "example": "Je dors huit heures par nuit.",
+  "example_en": "I sleep eight hours a night.",
+  "note": "≈ dormir."
+ },
+ {
+  "id": 21115,
+  "book": "A1 · Common words 2",
+  "term": "se lever",
+  "pos": "verb",
+  "en": "to get up",
+  "distractors": [
+   "to go to bed",
+   "to wash",
+   "to sit"
+  ],
+  "example": "Je me lève à cinq heures.",
+  "example_en": "I get up at five o'clock.",
+  "note": "≈ levantarse. Reflexive verb: je me lève."
+ },
+ {
+  "id": 21116,
+  "book": "A1 · Common words 2",
+  "term": "arriver",
+  "pos": "verb",
+  "en": "to arrive",
+  "distractors": [
+   "to leave",
+   "to stay",
+   "to enter"
+  ],
+  "example": "Nous arrivons à Paris demain.",
+  "example_en": "We arrive in Paris tomorrow.",
+  "note": "≈ llegar (formal Spanish has 'arribar'). Arriver à = llegar a."
+ },
+ {
+  "id": 21117,
+  "book": "A1 · Common words 2",
+  "term": "partir",
+  "pos": "verb",
+  "en": "to leave / to depart",
+  "distractors": [
+   "to arrive",
+   "to stay",
+   "to enter"
+  ],
+  "example": "Le train part à huit heures.",
+  "example_en": "The train leaves at eight o'clock.",
+  "note": "≈ partir. French: partir = salir / irse."
+ },
+ {
+  "id": 21118,
+  "book": "A1 · Common words 2",
+  "term": "rester",
+  "pos": "verb",
+  "en": "to stay / to remain",
+  "distractors": [
+   "to subtract",
+   "to leave",
+   "to return"
+  ],
+  "example": "Je reste à l'hôtel ce soir.",
+  "example_en": "I stay at the hotel tonight.",
+  "note": "FALSE FRIEND: rester = quedarse, NOT 'restar' (to subtract = enlever / soustraire)."
+ },
+ {
+  "id": 21119,
+  "book": "A1 · Common words 2",
+  "term": "rentrer",
+  "pos": "verb",
+  "en": "to go back / to return home",
+  "distractors": [
+   "to go out",
+   "to enter",
+   "to stay"
+  ],
+  "example": "Nous rentrons à l'hôtel après le dîner.",
+  "example_en": "We go back to the hotel after dinner.",
+  "note": "≈ volver (a casa). It is not 'entrar' (= entrer)."
+ },
+ {
+  "id": 21120,
+  "book": "A1 · Common words 2",
+  "term": "entrer",
+  "pos": "verb",
+  "en": "to enter / to go in",
+  "distractors": [
+   "to go out",
+   "to return",
+   "to stay"
+  ],
+  "example": "Entrez, s'il vous plaît.",
+  "example_en": "Come in, please.",
+  "note": "≈ entrar."
+ },
+ {
+  "id": 21121,
+  "book": "A1 · Common words 2",
+  "term": "sortir",
+  "pos": "verb",
+  "en": "to go out / to leave",
+  "distractors": [
+   "to enter",
+   "to return",
+   "to stay"
+  ],
+  "example": "Nous sortons ce soir.",
+  "example_en": "We are going out tonight.",
+  "note": "≈ salir."
+ },
+ {
+  "id": 21122,
+  "book": "A1 · Common words 2",
+  "term": "chercher",
+  "pos": "verb",
+  "en": "to look for",
+  "distractors": [
+   "to find",
+   "to lose",
+   "to ask"
+  ],
+  "example": "Je cherche la gare.",
+  "example_en": "I am looking for the station.",
+  "note": "≈ buscar. No preposition after chercher."
+ },
+ {
+  "id": 21123,
+  "book": "A1 · Common words 2",
+  "term": "trouver",
+  "pos": "verb",
+  "en": "to find",
+  "distractors": [
+   "to look for",
+   "to lose",
+   "to buy"
+  ],
+  "example": "Je trouve la station de métro.",
+  "example_en": "I find the metro station.",
+  "note": "≈ encontrar / hallar."
+ },
+ {
+  "id": 21124,
+  "book": "A1 · Common words 2",
+  "term": "regarder",
+  "pos": "verb",
+  "en": "to look at / to watch",
+  "distractors": [
+   "to find",
+   "to hear",
+   "to ask"
+  ],
+  "example": "Je regarde la carte.",
+  "example_en": "I look at the menu.",
+  "note": "≈ mirar. NOT 'regardar'. Voir = ver, regarder = mirar."
+ },
+ {
+  "id": 21125,
+  "book": "A1 · Common words 2",
+  "term": "oublier",
+  "pos": "verb",
+  "en": "to forget",
+  "distractors": [
+   "to lose",
+   "to leave",
+   "to remember"
+  ],
+  "example": "J'oublie toujours mon passeport.",
+  "example_en": "I always forget my passport.",
+  "note": "≈ olvidar."
+ },
+ {
+  "id": 21126,
+  "book": "A1 · Common words 2",
+  "term": "perdre",
+  "pos": "verb",
+  "en": "to lose",
+  "distractors": [
+   "to find",
+   "to forget",
+   "to leave"
+  ],
+  "example": "Je ne veux pas perdre mon billet.",
+  "example_en": "I do not want to lose my ticket.",
+  "note": "≈ perder."
+ },
+ {
+  "id": 21127,
+  "book": "A1 · Common words 2",
+  "term": "visiter",
+  "pos": "verb",
+  "en": "to visit (a place)",
+  "distractors": [
+   "to see",
+   "to meet",
+   "to leave"
+  ],
+  "example": "Nous visitons le musée demain.",
+  "example_en": "We visit the museum tomorrow.",
+  "note": "≈ visitar. For people: rendre visite à."
+ },
+ {
+  "id": 21128,
+  "book": "A1 · Common words 2",
+  "term": "réserver",
+  "pos": "verb",
+  "en": "to book / to reserve",
+  "distractors": [
+   "to pay",
+   "to cancel",
+   "to choose"
+  ],
+  "example": "Je voudrais réserver une table pour deux.",
+  "example_en": "I would like to book a table for two.",
+  "note": "≈ reservar."
+ },
+ {
+  "id": 21129,
+  "book": "A1 · Common words 2",
+  "term": "attendre",
+  "pos": "verb",
+  "en": "to wait (for)",
+  "distractors": [
+   "to attend",
+   "to hear",
+   "to arrive"
+  ],
+  "example": "J'attends le bus.",
+  "example_en": "I am waiting for the bus.",
+  "note": "FALSE FRIEND: attendre = esperar, NOT 'atender' (to serve = servir)."
+ },
+ {
+  "id": 21130,
+  "book": "A1 · Common words 2",
+  "term": "tourner",
+  "pos": "verb",
+  "en": "to turn",
+  "distractors": [
+   "to cross",
+   "to go",
+   "to stop"
+  ],
+  "example": "Il faut tourner à droite.",
+  "example_en": "You have to turn right.",
+  "note": "≈ girar / tornear."
+ },
+ {
+  "id": 21131,
+  "book": "A1 · Common words 2",
+  "term": "traverser",
+  "pos": "verb",
+  "en": "to cross",
+  "distractors": [
+   "to turn",
+   "to follow",
+   "to stop"
+  ],
+  "example": "Nous traversons la Seine.",
+  "example_en": "We cross the Seine.",
+  "note": "≈ atravesar."
+ },
+ {
+  "id": 21132,
+  "book": "A1 · Common words 2",
+  "term": "grand",
+  "pos": "adjective",
+  "en": "big / tall",
+  "distractors": [
+   "small",
+   "long",
+   "old"
+  ],
+  "example": "Paris est une grande ville.",
+  "example_en": "Paris is a big city.",
+  "note": "≈ grande. Feminine: grande (with a 'd' sound)."
+ },
+ {
+  "id": 21133,
+  "book": "A1 · Common words 2",
+  "term": "petit",
+  "pos": "adjective",
+  "en": "small / little",
+  "distractors": [
+   "big",
+   "long",
+   "young"
+  ],
+  "example": "Je voudrais un petit café.",
+  "example_en": "I would like a small coffee.",
+  "note": "≈ pequeño (cf. English 'petite'). Feminine: petite."
+ },
+ {
+  "id": 21134,
+  "book": "A1 · Common words 2",
+  "term": "bon",
+  "pos": "adjective",
+  "en": "good",
+  "distractors": [
+   "bad",
+   "big",
+   "new"
+  ],
+  "example": "Ce gâteau est très bon.",
+  "example_en": "This cake is very good.",
+  "note": "≈ bueno. Feminine: bonne."
+ },
+ {
+  "id": 21135,
+  "book": "A1 · Common words 2",
+  "term": "mauvais",
+  "pos": "adjective",
+  "en": "bad",
+  "distractors": [
+   "good",
+   "ugly",
+   "new"
+  ],
+  "example": "Il fait mauvais aujourd'hui.",
+  "example_en": "The weather is bad today.",
+  "note": "≈ malo."
+ },
+ {
+  "id": 21136,
+  "book": "A1 · Common words 2",
+  "term": "beau",
+  "pos": "adjective",
+  "en": "beautiful / nice",
+  "distractors": [
+   "ugly",
+   "big",
+   "new"
+  ],
+  "example": "Il fait beau à Paris.",
+  "example_en": "The weather is nice in Paris.",
+  "note": "≈ bello. Feminine: belle. 'Il fait beau' = hace buen tiempo."
+ },
+ {
+  "id": 21137,
+  "book": "A1 · Common words 2",
+  "term": "nouveau",
+  "pos": "adjective",
+  "en": "new",
+  "distractors": [
+   "old",
+   "big",
+   "young"
+  ],
+  "example": "J'ai de nouvelles chaussures.",
+  "example_en": "I have new shoes.",
+  "note": "≈ nuevo. Feminine: nouvelle."
+ },
+ {
+  "id": 21138,
+  "book": "A1 · Common words 2",
+  "term": "jeune",
+  "pos": "adjective",
+  "en": "young",
+  "distractors": [
+   "old",
+   "new",
+   "small"
+  ],
+  "example": "Elle est très jeune.",
+  "example_en": "She is very young.",
+  "note": "≈ joven."
+ },
+ {
+  "id": 21139,
+  "book": "A1 · Common words 2",
+  "term": "long",
+  "pos": "adjective",
+  "en": "long",
+  "distractors": [
+   "short",
+   "big",
+   "slow"
+  ],
+  "example": "Le film est très long.",
+  "example_en": "The film is very long.",
+  "note": "long = largo. FALSE FRIEND: French 'large' = ancho (wide), not 'largo'."
+ },
+ {
+  "id": 21140,
+  "book": "A1 · Common words 2",
+  "term": "facile",
+  "pos": "adjective",
+  "en": "easy",
+  "distractors": [
+   "difficult",
+   "fast",
+   "small"
+  ],
+  "example": "Le premier kilomètre est facile.",
+  "example_en": "The first kilometre is easy.",
+  "note": "≈ fácil."
+ },
+ {
+  "id": 21141,
+  "book": "A1 · Common words 2",
+  "term": "difficile",
+  "pos": "adjective",
+  "en": "difficult",
+  "distractors": [
+   "easy",
+   "long",
+   "slow"
+  ],
+  "example": "Ce kilomètre est très difficile.",
+  "example_en": "This kilometre is very difficult.",
+  "note": "≈ difícil."
+ },
+ {
+  "id": 21142,
+  "book": "A1 · Common words 2",
+  "term": "premier",
+  "pos": "adjective",
+  "en": "first",
+  "distractors": [
+   "last",
+   "second",
+   "next"
+  ],
+  "example": "C'est mon premier voyage à Paris.",
+  "example_en": "It is my first trip to Paris.",
+  "note": "≈ primero. Feminine: première."
+ },
+ {
+  "id": 21143,
+  "book": "A1 · Common words 2",
+  "term": "dernier",
+  "pos": "adjective",
+  "en": "last",
+  "distractors": [
+   "first",
+   "next",
+   "second"
+  ],
+  "example": "Le dernier train part à minuit.",
+  "example_en": "The last train leaves at midnight.",
+  "note": "≈ último. Used for the last of a series: la dernière fois = la última vez."
+ },
+ {
+  "id": 21144,
+  "book": "A1 · Common words 2",
+  "term": "content",
+  "pos": "adjective",
+  "en": "happy / pleased",
+  "distractors": [
+   "tired",
+   "ready",
+   "sad"
+  ],
+  "example": "Je suis très content de mon hôtel.",
+  "example_en": "I am very happy with my hotel.",
+  "note": "≈ contento. Feminine: contente."
+ },
+ {
+  "id": 21145,
+  "book": "A1 · Common words 2",
+  "term": "fatigué",
+  "pos": "adjective",
+  "en": "tired",
+  "distractors": [
+   "ready",
+   "happy",
+   "fast"
+  ],
+  "example": "Je suis très fatigué après le vol.",
+  "example_en": "I am very tired after the flight.",
+  "note": "≈ fatigado. Feminine: fatiguée."
+ },
+ {
+  "id": 21146,
+  "book": "A1 · Common words 2",
+  "term": "prêt",
+  "pos": "adjective",
+  "en": "ready",
+  "distractors": [
+   "tired",
+   "late",
+   "happy"
+  ],
+  "example": "Tu es prêt pour dimanche ?",
+  "example_en": "Are you ready for Sunday?",
+  "note": "≈ listo. As a noun, un prêt = a loan (≈ préstamo)."
+ },
+ {
+  "id": 21147,
+  "book": "A1 · Common words 2",
+  "term": "malade",
+  "pos": "adjective",
+  "en": "ill / sick",
+  "distractors": [
+   "tired",
+   "happy",
+   "ready"
+  ],
+  "example": "Je suis malade aujourd'hui.",
+  "example_en": "I am ill today.",
+  "note": "≈ enfermo. FALSE FRIEND: Spanish 'malo' = bad (mauvais); ill = malade."
+ },
+ {
+  "id": 21148,
+  "book": "A1 · Common words 2",
+  "term": "désolé",
+  "pos": "adjective",
+  "en": "sorry",
+  "distractors": [
+   "tired",
+   "ready",
+   "lost"
+  ],
+  "example": "Désolé, je suis en retard.",
+  "example_en": "Sorry, I am late.",
+  "note": "≈ desolado (very sad). In French it is just an everyday 'sorry'."
+ },
+ {
+  "id": 21149,
+  "book": "A1 · Common words 2",
+  "term": "l'ami",
+  "pos": "noun",
+  "en": "friend",
+  "distractors": [
+   "cousin",
+   "neighbour",
+   "colleague"
+  ],
+  "example": "Mon ami court avec moi.",
+  "example_en": "My friend runs with me.",
+  "note": "≈ amigo. Feminine: l'amie."
+ },
+ {
+  "id": 21150,
+  "book": "A1 · Common words 2",
+  "term": "la famille",
+  "pos": "noun",
+  "en": "family",
+  "distractors": [
+   "friends",
+   "children",
+   "parents"
+  ],
+  "example": "Ma famille est à Madrid.",
+  "example_en": "My family is in Madrid.",
+  "note": "≈ familia."
+ },
+ {
+  "id": 21151,
+  "book": "A1 · Common words 2",
+  "term": "la mère",
+  "pos": "noun",
+  "en": "mother",
+  "distractors": [
+   "father",
+   "sister",
+   "grandmother"
+  ],
+  "example": "Ma mère est à l'arrivée.",
+  "example_en": "My mother is at the finish.",
+  "note": "≈ madre. 'Maman' is 'mum'."
+ },
+ {
+  "id": 21152,
+  "book": "A1 · Common words 2",
+  "term": "le père",
+  "pos": "noun",
+  "en": "father",
+  "distractors": [
+   "mother",
+   "brother",
+   "uncle"
+  ],
+  "example": "Mon père m'attend à l'hôtel.",
+  "example_en": "My father is waiting for me at the hotel.",
+  "note": "≈ padre. 'Papa' is 'dad'."
+ },
+ {
+  "id": 21153,
+  "book": "A1 · Common words 2",
+  "term": "le frère",
+  "pos": "noun",
+  "en": "brother",
+  "distractors": [
+   "sister",
+   "cousin",
+   "uncle"
+  ],
+  "example": "Mon frère court aussi.",
+  "example_en": "My brother runs too.",
+  "note": "≈ hermano (cf. 'fraile')."
+ },
+ {
+  "id": 21154,
+  "book": "A1 · Common words 2",
+  "term": "la sœur",
+  "pos": "noun",
+  "en": "sister",
+  "distractors": [
+   "brother",
+   "cousin",
+   "aunt"
+  ],
+  "example": "Ma sœur habite à Paris.",
+  "example_en": "My sister lives in Paris.",
+  "note": "≈ hermana. The œ is pronounced 'eu'."
+ },
+ {
+  "id": 21155,
+  "book": "A1 · Common words 2",
+  "term": "l'enfant",
+  "pos": "noun",
+  "en": "child",
+  "distractors": [
+   "baby",
+   "friend",
+   "teenager"
+  ],
+  "example": "Un enfant court devant nous.",
+  "example_en": "A child runs in front of us.",
+  "note": "≈ infante / niño. Masculine or feminine: un enfant, une enfant."
+ },
+ {
+  "id": 21156,
+  "book": "A1 · Common words 2",
+  "term": "l'homme",
+  "pos": "noun",
+  "en": "man",
+  "distractors": [
+   "woman",
+   "child",
+   "boy"
+  ],
+  "example": "Cet homme est très rapide.",
+  "example_en": "This man is very fast.",
+  "note": "≈ hombre (the h is silent)."
+ },
+ {
+  "id": 21157,
+  "book": "A1 · Common words 2",
+  "term": "la femme",
+  "pos": "noun",
+  "en": "woman / wife",
+  "distractors": [
+   "man",
+   "girl",
+   "mother"
+  ],
+  "example": "Cette femme court avec nous.",
+  "example_en": "This woman runs with us.",
+  "note": "Related to 'hembra' (female), but femme = mujer / esposa."
+ },
+ {
+  "id": 21158,
+  "book": "A1 · Common words 2",
+  "term": "monsieur",
+  "pos": "noun",
+  "en": "sir / Mr / man",
+  "distractors": [
+   "madam",
+   "boy",
+   "waiter"
+  ],
+  "example": "Bonjour, monsieur !",
+  "example_en": "Good morning, sir!",
+  "note": "≈ señor. Plural: messieurs."
+ },
+ {
+  "id": 21159,
+  "book": "A1 · Common words 2",
+  "term": "madame",
+  "pos": "noun",
+  "en": "madam / Mrs",
+  "distractors": [
+   "sir",
+   "miss",
+   "girl"
+  ],
+  "example": "Bonjour, madame !",
+  "example_en": "Good morning, madam!",
+  "note": "≈ señora. Plural: mesdames."
+ },
+ {
+  "id": 21160,
+  "book": "A1 · Common words 2",
+  "term": "la personne",
+  "pos": "noun",
+  "en": "person",
+  "distractors": [
+   "people",
+   "man",
+   "woman"
+  ],
+  "example": "Une table pour deux personnes, s'il vous plaît.",
+  "example_en": "A table for two people, please.",
+  "note": "≈ persona. Always feminine, even for a man. 'Ne ... personne' = nobody."
+ },
+ {
+  "id": 21161,
+  "book": "A1 · Common words 2",
+  "term": "le mois",
+  "pos": "noun",
+  "en": "month",
+  "distractors": [
+   "week",
+   "year",
+   "day"
+  ],
+  "example": "Nous partons dans un mois.",
+  "example_en": "We are leaving in a month.",
+  "note": "≈ mes."
+ },
+ {
+  "id": 21162,
+  "book": "A1 · Common words 2",
+  "term": "l'année",
+  "pos": "noun",
+  "en": "year (as a period)",
+  "distractors": [
+   "month",
+   "week",
+   "day"
+  ],
+  "example": "L'année dernière, j'étais ici.",
+  "example_en": "Last year I was here.",
+  "note": "≈ año. 'Année' = the year as a period; 'an' counts years (un an)."
+ },
+ {
+  "id": 21163,
+  "book": "A1 · Common words 2",
+  "term": "la minute",
+  "pos": "noun",
+  "en": "minute",
+  "distractors": [
+   "hour",
+   "second",
+   "day"
+  ],
+  "example": "Le métro arrive dans cinq minutes.",
+  "example_en": "The metro arrives in five minutes.",
+  "note": "≈ minuto."
+ },
+ {
+  "id": 21164,
+  "book": "A1 · Common words 2",
+  "term": "la nuit",
+  "pos": "noun",
+  "en": "night",
+  "distractors": [
+   "evening",
+   "morning",
+   "day"
+  ],
+  "example": "La nuit, il fait froid.",
+  "example_en": "At night it is cold.",
+  "note": "≈ noche (cf. 'nocturno')."
+ },
+ {
+  "id": 21165,
+  "book": "A1 · Common words 2",
+  "term": "le travail",
+  "pos": "noun",
+  "en": "work / job",
+  "distractors": [
+   "rest",
+   "holiday",
+   "office"
+  ],
+  "example": "Mon travail est à Madrid.",
+  "example_en": "My work is in Madrid.",
+  "note": "≈ trabajo. Plural 'travaux' means works (roadworks)."
+ },
+ {
+  "id": 21166,
+  "book": "A1 · Common words 2",
+  "term": "le nom",
+  "pos": "noun",
+  "en": "name / surname",
+  "distractors": [
+   "number",
+   "address",
+   "word"
+  ],
+  "example": "Quel est votre nom ?",
+  "example_en": "What is your name?",
+  "note": "≈ nombre. French: nom = surname; prénom = first name."
+ },
+ {
+  "id": 21167,
+  "book": "A1 · Common words 2",
+  "term": "la maison",
+  "pos": "noun",
+  "en": "house / home",
+  "distractors": [
+   "hotel",
+   "room",
+   "flat"
+  ],
+  "example": "Ma maison est à Madrid.",
+  "example_en": "My house is in Madrid.",
+  "note": "≈ mansión (a big house); in French it is any house. 'À la maison' = en casa."
+ },
+ {
+  "id": 21168,
+  "book": "A1 · Common words 2",
+  "term": "la rue",
+  "pos": "noun",
+  "en": "street",
+  "distractors": [
+   "bridge",
+   "square",
+   "park"
+  ],
+  "example": "La rue est très longue.",
+  "example_en": "The street is very long.",
+  "note": "No match in Spanish (calle). Feminine."
+ },
+ {
+  "id": 21169,
+  "book": "A1 · Common words 2",
+  "term": "la place",
+  "pos": "noun",
+  "en": "square / seat",
+  "distractors": [
+   "street",
+   "station",
+   "park"
+  ],
+  "example": "La place est pleine de monde.",
+  "example_en": "The square is full of people.",
+  "note": "≈ plaza, but also 'seat / place': une place dans le métro."
+ },
+ {
+  "id": 21170,
+  "book": "A1 · Common words 2",
+  "term": "la ville",
+  "pos": "noun",
+  "en": "city / town",
+  "distractors": [
+   "country",
+   "village",
+   "street"
+  ],
+  "example": "Paris est une grande ville.",
+  "example_en": "Paris is a big city.",
+  "note": "≈ villa (a small town); in French it is any city."
+ },
+ {
+  "id": 21171,
+  "book": "A1 · Common words 2",
+  "term": "l'hôtel",
+  "pos": "noun",
+  "en": "hotel",
+  "distractors": [
+   "hospital",
+   "house",
+   "station"
+  ],
+  "example": "Mon hôtel est près de la gare.",
+  "example_en": "My hotel is near the station.",
+  "note": "≈ hotel. In French the 'h' is silent."
+ },
+ {
+  "id": 21172,
+  "book": "A1 · Common words 2",
+  "term": "la chambre",
+  "pos": "noun",
+  "en": "bedroom / hotel room",
+  "distractors": [
+   "kitchen",
+   "bathroom",
+   "key"
+  ],
+  "example": "Notre chambre est au troisième étage.",
+  "example_en": "Our room is on the third floor.",
+  "note": "Looks like 'cámara', but in French it is the room where you sleep."
+ },
+ {
+  "id": 21173,
+  "book": "A1 · Common words 2",
+  "term": "la clé",
+  "pos": "noun",
+  "en": "key",
+  "distractors": [
+   "door",
+   "lock",
+   "card"
+  ],
+  "example": "J'ai la clé de la chambre.",
+  "example_en": "I have the key to the room.",
+  "note": "≈ llave. Also written 'clef'."
+ },
+ {
+  "id": 21174,
+  "book": "A1 · Common words 2",
+  "term": "le musée",
+  "pos": "noun",
+  "en": "museum",
+  "distractors": [
+   "church",
+   "park",
+   "shop"
+  ],
+  "example": "Le musée est fermé le mardi.",
+  "example_en": "The museum is closed on Tuesdays.",
+  "note": "≈ museo."
+ },
+ {
+  "id": 21175,
+  "book": "A1 · Common words 2",
+  "term": "l'église",
+  "pos": "noun",
+  "en": "church",
+  "distractors": [
+   "museum",
+   "bank",
+   "school"
+  ],
+  "example": "L'église est devant la place.",
+  "example_en": "The church is in front of the square.",
+  "note": "≈ iglesia."
+ },
+ {
+  "id": 21176,
+  "book": "A1 · Common words 2",
+  "term": "le parc",
+  "pos": "noun",
+  "en": "park",
+  "distractors": [
+   "garden",
+   "river",
+   "street"
+  ],
+  "example": "Nous courons dans le parc.",
+  "example_en": "We run in the park.",
+  "note": "≈ parque."
+ },
+ {
+  "id": 21177,
+  "book": "A1 · Common words 2",
+  "term": "le quartier",
+  "pos": "noun",
+  "en": "neighbourhood / district",
+  "distractors": [
+   "corner",
+   "square",
+   "building"
+  ],
+  "example": "Mon hôtel est dans un quartier calme.",
+  "example_en": "My hotel is in a quiet neighbourhood.",
+  "note": "Looks like 'cuartel' (barracks) but means barrio. Not to be confused with 'cuarto' (room, quarter)."
+ },
+ {
+  "id": 21178,
+  "book": "A1 · Common words 2",
+  "term": "le magasin",
+  "pos": "noun",
+  "en": "shop / store",
+  "distractors": [
+   "market",
+   "bakery",
+   "bank"
+  ],
+  "example": "Ce magasin est fermé.",
+  "example_en": "This shop is closed.",
+  "note": "≈ almacén (which is a warehouse in Spain but a store in parts of Latin America)."
+ },
+ {
+  "id": 21179,
+  "book": "A1 · Common words 2",
+  "term": "le pont",
+  "pos": "noun",
+  "en": "bridge",
+  "distractors": [
+   "road",
+   "river",
+   "tower"
+  ],
+  "example": "Nous marchons sur le pont.",
+  "example_en": "We walk on the bridge.",
+  "note": "≈ puente (not 'pont')."
+ },
+ {
+  "id": 21180,
+  "book": "A1 · Common words 2",
+  "term": "le temps",
+  "pos": "noun",
+  "en": "weather / time",
+  "distractors": [
+   "hour",
+   "day",
+   "rain"
+  ],
+  "example": "Quel temps fait-il à Paris ?",
+  "example_en": "What is the weather like in Paris?",
+  "note": "≈ tiempo: both 'time' and 'weather'."
+ },
+ {
+  "id": 21181,
+  "book": "A1 · Common words 2",
+  "term": "la pluie",
+  "pos": "noun",
+  "en": "rain",
+  "distractors": [
+   "snow",
+   "wind",
+   "sun"
+  ],
+  "example": "La pluie commence à dix heures.",
+  "example_en": "The rain starts at ten o'clock.",
+  "note": "≈ lluvia."
+ },
+ {
+  "id": 21182,
+  "book": "A1 · Common words 2",
+  "term": "le soleil",
+  "pos": "noun",
+  "en": "sun",
+  "distractors": [
+   "rain",
+   "wind",
+   "snow"
+  ],
+  "example": "Il y a du soleil aujourd'hui.",
+  "example_en": "It is sunny today.",
+  "note": "≈ sol."
+ },
+ {
+  "id": 21183,
+  "book": "A1 · Common words 2",
+  "term": "froid",
+  "pos": "adjective",
+  "en": "cold",
+  "distractors": [
+   "hot",
+   "wet",
+   "dry"
+  ],
+  "example": "Il fait froid ce matin.",
+  "example_en": "It is cold this morning.",
+  "note": "≈ frío. Il fait froid = hace frío; j'ai froid = tengo frío."
+ },
+ {
+  "id": 21184,
+  "book": "A1 · Common words 2",
+  "term": "chaud",
+  "pos": "adjective",
+  "en": "hot / warm",
+  "distractors": [
+   "cold",
+   "wet",
+   "dry"
+  ],
+  "example": "Le café est très chaud.",
+  "example_en": "The coffee is very hot.",
+  "note": "≈ caliente / cálido. Avoir chaud = tener calor (avoir, not être)."
+ },
+ {
+  "id": 21185,
+  "book": "A1 · Common words 2",
+  "term": "le vent",
+  "pos": "noun",
+  "en": "wind",
+  "distractors": [
+   "rain",
+   "sun",
+   "snow"
+  ],
+  "example": "Il y a beaucoup de vent aujourd'hui.",
+  "example_en": "There is a lot of wind today.",
+  "note": "≈ viento."
+ },
+ {
+  "id": 21186,
+  "book": "A1 · Common words 2",
+  "term": "bonjour",
+  "pos": "phrase",
+  "en": "hello / good morning",
+  "distractors": [
+   "good evening",
+   "goodbye",
+   "thank you"
+  ],
+  "example": "Bonjour, madame !",
+  "example_en": "Good morning, madam!",
+  "note": "≈ buenos días. Used until the evening. Always say it when you enter a shop."
+ },
+ {
+  "id": 21187,
+  "book": "A1 · Common words 2",
+  "term": "bonsoir",
+  "pos": "phrase",
+  "en": "good evening",
+  "distractors": [
+   "good morning",
+   "goodbye",
+   "good luck"
+  ],
+  "example": "Bonsoir, monsieur.",
+  "example_en": "Good evening, sir.",
+  "note": "≈ buenas noches / buenas tardes. Used from about six in the evening."
+ },
+ {
+  "id": 21188,
+  "book": "A1 · Common words 2",
+  "term": "merci",
+  "pos": "phrase",
+  "en": "thank you",
+  "distractors": [
+   "please",
+   "sorry",
+   "goodbye"
+  ],
+  "example": "Merci beaucoup !",
+  "example_en": "Thank you very much!",
+  "note": "≈ gracias; same root as Spanish 'merced' (favour)."
+ },
+ {
+  "id": 21189,
+  "book": "A1 · Common words 2",
+  "term": "s'il vous plaît",
+  "pos": "phrase",
+  "en": "please",
+  "distractors": [
+   "thank you",
+   "sorry",
+   "excuse me"
+  ],
+  "example": "Un café, s'il vous plaît.",
+  "example_en": "A coffee, please.",
+  "note": "≈ por favor. Lit. 'if it pleases you'. Informal: s'il te plaît."
+ },
+ {
+  "id": 21190,
+  "book": "A1 · Common words 2",
+  "term": "au revoir",
+  "pos": "phrase",
+  "en": "goodbye",
+  "distractors": [
+   "hello",
+   "thank you",
+   "see you tomorrow"
+  ],
+  "example": "Au revoir, et bonne journée !",
+  "example_en": "Goodbye, and have a nice day!",
+  "note": "≈ adiós / hasta la vista."
+ },
+ {
+  "id": 21191,
+  "book": "A1 · Common words 2",
+  "term": "excusez-moi",
+  "pos": "phrase",
+  "en": "excuse me",
+  "distractors": [
+   "thank you",
+   "goodbye",
+   "you are welcome"
+  ],
+  "example": "Excusez-moi, où est la gare ?",
+  "example_en": "Excuse me, where is the station?",
+  "note": "≈ disculpe / perdone. Also 'pardon' (≈ perdón)."
+ },
+ {
+  "id": 21192,
+  "book": "A1 · Common words 2",
+  "term": "bonne chance",
+  "pos": "phrase",
+  "en": "good luck",
+  "distractors": [
+   "well done",
+   "good trip",
+   "goodbye"
+  ],
+  "example": "Bonne chance pour l'examen !",
+  "example_en": "Good luck for the exam!",
+  "note": "≈ buena suerte."
+ },
+ {
+  "id": 21193,
+  "book": "A1 · Common words 2",
+  "term": "félicitations",
+  "pos": "phrase",
+  "en": "congratulations",
+  "distractors": [
+   "thank you",
+   "good luck",
+   "sorry"
+  ],
+  "example": "Félicitations, tu as fini !",
+  "example_en": "Congratulations, you finished!",
+  "note": "≈ felicitaciones / enhorabuena. Always plural in French."
+ },
+ {
+  "id": 21194,
+  "book": "A1 · Common words 2",
+  "term": "bienvenue",
+  "pos": "phrase",
+  "en": "welcome",
+  "distractors": [
+   "goodbye",
+   "congratulations",
+   "please"
+  ],
+  "example": "Bienvenue à Paris !",
+  "example_en": "Welcome to Paris!",
+  "note": "≈ bienvenido (bien + venue)."
+ },
+ {
+  "id": 21195,
+  "book": "A1 · Common words 2",
+  "term": "l'argent",
+  "pos": "noun",
+  "en": "money / silver",
+  "distractors": [
+   "gold",
+   "change",
+   "price"
+  ],
+  "example": "Je n'ai pas d'argent.",
+  "example_en": "I have no money.",
+  "note": "≈ plata. Also 'plata' = silver in Spanish (argent = silver, money)."
+ }
+]

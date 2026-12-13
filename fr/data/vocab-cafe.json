@@ -1,0 +1,1067 @@
+[
+ {
+  "id": 21301,
+  "book": "A1 · Café & restaurant",
+  "term": "je voudrais",
+  "pos": "phrase",
+  "en": "I would like",
+  "distractors": [
+   "I know",
+   "I have",
+   "I am"
+  ],
+  "example": "Je voudrais un café, s'il vous plaît.",
+  "example_en": "I would like a coffee, please.",
+  "note": "The polite way to order: ≈ quisiera / me gustaría. Je veux (I want) sounds too direct."
+ },
+ {
+  "id": 21302,
+  "book": "A1 · Café & restaurant",
+  "term": "la boisson",
+  "pos": "noun",
+  "en": "drink / beverage",
+  "distractors": [
+   "dish",
+   "bill",
+   "plate"
+  ],
+  "example": "Quelle boisson voulez-vous ?",
+  "example_en": "Which drink would you like?",
+  "note": "≈ bebida (from 'boire')."
+ },
+ {
+  "id": 21303,
+  "book": "A1 · Café & restaurant",
+  "term": "la bouteille",
+  "pos": "noun",
+  "en": "bottle",
+  "distractors": [
+   "glass",
+   "cup",
+   "jug"
+  ],
+  "example": "Une bouteille d'eau, s'il vous plaît.",
+  "example_en": "A bottle of water, please.",
+  "note": "≈ botella."
+ },
+ {
+  "id": 21304,
+  "book": "A1 · Café & restaurant",
+  "term": "le verre",
+  "pos": "noun",
+  "en": "glass",
+  "distractors": [
+   "bottle",
+   "cup",
+   "plate"
+  ],
+  "example": "Un verre de vin rouge, s'il vous plaît.",
+  "example_en": "A glass of red wine, please.",
+  "note": "≈ vaso / copa. Also the material 'glass'."
+ },
+ {
+  "id": 21305,
+  "book": "A1 · Café & restaurant",
+  "term": "la tasse",
+  "pos": "noun",
+  "en": "cup",
+  "distractors": [
+   "glass",
+   "bottle",
+   "plate"
+  ],
+  "example": "Une tasse de thé, s'il vous plaît.",
+  "example_en": "A cup of tea, please.",
+  "note": "≈ taza."
+ },
+ {
+  "id": 21306,
+  "book": "A1 · Café & restaurant",
+  "term": "la carafe d'eau",
+  "pos": "noun",
+  "en": "jug of tap water",
+  "distractors": [
+   "bottle of mineral water",
+   "glass of juice",
+   "cup of tea"
+  ],
+  "example": "Une carafe d'eau, s'il vous plaît.",
+  "example_en": "A jug of tap water, please.",
+  "note": "A free and normal request in France: ask for 'une carafe d'eau'. ≈ garrafa / jarra."
+ },
+ {
+  "id": 21307,
+  "book": "A1 · Café & restaurant",
+  "term": "le sandwich",
+  "pos": "noun",
+  "en": "sandwich",
+  "distractors": [
+   "salad",
+   "soup",
+   "cake"
+  ],
+  "example": "Je prends un sandwich au jambon.",
+  "example_en": "I have a ham sandwich.",
+  "note": "≈ sándwich. In France often made with a baguette."
+ },
+ {
+  "id": 21308,
+  "book": "A1 · Café & restaurant",
+  "term": "le jambon",
+  "pos": "noun",
+  "en": "ham",
+  "distractors": [
+   "cheese",
+   "chicken",
+   "fish"
+  ],
+  "example": "Un sandwich au jambon, s'il vous plaît.",
+  "example_en": "A ham sandwich, please.",
+  "note": "≈ jamón. Both come from the word for 'leg' (jambe / jamba)."
+ },
+ {
+  "id": 21309,
+  "book": "A1 · Café & restaurant",
+  "term": "le poulet",
+  "pos": "noun",
+  "en": "chicken",
+  "distractors": [
+   "ham",
+   "fish",
+   "beef"
+  ],
+  "example": "Je prends le poulet avec du riz.",
+  "example_en": "I have the chicken with rice.",
+  "note": "≈ pollo. Different look, same Latin root."
+ },
+ {
+  "id": 21310,
+  "book": "A1 · Café & restaurant",
+  "term": "les frites",
+  "pos": "noun",
+  "en": "chips / French fries",
+  "distractors": [
+   "rice",
+   "pasta",
+   "bread"
+  ],
+  "example": "Le poisson avec des frites, s'il vous plaît.",
+  "example_en": "The fish with chips, please.",
+  "note": "Plural in French: des frites. ≈ patatas fritas."
+ },
+ {
+  "id": 21311,
+  "book": "A1 · Café & restaurant",
+  "term": "la soupe",
+  "pos": "noun",
+  "en": "soup",
+  "distractors": [
+   "salad",
+   "sauce",
+   "juice"
+  ],
+  "example": "La soupe du jour est très chaude.",
+  "example_en": "The soup of the day is very hot.",
+  "note": "≈ sopa."
+ },
+ {
+  "id": 21312,
+  "book": "A1 · Café & restaurant",
+  "term": "la pomme",
+  "pos": "noun",
+  "en": "apple",
+  "distractors": [
+   "pear",
+   "orange",
+   "banana"
+  ],
+  "example": "Je voudrais une pomme, s'il vous plaît.",
+  "example_en": "I would like an apple, please.",
+  "note": "≈ manzana (pomme ≈ 'pomo' / pomar). 'La pomme de terre' = patata."
+ },
+ {
+  "id": 21313,
+  "book": "A1 · Café & restaurant",
+  "term": "la banane",
+  "pos": "noun",
+  "en": "banana",
+  "distractors": [
+   "apple",
+   "orange",
+   "pear"
+  ],
+  "example": "Je mange une banane le matin.",
+  "example_en": "I eat a banana in the morning.",
+  "note": "≈ banana / plátano."
+ },
+ {
+  "id": 21314,
+  "book": "A1 · Café & restaurant",
+  "term": "l'œuf",
+  "pos": "noun",
+  "en": "egg",
+  "distractors": [
+   "cheese",
+   "milk",
+   "bread"
+  ],
+  "example": "Je prends un œuf avec du pain.",
+  "example_en": "I have an egg with bread.",
+  "note": "≈ huevo. Pronounced 'euf'; plural 'les œufs' ('eu')."
+ },
+ {
+  "id": 21315,
+  "book": "A1 · Café & restaurant",
+  "term": "le beurre",
+  "pos": "noun",
+  "en": "butter",
+  "distractors": [
+   "cheese",
+   "jam",
+   "milk"
+  ],
+  "example": "Du pain avec du beurre, s'il vous plaît.",
+  "example_en": "Bread with butter, please.",
+  "note": "≈ mantequilla. Not 'burro' (that is a donkey)."
+ },
+ {
+  "id": 21316,
+  "book": "A1 · Café & restaurant",
+  "term": "le chocolat",
+  "pos": "noun",
+  "en": "chocolate",
+  "distractors": [
+   "coffee",
+   "tea",
+   "sugar"
+  ],
+  "example": "Un chocolat chaud, s'il vous plaît.",
+  "example_en": "A hot chocolate, please.",
+  "note": "≈ chocolate. 'Un chocolat chaud' = a hot chocolate."
+ },
+ {
+  "id": 21317,
+  "book": "A1 · Café & restaurant",
+  "term": "la bière",
+  "pos": "noun",
+  "en": "beer",
+  "distractors": [
+   "wine",
+   "water",
+   "juice"
+  ],
+  "example": "Une bière, s'il vous plaît.",
+  "example_en": "A beer, please.",
+  "note": "≈ cerveza. French has no cognate."
+ },
+ {
+  "id": 21318,
+  "book": "A1 · Café & restaurant",
+  "term": "la tarte",
+  "pos": "noun",
+  "en": "tart / pie",
+  "distractors": [
+   "cake",
+   "ice cream",
+   "cheese"
+  ],
+  "example": "Je prends une tarte aux pommes.",
+  "example_en": "I have an apple tart.",
+  "note": "≈ tarta. Tarte aux pommes = tarta de manzana."
+ },
+ {
+  "id": 21319,
+  "book": "A1 · Café & restaurant",
+  "term": "le citron",
+  "pos": "noun",
+  "en": "lemon",
+  "distractors": [
+   "orange",
+   "apple",
+   "sugar"
+  ],
+  "example": "Un thé au citron, s'il vous plaît.",
+  "example_en": "A tea with lemon, please.",
+  "note": "≈ limón. 'Citron' is lemon; 'citron vert' is lime."
+ },
+ {
+  "id": 21320,
+  "book": "A1 · Café & restaurant",
+  "term": "une entrée",
+  "pos": "noun",
+  "en": "starter (first course)",
+  "distractors": [
+   "main course",
+   "dessert",
+   "drink"
+  ],
+  "example": "Comme entrée, je prends la soupe.",
+  "example_en": "As a starter, I have the soup.",
+  "note": "In a restaurant 'une entrée' = a starter (≈ entrante), NOT the main course (that is le plat). On a sign, 'Entrée' means entrance."
+ },
+ {
+  "id": 21321,
+  "book": "A1 · Café & restaurant",
+  "term": "le plat",
+  "pos": "noun",
+  "en": "main course / dish",
+  "distractors": [
+   "starter",
+   "dessert",
+   "drink"
+  ],
+  "example": "Comme plat, je prends le poisson.",
+  "example_en": "For the main course, I have the fish.",
+  "note": "≈ plato. Le plat principal = el plato principal."
+ },
+ {
+  "id": 21322,
+  "book": "A1 · Café & restaurant",
+  "term": "le plat du jour",
+  "pos": "noun",
+  "en": "dish of the day",
+  "distractors": [
+   "bill of the day",
+   "table of the day",
+   "price of the day"
+  ],
+  "example": "Quel est le plat du jour ?",
+  "example_en": "What is the dish of the day?",
+  "note": "A cheap fixed lunch dish at cafés. ≈ plato del día."
+ },
+ {
+  "id": 21323,
+  "book": "A1 · Café & restaurant",
+  "term": "à emporter",
+  "pos": "phrase",
+  "en": "to take away",
+  "distractors": [
+   "to eat in",
+   "to pay",
+   "to reserve"
+  ],
+  "example": "Un café à emporter, s'il vous plaît.",
+  "example_en": "A coffee to take away, please.",
+  "note": "≈ para llevar. Opposite: sur place."
+ },
+ {
+  "id": 21324,
+  "book": "A1 · Café & restaurant",
+  "term": "sur place",
+  "pos": "phrase",
+  "en": "to eat in / on the spot",
+  "distractors": [
+   "to take away",
+   "to pay",
+   "to book"
+  ],
+  "example": "Sur place ou à emporter ?",
+  "example_en": "Eat in or take away?",
+  "note": "Typical question at a counter. ≈ para tomar aquí."
+ },
+ {
+  "id": 21325,
+  "book": "A1 · Café & restaurant",
+  "term": "végétarien",
+  "pos": "adjective",
+  "en": "vegetarian",
+  "distractors": [
+   "vegan",
+   "allergic",
+   "hungry"
+  ],
+  "example": "Je suis végétarien : pas de viande.",
+  "example_en": "I am vegetarian: no meat.",
+  "note": "≈ vegetariano. Feminine: végétarienne."
+ },
+ {
+  "id": 21326,
+  "book": "A1 · Café & restaurant",
+  "term": "l'allergie",
+  "pos": "noun",
+  "en": "allergy",
+  "distractors": [
+   "diet",
+   "bill",
+   "menu"
+  ],
+  "example": "J'ai une allergie aux noix.",
+  "example_en": "I have an allergy to nuts.",
+  "note": "≈ alergia. Allergie à = alergia a."
+ },
+ {
+  "id": 21327,
+  "book": "A1 · Café & restaurant",
+  "term": "sans gluten",
+  "pos": "phrase",
+  "en": "gluten-free",
+  "distractors": [
+   "with gluten",
+   "without sugar",
+   "without milk"
+  ],
+  "example": "Avez-vous du pain sans gluten ?",
+  "example_en": "Do you have gluten-free bread?",
+  "note": "≈ sin gluten. Sans = without."
+ },
+ {
+  "id": 21328,
+  "book": "A1 · Café & restaurant",
+  "term": "le pourboire",
+  "pos": "noun",
+  "en": "tip",
+  "distractors": [
+   "bill",
+   "change",
+   "price"
+  ],
+  "example": "Je laisse un pourboire.",
+  "example_en": "I leave a tip.",
+  "note": "No cognate (≈ propina). Service is usually included in France, so tips are small."
+ },
+ {
+  "id": 21329,
+  "book": "A1 · Café & restaurant",
+  "term": "la carte bancaire",
+  "pos": "noun",
+  "en": "bank card",
+  "distractors": [
+   "menu",
+   "ticket",
+   "map"
+  ],
+  "example": "Je paie avec ma carte bancaire.",
+  "example_en": "I pay with my bank card.",
+  "note": "≈ tarjeta bancaria. Short: la CB, or 'la carte'."
+ },
+ {
+  "id": 21330,
+  "book": "A1 · Café & restaurant",
+  "term": "en espèces",
+  "pos": "phrase",
+  "en": "in cash",
+  "distractors": [
+   "by card",
+   "by cheque",
+   "for free"
+  ],
+  "example": "Vous payez en espèces ?",
+  "example_en": "Are you paying in cash?",
+  "note": "≈ en efectivo. 'Espèces' = cash (not 'especies')."
+ },
+ {
+  "id": 21331,
+  "book": "A1 · Café & restaurant",
+  "term": "ça fait",
+  "pos": "phrase",
+  "en": "that makes / that comes to",
+  "distractors": [
+   "that costs nothing",
+   "that was",
+   "that is not"
+  ],
+  "example": "Ça fait douze euros, madame.",
+  "example_en": "That comes to twelve euros, madam.",
+  "note": "What a waiter says for the total: ≈ son doce euros."
+ },
+ {
+  "id": 21332,
+  "book": "A1 · Café & restaurant",
+  "term": "encore",
+  "pos": "adverb",
+  "en": "more / again / still",
+  "distractors": [
+   "never",
+   "already",
+   "always"
+  ],
+  "example": "Encore un café, s'il vous plaît.",
+  "example_en": "Another coffee, please.",
+  "note": "≈ otra vez / todavía. 'Encore un café' = otro café."
+ },
+ {
+  "id": 21333,
+  "book": "A1 · Café & restaurant",
+  "term": "c'est tout",
+  "pos": "phrase",
+  "en": "that is all",
+  "distractors": [
+   "that is good",
+   "that is far",
+   "that is new"
+  ],
+  "example": "Un café, c'est tout, merci.",
+  "example_en": "One coffee, that is all, thank you.",
+  "note": "A polite way to end your order: ≈ nada más."
+ },
+ {
+  "id": 21334,
+  "book": "A1 · Café & restaurant",
+  "term": "commander",
+  "pos": "verb",
+  "en": "to order",
+  "distractors": [
+   "to pay",
+   "to eat",
+   "to book"
+  ],
+  "example": "Je voudrais commander, s'il vous plaît.",
+  "example_en": "I would like to order, please.",
+  "note": "≈ pedir (in a restaurant). 'Comandar' means to command."
+ },
+ {
+  "id": 21335,
+  "book": "A1 · Café & restaurant",
+  "term": "manger",
+  "pos": "verb",
+  "en": "to eat",
+  "distractors": [
+   "to drink",
+   "to buy",
+   "to cook"
+  ],
+  "example": "Nous mangeons au restaurant ce soir.",
+  "example_en": "We are eating at the restaurant tonight.",
+  "note": "≈ comer. Nous mangeons (keep the e)."
+ },
+ {
+  "id": 21336,
+  "book": "A1 · Café & restaurant",
+  "term": "boire",
+  "pos": "verb",
+  "en": "to drink",
+  "distractors": [
+   "to eat",
+   "to pay",
+   "to pour"
+  ],
+  "example": "Je bois un café le matin.",
+  "example_en": "I drink a coffee in the morning.",
+  "note": "≈ beber. Irregular: je bois, nous buvons, ils boivent."
+ },
+ {
+  "id": 21337,
+  "book": "A1 · Café & restaurant",
+  "term": "payer",
+  "pos": "verb",
+  "en": "to pay",
+  "distractors": [
+   "to buy",
+   "to cost",
+   "to sell"
+  ],
+  "example": "Je paie par carte.",
+  "example_en": "I pay by card.",
+  "note": "≈ pagar."
+ },
+ {
+  "id": 21338,
+  "book": "A1 · Café & restaurant",
+  "term": "acheter",
+  "pos": "verb",
+  "en": "to buy",
+  "distractors": [
+   "to sell",
+   "to pay",
+   "to cost"
+  ],
+  "example": "J'achète du pain à la boulangerie.",
+  "example_en": "I buy bread at the bakery.",
+  "note": "≈ comprar. J'achète (è), nous achetons."
+ },
+ {
+  "id": 21339,
+  "book": "A1 · Café & restaurant",
+  "term": "le petit-déjeuner",
+  "pos": "noun",
+  "en": "breakfast",
+  "distractors": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "example": "Le petit-déjeuner est à sept heures.",
+  "example_en": "Breakfast is at seven o'clock.",
+  "note": "No match: lit. 'little lunch'. The meal 'déjeuner' is lunch."
+ },
+ {
+  "id": 21340,
+  "book": "A1 · Café & restaurant",
+  "term": "le déjeuner",
+  "pos": "noun",
+  "en": "lunch",
+  "distractors": [
+   "breakfast",
+   "dinner",
+   "snack"
+  ],
+  "example": "Nous prenons le déjeuner à midi.",
+  "example_en": "We have lunch at noon.",
+  "note": "≈ almuerzo. 'Déjeuner' is also the verb 'to have lunch'."
+ },
+ {
+  "id": 21341,
+  "book": "A1 · Café & restaurant",
+  "term": "le dîner",
+  "pos": "noun",
+  "en": "dinner",
+  "distractors": [
+   "lunch",
+   "breakfast",
+   "dessert"
+  ],
+  "example": "Le dîner est à huit heures.",
+  "example_en": "Dinner is at eight o'clock.",
+  "note": "≈ cena. Written with a circumflex."
+ },
+ {
+  "id": 21342,
+  "book": "A1 · Café & restaurant",
+  "term": "le restaurant",
+  "pos": "noun",
+  "en": "restaurant",
+  "distractors": [
+   "café",
+   "bakery",
+   "hotel"
+  ],
+  "example": "Ce restaurant est très bon.",
+  "example_en": "This restaurant is very good.",
+  "note": "≈ restaurante."
+ },
+ {
+  "id": 21343,
+  "book": "A1 · Café & restaurant",
+  "term": "le menu",
+  "pos": "noun",
+  "en": "set menu / fixed-price meal",
+  "distractors": [
+   "bill",
+   "table",
+   "tip"
+  ],
+  "example": "Je prends le menu à quinze euros.",
+  "example_en": "I take the fifteen-euro set menu.",
+  "note": "FALSE FRIEND: le menu = menú del día (fixed price); the list of dishes is 'la carte'."
+ },
+ {
+  "id": 21344,
+  "book": "A1 · Café & restaurant",
+  "term": "la carte",
+  "pos": "noun",
+  "en": "menu (list of dishes) / map / card",
+  "distractors": [
+   "ticket",
+   "bill",
+   "plate"
+  ],
+  "example": "La carte, s'il vous plaît.",
+  "example_en": "The menu, please.",
+  "note": "≈ carta (restaurant) or tarjeta / mapa. Context decides: la carte du restaurant, la carte de métro."
+ },
+ {
+  "id": 21345,
+  "book": "A1 · Café & restaurant",
+  "term": "la table",
+  "pos": "noun",
+  "en": "table",
+  "distractors": [
+   "chair",
+   "plate",
+   "window"
+  ],
+  "example": "Une table pour deux, s'il vous plaît.",
+  "example_en": "A table for two, please.",
+  "note": "≈ mesa. Looks like 'tabla' (board), but means table."
+ },
+ {
+  "id": 21346,
+  "book": "A1 · Café & restaurant",
+  "term": "le serveur",
+  "pos": "noun",
+  "en": "waiter",
+  "distractors": [
+   "cook",
+   "customer",
+   "driver"
+  ],
+  "example": "Le serveur arrive avec la carte.",
+  "example_en": "The waiter arrives with the menu.",
+  "note": "≈ camarero. Feminine: la serveuse."
+ },
+ {
+  "id": 21347,
+  "book": "A1 · Café & restaurant",
+  "term": "l'addition",
+  "pos": "noun",
+  "en": "bill (in a restaurant)",
+  "distractors": [
+   "menu",
+   "table",
+   "tip"
+  ],
+  "example": "L'addition, s'il vous plaît.",
+  "example_en": "The bill, please.",
+  "note": "≈ la cuenta. In French 'addition' is also the maths word 'addition'."
+ },
+ {
+  "id": 21348,
+  "book": "A1 · Café & restaurant",
+  "term": "l'eau",
+  "pos": "noun",
+  "en": "water",
+  "distractors": [
+   "milk",
+   "juice",
+   "wine"
+  ],
+  "example": "Une bouteille d'eau, s'il vous plaît.",
+  "example_en": "A bottle of water, please.",
+  "note": "≈ agua. Feminine: l'eau."
+ },
+ {
+  "id": 21349,
+  "book": "A1 · Café & restaurant",
+  "term": "le pain",
+  "pos": "noun",
+  "en": "bread",
+  "distractors": [
+   "cake",
+   "cheese",
+   "butter"
+  ],
+  "example": "Je prends du pain avec le fromage.",
+  "example_en": "I have bread with the cheese.",
+  "note": "≈ pan."
+ },
+ {
+  "id": 21350,
+  "book": "A1 · Café & restaurant",
+  "term": "la baguette",
+  "pos": "noun",
+  "en": "baguette (long loaf)",
+  "distractors": [
+   "croissant",
+   "cake",
+   "sandwich"
+  ],
+  "example": "Une baguette, s'il vous plaît.",
+  "example_en": "A baguette, please.",
+  "note": "Same word as 'baguette' in Spanish, for the French loaf."
+ },
+ {
+  "id": 21351,
+  "book": "A1 · Café & restaurant",
+  "term": "la boulangerie",
+  "pos": "noun",
+  "en": "bakery",
+  "distractors": [
+   "butcher's",
+   "bookshop",
+   "pharmacy"
+  ],
+  "example": "La boulangerie est ouverte le dimanche matin.",
+  "example_en": "The bakery is open on Sunday mornings.",
+  "note": "≈ panadería. Related: boulanger (baker)."
+ },
+ {
+  "id": 21352,
+  "book": "A1 · Café & restaurant",
+  "term": "le croissant",
+  "pos": "noun",
+  "en": "croissant",
+  "distractors": [
+   "baguette",
+   "cake",
+   "sandwich"
+  ],
+  "example": "Un croissant et un café, s'il vous plaît.",
+  "example_en": "A croissant and a coffee, please.",
+  "note": "Same word in Spanish: croissant (also 'cuernito')."
+ },
+ {
+  "id": 21353,
+  "book": "A1 · Café & restaurant",
+  "term": "le fromage",
+  "pos": "noun",
+  "en": "cheese",
+  "distractors": [
+   "butter",
+   "bread",
+   "milk"
+  ],
+  "example": "Le fromage français est très bon.",
+  "example_en": "French cheese is very good.",
+  "note": "≈ queso. No cognate."
+ },
+ {
+  "id": 21354,
+  "book": "A1 · Café & restaurant",
+  "term": "le vin",
+  "pos": "noun",
+  "en": "wine",
+  "distractors": [
+   "water",
+   "beer",
+   "milk"
+  ],
+  "example": "Un verre de vin rouge, s'il vous plaît.",
+  "example_en": "A glass of red wine, please.",
+  "note": "≈ vino."
+ },
+ {
+  "id": 21355,
+  "book": "A1 · Café & restaurant",
+  "term": "le café",
+  "pos": "noun",
+  "en": "coffee / café",
+  "distractors": [
+   "tea",
+   "milk",
+   "beer"
+  ],
+  "example": "Un café, s'il vous plaît.",
+  "example_en": "A coffee, please.",
+  "note": "≈ café. Un café = an espresso; un café crème = coffee with milk."
+ },
+ {
+  "id": 21356,
+  "book": "A1 · Café & restaurant",
+  "term": "le thé",
+  "pos": "noun",
+  "en": "tea",
+  "distractors": [
+   "coffee",
+   "milk",
+   "juice"
+  ],
+  "example": "Je prends un thé au citron.",
+  "example_en": "I have a tea with lemon.",
+  "note": "≈ té. Accent on thé."
+ },
+ {
+  "id": 21357,
+  "book": "A1 · Café & restaurant",
+  "term": "le lait",
+  "pos": "noun",
+  "en": "milk",
+  "distractors": [
+   "water",
+   "juice",
+   "tea"
+  ],
+  "example": "Un café avec du lait, s'il vous plaît.",
+  "example_en": "A coffee with milk, please.",
+  "note": "≈ leche. No cognate (Latin 'lac')."
+ },
+ {
+  "id": 21358,
+  "book": "A1 · Café & restaurant",
+  "term": "le jus",
+  "pos": "noun",
+  "en": "juice",
+  "distractors": [
+   "water",
+   "wine",
+   "milk"
+  ],
+  "example": "Un jus d'orange, s'il vous plaît.",
+  "example_en": "An orange juice, please.",
+  "note": "≈ jugo / zumo."
+ },
+ {
+  "id": 21359,
+  "book": "A1 · Café & restaurant",
+  "term": "les pâtes",
+  "pos": "noun",
+  "en": "pasta",
+  "distractors": [
+   "rice",
+   "bread",
+   "potatoes"
+  ],
+  "example": "Je mange des pâtes avec du fromage.",
+  "example_en": "I eat pasta with cheese.",
+  "note": "Always plural in French: les pâtes. Not 'pasta'. ≈ pasta."
+ },
+ {
+  "id": 21360,
+  "book": "A1 · Café & restaurant",
+  "term": "le riz",
+  "pos": "noun",
+  "en": "rice",
+  "distractors": [
+   "pasta",
+   "bread",
+   "potatoes"
+  ],
+  "example": "Je prends du riz avec le poisson.",
+  "example_en": "I have rice with the fish.",
+  "note": "≈ arroz."
+ },
+ {
+  "id": 21361,
+  "book": "A1 · Café & restaurant",
+  "term": "la salade",
+  "pos": "noun",
+  "en": "salad / lettuce",
+  "distractors": [
+   "soup",
+   "meat",
+   "fruit"
+  ],
+  "example": "Une salade verte, s'il vous plaît.",
+  "example_en": "A green salad, please.",
+  "note": "≈ ensalada."
+ },
+ {
+  "id": 21362,
+  "book": "A1 · Café & restaurant",
+  "term": "la viande",
+  "pos": "noun",
+  "en": "meat",
+  "distractors": [
+   "fish",
+   "bread",
+   "cheese"
+  ],
+  "example": "Je ne mange pas de viande le vendredi.",
+  "example_en": "I do not eat meat on Fridays.",
+  "note": "No cognate; ≈ carne. Not to be confused with 'vianda' (food, meal, in Spanish)."
+ },
+ {
+  "id": 21363,
+  "book": "A1 · Café & restaurant",
+  "term": "le poisson",
+  "pos": "noun",
+  "en": "fish (as food or animal)",
+  "distractors": [
+   "meat",
+   "chicken",
+   "bread"
+  ],
+  "example": "Je prends le poisson avec du riz.",
+  "example_en": "I have the fish with rice.",
+  "note": "≈ pescado / pez. Do not confuse with 'poison' (veneno)."
+ },
+ {
+  "id": 21364,
+  "book": "A1 · Café & restaurant",
+  "term": "le fruit",
+  "pos": "noun",
+  "en": "fruit",
+  "distractors": [
+   "vegetable",
+   "cake",
+   "juice"
+  ],
+  "example": "Je mange un fruit après le déjeuner.",
+  "example_en": "I eat a piece of fruit after lunch.",
+  "note": "≈ fruto / fruta."
+ },
+ {
+  "id": 21365,
+  "book": "A1 · Café & restaurant",
+  "term": "le dessert",
+  "pos": "noun",
+  "en": "dessert",
+  "distractors": [
+   "starter",
+   "main course",
+   "drink"
+  ],
+  "example": "Je prends un dessert au chocolat.",
+  "example_en": "I have a chocolate dessert.",
+  "note": "≈ postre. Not 'desierto' (that is désert, with one s)."
+ },
+ {
+  "id": 21366,
+  "book": "A1 · Café & restaurant",
+  "term": "le sucre",
+  "pos": "noun",
+  "en": "sugar",
+  "distractors": [
+   "salt",
+   "honey",
+   "milk"
+  ],
+  "example": "Un café sans sucre, s'il vous plaît.",
+  "example_en": "A coffee without sugar, please.",
+  "note": "Not like azúcar (Arabic origin); the French word is closer to Spanish 'sacarosa'."
+ },
+ {
+  "id": 21367,
+  "book": "A1 · Café & restaurant",
+  "term": "la glace",
+  "pos": "noun",
+  "en": "ice cream (also ice / mirror)",
+  "distractors": [
+   "cake",
+   "cheese",
+   "milk"
+  ],
+  "example": "Une glace au chocolat, s'il vous plaît.",
+  "example_en": "A chocolate ice cream, please.",
+  "note": "≈ hielo / helado: one French word can be both."
+ },
+ {
+  "id": 21368,
+  "book": "A1 · Café & restaurant",
+  "term": "le gâteau",
+  "pos": "noun",
+  "en": "cake",
+  "distractors": [
+   "bread",
+   "cheese",
+   "fruit"
+  ],
+  "example": "Le gâteau est très bon.",
+  "example_en": "The cake is very good.",
+  "note": "No cognate; ≈ pastel / tarta. Gâteaux = plural."
+ },
+ {
+  "id": 21369,
+  "book": "A1 · Café & restaurant",
+  "term": "le prix",
+  "pos": "noun",
+  "en": "price",
+  "distractors": [
+   "bill",
+   "ticket",
+   "medal"
+  ],
+  "example": "Quel est le prix du billet ?",
+  "example_en": "What is the price of the ticket?",
+  "note": "≈ precio. Also 'prize'. The x is silent."
+ },
+ {
+  "id": 21370,
+  "book": "A1 · Café & restaurant",
+  "term": "cher",
+  "pos": "adjective",
+  "en": "expensive / dear",
+  "distractors": [
+   "cheap",
+   "free",
+   "small"
+  ],
+  "example": "Ce restaurant est très cher.",
+  "example_en": "This restaurant is very expensive.",
+  "note": "≈ caro, which also covers both: cher ami = querido amigo. Fem: chère."
+ },
+ {
+  "id": 21371,
+  "book": "A1 · Café & restaurant",
+  "term": "la monnaie",
+  "pos": "noun",
+  "en": "change (coins)",
+  "distractors": [
+   "money",
+   "bill",
+   "price"
+  ],
+  "example": "Vous avez de la monnaie ?",
+  "example_en": "Do you have change?",
+  "note": "≈ moneda (coin). 'De la monnaie' = small change."
+ }
+]
