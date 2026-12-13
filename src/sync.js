@@ -163,20 +163,41 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     });
   }
 
-  async function requestCode(email) {
-    let r; try { r = await http('/auth/v1/otp', { method: 'POST', body: { email: String(email).trim(), create_user: true } }); } catch { throw new Error('No connection'); }
-    if (!r.ok) throw new Error((r.json && (r.json.msg || r.json.error_description || r.json.message)) || 'Could not send the code (' + r.status + ')');
+  // Email + password against GoTrue. The password is only ever sent in the request body: never stored, logged or kept in state.
+  function authError(r) {
+    const j = r.json || {}, code = String(j.error_code || j.code || ''), msg = String(j.msg || j.error_description || j.message || '');
+    if (code === 'invalid_credentials' || /invalid login credentials/i.test(msg)) return 'Wrong email or password.';
+    if (code === 'user_already_exists' || code === 'email_exists' || /already registered/i.test(msg)) return 'That email already has an account. Tap Sign in instead.';
+    if (code === 'weak_password' || /password/i.test(msg) && /(least|short|weak|characters)/i.test(msg)) return 'That password is too weak. Use at least 8 characters.';
+    if (code === 'signup_disabled' || /signups? (not allowed|(are )?disabled)/i.test(msg)) return 'New accounts are turned off for this project. Sign in with your existing account.';
+    if (code === 'email_not_confirmed' || /not confirmed/i.test(msg)) return 'Confirm your email first (check your inbox), then sign in.';
+    if (code === 'validation_failed' || /valid email|invalid format/i.test(msg)) return 'That does not look like a valid email address.';
+    if (r.status === 429 || /rate limit/i.test(code + msg)) return 'Too many attempts. Wait a few minutes and try again.';
+    return msg || 'Could not sign in (' + r.status + ').';
   }
-  async function verifyCode(email, code) {
-    let r; try { r = await http('/auth/v1/verify', { method: 'POST', body: { type: 'email', email: String(email).trim(), token: String(code).replace(/\s/g, '') } }); } catch { throw new Error('No connection'); }
-    if (!r.ok || !r.json || !r.json.access_token) throw new Error('That code did not work. It may have expired; request a new one.');
-    saveAuth({ ...tokens(r.json), email: String(email).trim() }); set('idle');
-    sync();
+  async function credentials(path, email, password) {
+    email = String(email).trim(); password = String(password);
+    if (!email || !password) throw new Error('Enter your email and password.');
+    let r; try { r = await http(path, { method: 'POST', body: { email, password } }); } catch { throw new Error('No connection'); }
+    if (!r.ok) throw new Error(authError(r));
+    return { r, email };
+  }
+  function open(j, email) { saveAuth({ ...tokens(j), email }); set('idle'); sync(); }
+  async function signIn(email, password) {
+    const { r, email: e } = await credentials('/auth/v1/token?grant_type=password', email, password);
+    if (!r.json || !r.json.access_token || !r.json.refresh_token) throw new Error('Unexpected reply from the server.');
+    open(r.json, e);
+  }
+  // Resolves { signedIn: true } when the project logs new users in at once, or { signedIn: false, confirm: true } when it wants the email confirmed first.
+  async function signUp(email, password) {
+    const { r, email: e } = await credentials('/auth/v1/signup', email, password);
+    if (r.json && r.json.access_token && r.json.refresh_token) { open(r.json, e); return { signedIn: true }; }
+    return { signedIn: false, confirm: true, message: 'Check your email to confirm, then sign in.' };
   }
   async function signOut() {
     const token = auth && auth.access_token; clearTimer(timer); timer = null; saveAuth(null); set('idle');   // local data and the outbox stay
     if (token) try { await http('/auth/v1/logout', { method: 'POST', token }); } catch { /* best effort */ }
   }
 
-  return { enabled: true, status, sync, schedule, replaceRemote, requestCode, verifyCode, signOut, start: () => { sync(); } };
+  return { enabled: true, status, sync, schedule, replaceRemote, signIn, signUp, signOut, start: () => { sync(); } };
 }

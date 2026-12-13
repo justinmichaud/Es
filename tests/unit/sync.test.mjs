@@ -4,7 +4,7 @@ import { createStore, VERSION, FORMAT } from '../../src/store.js';
 import { createSync } from '../../src/sync.js';
 import { RIGHT, WRONG, MISSPELLED } from '../../src/history.js';
 import { createRequire } from 'node:module';
-const { createFake, CODE } = createRequire(import.meta.url)('../helpers/fake-supabase.cjs');
+const { createFake, PASSWORD } = createRequire(import.meta.url)('../helpers/fake-supabase.cjs');
 
 const T0 = 1_700_000_000_000;
 const mem = (init = {}) => { const m = { ...init }; return { m, getItem: k => m[k] ?? null, setItem: (k, v) => { m[k] = v; }, removeItem: k => { delete m[k]; } }; };
@@ -18,7 +18,7 @@ function setup() {
     const sync = createSync({ store, storage, config: cfg, fetch: server.fetch, now: clock.now, setTimer: (fn, ms) => timers.push({ fn, ms }) && timers.length, clearTimer() {}, onMerge: () => merges.push(1), ...over });
     return { store, storage, sync, timers, merges, key, reopen: () => device(key, storage) };
   };
-  const login = async (d, email = 'a@example.com') => { await d.sync.requestCode(email); await d.sync.verifyCode(email, CODE); await d.sync.sync(); };
+  const login = async (d, email = 'a@example.com') => { await (server.users.has(email) ? d.sync.signIn(email, PASSWORD) : d.sync.signUp(email, PASSWORD)); await d.sync.sync(); };
   return { clock, server, device, login };
 }
 const keys = d => d.store.data.attempts.map(a => a.join(',')).sort();
@@ -39,22 +39,50 @@ test('a locked store (data from a newer app version) is never synced', async () 
   assert.equal(createSync({ store, storage: st, config: { url: server.url, anonKey: server.anonKey }, fetch: server.fetch }).enabled, false);
 });
 
-test('email code sign-in: wrong code rejected, right code stores tokens beside (not inside) the progress document', async () => {
+test('sign-up with confirmation off logs in at once; tokens are stored beside (not inside) the progress document, the password nowhere', async () => {
   const { server, device } = setup(); const d = device();
   assert.equal(d.sync.status().signedIn, false); assert.equal(await d.sync.sync(), false); assert.equal(server.calls.length, 0, 'signed out: no network');
-  await d.sync.requestCode('a@example.com'); assert.deepEqual(server.otpRequests, ['a@example.com']);
-  await assert.rejects(d.sync.verifyCode('a@example.com', '000000'), /did not work/);
-  await d.sync.verifyCode('a@example.com', ' 123 456 ');
+  assert.deepEqual(await d.sync.signUp(' a@example.com ', PASSWORD), { signedIn: true });
   const s = d.sync.status(); assert.equal(s.signedIn, true); assert.equal(s.email, 'a@example.com');
   assert.match(d.storage.m['pasado.v1.auth'], /refresh_token/); assert.doesNotMatch(d.storage.m['pasado.v1'] || '', /refresh_token|access_token/);
+  assert.doesNotMatch(JSON.stringify(d.storage.m), new RegExp(PASSWORD), 'password is never persisted');
   assert.equal(d.reopen().sync.status().signedIn, true, 'session survives a restart');
   assert.doesNotMatch(JSON.stringify(d.store.exportBackup()), /token/);
   await d.sync.signOut(); assert.equal(d.sync.status().signedIn, false); assert.equal(d.storage.m['pasado.v1.auth'], undefined);
+  await d.sync.signIn('a@example.com', PASSWORD); assert.equal(d.sync.status().signedIn, true, 'password grant works after sign-out');
+  assert.equal(server.calls.filter(c => c.path === '/auth/v1/token' && c.search === '?grant_type=password').length, 1);
 });
 
-test('code request/verify failures are reported; offline says so', async () => {
-  const { server, device } = setup(); const d = device(); server.offline = true;
-  await assert.rejects(d.sync.requestCode('a@example.com'), /No connection/); await assert.rejects(d.sync.verifyCode('a@example.com', '1'), /No connection/);
+test('sign-up with confirmation on returns a user only: asks to confirm, then sign-in works only after confirming', async () => {
+  const { server, device } = setup(); server.autoconfirm = false; const d = device();
+  const r = await d.sync.signUp('c@example.com', PASSWORD);
+  assert.deepEqual([r.signedIn, r.confirm, r.message], [false, true, 'Check your email to confirm, then sign in.']);
+  assert.equal(d.sync.status().signedIn, false); assert.equal(d.storage.m['pasado.v1.auth'], undefined);
+  await assert.rejects(d.sync.signIn('c@example.com', PASSWORD), /Confirm your email/);
+  server.confirm('c@example.com'); await d.sync.signIn('c@example.com', PASSWORD); assert.equal(d.sync.status().signedIn, true);
+});
+
+test('auth errors are readable: wrong password, duplicate email, weak password, signups disabled, bad input, offline', async () => {
+  const { server, device } = setup(); const d = device();
+  await d.sync.signUp('a@example.com', PASSWORD); await d.sync.signOut();
+  await assert.rejects(d.sync.signIn('a@example.com', 'nope nope'), /Wrong email or password/);
+  await assert.rejects(d.sync.signIn('nobody@example.com', PASSWORD), /Wrong email or password/);
+  await assert.rejects(d.sync.signUp('a@example.com', PASSWORD), /already has an account/);
+  await assert.rejects(d.sync.signUp('w@example.com', 'short'), /too weak/);
+  await assert.rejects(d.sync.signUp('not-an-email', PASSWORD), /valid email/);
+  await assert.rejects(d.sync.signIn('', ''), /Enter your email and password/);
+  server.signupsEnabled = false; await assert.rejects(d.sync.signUp('n@example.com', PASSWORD), /turned off/);
+  assert.equal(d.sync.status().signedIn, false);
+  server.offline = true;
+  await assert.rejects(d.sync.signIn('a@example.com', PASSWORD), /No connection/); await assert.rejects(d.sync.signUp('a@example.com', PASSWORD), /No connection/);
+});
+
+test('auth requests send the publishable key only as apikey (no Authorization), and the password only in the body', async () => {
+  const seen = []; const { server, device } = setup();
+  const d = device('pasado.v1', mem(), { fetch: (u, init) => { seen.push([u, init]); return server.fetch(u, init); } });
+  await d.sync.signUp('h@example.com', PASSWORD); await d.sync.signOut(); await d.sync.signIn('h@example.com', PASSWORD);
+  const auth = seen.filter(([u]) => /signup|grant_type=password/.test(u)); assert.equal(auth.length, 2);
+  for (const [u, init] of auth) { assert.equal(init.headers.apikey, server.anonKey); assert.equal(init.headers.Authorization, undefined); assert.doesNotMatch(u, new RegExp(PASSWORD)); }
 });
 
 test('first sync pushes everything already on the device (v2 document, no outbox) and the selected challenge', async () => {

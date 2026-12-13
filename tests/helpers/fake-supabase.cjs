@@ -1,12 +1,12 @@
-// An in-memory fake of the parts of Supabase that Pasado uses: GoTrue (email OTP, verify, refresh, logout) and PostgREST
+// An in-memory fake of the parts of Supabase that Pasado uses: GoTrue (email+password sign-in, signup with email confirmation on or off, refresh, logout) and PostgREST
 // (select with filters/order/paging, upsert on conflict) with Row Level Security and the the sync migration trigger rules emulated.
 // Used by the unit tests as a fetch function and by the e2e tests through Playwright route interception.
-const CODE = '123456';
+const MIN_PASSWORD = 8;
 const iso = n => new Date(n).toISOString();
 const json = (status, body, extra = {}) => ({ status, headers: { 'content-type': 'application/json', 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*', ...extra }, body: body === undefined ? '' : JSON.stringify(body) });
 
 function createFake({ url = 'https://fake.supabase.test', anonKey = 'anon-key-fake', expiresIn = 3600, now = Date.now } = {}) {
-  const f = { url, anonKey, expiresIn, offline: false, calls: [], codes: new Map(), users: new Map(), sessions: new Map(), refresh: new Map(), attempts: [], settings: [], otpRequests: [], clockSkew: 0 };
+  const f = { url, anonKey, expiresIn, offline: false, calls: [], users: new Map(), autoconfirm: true, signupsEnabled: true, minPassword: MIN_PASSWORD, bodies: [], sessions: new Map(), refresh: new Map(), attempts: [], settings: [], clockSkew: 0 };
   let n = 0, tick = 0, uid = 0;
   const serverNow = () => now() + f.clockSkew + (tick++) / 1000;       // strictly increasing synced_at, like clock_timestamp()
   const issue = user => {
@@ -14,6 +14,7 @@ function createFake({ url = 'https://fake.supabase.test', anonKey = 'anon-key-fa
     f.sessions.set(access, { user, exp: now() + f.expiresIn * 1000 }); f.refresh.set(refresh, user);
     return { access_token: access, refresh_token: refresh, expires_in: f.expiresIn, token_type: 'bearer', user: { id: user.id, email: user.email } };
   };
+  f.confirm = email => { f.users.get(email).confirmed = true; };
   f.expireAccessTokens = () => { for (const s of f.sessions.values()) s.exp = 0; };
   f.revokeRefreshTokens = () => f.refresh.clear();
   f.rows = (app, userId) => f.attempts.filter(r => r.app === app && (!userId || r.user_id === userId));
@@ -33,12 +34,21 @@ function createFake({ url = 'https://fake.supabase.test', anonKey = 'anon-key-fa
     if (method === 'OPTIONS') return json(204);
     if (h.apikey !== f.anonKey) return json(401, { message: 'No API key found in request' });
     const data = body ? JSON.parse(body) : undefined;
-    if (p === '/auth/v1/otp') {
-      f.otpRequests.push(data.email); f.codes.set(data.email, CODE); return json(200, {});
+    if (p === '/auth/v1/signup') {
+      f.bodies.push(data);
+      if (!f.signupsEnabled) return json(422, { code: 422, error_code: 'signup_disabled', msg: 'Signups not allowed for this instance' });
+      if (!data.email || !/^[^@\s]+@[^@\s]+$/.test(data.email)) return json(400, { code: 400, error_code: 'validation_failed', msg: 'Unable to validate email address: invalid format' });
+      if (String(data.password || '').length < f.minPassword) return json(422, { code: 422, error_code: 'weak_password', msg: `Password should be at least ${f.minPassword} characters.` });
+      if (f.users.has(data.email) && f.autoconfirm) return json(422, { code: 422, error_code: 'user_already_exists', msg: 'User already registered' });
+      let user = f.users.get(data.email);
+      if (!user) f.users.set(data.email, user = { id: `00000000-0000-4000-8000-${String(++uid).padStart(12, '0')}`, email: data.email, password: data.password, confirmed: f.autoconfirm });
+      return json(200, f.autoconfirm ? issue(user) : { id: user.id, email: user.email, confirmation_sent_at: iso(now()) });   // confirm on: a user, no session
     }
-    if (p === '/auth/v1/verify') {
-      if (f.codes.get(data.email) !== data.token || data.type !== 'email') return json(403, { error_code: 'otp_expired', msg: 'Token has expired or is invalid' });
-      let user = f.users.get(data.email); if (!user) f.users.set(data.email, user = { id: `00000000-0000-4000-8000-${String(++uid).padStart(12, '0')}`, email: data.email });
+    if (p === '/auth/v1/token' && U.searchParams.get('grant_type') === 'password') {
+      f.bodies.push(data);
+      const user = f.users.get(data.email);
+      if (!user || user.password !== data.password) return json(400, { code: 400, error_code: 'invalid_credentials', msg: 'Invalid login credentials' });
+      if (!user.confirmed) return json(400, { code: 400, error_code: 'email_not_confirmed', msg: 'Email not confirmed' });
       return json(200, issue(user));
     }
     if (p === '/auth/v1/token') {
@@ -99,4 +109,4 @@ function createFake({ url = 'https://fake.supabase.test', anonKey = 'anon-key-fa
   };
   return f;
 }
-module.exports = { createFake, CODE };
+module.exports = { createFake, PASSWORD: 'correct horse' };
