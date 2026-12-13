@@ -7,13 +7,13 @@
   "english": "I would like a coffee, please.",
   "options": [
    {
-    "term": "sais",
-    "en": "(I) know",
+    "term": "mange",
+    "en": "(I) eat",
     "correct": false
    },
    {
-    "term": "vais",
-    "en": "(I) go",
+    "term": "lis",
+    "en": "(I) read",
     "correct": false
    },
    {
@@ -27,7 +27,7 @@
     "correct": true
    }
   ],
-  "explanation": "'Je voudrais' is the polite way to order (≈ quisiera). The other verbs cannot take 'un café' as an object here."
+  "explanation": "'Je voudrais' is the polite way to order (≈ quisiera). The other verbs do not make sense with 'un café' here."
  },
  {
   "id": 22002,
@@ -67,8 +67,8 @@
   "english": "A glass of red wine, please.",
   "options": [
    {
-    "term": "chaise",
-    "en": "chair",
+    "term": "sac",
+    "en": "bag",
     "correct": false
    },
    {
@@ -77,13 +77,13 @@
     "correct": true
    },
    {
-    "term": "pomme",
-    "en": "apple",
+    "term": "pont",
+    "en": "bridge",
     "correct": false
    },
    {
-    "term": "tasse",
-    "en": "cup",
+    "term": "livre",
+    "en": "book",
     "correct": false
    }
   ],
@@ -467,8 +467,8 @@
     "correct": false
    },
    {
-    "term": "froid",
-    "en": "cold",
+    "term": "gratuit",
+    "en": "free",
     "correct": false
    },
    {
@@ -552,8 +552,8 @@
     "correct": false
    },
    {
-    "term": "pluie",
-    "en": "rain",
+    "term": "soleil",
+    "en": "sun",
     "correct": false
    },
    {
@@ -922,12 +922,12 @@
     "correct": false
    },
    {
-    "term": "froid",
-    "en": "cold",
+    "term": "gratuit",
+    "en": "free",
     "correct": false
    }
   ],
-  "explanation": "A hot drink you cannot drink yet. (Cold coffee can be drunk.)"
+  "explanation": "A hot drink you cannot drink yet: 'très chaud'."
  },
  {
   "id": 22032,
@@ -942,8 +942,8 @@
     "correct": false
    },
    {
-    "term": "course",
-    "en": "race",
+    "term": "fenêtre",
+    "en": "window",
     "correct": false
    },
    {
@@ -987,7 +987,7 @@
     "correct": true
    }
   ],
-  "explanation": "In a restaurant 'la carte' is the menu (carta). Not a hotel menu: 'le menu' is the set meal."
+  "explanation": "In a restaurant 'la carte' is the menu (carta). 'Le menu' is the fixed-price meal."
  },
  {
   "id": 22034,

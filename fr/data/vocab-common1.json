@@ -353,10 +353,10 @@
   "distractors": [
    "to be able to",
    "to know",
-   "to like"
+   "to give"
   ],
-  "example": "Je veux une chambre double.",
-  "example_en": "I want a double room.",
+  "example": "Vous voulez un café ?",
+  "example_en": "Do you want a coffee?",
   "note": "≈ querer, but 'querer' as love is 'aimer' in French. 'Je voudrais' = quisiera."
  },
  {
@@ -368,7 +368,7 @@
   "distractors": [
    "to see",
    "to taste",
-   "to be able to"
+   "to take"
   ],
   "example": "Je ne sais pas où est la gare.",
   "example_en": "I do not know where the station is.",
@@ -413,7 +413,7 @@
   "distractors": [
    "to go",
    "to leave",
-   "to arrive"
+   "to stay"
   ],
   "example": "Tu viens au dîner ce soir ?",
   "example_en": "Are you coming to dinner tonight?",
@@ -428,7 +428,7 @@
   "distractors": [
    "to do",
    "to see",
-   "to speak"
+   "to eat"
   ],
   "example": "Je dis bonjour au serveur.",
   "example_en": "I say hello to the waiter.",
@@ -442,7 +442,7 @@
   "en": "to put / to put on",
   "distractors": [
    "to take",
-   "to wear out",
+   "to see",
    "to give"
   ],
   "example": "Je mets mon pull : il fait froid.",
@@ -471,7 +471,7 @@
   "pos": "verb",
   "en": "to speak / to talk",
   "distractors": [
-   "to say",
+   "to eat",
    "to listen",
    "to ask"
   ],
@@ -820,8 +820,8 @@
    "when",
    "who"
   ],
-  "example": "Comment vous vous appelez ?",
-  "example_en": "What is your name?",
+  "example": "Comment allez-vous ?",
+  "example_en": "How are you?",
   "note": "≈ cómo. 'Comment ça va ?' = ¿qué tal?"
  },
  {
@@ -861,7 +861,7 @@
   "pos": "question word",
   "en": "how much / how many",
   "distractors": [
-   "how long",
+   "what",
    "how",
    "when"
   ],
@@ -907,7 +907,7 @@
   "en": "no",
   "distractors": [
    "yes",
-   "not",
+   "maybe",
    "never"
   ],
   "example": "Non, merci.",
@@ -936,7 +936,7 @@
   "pos": "adverb",
   "en": "very",
   "distractors": [
-   "a lot",
+   "little",
    "too",
    "more"
   ],
@@ -951,7 +951,7 @@
   "pos": "adverb",
   "en": "a lot",
   "distractors": [
-   "very",
+   "never",
    "little",
    "too"
   ],
@@ -1013,7 +1013,7 @@
   "distractors": [
    "more",
    "very",
-   "much"
+   "never"
   ],
   "example": "Il y a moins de monde le matin.",
   "example_en": "There are fewer people in the morning.",
@@ -1212,7 +1212,7 @@
   ],
   "example": "Une chambre pour deux personnes.",
   "example_en": "A room for two people.",
-  "note": "≈ dos. Careful: in Spanish 'dos' means two; in French 'dos' means back."
+  "note": "≈ dos. Careful: French 'dos' (back) looks like Spanish 'dos' (two); two = deux."
  },
  {
   "id": 21082,

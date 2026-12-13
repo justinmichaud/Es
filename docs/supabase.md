@@ -7,7 +7,7 @@ Pasado works fully offline from `localStorage`. If you configure Supabase, your 
 ## Setup (about 10 minutes)
 
 1. **Create a project** at supabase.com (free tier is fine). Note the region and keep the database password somewhere safe (the app never needs it).
-2. **Run the schema.** Dashboard, SQL Editor, New query, paste all of `supabase/schema.sql`, Run. It is safe to re-run. Check Table Editor: `attempts` and `settings` should both show "RLS enabled".
+2. **Run the schema.** Dashboard, SQL Editor, New query, paste all of `supabase/migrations/20261213000000_pasado_sync.sql`, Run. It is safe to re-run. Check Table Editor: `attempts` and `settings` should both show "RLS enabled".
 3. **Enable email one-time codes.** Authentication, Providers, Email: enabled; "Confirm email" on is fine. Then Authentication, Email Templates, **Magic Link** template: make sure the body contains the code, e.g. `<p>Your Pasado code: <b>{{ .Token }}</b></p>` (the app asks for the 6-digit code so that login never leaves the home-screen app; a link would open Safari instead). Also check the "Magic Link" template is the one used for existing users and the "Confirm signup" template includes `{{ .Token }}` too, since a first-time email gets that template.
 4. **URL settings.** Authentication, URL Configuration: set *Site URL* to where you host the app (e.g. `https://you.github.io/Es/`). No redirect URLs are needed for the code flow. The built-in email sender is rate limited (a few emails per hour); for heavier use add your own SMTP under Project Settings, Authentication.
 5. **Copy the project URL and anon key.** Project Settings, API: *Project URL* (`https://xxxx.supabase.co`) and the **anon / public** key (never the `service_role` key).
@@ -54,3 +54,6 @@ Anon key: Project Settings, API, JWT settings, regenerate/rotate the JWT secret 
 ## If something fails
 
 The sync status in the progress sheet says "Offline", "Sync problem" or "Signed out". A "Sync problem" with a working internet connection usually means the schema was not applied (404 on `/rest/v1/attempts`), RLS blocked a write (check you used the anon key and ran the whole file), or the project is paused. The browser dev tools Network tab shows the exact Supabase response.
+
+## GitHub integration (optional)
+`supabase/config.toml` and `supabase/migrations/` follow the layout the Supabase CLI and the Supabase GitHub integration expect. In the dashboard (Project Settings > Integrations > GitHub) connect this repo, set the Supabase directory to `supabase`, and the production branch to the repo's default branch; pushes then apply new migration files. The migration is idempotent, so running it by hand in the SQL editor first is fine. Never edit a migration that has been applied: add a new file.

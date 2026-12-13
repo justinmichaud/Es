@@ -2,9 +2,9 @@
  {
   "id": 20601,
   "source": "Introductions",
-  "text": "Cette année, le dimanche, je ___ au parc avec mes amis.",
+  "text": "En ce moment, tous les dimanches, je ___ au parc avec mes amis.",
   "infinitive": "marcher",
-  "english": "This year, on Sundays, I walk in the park with my friends.",
+  "english": "These days, every Sunday I walk in the park with my friends.",
   "answers": [
    {
     "form": "marche",
@@ -25,12 +25,12 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "'Cette année' + a habit → présent: je marche."
+  "explanation": "'En ce moment' + a habit → présent: je marche."
  },
  {
   "id": 20602,
   "source": "Directions",
-  "text": "Regardez ! Maintenant, vous ___ la tour Eiffel.",
+  "text": "Regardez ! En ce moment, vous ___ la tour Eiffel.",
   "infinitive": "voir",
   "english": "Look! Now you can see the Eiffel Tower.",
   "answers": [
@@ -53,14 +53,14 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "'Maintenant' → présent: vous voyez = ven."
+  "explanation": "'En ce moment' → présent: vous voyez = ven."
  },
  {
   "id": 20603,
   "source": "Pasta dinner",
-  "text": "Maintenant, j'___ très faim !",
+  "text": "En ce moment, j'___ très faim !",
   "infinitive": "avoir",
-  "english": "Now I am very hungry!",
+  "english": "Right now I am very hungry!",
   "answers": [
    {
     "form": "ai",
@@ -81,12 +81,12 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "avoir faim → j'ai faim. 'Maintenant' → présent."
+  "explanation": "avoir faim → j'ai faim. 'En ce moment' → présent."
  },
  {
   "id": 20604,
   "source": "Café",
-  "text": "Maintenant, elle ___ du café avec du lait.",
+  "text": "En ce moment, elle ___ du café avec du lait.",
   "infinitive": "boire",
   "english": "Now she is drinking coffee with milk.",
   "answers": [
@@ -170,9 +170,9 @@
  {
   "id": 20607,
   "source": "Pasta dinner",
-  "text": "Maintenant, tu ___ quoi ? Je ne comprends pas.",
+  "text": "En ce moment, tu ___ quoi ? Je ne comprends pas.",
   "infinitive": "dire",
-  "english": "Now what are you saying? I do not understand.",
+  "english": "What are you saying right now? I do not understand.",
   "answers": [
    {
     "form": "dis",
@@ -193,7 +193,7 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "tu dis. 'Maintenant' → présent."
+  "explanation": "tu dis. 'En ce moment' → présent."
  },
  {
   "id": 20608,
@@ -507,29 +507,29 @@
   "id": 20619,
   "source": "Tourism",
   "text": "Hier, vous ___ une photo de la tour Eiffel ?",
-  "infinitive": "faire",
+  "infinitive": "prendre",
   "english": "Yesterday did you take a photo of the Eiffel Tower?",
   "answers": [
    {
-    "form": "avez fait",
+    "form": "avez pris",
     "tense": "passé composé"
    }
   ],
   "distractors": [
    {
-    "form": "faites",
+    "form": "prenez",
     "tense": "présent"
    },
    {
-    "form": "faisiez",
+    "form": "preniez",
     "tense": "imparfait"
    },
    {
-    "form": "allez faire",
+    "form": "allez prendre",
     "tense": "futur proche"
    }
   ],
-  "explanation": "vous avez fait. faire une photo = sacar una foto."
+  "explanation": "vous avez pris. prendre une photo = sacar/hacer una foto."
  },
  {
   "id": 20620,
@@ -669,7 +669,7 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "tu as pris. 'Hier matin' in the afternoon is already past."
+  "explanation": "'Hier matin' → passé composé: tu as pris."
  },
  {
   "id": 20625,
@@ -1478,9 +1478,9 @@
  {
   "id": 20652,
   "source": "Restaurant",
-  "text": "Maintenant, nous ___ la carte.",
+  "text": "En ce moment, nous ___ la carte.",
   "infinitive": "regarder",
-  "english": "Now we are looking at the menu.",
+  "english": "At the moment we are looking at the menu.",
   "answers": [
    {
     "form": "regardons",
@@ -1501,7 +1501,7 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "'Maintenant' → présent."
+  "explanation": "'En ce moment' → présent."
  },
  {
   "id": 20653,
@@ -1534,9 +1534,9 @@
  {
   "id": 20654,
   "source": "Café",
-  "text": "Maintenant, tu ___ ton café ?",
+  "text": "En ce moment, tu ___ ton café ?",
   "infinitive": "boire",
-  "english": "Now are you drinking your coffee?",
+  "english": "Are you drinking your coffee right now?",
   "answers": [
    {
     "form": "bois",
@@ -1590,9 +1590,9 @@
  {
   "id": 20656,
   "source": "Bakery",
-  "text": "Maintenant, la boulangerie ___.",
+  "text": "En ce moment, la boulangerie ___ à midi.",
   "infinitive": "fermer",
-  "english": "Now the bakery is closing.",
+  "english": "At the moment the bakery closes at noon.",
   "answers": [
    {
     "form": "ferme",
@@ -1613,7 +1613,7 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "'Maintenant' → présent: elle ferme."
+  "explanation": "'En ce moment' → présent: elle ferme."
  },
  {
   "id": 20657,
@@ -1646,9 +1646,9 @@
  {
   "id": 20658,
   "source": "Restaurant",
-  "text": "Maintenant, nous ___ l'addition.",
+  "text": "En ce moment, nous ___ l'addition.",
   "infinitive": "payer",
-  "english": "Now we are paying the bill.",
+  "english": "At the moment we are paying the bill.",
   "answers": [
    {
     "form": "payons",
@@ -1669,7 +1669,7 @@
     "tense": "futur proche"
    }
   ],
-  "explanation": "nous payons."
+  "explanation": "'En ce moment' → présent: nous payons."
  },
  {
   "id": 20659,
@@ -1702,9 +1702,9 @@
  {
   "id": 20660,
   "source": "Hotel",
-  "text": "Maintenant, il ___ la porte.",
+  "text": "En ce moment, il ___ la porte.",
   "infinitive": "ouvrir",
-  "english": "Now he is opening the door.",
+  "english": "At the moment he is opening the door.",
   "answers": [
    {
     "form": "ouvre",

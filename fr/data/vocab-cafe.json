@@ -87,7 +87,7 @@
   ],
   "example": "Une carafe d'eau, s'il vous plaît.",
   "example_en": "A jug of tap water, please.",
-  "note": "A free and normal request in France: ask for 'une carafe d'eau'. ≈ garrafa / jarra."
+  "note": "A free and normal request in France: ask for 'une carafe d'eau'. ≈ jarra de agua (carafe is a jug for tap water)."
  },
  {
   "id": 21307,
@@ -117,7 +117,7 @@
   ],
   "example": "Un sandwich au jambon, s'il vous plaît.",
   "example_en": "A ham sandwich, please.",
-  "note": "≈ jamón. Both come from the word for 'leg' (jambe / jamba)."
+  "note": "≈ jamón (the Spanish word was borrowed from French). Related to 'jambe' (leg)."
  },
  {
   "id": 21309,
@@ -177,7 +177,7 @@
   ],
   "example": "Je voudrais une pomme, s'il vous plaît.",
   "example_en": "I would like an apple, please.",
-  "note": "≈ manzana (pomme ≈ 'pomo' / pomar). 'La pomme de terre' = patata."
+  "note": "No match with manzana (cf. 'pomar', orchard). 'La pomme de terre' = patata."
  },
  {
   "id": 21313,
@@ -252,7 +252,7 @@
   ],
   "example": "Une bière, s'il vous plaît.",
   "example_en": "A beer, please.",
-  "note": "≈ cerveza. French has no cognate."
+  "note": "≈ cerveza. No resemblance: learn it as new."
  },
  {
   "id": 21318,
@@ -327,7 +327,7 @@
   ],
   "example": "Quel est le plat du jour ?",
   "example_en": "What is the dish of the day?",
-  "note": "A cheap fixed lunch dish at cafés. ≈ plato del día."
+  "note": "A fixed-price lunch dish at cafés. ≈ plato del día."
  },
  {
   "id": 21323,
@@ -366,9 +366,9 @@
   "pos": "adjective",
   "en": "vegetarian",
   "distractors": [
-   "vegan",
    "allergic",
-   "hungry"
+   "hungry",
+   "thirsty"
   ],
   "example": "Je suis végétarien : pas de viande.",
   "example_en": "I am vegetarian: no meat.",
@@ -385,8 +385,8 @@
    "bill",
    "menu"
   ],
-  "example": "J'ai une allergie aux noix.",
-  "example_en": "I have an allergy to nuts.",
+  "example": "J'ai une allergie au lait.",
+  "example_en": "I have an allergy to milk.",
   "note": "≈ alergia. Allergie à = alergia a."
  },
  {
@@ -412,7 +412,7 @@
   "en": "tip",
   "distractors": [
    "bill",
-   "change",
+   "discount",
    "price"
   ],
   "example": "Je laisse un pourboire.",
@@ -612,7 +612,7 @@
   ],
   "example": "Le dîner est à huit heures.",
   "example_en": "Dinner is at eight o'clock.",
-  "note": "≈ cena. Written with a circumflex."
+  "note": "No cognate (≈ cena). Written with a circumflex: dîner."
  },
  {
   "id": 21342,
@@ -657,7 +657,7 @@
   ],
   "example": "La carte, s'il vous plaît.",
   "example_en": "The menu, please.",
-  "note": "≈ carta (restaurant) or tarjeta / mapa. Context decides: la carte du restaurant, la carte de métro."
+  "note": "≈ carta (restaurant) or tarjeta / mapa. Context decides: la carte du restaurant, la carte de France, la carte bancaire."
  },
  {
   "id": 21345,
@@ -743,7 +743,7 @@
   "distractors": [
    "croissant",
    "cake",
-   "sandwich"
+   "cheese"
   ],
   "example": "Une baguette, s'il vous plaît.",
   "example_en": "A baguette, please.",
@@ -777,7 +777,7 @@
   ],
   "example": "Un croissant et un café, s'il vous plaît.",
   "example_en": "A croissant and a coffee, please.",
-  "note": "Same word in Spanish: croissant (also 'cuernito')."
+  "note": "≈ cruasán (Spain) / medialuna (Argentina). The French word is used as is."
  },
  {
   "id": 21353,
@@ -852,7 +852,7 @@
   ],
   "example": "Un café avec du lait, s'il vous plaît.",
   "example_en": "A coffee with milk, please.",
-  "note": "≈ leche. No cognate (Latin 'lac')."
+  "note": "≈ leche. Both come from Latin 'lac', but the French looks different."
  },
  {
   "id": 21358,
@@ -987,7 +987,7 @@
   ],
   "example": "Un café sans sucre, s'il vous plaît.",
   "example_en": "A coffee without sugar, please.",
-  "note": "Not like azúcar (Arabic origin); the French word is closer to Spanish 'sacarosa'."
+  "note": "≈ azúcar. No cognate (cf. 'sacarosa')."
  },
  {
   "id": 21367,
@@ -1047,7 +1047,7 @@
   ],
   "example": "Ce restaurant est très cher.",
   "example_en": "This restaurant is very expensive.",
-  "note": "≈ caro, which also covers both: cher ami = querido amigo. Fem: chère."
+  "note": "≈ caro. Like Spanish 'caro', it can also mean 'dear' (cher ami = querido amigo). Fem: chère."
  },
  {
   "id": 21371,
@@ -1056,8 +1056,8 @@
   "pos": "noun",
   "en": "change (coins)",
   "distractors": [
-   "money",
-   "bill",
+   "receipt",
+   "discount",
    "price"
   ],
   "example": "Vous avez de la monnaie ?",

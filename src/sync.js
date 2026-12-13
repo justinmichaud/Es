@@ -1,6 +1,6 @@
 // Offline-first sync with Supabase (REST + Auth over plain fetch; no SDK). localStorage stays the working copy and the
 // outbox; Supabase is the system of record. Everything here is silent and best-effort: the app never waits for it.
-// See docs/supabase.md and supabase/schema.sql. Rules:
+// See docs/supabase.md and supabase/migrations/20261213000000_pasado_sync.sql. Rules:
 //   * identity of an attempt = (user, app, item id, timestamp); uploads are idempotent upserts;
 //   * conflict: last write wins by edit time (updated_at); a delete is a tombstone and is final;
 //   * local changes queue in store.data.sync.outbox {"id:ts": editedAtMs} and leave it only after the server accepted them;

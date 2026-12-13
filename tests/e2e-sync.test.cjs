@@ -12,13 +12,14 @@ const KEY = 'pasado.v1';
 // Open the app; when `fake` is given the page is served with Supabase configured to point at it.
 async function open(t, fake, { context } = {}) {
   context = context || await browser.newContext({ ...devices['iPhone 14'], serviceWorkers: 'block' });
-  if (fake) {
-    await context.route(fake.url + '/**', fake.route);
-    await context.route(server.url, async route => {
-      const res = await route.fetch(); const body = (await res.text()).replace("supabase: { url: '', anonKey: '' }", `supabase: { url: '${fake.url}', anonKey: '${fake.anonKey}', debounceMs: 100 }`);
-      await route.fulfill({ response: res, body });
-    });
-  }
+  // The shipped index.html carries the real project config, so every test pins the config it needs:
+  // the fake server's, or an empty one (= the app with sync not configured).
+  const cfg = fake ? `supabase: { url: '${fake.url}', anonKey: '${fake.anonKey}', debounceMs: 100 }` : "supabase: { url: '', anonKey: '' }";
+  if (fake) await context.route(fake.url + '/**', fake.route);
+  await context.route(server.url, async route => {
+    const res = await route.fetch(); const body = (await res.text()).replace(/supabase: \{[^}]*\}/, cfg);
+    await route.fulfill({ response: res, body });
+  });
   const page = await context.newPage(), errors = [], requests = [];
   page.on('pageerror', e => errors.push(e.message)); page.on('console', m => m.type() === 'error' && errors.push(m.text()));
   page.on('request', r => requests.push(r.url()));

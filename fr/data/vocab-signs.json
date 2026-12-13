@@ -337,7 +337,7 @@
   "en": "platform",
   "distractors": [
    "ticket",
-   "track",
+   "train",
    "station"
   ],
   "example": "Le train est au quai trois.",
@@ -351,11 +351,11 @@
   "pos": "noun",
   "en": "track / platform number",
   "distractors": [
-   "road",
-   "sign",
+   "train",
+   "seat",
    "door"
   ],
-  "example": "Le train part voie cinq.",
+  "example": "Le train part de la voie cinq.",
   "example_en": "The train leaves from track five.",
   "note": "In France stations often show 'voie' for the platform number. ≈ vía."
  },

@@ -17,7 +17,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai étu",
+    "form": "ai être",
     "tense": "participe incorrect"
    },
    {
@@ -49,7 +49,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a étu",
+    "form": "a être",
     "tense": "participe incorrect"
    },
    {
@@ -81,7 +81,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avez étu",
+    "form": "avez être",
     "tense": "participe incorrect"
    },
    {
@@ -113,7 +113,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a avu",
+    "form": "a avoir",
     "tense": "participe incorrect"
    },
    {
@@ -145,7 +145,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons avu",
+    "form": "avons avoir",
     "tense": "participe incorrect"
    },
    {
@@ -177,7 +177,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avez avu",
+    "form": "avez avoir",
     "tense": "participe incorrect"
    },
    {
@@ -195,33 +195,33 @@
   "id": 20207,
   "source": "Tourism",
   "text": "Hier, nous ___ une photo devant la tour Eiffel.",
-  "infinitive": "faire",
+  "infinitive": "prendre",
   "english": "Yesterday we took a photo in front of the Eiffel Tower.",
   "answers": [
    {
-    "form": "avons fait",
+    "form": "avons pris",
     "tense": "passé composé"
    }
   ],
   "distractors": [
    {
-    "form": "sommes fait",
+    "form": "sommes pris",
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons fais",
+    "form": "avons prendre",
     "tense": "participe incorrect"
    },
    {
-    "form": "faisons",
+    "form": "prenons",
     "tense": "présent"
    },
    {
-    "form": "faisions",
-    "tense": "imparfait"
+    "form": "allons prendre",
+    "tense": "futur proche"
    }
   ],
-  "explanation": "faire une photo = hacer / sacar una foto. nous avons fait."
+  "explanation": "prendre une photo = sacar / hacer una foto. nous avons pris."
  },
  {
   "id": 20208,
@@ -249,8 +249,8 @@
     "tense": "présent"
    },
    {
-    "form": "faisaient",
-    "tense": "imparfait"
+    "form": "vont faire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "faire sa valise = hacer la maleta. ils ont fait."
@@ -281,8 +281,8 @@
     "tense": "présent"
    },
    {
-    "form": "allais",
-    "tense": "imparfait"
+    "form": "vais aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "aller takes ÊTRE, and the participle agrees with the subject: Sofia is a woman, so allée."
@@ -313,8 +313,8 @@
     "tense": "présent"
    },
    {
-    "form": "allait",
-    "tense": "imparfait"
+    "form": "va aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "il est allé = fue. A masculine subject: no -e."
@@ -345,8 +345,8 @@
     "tense": "présent"
    },
    {
-    "form": "allions",
-    "tense": "imparfait"
+    "form": "allons aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "Two women: nous sommes allées (feminine plural: -es)."
@@ -377,8 +377,8 @@
     "tense": "présent"
    },
    {
-    "form": "allaient",
-    "tense": "imparfait"
+    "form": "vont aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "ils sont allés: masculine plural → -s."
@@ -409,8 +409,8 @@
     "tense": "présent"
    },
    {
-    "form": "allaient",
-    "tense": "imparfait"
+    "form": "vont aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elles sont allées: feminine plural → -es."
@@ -441,8 +441,8 @@
     "tense": "présent"
    },
    {
-    "form": "allions",
-    "tense": "imparfait"
+    "form": "allons aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous sommes allés (masculine plural). Not 'nous avons allé'."
@@ -473,8 +473,8 @@
     "tense": "présent"
    },
    {
-    "form": "venait",
-    "tense": "imparfait"
+    "form": "va venir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "venir uses ÊTRE: il est venu. venir chercher = venir a buscar."
@@ -505,8 +505,8 @@
     "tense": "présent"
    },
    {
-    "form": "venait",
-    "tense": "imparfait"
+    "form": "va venir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elle est venue: Anna is a woman, so -e. 'Venir' is irregular (venu)."
@@ -514,7 +514,7 @@
  {
   "id": 20217,
   "source": "Pasta dinner",
-  "text": "Tom et moi, nous ___ hier soir au dîner de pâtes.",
+  "text": "Tom et moi, nous ___ hier soir à la soirée pâtes.",
   "infinitive": "venir",
   "english": "Tom and I came to the pasta dinner last night.",
   "answers": [
@@ -537,8 +537,8 @@
     "tense": "présent"
    },
    {
-    "form": "venions",
-    "tense": "imparfait"
+    "form": "allons venir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous sommes venus: Tom et moi = masculine plural, so -s."
@@ -569,8 +569,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivais",
-    "tense": "imparfait"
+    "form": "vais arriver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "arriver takes ÊTRE: je suis arrivée (Sofia = woman)."
@@ -601,8 +601,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivait",
-    "tense": "imparfait"
+    "form": "va arriver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "le vol est arrivé. 'Le vol' is masculine."
@@ -633,8 +633,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivaient",
-    "tense": "imparfait"
+    "form": "vont arriver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elles sont arrivées. Agreement with the subject when the auxiliary is être."
@@ -665,8 +665,8 @@
     "tense": "présent"
    },
    {
-    "form": "partait",
-    "tense": "imparfait"
+    "form": "va partir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "partir takes ÊTRE: il est parti. 'Partir' = salir / irse."
@@ -697,8 +697,8 @@
     "tense": "présent"
    },
    {
-    "form": "partions",
-    "tense": "imparfait"
+    "form": "allons partir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous sommes partis: masculine plural."
@@ -729,8 +729,8 @@
     "tense": "présent"
    },
    {
-    "form": "rentrais",
-    "tense": "imparfait"
+    "form": "vais rentrer",
+    "tense": "futur proche"
    }
   ],
   "explanation": "rentrer = volver (to a place, home). Uses ÊTRE: je suis rentré."
@@ -761,8 +761,8 @@
     "tense": "présent"
    },
    {
-    "form": "sortions",
-    "tense": "imparfait"
+    "form": "allons sortir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "sortir = salir: nous sommes sortis. Not 'avons sorti' here."
@@ -793,8 +793,8 @@
     "tense": "présent"
    },
    {
-    "form": "sortait",
-    "tense": "imparfait"
+    "form": "va sortir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elle est sortie. Sortir de = salir de."
@@ -825,8 +825,8 @@
     "tense": "présent"
    },
    {
-    "form": "restais",
-    "tense": "imparfait"
+    "form": "vais rester",
+    "tense": "futur proche"
    }
   ],
   "explanation": "rester = quedarse (NOT 'restar'). It uses ÊTRE: je suis restée."
@@ -857,8 +857,8 @@
     "tense": "présent"
    },
    {
-    "form": "restaient",
-    "tense": "imparfait"
+    "form": "vont rester",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elles sont restées. Rester = quedarse."
@@ -889,8 +889,8 @@
     "tense": "présent"
    },
    {
-    "form": "restait",
-    "tense": "imparfait"
+    "form": "va rester",
+    "tense": "futur proche"
    }
   ],
   "explanation": "il est resté. Beware: Spanish 'restar' means subtract."
@@ -921,8 +921,8 @@
     "tense": "présent"
    },
    {
-    "form": "entrait",
-    "tense": "imparfait"
+    "form": "va entrer",
+    "tense": "futur proche"
    }
   ],
   "explanation": "entrer takes ÊTRE: elle est entrée = entró."
@@ -953,8 +953,8 @@
     "tense": "présent"
    },
    {
-    "form": "descendaient",
-    "tense": "imparfait"
+    "form": "vont descendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "descendre (bajar) uses ÊTRE: ils sont descendus."
@@ -977,7 +977,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai prendu",
+    "form": "ai prendre",
     "tense": "participe incorrect"
    },
    {
@@ -985,8 +985,8 @@
     "tense": "présent"
    },
    {
-    "form": "prenais",
-    "tense": "imparfait"
+    "form": "vais prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "prendre → pris: j'ai pris. Participle ends in -s, not -du."
@@ -1009,7 +1009,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "as prendu",
+    "form": "as prendre",
     "tense": "participe incorrect"
    },
    {
@@ -1017,8 +1017,8 @@
     "tense": "présent"
    },
    {
-    "form": "prenais",
-    "tense": "imparfait"
+    "form": "vas prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "tu as pris."
@@ -1041,7 +1041,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai voyé",
+    "form": "ai voir",
     "tense": "participe incorrect"
    },
    {
@@ -1049,8 +1049,8 @@
     "tense": "présent"
    },
    {
-    "form": "voyais",
-    "tense": "imparfait"
+    "form": "vais voir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "voir → vu: j'ai vu = vi."
@@ -1073,7 +1073,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons mettu",
+    "form": "avons mettre",
     "tense": "participe incorrect"
    },
    {
@@ -1081,8 +1081,8 @@
     "tense": "présent"
    },
    {
-    "form": "mettions",
-    "tense": "imparfait"
+    "form": "allons mettre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous avons mis."
@@ -1091,33 +1091,33 @@
   "id": 20235,
   "source": "Shopping",
   "text": "Hier, Marc ___ payer par carte.",
-  "infinitive": "vouloir",
-  "english": "Yesterday Marc wanted to pay by card.",
+  "infinitive": "pouvoir",
+  "english": "Yesterday Marc was able to pay by card.",
   "answers": [
    {
-    "form": "a voulu",
+    "form": "a pu",
     "tense": "passé composé"
    }
   ],
   "distractors": [
    {
-    "form": "est voulu",
+    "form": "est pu",
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a voulé",
+    "form": "a pouvoir",
     "tense": "participe incorrect"
    },
    {
-    "form": "veut",
+    "form": "peut",
     "tense": "présent"
    },
    {
-    "form": "avons voulu",
+    "form": "avons pu",
     "tense": "mauvaise personne"
    }
   ],
-  "explanation": "vouloir → voulu: il a voulu = quiso."
+  "explanation": "pouvoir → pu: il a pu payer = pudo pagar."
  },
  {
   "id": 20236,
@@ -1137,7 +1137,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "n'ai pas pouvu",
+    "form": "n'ai pas pouvoir",
     "tense": "participe incorrect"
    },
    {
@@ -1169,7 +1169,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "n'avons pas pouvu",
+    "form": "n'avons pas pouvoir",
     "tense": "participe incorrect"
    },
    {
@@ -1209,8 +1209,8 @@
     "tense": "présent"
    },
    {
-    "form": "disais",
-    "tense": "imparfait"
+    "form": "vais dire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "dire → dit: j'ai dit = dije."
@@ -1233,7 +1233,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai boivu",
+    "form": "ai boire",
     "tense": "participe incorrect"
    },
    {
@@ -1241,8 +1241,8 @@
     "tense": "présent"
    },
    {
-    "form": "buvais",
-    "tense": "imparfait"
+    "form": "vais boire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "boire → bu: j'ai bu = bebí."
@@ -1265,7 +1265,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai écrivé",
+    "form": "ai écrire",
     "tense": "participe incorrect"
    },
    {
@@ -1273,8 +1273,8 @@
     "tense": "présent"
    },
    {
-    "form": "écrivais",
-    "tense": "imparfait"
+    "form": "vais écrire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "écrire → écrit: j'ai écrit = escribí."
@@ -1297,7 +1297,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a écrivé",
+    "form": "a écrire",
     "tense": "participe incorrect"
    },
    {
@@ -1305,8 +1305,8 @@
     "tense": "présent"
    },
    {
-    "form": "écrivait",
-    "tense": "imparfait"
+    "form": "va écrire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elle a écrit."
@@ -1337,8 +1337,8 @@
     "tense": "présent"
    },
    {
-    "form": "mangions",
-    "tense": "imparfait"
+    "form": "allons manger",
+    "tense": "futur proche"
    }
   ],
   "explanation": "manger → mangé: nous avons mangé. Regular: infinitive ending -er → -é."
@@ -1369,8 +1369,8 @@
     "tense": "présent"
    },
    {
-    "form": "parlais",
-    "tense": "imparfait"
+    "form": "vais parler",
+    "tense": "futur proche"
    }
   ],
   "explanation": "parler → parlé: j'ai parlé = hablé."
@@ -1401,8 +1401,8 @@
     "tense": "présent"
    },
    {
-    "form": "achetait",
-    "tense": "imparfait"
+    "form": "va acheter",
+    "tense": "futur proche"
    }
   ],
   "explanation": "acheter → acheté: elle a acheté."
@@ -1433,8 +1433,8 @@
     "tense": "présent"
    },
    {
-    "form": "choisissions",
-    "tense": "imparfait"
+    "form": "allons choisir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "choisir → choisi: nous avons choisi."
@@ -1465,8 +1465,8 @@
     "tense": "présent"
    },
    {
-    "form": "visitions",
-    "tense": "imparfait"
+    "form": "allons visiter",
+    "tense": "futur proche"
    }
   ],
   "explanation": "visiter → visité: nous avons visité."
@@ -1497,8 +1497,8 @@
     "tense": "présent"
    },
    {
-    "form": "regardais",
-    "tense": "imparfait"
+    "form": "vais regarder",
+    "tense": "futur proche"
    }
   ],
   "explanation": "regarder → regardé: j'ai regardé = miré."
@@ -1529,8 +1529,8 @@
     "tense": "présent"
    },
    {
-    "form": "trouvions",
-    "tense": "imparfait"
+    "form": "allons trouver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "trouver → trouvé: nous avons trouvé = encontramos."
@@ -1561,8 +1561,8 @@
     "tense": "présent"
    },
    {
-    "form": "réservais",
-    "tense": "imparfait"
+    "form": "vais réserver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "réserver → réservé: j'ai réservé."
@@ -1585,7 +1585,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a perdé",
+    "form": "a perdre",
     "tense": "participe incorrect"
    },
    {
@@ -1593,8 +1593,8 @@
     "tense": "présent"
    },
    {
-    "form": "perdait",
-    "tense": "imparfait"
+    "form": "va perdre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "perdre → perdu: elle a perdu = perdió."
@@ -1617,7 +1617,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons attendé",
+    "form": "avons attendre",
     "tense": "participe incorrect"
    },
    {
@@ -1625,8 +1625,8 @@
     "tense": "présent"
    },
    {
-    "form": "attendions",
-    "tense": "imparfait"
+    "form": "allons attendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "attendre → attendu (waiting, NOT 'atender'): nous avons attendu = esperamos."
@@ -1657,8 +1657,8 @@
     "tense": "présent"
    },
    {
-    "form": "marchions",
-    "tense": "imparfait"
+    "form": "allons marcher",
+    "tense": "futur proche"
    }
   ],
   "explanation": "marcher → marché: nous avons marché = caminamos."
@@ -1681,7 +1681,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "n'avons pas prendu",
+    "form": "n'avons pas prendre",
     "tense": "participe incorrect"
    },
    {
@@ -1689,8 +1689,8 @@
     "tense": "présent"
    },
    {
-    "form": "ne prenions pas",
-    "tense": "imparfait"
+    "form": "ne allons pas prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous n'avons pas pris de dessert. Remember: de after a negation."
@@ -1713,7 +1713,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "n'a pas perdé",
+    "form": "n'a pas perdre",
     "tense": "participe incorrect"
    },
    {
@@ -1721,8 +1721,8 @@
     "tense": "présent"
    },
    {
-    "form": "ne perdait pas",
-    "tense": "imparfait"
+    "form": "ne va pas perdre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "il n'a pas perdu son sac. Negation around the auxiliary."
@@ -1753,8 +1753,8 @@
     "tense": "présent"
    },
    {
-    "form": "ne dormait pas",
-    "tense": "imparfait"
+    "form": "ne va pas dormir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elle n'a pas dormi. Negation wraps the auxiliary: ne + a + pas + dormi."
@@ -1777,7 +1777,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai prendu",
+    "form": "ai prendre",
     "tense": "participe incorrect"
    },
    {
@@ -1785,8 +1785,8 @@
     "tense": "présent"
    },
    {
-    "form": "prenais",
-    "tense": "imparfait"
+    "form": "vais prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "prendre → pris: j'ai pris = tomé."
@@ -1817,8 +1817,8 @@
     "tense": "présent"
    },
    {
-    "form": "achetions",
-    "tense": "imparfait"
+    "form": "allons acheter",
+    "tense": "futur proche"
    }
   ],
   "explanation": "acheter → acheté: nous avons acheté."
@@ -1849,8 +1849,8 @@
     "tense": "présent"
    },
    {
-    "form": "choisissait",
-    "tense": "imparfait"
+    "form": "va choisir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "choisir → choisi: elle a choisi = eligió."
@@ -1881,8 +1881,8 @@
     "tense": "présent"
    },
    {
-    "form": "réservions",
-    "tense": "imparfait"
+    "form": "allons réserver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "réserver → réservé: nous avons réservé."
@@ -1913,8 +1913,8 @@
     "tense": "présent"
    },
    {
-    "form": "apportait",
-    "tense": "imparfait"
+    "form": "va apporter",
+    "tense": "futur proche"
    }
   ],
   "explanation": "apporter → apporté: il a apporté = trajo."
@@ -1945,8 +1945,8 @@
     "tense": "présent"
    },
    {
-    "form": "payais",
-    "tense": "imparfait"
+    "form": "vais payer",
+    "tense": "futur proche"
    }
   ],
   "explanation": "payer → payé: j'ai payé = pagué."
@@ -1977,8 +1977,8 @@
     "tense": "présent"
    },
    {
-    "form": "payais",
-    "tense": "imparfait"
+    "form": "vas payer",
+    "tense": "futur proche"
    }
   ],
   "explanation": "tu as payé. 'En espèces' = en efectivo."
@@ -2001,7 +2001,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons boivu",
+    "form": "avons boire",
     "tense": "participe incorrect"
    },
    {
@@ -2009,8 +2009,8 @@
     "tense": "présent"
    },
    {
-    "form": "buvions",
-    "tense": "imparfait"
+    "form": "allons boire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "boire → bu: nous avons bu = bebimos."
@@ -2033,7 +2033,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a boivu",
+    "form": "a boire",
     "tense": "participe incorrect"
    },
    {
@@ -2041,8 +2041,8 @@
     "tense": "présent"
    },
    {
-    "form": "buvait",
-    "tense": "imparfait"
+    "form": "va boire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "il a bu. Participle 'bu' (irregular)."
@@ -2065,7 +2065,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai lisu",
+    "form": "ai lire",
     "tense": "participe incorrect"
    },
    {
@@ -2073,8 +2073,8 @@
     "tense": "présent"
    },
    {
-    "form": "lisais",
-    "tense": "imparfait"
+    "form": "vais lire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "lire → lu: j'ai lu = leí."
@@ -2097,7 +2097,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a ouvri",
+    "form": "a ouvrir",
     "tense": "participe incorrect"
    },
    {
@@ -2105,8 +2105,8 @@
     "tense": "présent"
    },
    {
-    "form": "ouvrait",
-    "tense": "imparfait"
+    "form": "va ouvrir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "ouvrir → ouvert: elle a ouvert = abrió."
@@ -2125,8 +2125,8 @@
   ],
   "distractors": [
    {
-    "form": "est fermé",
-    "tense": "mauvais auxiliaire"
+    "form": "avons fermé",
+    "tense": "mauvaise personne"
    },
    {
     "form": "a fermer",
@@ -2137,8 +2137,8 @@
     "tense": "présent"
    },
    {
-    "form": "fermait",
-    "tense": "imparfait"
+    "form": "va fermer",
+    "tense": "futur proche"
    }
   ],
   "explanation": "fermer → fermé: il a fermé = cerró."
@@ -2169,8 +2169,8 @@
     "tense": "présent"
    },
    {
-    "form": "poussions",
-    "tense": "imparfait"
+    "form": "allons pousser",
+    "tense": "futur proche"
    }
   ],
   "explanation": "pousser → poussé: nous avons poussé. The 'était' in the text is the background (imparfait)."
@@ -2201,8 +2201,8 @@
     "tense": "présent"
    },
    {
-    "form": "mangeais",
-    "tense": "imparfait"
+    "form": "vais manger",
+    "tense": "futur proche"
    }
   ],
   "explanation": "manger → mangé: j'ai mangé."
@@ -2233,8 +2233,8 @@
     "tense": "présent"
    },
    {
-    "form": "disait",
-    "tense": "imparfait"
+    "form": "va dire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "dire → dit: il a dit = dijo."
@@ -2265,8 +2265,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivais",
-    "tense": "imparfait"
+    "form": "vais arriver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "arriver takes ÊTRE: je suis arrivée (Anna = woman)."
@@ -2297,8 +2297,8 @@
     "tense": "présent"
    },
    {
-    "form": "allions",
-    "tense": "imparfait"
+    "form": "allons aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous sommes allés (masculine plural)."
@@ -2329,8 +2329,8 @@
     "tense": "présent"
    },
    {
-    "form": "allaient",
-    "tense": "imparfait"
+    "form": "vont aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elles sont allées (feminine plural)."
@@ -2361,8 +2361,8 @@
     "tense": "présent"
    },
    {
-    "form": "achetais",
-    "tense": "imparfait"
+    "form": "vais acheter",
+    "tense": "futur proche"
    }
   ],
   "explanation": "j'ai acheté. Un billet de métro = billete de metro."
@@ -2385,7 +2385,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avez prendu",
+    "form": "avez prendre",
     "tense": "participe incorrect"
    },
    {
@@ -2393,8 +2393,8 @@
     "tense": "présent"
    },
    {
-    "form": "preniez",
-    "tense": "imparfait"
+    "form": "allez prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "vous avez pris."
@@ -2425,8 +2425,8 @@
     "tense": "présent"
    },
    {
-    "form": "partait",
-    "tense": "imparfait"
+    "form": "va partir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "le train est parti (ÊTRE, masculine)."
@@ -2457,8 +2457,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivait",
-    "tense": "imparfait"
+    "form": "va arriver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "le métro est arrivé (ÊTRE)."
@@ -2481,7 +2481,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ont prendu",
+    "form": "ont prendre",
     "tense": "participe incorrect"
    },
    {
@@ -2489,8 +2489,8 @@
     "tense": "présent"
    },
    {
-    "form": "prenaient",
-    "tense": "imparfait"
+    "form": "vont prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "ils ont pris."
@@ -2513,7 +2513,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons prendu",
+    "form": "avons prendre",
     "tense": "participe incorrect"
    },
    {
@@ -2521,8 +2521,8 @@
     "tense": "présent"
    },
    {
-    "form": "prenions",
-    "tense": "imparfait"
+    "form": "allons prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous avons pris le menu = tomamos el menú."
@@ -2553,8 +2553,8 @@
     "tense": "présent"
    },
    {
-    "form": "réservais",
-    "tense": "imparfait"
+    "form": "vais réserver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "j'ai réservé. 'Midi' = mediodía."
@@ -2577,7 +2577,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "as perdé",
+    "form": "as perdre",
     "tense": "participe incorrect"
    },
    {
@@ -2585,8 +2585,8 @@
     "tense": "présent"
    },
    {
-    "form": "perdais",
-    "tense": "imparfait"
+    "form": "vas perdre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "tu as perdu."
@@ -2617,8 +2617,8 @@
     "tense": "présent"
    },
    {
-    "form": "demandais",
-    "tense": "imparfait"
+    "form": "vais demander",
+    "tense": "futur proche"
    }
   ],
   "explanation": "demander → demandé: j'ai demandé = pregunté."
@@ -2649,8 +2649,8 @@
     "tense": "présent"
    },
    {
-    "form": "demandions",
-    "tense": "imparfait"
+    "form": "allons demander",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous avons demandé = pedimos."
@@ -2681,8 +2681,8 @@
     "tense": "présent"
    },
    {
-    "form": "arrivait",
-    "tense": "imparfait"
+    "form": "va arriver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "il est arrivé (ÊTRE)."
@@ -2713,8 +2713,8 @@
     "tense": "présent"
    },
    {
-    "form": "rentraient",
-    "tense": "imparfait"
+    "form": "vont rentrer",
+    "tense": "futur proche"
    }
   ],
   "explanation": "ils sont rentrés (ÊTRE)."
@@ -2745,8 +2745,8 @@
     "tense": "présent"
    },
    {
-    "form": "restions",
-    "tense": "imparfait"
+    "form": "allons rester",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous sommes restés = nos quedamos (NOT 'restar')."
@@ -2769,7 +2769,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a écrivé",
+    "form": "a écrire",
     "tense": "participe incorrect"
    },
    {
@@ -2777,8 +2777,8 @@
     "tense": "présent"
    },
    {
-    "form": "écrivait",
-    "tense": "imparfait"
+    "form": "va écrire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "écrire → écrit: elle a écrit."
@@ -2801,7 +2801,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai mettu",
+    "form": "ai mettre",
     "tense": "participe incorrect"
    },
    {
@@ -2809,8 +2809,8 @@
     "tense": "présent"
    },
    {
-    "form": "mettais",
-    "tense": "imparfait"
+    "form": "vais mettre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "mettre → mis: j'ai mis = puse."
@@ -2833,7 +2833,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "n'a pas prendu",
+    "form": "n'a pas prendre",
     "tense": "participe incorrect"
    },
    {
@@ -2841,8 +2841,8 @@
     "tense": "présent"
    },
    {
-    "form": "ne prenait pas",
-    "tense": "imparfait"
+    "form": "ne va pas prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "il n'a pas pris de dessert. After a negation: de."
@@ -2873,8 +2873,8 @@
     "tense": "présent"
    },
    {
-    "form": "ne trouvions pas",
-    "tense": "imparfait"
+    "form": "ne allons pas trouver",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous n'avons pas trouvé. 'Complet' on a sign = full."
@@ -2897,7 +2897,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "n'ai pas prendu",
+    "form": "n'ai pas prendre",
     "tense": "participe incorrect"
    },
    {
@@ -2905,8 +2905,8 @@
     "tense": "présent"
    },
    {
-    "form": "ne prenais pas",
-    "tense": "imparfait"
+    "form": "ne vais pas prendre",
+    "tense": "futur proche"
    }
   ],
   "explanation": "je n'ai pas pris."
@@ -2929,7 +2929,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "as voyé",
+    "form": "as voir",
     "tense": "participe incorrect"
    },
    {
@@ -2937,8 +2937,8 @@
     "tense": "présent"
    },
    {
-    "form": "voyais",
-    "tense": "imparfait"
+    "form": "vas voir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "tu as vu. Un panneau = a sign."
@@ -2961,7 +2961,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons lisu",
+    "form": "avons lire",
     "tense": "participe incorrect"
    },
    {
@@ -2969,8 +2969,8 @@
     "tense": "présent"
    },
    {
-    "form": "lisions",
-    "tense": "imparfait"
+    "form": "allons lire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous avons lu."
@@ -2993,7 +2993,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "a lisu",
+    "form": "a lire",
     "tense": "participe incorrect"
    },
    {
@@ -3001,8 +3001,8 @@
     "tense": "présent"
    },
    {
-    "form": "lisait",
-    "tense": "imparfait"
+    "form": "va lire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elle a lu."
@@ -3033,8 +3033,8 @@
     "tense": "présent"
    },
    {
-    "form": "allait",
-    "tense": "imparfait"
+    "form": "va aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elle est allée."
@@ -3057,7 +3057,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ont boivu",
+    "form": "ont boire",
     "tense": "participe incorrect"
    },
    {
@@ -3065,8 +3065,8 @@
     "tense": "présent"
    },
    {
-    "form": "buvaient",
-    "tense": "imparfait"
+    "form": "vont boire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elles ont bu: avoir, so no agreement."
@@ -3097,8 +3097,8 @@
     "tense": "présent"
    },
    {
-    "form": "regardions",
-    "tense": "imparfait"
+    "form": "allons regarder",
+    "tense": "futur proche"
    }
   ],
   "explanation": "nous avons regardé."
@@ -3121,7 +3121,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai ouvri",
+    "form": "ai ouvrir",
     "tense": "participe incorrect"
    },
    {
@@ -3129,8 +3129,8 @@
     "tense": "présent"
    },
    {
-    "form": "ouvrais",
-    "tense": "imparfait"
+    "form": "vais ouvrir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "j'ai ouvert."
@@ -3153,7 +3153,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai étu",
+    "form": "ai être",
     "tense": "participe incorrect"
    },
    {
@@ -3185,7 +3185,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "as étu",
+    "form": "as être",
     "tense": "participe incorrect"
    },
    {
@@ -3217,7 +3217,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons étu",
+    "form": "avons être",
     "tense": "participe incorrect"
    },
    {
@@ -3249,7 +3249,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ont étu",
+    "form": "ont être",
     "tense": "participe incorrect"
    },
    {
@@ -3281,7 +3281,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai avu",
+    "form": "ai avoir",
     "tense": "participe incorrect"
    },
    {
@@ -3313,7 +3313,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "as avu",
+    "form": "as avoir",
     "tense": "participe incorrect"
    },
    {
@@ -3332,7 +3332,7 @@
   "source": "Café",
   "text": "Hier, ils ___ très froid à la terrasse.",
   "infinitive": "avoir",
-  "english": "Yesterday they were very cold on the terrace.",
+  "english": "Yesterday they felt very cold on the terrace.",
   "answers": [
    {
     "form": "ont eu",
@@ -3345,7 +3345,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ont avu",
+    "form": "ont avoir",
     "tense": "participe incorrect"
    },
    {
@@ -3385,8 +3385,8 @@
     "tense": "présent"
    },
    {
-    "form": "allais",
-    "tense": "imparfait"
+    "form": "vas aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "tu es allée (Marie = woman)."
@@ -3417,8 +3417,8 @@
     "tense": "présent"
    },
    {
-    "form": "alliez",
-    "tense": "imparfait"
+    "form": "allez aller",
+    "tense": "futur proche"
    }
   ],
   "explanation": "vous êtes allée (a woman is addressed)."
@@ -3449,8 +3449,8 @@
     "tense": "présent"
    },
    {
-    "form": "faisais",
-    "tense": "imparfait"
+    "form": "vais faire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "j'ai fait la queue."
@@ -3481,8 +3481,8 @@
     "tense": "présent"
    },
    {
-    "form": "faisais",
-    "tense": "imparfait"
+    "form": "vas faire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "tu as fait la cuisine = cocinaste."
@@ -3513,8 +3513,8 @@
     "tense": "présent"
    },
    {
-    "form": "faisait",
-    "tense": "imparfait"
+    "form": "va faire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "elle a fait."
@@ -3545,8 +3545,8 @@
     "tense": "présent"
    },
    {
-    "form": "faisiez",
-    "tense": "imparfait"
+    "form": "allez faire",
+    "tense": "futur proche"
    }
   ],
   "explanation": "vous avez fait."
@@ -3569,7 +3569,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "avons courru",
+    "form": "avons courir",
     "tense": "participe incorrect"
    },
    {
@@ -3577,8 +3577,8 @@
     "tense": "présent"
    },
    {
-    "form": "courions",
-    "tense": "imparfait"
+    "form": "allons courir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "courir → couru: nous avons couru (avoir, not être)."
@@ -3601,7 +3601,7 @@
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "ai courru",
+    "form": "ai courir",
     "tense": "participe incorrect"
    },
    {
@@ -3609,10 +3609,74 @@
     "tense": "présent"
    },
    {
-    "form": "courais",
-    "tense": "imparfait"
+    "form": "vais courir",
+    "tense": "futur proche"
    }
   ],
   "explanation": "j'ai couru."
+ },
+ {
+  "id": 20314,
+  "source": "Restaurant",
+  "text": "Hier soir, nous ___ la queue devant le restaurant.",
+  "infinitive": "faire",
+  "english": "Last night we queued outside the restaurant.",
+  "answers": [
+   {
+    "form": "avons fait",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sommes fait",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "avons faire",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "faisons",
+    "tense": "présent"
+   },
+   {
+    "form": "allons faire",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Hier soir' + a finished action: nous avons fait la queue. 'Faire la queue' = hacer cola."
+ },
+ {
+  "id": 20315,
+  "source": "Station",
+  "text": "Hier, j'___ acheter un billet, mais le guichet était fermé.",
+  "infinitive": "vouloir",
+  "english": "Yesterday I tried to buy a ticket, but the counter was closed.",
+  "answers": [
+   {
+    "form": "ai voulu",
+    "tense": "passé composé"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suis voulu",
+    "tense": "mauvais auxiliaire"
+   },
+   {
+    "form": "ai vouloir",
+    "tense": "participe incorrect"
+   },
+   {
+    "form": "veux",
+    "tense": "présent"
+   },
+   {
+    "form": "vais vouloir",
+    "tense": "futur proche"
+   }
+  ],
+  "explanation": "'Hier' + one attempt that failed: j'ai voulu (the participle is voulu, like Spanish 'quise' = I tried)."
  }
 ]

@@ -77,8 +77,8 @@
     "correct": false
    },
    {
-    "term": "libre",
-    "en": "free",
+    "term": "fermé",
+    "en": "closed",
     "correct": false
    },
    {
@@ -767,8 +767,8 @@
     "correct": false
    },
    {
-    "term": "arrivée",
-    "en": "arrival",
+    "term": "assiette",
+    "en": "plate",
     "correct": false
    },
    {

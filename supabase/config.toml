@@ -1,0 +1,2 @@
+# Minimal Supabase CLI / GitHub-integration config. The database setup lives in migrations/ and is idempotent.
+project_id = "zxypanmcmgqiilvfieag"

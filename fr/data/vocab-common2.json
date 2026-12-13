@@ -68,7 +68,7 @@
   "distractors": [
    "to answer",
    "to give",
-   "to demand"
+   "to pay"
   ],
   "example": "Je demande l'addition.",
   "example_en": "I ask for the bill.",
@@ -201,7 +201,7 @@
   "pos": "verb",
   "en": "to sleep",
   "distractors": [
-   "to rest",
+   "to eat",
    "to wake up",
    "to lie down"
   ],
@@ -267,7 +267,7 @@
   ],
   "example": "Je reste à l'hôtel ce soir.",
   "example_en": "I stay at the hotel tonight.",
-  "note": "FALSE FRIEND: rester = quedarse, NOT 'restar' (to subtract = enlever / soustraire)."
+  "note": "FALSE FRIEND: rester = quedarse, NOT 'restar' (to subtract = soustraire)."
  },
  {
   "id": 21119,
@@ -277,12 +277,12 @@
   "en": "to go back / to return home",
   "distractors": [
    "to go out",
-   "to enter",
+   "to wait",
    "to stay"
   ],
   "example": "Nous rentrons à l'hôtel après le dîner.",
   "example_en": "We go back to the hotel after dinner.",
-  "note": "≈ volver (a casa). It is not 'entrar' (= entrer)."
+  "note": "≈ volver (a casa). Not 'entrar' (that is entrer): rentrer = go back in / go home."
  },
  {
   "id": 21120,
@@ -367,7 +367,7 @@
   "en": "to forget",
   "distractors": [
    "to lose",
-   "to leave",
+   "to buy",
    "to remember"
   ],
   "example": "J'oublie toujours mon passeport.",
@@ -383,7 +383,7 @@
   "distractors": [
    "to find",
    "to forget",
-   "to leave"
+   "to win"
   ],
   "example": "Je ne veux pas perdre mon billet.",
   "example_en": "I do not want to lose my ticket.",
@@ -396,7 +396,7 @@
   "pos": "verb",
   "en": "to visit (a place)",
   "distractors": [
-   "to see",
+   "to buy",
    "to meet",
    "to leave"
   ],
@@ -447,7 +447,7 @@
   ],
   "example": "Il faut tourner à droite.",
   "example_en": "You have to turn right.",
-  "note": "≈ girar / tornear."
+  "note": "≈ girar / doblar: tournez à droite = gire a la derecha."
  },
  {
   "id": 21131,
@@ -891,9 +891,9 @@
   "pos": "noun",
   "en": "person",
   "distractors": [
-   "people",
-   "man",
-   "woman"
+   "animal",
+   "name",
+   "family"
   ],
   "example": "Une table pour deux personnes, s'il vous plaît.",
   "example_en": "A table for two people, please.",
@@ -1042,7 +1042,7 @@
   "en": "city / town",
   "distractors": [
    "country",
-   "village",
+   "river",
    "street"
   ],
   "example": "Paris est une grande ville.",
@@ -1120,8 +1120,8 @@
    "bank",
    "school"
   ],
-  "example": "L'église est devant la place.",
-  "example_en": "The church is in front of the square.",
+  "example": "L'église est sur la place.",
+  "example_en": "The church is on the square.",
   "note": "≈ iglesia."
  },
  {
@@ -1182,7 +1182,7 @@
   ],
   "example": "Nous marchons sur le pont.",
   "example_en": "We walk on the bridge.",
-  "note": "≈ puente (not 'pont')."
+  "note": "≈ puente. Same Latin root as 'pontífice' (bridge-builder)."
  },
  {
   "id": 21180,
@@ -1191,9 +1191,9 @@
   "pos": "noun",
   "en": "weather / time",
   "distractors": [
-   "hour",
-   "day",
-   "rain"
+   "season",
+   "price",
+   "weekend"
   ],
   "example": "Quel temps fait-il à Paris ?",
   "example_en": "What is the weather like in Paris?",
@@ -1343,7 +1343,7 @@
   "distractors": [
    "hello",
    "thank you",
-   "see you tomorrow"
+   "excuse me"
   ],
   "example": "Au revoir, et bonne journée !",
   "example_en": "Goodbye, and have a nice day!",
@@ -1422,6 +1422,6 @@
   ],
   "example": "Je n'ai pas d'argent.",
   "example_en": "I have no money.",
-  "note": "≈ plata. Also 'plata' = silver in Spanish (argent = silver, money)."
+  "note": "≈ plata: like Spanish 'plata', it means both silver and money."
  }
 ]

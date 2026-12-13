@@ -109,8 +109,8 @@
   ],
   "distractors": [
    {
-    "form": "a été",
-    "tense": "passé composé"
+    "form": "va être",
+    "tense": "futur proche"
    },
    {
     "form": "est",
@@ -173,8 +173,8 @@
   ],
   "distractors": [
    {
-    "form": "a été",
-    "tense": "passé composé"
+    "form": "va être",
+    "tense": "futur proche"
    },
    {
     "form": "est",
@@ -194,9 +194,9 @@
  {
   "id": 20407,
   "source": "Hotel",
-  "text": "Ce jour-là, vous ___ très fatigués, n'est-ce pas ?",
+  "text": "Autrefois, vous ___ souvent très fatigués, n'est-ce pas ?",
   "infinitive": "être",
-  "english": "That day you were very tired, weren't you?",
+  "english": "In the past you were often very tired, weren't you?",
   "answers": [
    {
     "form": "étiez",
@@ -221,7 +221,7 @@
     "tense": "mauvaise personne"
    }
   ],
-  "explanation": "vous étiez = estaban. A description of how people felt."
+  "explanation": "vous étiez = estabais. 'Autrefois' + 'souvent' = a past habit/state → imparfait."
  },
  {
   "id": 20408,
@@ -290,7 +290,7 @@
  {
   "id": 20410,
   "source": "Childhood",
-  "text": "Chaque été, nous ___ à la plage avec mes parents.",
+  "text": "Quand j'étais petit, chaque été, nous ___ à la plage avec mes parents.",
   "infinitive": "aller",
   "english": "Every summer we used to go to the beach with my parents.",
   "answers": [
@@ -708,7 +708,7 @@
   "source": "Childhood",
   "text": "Quand j'étais petit, je ___ des gâteaux au chocolat.",
   "infinitive": "choisir",
-  "english": "When I was little, I chose chocolate cakes.",
+  "english": "When I was little, I used to choose chocolate cakes.",
   "answers": [
    {
     "form": "choisissais",
@@ -770,7 +770,7 @@
  {
   "id": 20425,
   "source": "Childhood",
-  "text": "Quand j'étais petit, je ___ du football avec mon frère.",
+  "text": "Quand j'étais petit, je ___ au football avec mon frère.",
   "infinitive": "jouer",
   "english": "When I was little, I played football with my brother.",
   "answers": [
@@ -797,14 +797,14 @@
     "tense": "mauvaise personne"
    }
   ],
-  "explanation": "je jouais = jugaba. 'Jouer au football' = jugar al fútbol."
+  "explanation": "je jouais = jugaba. 'Jouer au football' (jouer à + sport) = jugar al fútbol."
  },
  {
   "id": 20426,
   "source": "Childhood",
-  "text": "Chaque dimanche, ils ___ au parc.",
+  "text": "Quand ils étaient enfants, ils ___ chaque dimanche au parc.",
   "infinitive": "jouer",
-  "english": "Every Sunday they played in the park.",
+  "english": "When they were children, they played in the park every Sunday.",
   "answers": [
    {
     "form": "jouaient",
@@ -1315,40 +1315,40 @@
   "id": 20442,
   "source": "Hotel",
   "text": "Je dormais quand le téléphone ___.",
-  "infinitive": "tomber",
-  "english": "I was sleeping when the phone fell.",
+  "infinitive": "sonner",
+  "english": "I was sleeping when the phone rang.",
   "answers": [
    {
-    "form": "est tombé",
+    "form": "a sonné",
     "tense": "passé composé"
    }
   ],
   "distractors": [
    {
-    "form": "tombait",
+    "form": "sonnait",
     "tense": "imparfait"
    },
    {
-    "form": "tombe",
+    "form": "sonne",
     "tense": "présent"
    },
    {
-    "form": "a tombé",
+    "form": "est sonné",
     "tense": "mauvais auxiliaire"
    },
    {
-    "form": "est tombée",
-    "tense": "accord incorrect"
+    "form": "a sonner",
+    "tense": "participe incorrect"
    }
   ],
-  "explanation": "il est tombé = se cayó. 'Quand' + sudden action → passé composé."
+  "explanation": "il a sonné = sonó. 'Quand' + sudden event → passé composé (sonner takes avoir)."
  },
  {
   "id": 20443,
   "source": "Arrival",
-  "text": "Le taxi était là et nous ___ dans la voiture.",
+  "text": "Le taxi était là, puis nous ___ dans la voiture.",
   "infinitive": "entrer",
-  "english": "The taxi was there and we got into the car.",
+  "english": "The taxi was there, then we got into the car.",
   "answers": [
    {
     "form": "sommes entrés",
@@ -1373,7 +1373,7 @@
     "tense": "accord incorrect"
    }
   ],
-  "explanation": "nous sommes entrés (masculine plural). ÊTRE verb."
+  "explanation": "nous sommes entrés (masculine/mixed plural). ÊTRE verb. 'Puis' = next event → passé composé."
  },
  {
   "id": 20444,
@@ -1572,7 +1572,7 @@
   "source": "Restaurant",
   "text": "Quand nous étions petits, nous ___ souvent des frites.",
   "infinitive": "manger",
-  "english": "When we were little, we often ate chips.",
+  "english": "When we were little, we often ate fries.",
   "answers": [
    {
     "form": "mangions",
@@ -1602,9 +1602,9 @@
  {
   "id": 20451,
   "source": "Restaurant",
-  "text": "Ce soir-là, il y ___ beaucoup de monde au restaurant.",
+  "text": "Ce soir-là, quand nous sommes arrivés, il y ___ beaucoup de monde au restaurant.",
   "infinitive": "avoir",
-  "english": "That evening there were a lot of people at the restaurant.",
+  "english": "That evening, when we arrived, there were a lot of people at the restaurant.",
   "answers": [
    {
     "form": "avait",
@@ -1634,9 +1634,9 @@
  {
   "id": 20452,
   "source": "Bakery",
-  "text": "Il y ___ une longue queue devant la boulangerie.",
+  "text": "Quand nous sommes arrivés, il y ___ une longue queue devant la boulangerie.",
   "infinitive": "avoir",
-  "english": "There was a long queue in front of the bakery.",
+  "english": "When we arrived, there was a long queue in front of the bakery.",
   "answers": [
    {
     "form": "avait",
@@ -1698,9 +1698,9 @@
  {
   "id": 20454,
   "source": "Restaurant",
-  "text": "Le serveur ___ très gentil avec nous.",
+  "text": "À l'époque, le serveur ___ toujours très gentil avec nous.",
   "infinitive": "être",
-  "english": "The waiter was very kind to us.",
+  "english": "Back then the waiter was always very kind to us.",
   "answers": [
    {
     "form": "était",
@@ -1901,8 +1901,8 @@
   ],
   "distractors": [
    {
-    "form": "a eu",
-    "tense": "passé composé"
+    "form": "va avoir",
+    "tense": "futur proche"
    },
    {
     "form": "a",
@@ -1933,8 +1933,8 @@
   ],
   "distractors": [
    {
-    "form": "a fait",
-    "tense": "passé composé"
+    "form": "va faire",
+    "tense": "futur proche"
    },
    {
     "form": "fait",

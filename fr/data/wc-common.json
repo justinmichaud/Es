@@ -63,8 +63,8 @@
   "id": 22203,
   "target": "passeport",
   "source": "Airport",
-  "text": "J'ai perdu mon ___ ! Je ne peux pas entrer dans l'avion.",
-  "english": "I have lost my passport! I cannot get on the plane.",
+  "text": "J'ai perdu mon ___ ! Je ne peux pas monter dans l'avion.",
+  "english": "I have lost my passport! I cannot board the plane.",
   "options": [
    {
     "term": "gâteau",
@@ -342,22 +342,22 @@
     "correct": true
    },
    {
-    "term": "sous",
-    "en": "under",
+    "term": "loin",
+    "en": "far",
     "correct": false
    },
    {
-    "term": "sans",
-    "en": "without",
+    "term": "autour",
+    "en": "around",
     "correct": false
    },
    {
-    "term": "pendant",
-    "en": "during",
+    "term": "au-dessus",
+    "en": "above",
     "correct": false
    }
   ],
-  "explanation": "'Près de' = cerca de; the pattern 'X est ___ de Y' needs près (or loin)."
+  "explanation": "'Près de' = cerca de; 'à pied en cinq minutes' means it is near, so not loin. Autour/au-dessus make no sense for two buildings."
  },
  {
   "id": 22213,
@@ -652,8 +652,8 @@
     "correct": false
    },
    {
-    "term": "allure",
-    "en": "pace",
+    "term": "pluie",
+    "en": "rain",
     "correct": false
    }
   ],
@@ -877,8 +877,8 @@
   "english": "I have been waiting for the bus for ten minutes: it is late.",
   "options": [
    {
-    "term": "paie",
-    "en": "pay",
+    "term": "écoute",
+    "en": "listen to",
     "correct": false
    },
    {
@@ -887,8 +887,8 @@
     "correct": false
    },
    {
-    "term": "perds",
-    "en": "lose",
+    "term": "aide",
+    "en": "help",
     "correct": false
    },
    {
@@ -907,8 +907,8 @@
   "english": "Where is my passport? I am looking for it everywhere.",
   "options": [
    {
-    "term": "dors",
-    "en": "sleep",
+    "term": "vends",
+    "en": "sell",
     "correct": false
    },
    {
@@ -937,8 +937,8 @@
   "english": "I cannot find my ticket: it is perhaps in the bag.",
   "options": [
    {
-    "term": "cours",
-    "en": "run",
+    "term": "paie",
+    "en": "pay",
     "correct": false
    },
    {
@@ -972,8 +972,8 @@
     "correct": false
    },
    {
-    "term": "couru",
-    "en": "run",
+    "term": "vendu",
+    "en": "sold",
     "correct": false
    },
    {
@@ -982,12 +982,12 @@
     "correct": true
    },
    {
-    "term": "dormi",
-    "en": "slept",
+    "term": "mangé",
+    "en": "eaten",
     "correct": false
    }
   ],
-  "explanation": "Perdre → j'ai perdu (passé composé, regular -re verb)."
+  "explanation": "Perdre → j'ai perdu (passé composé, regular -re verb). 'Hier' needs a past form."
  },
  {
   "id": 22234,
@@ -1173,8 +1173,8 @@
   "id": 22240,
   "target": "sous",
   "source": "Hotel",
-  "text": "Le sac est ___ la table : regardez en bas.",
-  "english": "The bag is under the table: look down.",
+  "text": "Le sac n'est pas sur la table : il est ___ la table.",
+  "english": "The bag is not on the table: it is under the table.",
   "options": [
    {
     "term": "sur",
@@ -1197,7 +1197,7 @@
     "correct": false
    }
   ],
-  "explanation": "'Regardez en bas' = look down; so the bag is under it → sous (debajo de)."
+  "explanation": "'Pas sur' + 'il est ___' → the opposite position: sous (debajo de)."
  },
  {
   "id": 22241,
@@ -1277,8 +1277,8 @@
     "correct": true
    },
    {
-    "term": "pas",
-    "en": "not",
+    "term": "rapide",
+    "en": "fast",
     "correct": false
    },
    {
@@ -1294,7 +1294,7 @@
   "target": "sœur",
   "source": "Introductions",
   "text": "Ma ___ habite à Paris : j'habite chez elle.",
-  "english": "My sister lives in Paris: I am staying at her place.",
+  "english": "My sister lives in Paris: I live at her place.",
   "options": [
    {
     "term": "table",
@@ -1452,18 +1452,18 @@
     "correct": true
    },
    {
-    "term": "pluie",
-    "en": "rain",
+    "term": "eau",
+    "en": "water",
     "correct": false
    },
    {
-    "term": "gel",
-    "en": "gel",
+    "term": "avion",
+    "en": "plane",
     "correct": false
    },
    {
-    "term": "train",
-    "en": "train",
+    "term": "été",
+    "en": "summer",
     "correct": false
    }
   ],

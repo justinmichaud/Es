@@ -21,7 +21,7 @@
   "pos": "adverb",
   "en": "there",
   "distractors": [
-   "here",
+   "behind",
    "now",
    "everywhere"
   ],
@@ -113,7 +113,7 @@
   "distractors": [
    "some",
    "no",
-   "all"
+   "many"
   ],
   "example": "Chaque matin, je prends un café.",
   "example_en": "Every morning I have a coffee.",
@@ -173,7 +173,7 @@
   "distractors": [
    "too much",
    "never",
-   "very"
+   "always"
   ],
   "example": "J'ai assez mangé, merci.",
   "example_en": "I have eaten enough, thank you.",
@@ -232,11 +232,11 @@
   "en": "like / as",
   "distractors": [
    "but",
-   "when",
+   "if",
    "without"
   ],
-  "example": "Je voudrais le même, comme vous.",
-  "example_en": "I would like the same as you.",
+  "example": "Il fait chaud comme en été.",
+  "example_en": "It is hot like in summer.",
   "note": "≈ como."
  },
  {
@@ -366,7 +366,7 @@
   "pos": "verb",
   "en": "to learn",
   "distractors": [
-   "to teach",
+   "to write",
    "to forget",
    "to read"
   ],
@@ -457,12 +457,12 @@
   "en": "suitcase",
   "distractors": [
    "ticket",
-   "bag",
+   "wallet",
    "key"
   ],
   "example": "Ma valise est très lourde.",
   "example_en": "My suitcase is very heavy.",
-  "note": "No Spanish match: not 'valija' (that exists in Latin America). Masculine 'le sac' = bag."
+  "note": "≈ maleta; cf. Latin American 'valija' (same origin). Feminine: la valise. A bag is 'le sac'."
  },
  {
   "id": 21232,
@@ -477,7 +477,7 @@
   ],
   "example": "J'ai mon passeport dans mon sac.",
   "example_en": "I have my passport in my bag.",
-  "note": "≈ pasaporte. Same word shape, plus a silent t."
+  "note": "≈ pasaporte. Double s, and the final t is silent."
  },
  {
   "id": 21233,
@@ -561,9 +561,9 @@
   "pos": "noun",
   "en": "(metro) stop / station",
   "distractors": [
-   "train station",
    "airport",
-   "street"
+   "street",
+   "ticket"
   ],
   "example": "La station est à cinq minutes.",
   "example_en": "The stop is five minutes away.",
@@ -732,7 +732,7 @@
   ],
   "example": "Mon sac est lourd.",
   "example_en": "My bag is heavy.",
-  "note": "≈ saco."
+  "note": "Looks like Spanish 'saco' (sack/jacket) but means bag: ≈ bolso / mochila / bolsa."
  },
  {
   "id": 21250,
@@ -773,7 +773,7 @@
   "distractors": [
    "card",
    "prize",
-   "souvenir"
+   "receipt"
   ],
   "example": "C'est un cadeau pour mon ami.",
   "example_en": "It is a gift for my friend.",
@@ -792,7 +792,7 @@
   ],
   "example": "J'ai mal à la tête.",
   "example_en": "I have a headache.",
-  "note": "≈ testa (an old word for head). French: la tête."
+  "note": "≈ cabeza. Cf. Spanish 'testa' (poetic word for head). Accent: tête."
  },
  {
   "id": 21254,
@@ -927,7 +927,7 @@
   ],
   "example": "J'ai mal à la cheville.",
   "example_en": "My ankle hurts.",
-  "note": "No cognate (tobillo). Avoir mal à la cheville = dolerle a uno el tobillo."
+  "note": "No cognate (tobillo). J'ai mal à la cheville = me duele el tobillo."
  },
  {
   "id": 21263,
@@ -1161,9 +1161,9 @@
   "pos": "noun",
   "en": "medal",
   "distractors": [
-   "prize",
    "cup",
-   "bib"
+   "bib",
+   "ticket"
   ],
   "example": "J'ai ma médaille !",
   "example_en": "I have my medal!",

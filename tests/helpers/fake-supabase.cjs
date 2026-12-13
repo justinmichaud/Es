@@ -1,5 +1,5 @@
 // An in-memory fake of the parts of Supabase that Pasado uses: GoTrue (email OTP, verify, refresh, logout) and PostgREST
-// (select with filters/order/paging, upsert on conflict) with Row Level Security and the schema.sql trigger rules emulated.
+// (select with filters/order/paging, upsert on conflict) with Row Level Security and the the sync migration trigger rules emulated.
 // Used by the unit tests as a fetch function and by the e2e tests through Playwright route interception.
 const CODE = '123456';
 const iso = n => new Date(n).toISOString();
@@ -18,7 +18,7 @@ function createFake({ url = 'https://fake.supabase.test', anonKey = 'anon-key-fa
   f.revokeRefreshTokens = () => f.refresh.clear();
   f.rows = (app, userId) => f.attempts.filter(r => r.app === app && (!userId || r.user_id === userId));
 
-  function guardWrite(table, list, idx, row) {                         // schema.sql pasado_guard()
+  function guardWrite(table, list, idx, row) {                         // the sync migration pasado_guard()
     if (idx < 0) { list.push({ ...row, synced_at: iso(serverNow()) }); return; }
     const old = list[idx];
     if (table === 'attempts' && old.deleted) return;

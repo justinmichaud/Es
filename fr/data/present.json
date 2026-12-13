@@ -189,7 +189,7 @@
     "tense": "mauvaise personne"
    }
   ],
-  "explanation": "nous avons = tenemos; ≈ Spanish 'habemos' in shape, but it means 'we have'."
+  "explanation": "nous avons = tenemos. The -ons ending is the usual 'nous' ending, like Spanish -amos."
  },
  {
   "id": 20007,
@@ -637,7 +637,7 @@
     "tense": "mauvaise personne"
    }
   ],
-  "explanation": "tu peux = puedes. Useful to ask people to speak slowly."
+  "explanation": "tu peux = puedes. Useful for asking someone to repeat or to speak slowly."
  },
  {
   "id": 20021,
@@ -1572,7 +1572,7 @@
   "source": "Pasta dinner",
   "text": "Nous ___ des pâtes au restaurant ce soir.",
   "infinitive": "manger",
-  "english": "We eat at the restaurant tonight.",
+  "english": "We are eating pasta at the restaurant tonight.",
   "answers": [
    {
     "form": "mangeons",
@@ -1949,7 +1949,7 @@
     "tense": "mauvaise personne"
    }
   ],
-  "explanation": "vous habitez = vive usted. 'À' with cities: à Madrid."
+  "explanation": "vous habitez = vive usted / viven ustedes. 'Où' = dónde."
  },
  {
   "id": 20062,
@@ -2833,8 +2833,8 @@
     "tense": "mauvaise personne"
    },
    {
-    "form": "c'était",
-    "tense": "imparfait"
+    "form": "tu es",
+    "tense": "mauvaise personne"
    },
    {
     "form": "je suis",
@@ -3869,7 +3869,7 @@
     "tense": "mauvaise personne"
    }
   ],
-  "explanation": "courir = correr. je cours. 'Le dimanche matin' = habit."
+  "explanation": "courir = correr. je cours. 'Le dimanche matin' = every Sunday morning (a habit)."
  },
  {
   "id": 20122,

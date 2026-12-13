@@ -23,7 +23,7 @@ The header menu (☰) links the apps. Ids are only unique inside one app's data 
 
 ## Layout
 - `index.html`, `src/` – the app. `types.js` (item types), `srs.js` (scheduling), `store.js` (persistence), `sync.js` (optional Supabase sync), `app.js` (UI).
-- `supabase/schema.sql` – database schema with Row Level Security for the optional cloud sync (off unless configured, see `docs/supabase.md`).
+- `supabase/migrations/20261213000000_pasado_sync.sql` – database schema with Row Level Security for the optional cloud sync (off unless configured, see `docs/supabase.md`).
 - `data/` – **all content**, plain JSON. `challenges.json` is the manifest (id, title, type, file, allowed tense labels).
 - `tools/validate.mjs` – data validation. `tests/` – unit, data, coverage and end-to-end tests.
 - `docs/pedagogy.md` – what is in and out of scope for A2→B1 (sources in it are unverified).
