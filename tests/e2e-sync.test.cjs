@@ -2,7 +2,7 @@
 const test = require('node:test'), assert = require('node:assert/strict');
 const { chromium, devices } = require('playwright');
 const { start } = require('./helpers/server.cjs');
-const { createFake, CODE } = require('./helpers/fake-supabase.cjs');
+const { createFake, PASSWORD } = require('./helpers/fake-supabase.cjs');
 
 let server, browser;
 test.before(async () => { server = await start(); browser = await chromium.launch(); });
@@ -10,7 +10,7 @@ test.after(async () => { await browser.close(); await server.close(); });
 
 const KEY = 'pasado.v1';
 // Open the app; when `fake` is given the page is served with Supabase configured to point at it.
-async function open(t, fake, { context } = {}) {
+async function open(t, fake, { context, expectedErrors = false } = {}) {
   context = context || await browser.newContext({ ...devices['iPhone 14'], serviceWorkers: 'block' });
   // The shipped index.html carries the real project config, so every test pins the config it needs:
   // the fake server's, or an empty one (= the app with sync not configured).
@@ -21,7 +21,7 @@ async function open(t, fake, { context } = {}) {
     await route.fulfill({ response: res, body });
   });
   const page = await context.newPage(), errors = [], requests = [];
-  page.on('pageerror', e => errors.push(e.message)); page.on('console', m => m.type() === 'error' && errors.push(m.text()));
+  page.on('pageerror', e => errors.push(e.message)); page.on('console', m => m.type() === 'error' && !(expectedErrors && /status of 4\d\d/.test(m.text())) && errors.push(m.text()));
   page.on('request', r => requests.push(r.url()));
   await page.goto(server.url); await page.waitForSelector('#sentence:not(:empty)');
   t.after(async () => { assert.deepEqual(errors, [], 'no console/page errors'); await context.close(); });
@@ -32,19 +32,18 @@ async function answerOne(page) {                      // reveal, pick the first 
   await page.click('#action'); await page.waitForSelector('#options .opt'); await page.locator('#options .opt').first().click();
   await page.click('#action'); await page.waitForSelector('#feedback:not([hidden])');
 }
-async function signIn(page, email) {
+async function signIn(page, email, { create = true } = {}) {
   await page.click('#due-btn'); await page.waitForSelector('#sync-email');
-  await page.fill('#sync-email', email); await page.click('#sync-send'); await page.waitForSelector('#sync-code:not([hidden])');
-  await page.fill('#sync-code', CODE); await page.click('#sync-verify');
+  await page.fill('#sync-email', email); await page.fill('#sync-password', PASSWORD); await page.click(create ? '#sync-signup' : '#sync-signin');
   await page.waitForFunction(() => /Signed in as/.test(document.getElementById('sync-status').textContent));
 }
 const until = async (fn, ms = 5000) => { const end = Date.now() + ms; for (;;) { const v = await fn(); if (v) return v; if (Date.now() > end) assert.fail('condition not met in time'); await new Promise(r => setTimeout(r, 50)); } };
 
-test('configured app: sign in with the emailed code, answer a card, the attempt reaches the server and a second device sees it', async t => {
+test('configured app: create an account (password), answer a card, the attempt reaches the server and a second device sees it', async t => {
   const fake = createFake({ url: 'https://fake-project.supabase.co' });
   const a = await open(t, fake);
   await signIn(a.page, 'learner@example.com'); await a.page.click('#sheet-close');
-  assert.deepEqual(fake.otpRequests, ['learner@example.com']);
+  assert.equal(fake.users.size, 1);
   await answerOne(a.page);
   await until(() => fake.rows(KEY).length === 1);
   const sent = fake.rows(KEY)[0], local = (await attempts(a.page))[0];
@@ -55,7 +54,7 @@ test('configured app: sign in with the emailed code, answer a card, the attempt 
 
   const b = await open(t, fake);                       // another device (fresh storage), same account
   assert.deepEqual(await attempts(b.page), []);
-  await signIn(b.page, 'learner@example.com');
+  await signIn(b.page, 'learner@example.com', { create: false });
   await until(async () => (await attempts(b.page)).length === 1);
   assert.deepEqual((await attempts(b.page))[0], local);
   await b.page.click('#sheet-close'); await b.page.click('#due-btn');             // reopen: the progress sheet now counts the synced answer
@@ -73,6 +72,22 @@ test('answers made offline upload when "Sync now" runs online; the page itself n
   fake.offline = false; await page.click('#sheet-body button:has-text("Sync now")');
   await until(() => fake.rows(KEY).length === 1);
   await until(async () => /Up to date/.test(await page.textContent('#sync-status')));
+});
+
+test('sign-in form: password field is a real form with autofill hints; wrong password and confirm-email messages show', async t => {
+  const fake = createFake({ url: 'https://fake-project.supabase.co' }); fake.autoconfirm = false;
+  const { page } = await open(t, fake, { expectedErrors: true });   // the browser logs rejected (400) auth calls
+  await page.click('#due-btn'); await page.waitForSelector('#sync-form');
+  assert.deepEqual(await page.evaluate(() => { const e = document.getElementById('sync-email'), p = document.getElementById('sync-password');
+    return [e.form === p.form, e.type, e.autocomplete, p.type, p.autocomplete, p.form.tagName]; }), [true, 'email', 'username', 'password', 'current-password', 'FORM']);
+  await page.fill('#sync-email', 'new@example.com'); await page.fill('#sync-password', PASSWORD); await page.click('#sync-signup');
+  await until(async () => /Check your email to confirm, then sign in\./.test(await page.textContent('#sync-note')));
+  await page.fill('#sync-password', 'wrong password'); await page.click('#sync-signin');
+  await until(async () => /Confirm your email|Wrong email or password/.test(await page.textContent('#sync-note')));
+  fake.confirm('new@example.com'); await page.fill('#sync-password', 'wrong password'); await page.click('#sync-signin');
+  await until(async () => /Wrong email or password/.test(await page.textContent('#sync-note')));
+  await page.fill('#sync-password', PASSWORD); await page.click('#sync-signin');
+  await page.waitForFunction(() => /Signed in as new@example.com/.test(document.getElementById('sync-status').textContent));
 });
 
 test('signing out stops all sync traffic but keeps local progress', async t => {

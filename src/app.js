@@ -208,17 +208,18 @@ function syncSection(body) {
     syncUI = { update: st => { const [a, b] = syncText(st); line.firstChild.textContent = a; line.lastChild.textContent = b; if (st.signedIn !== s.signedIn) build(); } };
     syncUI.update(s);
     if (s.signedIn) { box.append(button('Sync now', () => sync.sync()), button('Sign out', () => sync.signOut())); return; }
-    const email = make('input'); email.type = 'email'; email.id = 'sync-email'; email.placeholder = 'Email address'; email.autocomplete = 'email'; email.autocapitalize = 'none';
-    const code = make('input'); code.id = 'sync-code'; code.placeholder = '6-digit code from the email'; code.inputMode = 'numeric'; code.autocomplete = 'one-time-code'; code.hidden = true;
-    const signIn = button('Sign in', async () => { try { await sync.verifyCode(email.value, code.value); } catch (e) { note.textContent = e.message; } });
-    signIn.id = 'sync-verify'; signIn.hidden = true;
-    const send = button('Send code', async () => {
-      note.textContent = '';
-      try { await sync.requestCode(email.value); code.hidden = false; signIn.hidden = false; note.textContent = 'Code sent. Enter it below (check spam).'; code.focus(); }
-      catch (e) { note.textContent = e.message; }
-    });
-    send.id = 'sync-send';
-    box.append(email, send, code, signIn, note);
+    // A real <form> with username + password fields so iOS offers to save the password to iCloud Keychain and to fill it.
+    const form = make('form'); form.id = 'sync-form'; form.method = 'post'; form.action = '#';
+    const email = make('input'); email.type = 'email'; email.id = 'sync-email'; email.name = 'username'; email.placeholder = 'Email address'; email.autocomplete = 'username'; email.autocapitalize = 'none'; email.autocorrect = 'off'; email.spellcheck = false; email.required = true;
+    const pw = make('input'); pw.type = 'password'; pw.id = 'sync-password'; pw.name = 'password'; pw.placeholder = 'Password (8+ characters)'; pw.autocomplete = 'current-password'; pw.minLength = 8; pw.required = true;
+    const run = async (fn, newPw) => {
+      note.textContent = ''; pw.autocomplete = newPw ? 'new-password' : 'current-password';
+      try { const r = await fn(email.value, pw.value); if (r && r.confirm) note.textContent = r.message; } catch (e) { note.textContent = e.message; }
+    };
+    const signIn = button('Sign in', () => run(sync.signIn, false)); signIn.type = 'submit'; signIn.id = 'sync-signin';
+    const signUp = button('Create account', () => run(sync.signUp, true), 'secondary'); signUp.id = 'sync-signup';
+    form.onsubmit = e => { e.preventDefault(); };                     // Enter submits via the Sign in button's click
+    form.append(email, pw, signIn, signUp, note); box.append(form);
   };
   build();
 }
