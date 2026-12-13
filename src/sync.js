@@ -30,7 +30,9 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     uid: (j.user && j.user.id) || (auth && auth.uid), email: (j.user && j.user.email) || (auth && auth.email) });
 
   async function http(path, { method = 'GET', body, token, prefer } = {}) {
-    const headers = { apikey: cfg.anonKey, Authorization: 'Bearer ' + (token || cfg.anonKey) };
+    // New-style publishable keys (sb_publishable_...) are not JWTs: send them only as `apikey`, and a user token only when signed in.
+    const headers = { apikey: cfg.anonKey };
+    if (token) headers.Authorization = 'Bearer ' + token;
     if (body !== undefined) headers['Content-Type'] = 'application/json';
     if (prefer) headers.Prefer = prefer;
     const res = await fx(base + path, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) });
