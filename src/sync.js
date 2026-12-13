@@ -23,13 +23,14 @@ const reason = r => { const j = r.json || {}; return { code: clean(j.code || j.e
 const ms = s => Date.parse(String(s).replace(/(\.\d{3})\d+/, '$1'));   // Safari-safe: timestamptz has microseconds
 const enc = encodeURIComponent;
 
-const inert = { enabled: false, status: () => ({ enabled: false }), schedule() {}, sync: async () => false, debugInfo: () => '', start() {} };
+const inert = { enabled: false, status: () => ({ enabled: false }), schedule() {}, sync: async () => false, wake: async () => false, flush: async () => false, debugInfo: () => '', start() {} };
 
 export function createSync({ store, storage, config, fetch: fx = globalThis.fetch && globalThis.fetch.bind(globalThis), now = Date.now,
-  setTimer = setTimeout, clearTimer = clearTimeout, onStatus = () => {}, onMerge = () => {} }) {
+  setTimer = setTimeout, clearTimer = clearTimeout, onStatus = () => {}, onMerge = () => {}, visible = () => true }) {
   const cfg = config || {};
   if (!cfg.url || !cfg.anonKey || !fx || store.locked) return inert;   // a locked store (newer app version's data) must never be synced
-  const base = String(cfg.url).replace(/\/+$/, ''), APP = store.key, authKey = cfg.authKey || SESSION_KEY, debounce = cfg.debounceMs ?? 2500;
+  const base = String(cfg.url).replace(/\/+$/, ''), APP = store.key, authKey = cfg.authKey || SESSION_KEY, debounce = cfg.debounceMs ?? 2500,
+    pollMs = cfg.pollMs ?? 180_000, minGap = cfg.minGapMs ?? 30_000, errGap = 5_000;
   // ONE session shared by every app on this origin (root + fr/), stored under authKey (not the per-app progress key). The record in
   // storage is the truth: every use re-reads it, so a sign-in, sign-out or token rotation done by the other app is picked up.
   const parse = raw => { try { const a = JSON.parse(raw); return a && a.refresh_token ? a : null; } catch { return null; } };
@@ -41,6 +42,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     if (o) storage.removeItem(old);
   } catch { /* ignore */ }
   cur();
+  let lastTry = -Infinity, closing = false, pollTimer = null;
   let state = 'idle', error = '', step = '', warning = '', lastSync = null, timer = null, retry = 0, refreshing = null, pending = null, chain = Promise.resolve();
   const trace = [];                                                  // recent requests for "Copy debug info": no tokens, emails, ids or answers
   const note = e => { trace.push({ t: now(), ...e }); if (trace.length > 40) trace.shift(); };
@@ -59,8 +61,8 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     if (body !== undefined) headers['Content-Type'] = 'application/json';
     if (prefer) headers.Prefer = prefer;
     const what = { step: st, op: method + ' ' + path.split('?')[0].replace(/^\/(rest|auth)\/v1\//, '$1/'), n: Array.isArray(body) ? body.length : undefined };
-    let res;
-    try { res = await fx(base + path, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) }); }
+    let res; const text = body === undefined ? undefined : JSON.stringify(body);
+    try { res = await fx(base + path, { method, headers, body: text, ...(closing && text && text.length < 60_000 ? { keepalive: true } : {}) }); }   // page closing: let the request outlive it
     catch (e) { note({ ...what, status: 0, msg: clean(e && e.name) + ' ' + clean(e && e.message) }); if (e && typeof e === 'object') e.step = st; throw e; }
     let json = null; try { json = await res.json(); } catch { /* empty body */ }
     const r = { ok: res.ok, status: res.status, json };
@@ -171,7 +173,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
       if (r.deleted) { if (a) { drop.add(a); mine.delete(k); } delete sy.outbox[k]; delete sy.dels[k]; continue; }   // the ONLY way a pull removes local data
       if (![0, 1, 2].includes(r.result) || !Number.isInteger(r.item_id) || !Number.isFinite(r.ts)) continue;
       if (a) {
-        if (edit !== undefined && edit >= ms(r.updated_at)) continue;                         // our pending edit is newer: it will be pushed
+        if (edit !== undefined && edit > ms(r.updated_at)) continue;                          // our pending edit is newer: it will be pushed
         delete sy.outbox[k];
         if (a[2] !== r.result || a[3] !== r.secs) { a[2] = r.result; a[3] = r.secs; edited = true; }   // only slots 2-3: extra slots/unknown fields survive
       } else if (!(k in sy.dels)) { const n = [r.item_id, r.ts, r.result, r.secs]; store.data.attempts.push(n); mine.set(k, n); added = true; delete sy.outbox[k]; }
@@ -218,15 +220,36 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
   }
   const enqueue = fn => (chain = chain.then(fn, fn));                // one sync at a time
 
+  function runNow() { lastTry = now(); return cur() ? guard(cycle) : false; }
   function sync() {                                                  // coalesced: at most one queued run
     if (!cur()) return Promise.resolve(false);
-    return pending || (pending = enqueue(() => { pending = null; return cur() ? guard(cycle) : false; }));
+    return pending || (pending = enqueue(() => { pending = null; return runNow(); }));
   }
   function schedule(delay = debounce) {
     if (!cur()) return;
     clearTimer(timer); timer = setTimer(() => { timer = null; sync(); }, delay);
   }
   store.track = true; store.onChange = () => schedule();
+
+  // Automatic triggers (the app wires the DOM events to these). wake() = the app came back (start, foreground, focus, pageshow, online):
+  // sync now, but not more than every `minGap` when everything is quiet, nor every `errGap` when something is pending or failing.
+  function wake() {
+    if (!cur()) return Promise.resolve(false);
+    const hot = state === 'error' || state === 'offline' || Object.keys(store.data.sync.outbox).length > 0 || Object.keys(store.data.sync.dels).length > 0;
+    if (now() - lastTry < (hot ? errGap : minGap)) return Promise.resolve(false);
+    clearTimer(timer); timer = null; return sync();
+  }
+  // flush() = the page is being hidden or closed: send what is queued right now (keepalive requests), no debounce.
+  function flush() {
+    const sy = store.data.sync;
+    if (!cur() || !(Object.keys(sy.outbox).length || sy.cDirty)) return Promise.resolve(false);
+    clearTimer(timer); timer = null; closing = true;
+    return sync().finally(() => { closing = false; });
+  }
+  function poll() {                                                  // while the app stays open and visible, a second device's answers show up by themselves
+    clearTimer(pollTimer);
+    pollTimer = setTimer(() => { pollTimer = null; if (cur() && visible()) sync(); poll(); }, pollMs);
+  }
 
   // Make the cloud match local data exactly (import / reset, after an explicit typed confirm): tombstone every remote attempt we do not have.
   // The ONLY place besides the History page's Delete where a tombstone is created. Never called by a sync.
@@ -294,5 +317,5 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     if (token) try { await http('/auth/v1/logout', { method: 'POST', token, st: 'sign-out' }); } catch { /* best effort */ }
   }
 
-  return { enabled: true, status, sync, schedule, replaceRemote, signIn, signUp, signOut, debugInfo, start: () => { sync(); } };
+  return { enabled: true, status, sync, schedule, replaceRemote, signIn, signUp, signOut, debugInfo, wake, flush, start: () => { poll(); return sync(); } };
 }

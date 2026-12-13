@@ -13,7 +13,7 @@ const make = (tag, cls, text) => { const e = document.createElement(tag); if (cl
 const CFG = window.APP || {};                    // set by each app's index.html: { id, key }
 const store = createStore(window.localStorage, CFG.key);
 // Optional cloud sync (window.APP.supabase = { url, anonKey }); inert, with no network calls and no UI, when not configured.
-const sync = createSync({ store, storage: window.localStorage, config: CFG.supabase, onStatus: s => syncUI && syncUI.update(s),
+const sync = createSync({ store, storage: window.localStorage, config: CFG.supabase, onStatus: s => syncUI && syncUI.update(s), visible: () => document.visibilityState === 'visible',
   onMerge: () => { if (!current) return; renderDue(); if (phase === 'idle') ask(); if (!el.history.hidden) renderHistory(); } });
 let syncUI = null, openSignin = () => {};
 let challenges = [], byId = new Map();   // challenges: [{id, title, items:[normalized]}]; byId: itemId -> {item, challenge}
@@ -150,6 +150,9 @@ el.challenge.onchange = () => select(el.challenge.value);
 const row = (a, b) => { const d = make('div', 'row'); d.append(make('span', '', a), make('small', '', b)); return d; };
 const button = (text, onclick, cls = '') => { const b = make('button', 'btn ' + cls, text); b.type = 'button'; b.onclick = onclick; return b; };
 
+// Erasing cloud data is never the default: Enter, OK with an empty box, Cancel and dismissing all KEEP the cloud copy. Only typing ERASE removes it.
+const eraseCloud = why => { const a = prompt(why + '\n\nTo ALSO erase the cloud copy, type ERASE. Leave empty to keep it.'); return !!a && a.trim().toUpperCase() === 'ERASE'; };
+
 function openSheet() {
   const body = el['sheet-body'], now = Date.now(), recs = store.records;
   body.textContent = '';
@@ -174,12 +177,12 @@ function openSheet() {
     try { r = store.importBackup(ta.value); } catch (e) { alert('Could not import: ' + e.message); return; }
     alert(`Imported ${r.attempts} answers.`); closeSheet(); select(store.data.challenge && challenges.some(c => c.id === store.data.challenge) ? store.data.challenge : challenges[0].id, true);
     // Imported answers upload by themselves. Cloud answers that are not in the backup merge back unless the learner says to remove them.
-    if (sync.status().signedIn && confirm('Also remove the answers in your cloud copy that are not in this backup?\n\nOK: the cloud matches the backup exactly.\nCancel: keep them; they merge back into this device.'))
-      sync.replaceRemote().then(x => { if (!x.ok) alert('Could not reach the cloud. Import again while online to clean it up.'); else { renderDue(); alert(`Removed ${x.removed} cloud answers.`); } });
+    if (sync.status().signedIn && eraseCloud('Your cloud copy may have answers that are not in this backup. They are KEPT by default and merge back into this device.'))
+      sync.replaceRemote().then(x => { if (!x.ok) alert('Could not reach the cloud. Import again while online to clean it up.'); else { renderDue(); alert(`Removed ${x.removed} cloud answers (the server keeps a recoverable history).`); } });
   }));
   body.append(button('Reset all progress', async () => {
     if (!confirm('Erase all progress and history?')) return;
-    const cloud = sync.status().signedIn && confirm('Also erase your cloud copy?\n\nOK: erased everywhere.\nCancel: only this device; the cloud copy syncs back.');
+    const cloud = sync.status().signedIn && eraseCloud('Your cloud copy is KEPT by default: it syncs back to this device.');
     store.reset();
     if (cloud && !(await sync.replaceRemote()).ok) alert('Could not reach the cloud, so its copy was kept and will sync back.');
     location.reload();
@@ -189,15 +192,19 @@ function openSheet() {
   if (store.locked) body.append(row('⚠ Saved data comes from a newer version of the app', 'Nothing will be saved until you update.'));
   el.sheet.hidden = false;
 }
-const closeSheet = () => { el.sheet.hidden = true; syncUI = null; renderDue(); };
+const closeSheet = () => { el.sheet.hidden = true; syncUI = null; clearInterval(ticker); renderDue(); };
 
 // ---- sync section (only when Supabase is configured) -------------------------
+const ago = t => { const d = Math.max(0, Math.round((Date.now() - t) / 1000)); return d < 10 ? 'just now' : d < 60 ? d + ' s ago' : d < 3600 ? Math.round(d / 60) + ' min ago' : d < 86400 ? Math.round(d / 3600) + ' h ago' : Math.round(d / 86400) + ' d ago'; };
 function syncText(s) {
-  if (!s.signedIn) return ['Not signed in', 'Progress stays on this device.'];
+  if (!s.signedIn) return ['Not signed in', s.state === 'signin' ? 'Signed out. Sign in again.' + (s.error ? ' (' + s.error + ')' : '') : 'Progress stays on this device.'];
   const wait = s.pending ? `${s.pending} waiting` : '';
-  const detail = { syncing: 'Syncing…', offline: ['Offline', wait].filter(Boolean).join(' · ') + ' · will retry', error: 'Sync problem · will retry', signin: 'Signed out. Sign in again.' }[s.state] || wait || 'Up to date';
+  const ok = s.lastSync ? 'Synced ' + ago(s.lastSync) : 'Waiting for the first sync';
+  const detail = { syncing: 'Syncing…', offline: ['Offline', wait, s.error].filter(Boolean).join(' · ') + ' · retrying automatically', error: 'Sync problem: ' + s.error + ' · retrying automatically' }[s.state]
+    || [ok, wait, s.warning && 'not synced: ' + s.warning].filter(Boolean).join(' · ');
   return ['Signed in as ' + s.email, detail];
 }
+let ticker = 0;
 function syncSection(body) {
   body.append(make('h3', '', 'Sync'));
   const box = make('div'); box.id = 'sync-box'; body.append(box);
@@ -206,8 +213,15 @@ function syncSection(body) {
     const s = sync.status(), line = row('', ''); line.id = 'sync-status'; box.append(line);
     syncUI = { update: st => { const [a, b] = syncText(st); line.firstChild.textContent = a; line.lastChild.textContent = b; if (st.signedIn !== s.signedIn) build(); } };
     syncUI.update(s);
-    if (s.signedIn) { box.append(button('Sync now', () => sync.sync()), button('Sign out', () => sync.signOut())); return; }
-    box.append(button('Sign in', openSignin));
+    clearInterval(ticker); ticker = setInterval(() => syncUI && syncUI.update(sync.status()), 15_000);   // keeps "Synced 2 min ago" honest
+    if (s.signedIn) box.append(button('Sync now', () => sync.sync()), button('Sign out', () => sync.signOut()));
+    else box.append(button('Sign in', openSignin));
+    const dbg = button('Copy debug info', async () => {
+      const t = sync.debugInfo(); let ok = true;
+      try { await navigator.clipboard.writeText(t); } catch { ok = false; }
+      const ta = box.querySelector('#debug-text') || box.appendChild(make('textarea')); ta.id = 'debug-text'; ta.readOnly = true; ta.value = t; if (!ok) ta.select();
+      dbg.textContent = ok ? 'Copied' : 'Select and copy below'; setTimeout(() => { dbg.textContent = 'Copy debug info'; }, 2500);
+    }); dbg.id = 'debug-btn'; box.append(dbg);
   };
   build();
 }
@@ -269,8 +283,10 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) naviga
 
 el['menu-btn'].onclick = () => { el.menu.hidden = !el.menu.hidden; };
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-if (sync.enabled) {
-  addEventListener('online', () => sync.sync());
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync.schedule(); });
+if (sync.enabled) {                                                  // automatic sync: nothing here needs a tap
+  const wake = () => sync.wake();
+  addEventListener('online', wake); addEventListener('focus', wake); addEventListener('pageshow', wake);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') wake(); else sync.flush(); });
+  addEventListener('pagehide', () => sync.flush());
 }
 load().then(() => sync.start());

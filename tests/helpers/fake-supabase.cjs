@@ -6,7 +6,7 @@ const iso = n => new Date(n).toISOString();
 const json = (status, body, extra = {}) => ({ status, headers: { 'content-type': 'application/json', 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*', ...extra }, body: body === undefined ? '' : JSON.stringify(body) });
 
 function createFake({ url = 'https://fake.supabase.test', anonKey = 'anon-key-fake', expiresIn = 3600, now = Date.now } = {}) {
-  const f = { url, anonKey, expiresIn, offline: false, calls: [], users: new Map(), autoconfirm: true, signupsEnabled: true, minPassword: MIN_PASSWORD, bodies: [], sessions: new Map(), refresh: new Map(), attempts: [], settings: [], attemptsHistory: [], settingsHistory: [], clockSkew: 0, maxRows: 1000, legacySettingsBug: false, failNext: [] };
+  const f = { url, anonKey, expiresIn, offline: false, calls: [], users: new Map(), autoconfirm: true, signupsEnabled: true, minPassword: MIN_PASSWORD, bodies: [], sessions: new Map(), refresh: new Map(), attempts: [], settings: [], attemptsHistory: [], settingsHistory: [], clockSkew: 0, maxRows: 1000, legacySettingsBug: false, failNext: [], posted: [] };
   let n = 0, tick = 0, uid = 0;
   const serverNow = () => now() + f.clockSkew + (tick++) / 1000;       // strictly increasing synced_at, like clock_timestamp()
   const issue = user => {
@@ -106,6 +106,7 @@ function createFake({ url = 'https://fake.supabase.test', anonKey = 'anon-key-fa
         if (r.user_id !== undefined && r.user_id !== me) return json(403, { code: '42501', message: 'new row violates row-level security policy for table "' + table + '"' });
         if (table === 'attempts' && ![0, 1, 2].includes(r.result)) return json(400, { code: '23514', message: 'check constraint' });
       }
+      f.posted.push({ table, rows, prefer: pref });
       const seen = new Set(), inserted = [];
       for (const r of rows) {
         const full = { user_id: me, updated_at: iso(serverNow()), ...(table === 'attempts' ? { secs: 0, deleted: false } : {}), ...r };

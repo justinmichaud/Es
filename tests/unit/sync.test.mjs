@@ -343,3 +343,193 @@ test('no email is stored outside the auth record: not in the progress document, 
   for (const [k, v] of Object.entries(d.storage.m)) if (k !== 'pasado.auth') { assert.doesNotMatch(k, /email/i); assert.doesNotMatch(v, /a@example\.com/); }
   assert.match(d.storage.m['pasado.auth'], /a@example\.com/, 'kept only inside the token record, for "Signed in as"');
 });
+
+// ---- two devices with DIFFERENT answers: nothing is ever lost (union), on either side ---------------------------------------------------
+const tombstonesSent = server => server.posted.filter(p => p.table === 'attempts').flatMap(p => p.rows).filter(r => r.deleted);
+const live = (server, app = 'pasado.v1') => server.rows(app).filter(r => !r.deleted);
+
+test('two devices, different answers: both sign in, both end with the union, the server holds exactly the union, nothing overwritten or deleted', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device();
+  for (let i = 0; i < 6; i++) { a.store.addAttempt(i + 1, T0 + i * 10, i % 2 ? WRONG : RIGHT, 3); clock.tick(5); }
+  await login(a); clock.tick(1000);
+  for (let i = 0; i < 5; i++) { b.store.addAttempt(100 + i, T0 + 5 + i * 10, RIGHT, 2); clock.tick(5); }
+  b.store.addAttempt(3, T0 + 20, RIGHT, 9);                                   // the same attempt as a's #3 (same key), different content
+  clock.tick(1000); await login(b); assert.equal(b.sync.status().state, 'idle');
+  clock.tick(1000); await a.sync.sync();
+  assert.equal(server.rows('pasado.v1').length, 11, 'union: 6 + 5 distinct keys (one shared)'); assert.deepEqual(keys(a), keys(b));
+  assert.equal(server.rows('pasado.v1').some(r => r.deleted), false); assert.equal(tombstonesSent(server).length, 0);
+  assert.equal(keys(a).length, 11); assert.equal(a.sync.status().pending + b.sync.status().pending, 0);
+});
+
+test('first sync of a new device is insert-only: server rows are never overwritten by it, local-only rows upload, remote-only rows download', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device();
+  a.store.addAttempt(1, T0, RIGHT, 5); await login(a); clock.tick(1000);
+  b.store.data.attempts.push([1, T0, WRONG, 9], [2, T0 + 1, RIGHT, 1]);        // b has its own copy of #1 (not an edit) and a local-only #2
+  clock.tick(1000); await login(b);
+  assert.deepEqual(server.rows('pasado.v1').map(r => [r.item_id, r.result, r.secs]).sort(), [[1, RIGHT, 5], [2, RIGHT, 1]], 'a\'s row untouched, b\'s extra uploaded');
+  assert.deepEqual(b.store.data.attempts.map(x => x.slice(0, 4)), [[1, T0, RIGHT, 5], [2, T0 + 1, RIGHT, 1]], 'b adopted the server copy of #1');
+  assert.equal(server.attemptsHistory.length, 0);
+  const firstPush = server.posted.filter(p => p.table === 'attempts').at(-1); assert.match(firstPush.prefer, /ignore-duplicates/);
+  assert.equal(b.store.data.sync.fresh, false);
+});
+
+test('a deliberate edit on the new device (newer than the server copy) still wins, and the loser stays recoverable in the history', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device();
+  a.store.addAttempt(1, T0, RIGHT, 5); await login(a); clock.tick(1000);
+  await login(b); clock.tick(1000); b.store.setResult(0, MISSPELLED); await b.sync.sync();
+  assert.equal(server.rows('pasado.v1')[0].result, MISSPELLED); assert.deepEqual(server.attemptsHistory.map(h => [h.op, h.result]), [['overwritten', RIGHT]]);
+});
+
+test('a stale device cannot overwrite newer edits; its rejected write is kept in the history', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device(); await login(a); await login(b);
+  a.store.addAttempt(1, T0, RIGHT, 5); await a.sync.sync(); await b.sync.sync();
+  clock.tick(1000); b.store.setResult(0, MISSPELLED); clock.tick(1000); a.store.setResult(0, WRONG); await a.sync.sync(); await b.sync.sync();
+  assert.equal(server.rows('pasado.v1')[0].result, WRONG); assert.ok(server.attemptsHistory.some(h => h.op === 'rejected_stale' && h.result === MISSPELLED), 'loser kept');
+});
+
+test('clock skew: a device with a clock years ahead gets its edit time clamped to server time + 5 min and cannot win forever', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), fast = { t: T0 + 3 * 365 * 86_400_000 };
+  const b = device('pasado.v1', mem(), { now: () => fast.t });
+  a.store.addAttempt(1, T0, RIGHT, 5); await login(a); await login(b); b.store.setResult(0, MISSPELLED); await b.sync.sync();
+  assert.ok(Date.parse(server.rows('pasado.v1')[0].updated_at) <= clock.t + 5 * 60_000 + 1000, 'clamped');
+  clock.tick(10 * 60_000); a.store.setResult(0, WRONG); await a.sync.sync(); assert.equal(server.rows('pasado.v1')[0].result, WRONG, 'a later honest edit beats it');
+});
+
+test('pulls never delete local data except for server tombstones; a pull of an empty or partial server does not shrink the device', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device();
+  b.store.addAttempt(1, T0, RIGHT, 1); b.store.addAttempt(2, T0 + 1, RIGHT, 1); await login(b);
+  server.attempts.length = 0;                                                   // the server lost everything (worst case)
+  b.store.data.sync.since = null; clock.tick(1000); await b.sync.sync();
+  assert.equal(b.store.data.attempts.length, 2); assert.equal(tombstonesSent(server).length, 0, 'no tombstone was invented');
+  assert.equal(server.rows('pasado.v1').length, 0, 'and a pull does not push by itself');
+  b.store.addAttempt(3, T0 + 2, RIGHT, 1); await b.sync.sync(); assert.equal(server.rows('pasado.v1').length, 1);
+});
+
+test('push sends a tombstone only for attempts the learner deleted; reset, import, pull and sign-in never do', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device(); await login(a); await login(b);
+  a.store.addAttempt(1, T0, RIGHT, 1); a.store.addAttempt(2, T0 + 1, RIGHT, 1); await a.sync.sync(); await b.sync.sync();
+  a.store.reset(); await a.sync.sync(); a.store.importBackup(JSON.stringify({ format: FORMAT, app: 'pasado.v1', version: 3, base: {}, attempts: [[9, T0 + 9, 1, 1]], challenge: null })); await a.sync.sync();
+  await b.sync.sync(); await b.sync.signOut(); await login(b);
+  assert.equal(tombstonesSent(server).length, 0, 'no tombstone from reset/import/sync'); assert.equal(live(server).length, 3, 'all rows alive');
+  const i = a.store.data.attempts.findIndex(x => x[0] === 9); clock.tick(10); a.store.remove(i); await a.sync.sync();
+  assert.deepEqual(tombstonesSent(server).map(r => r.item_id), [9], 'only the explicit History delete');
+  assert.deepEqual(live(server).map(r => r.item_id).sort(), [1, 2]);
+});
+
+test('an outbox entry for an attempt that is not on the device and was not deleted by the learner is dropped, never tombstoned (old state)', async () => {
+  const { server, device, login } = setup(); const d = device(); await login(d);
+  d.store.data.sync.outbox['5:' + T0] = T0; d.store.save(); await d.sync.sync();
+  assert.equal(tombstonesSent(server).length, 0); assert.equal(d.sync.status().pending, 0);
+});
+
+test('interrupted push (network error on the 2nd batch) loses nothing: the rest stays queued and the next sync completes it', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device(); await login(a); await login(b);
+  for (let i = 0; i < 1100; i++) a.store.addAttempt(i % 40 + 1, T0 + i, RIGHT, 1);
+  let n = 0; const real = server.fetch; const flaky = createSync({ store: a.store, storage: a.storage, config: { url: server.url, anonKey: server.anonKey }, now: clock.now, setTimer: () => 0,
+    fetch: (u, i) => (i && i.method === 'POST' && /attempts/.test(u) && ++n === 2) ? Promise.reject(new TypeError('network lost')) : real(u, i) });
+  assert.equal(await flaky.sync(), false); assert.equal(server.rows('pasado.v1').length, 500); assert.equal(a.sync.status().pending, 600);
+  assert.equal(JSON.parse(a.storage.m['pasado.v1']).attempts.length, 1100, 'local data intact');
+  assert.equal(await a.reopen().sync.sync(), true); assert.equal(server.rows('pasado.v1').length, 1100);
+  await b.sync.sync(); assert.equal(b.store.data.attempts.length, 1100);
+});
+
+test('interrupted pull (error on page 2) changes nothing locally; the next sync completes it; nothing is lost on either side', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device();
+  for (let i = 0; i < 2300; i++) a.store.data.attempts.push([i % 50 + 1, T0 + i, RIGHT, 1]);
+  await login(a); b.store.addAttempt(900, T0 + 9999, RIGHT, 1); await login(b); assert.equal(b.store.data.attempts.length, 2301);
+  clock.tick(1000); const c = device(); c.store.addAttempt(901, T0 + 9998, RIGHT, 1);
+  await c.sync.signIn('a@example.com', PASSWORD);                                    // its own sync starts here ...
+  const c2 = c.reopen(); server.failNext.push({ match: (m, p, q) => m === 'GET' && /attempts$/.test(p) && /or=/.test(q), status: 500 });
+  await c.sync.sync(); const before = c.store.data.attempts.length;
+  await c2.sync.sync(); await c.sync.sync(); await b.sync.sync(); await a.sync.sync();
+  assert.equal(server.rows('pasado.v1').length, 2302); for (const d of [a, b, c]) assert.equal(d.store.data.attempts.length, 2302, 'union everywhere'); assert.ok(before <= 2302);
+});
+
+test('server caps pages below the client page size (max-rows): paging still reads everything', async () => {
+  const { server, device, login } = setup(); const a = device(), b = device(); server.maxRows = 300;
+  for (let i = 0; i < 1000; i++) a.store.data.attempts.push([i % 50 + 1, T0 + i, RIGHT, 1]);
+  await login(a); await login(b); assert.equal(b.store.data.attempts.length, 1000);
+});
+
+test('the challenge setting: a second write works; if the settings step alone fails (migration not applied) answers still sync and the reason is shown', async () => {
+  const { server, device, login, clock } = setup(); const a = device(), b = device();
+  a.store.setChallenge('past'); await login(a); clock.tick(1000); a.store.setChallenge('books'); await a.sync.sync();
+  assert.equal(server.settings[0].challenge, 'books'); assert.equal(a.sync.status().warning, '');
+  server.legacySettingsBug = true; b.store.addAttempt(7, T0, RIGHT, 1); b.store.setChallenge('everyday'); clock.tick(1000); await login(b);
+  const s = b.sync.status(); assert.equal(s.state, 'idle'); assert.match(s.warning, /settings: HTTP 400 42703 record "old" has no field "deleted"/);
+  assert.equal(live(server).length, 1, 'the attempt synced anyway'); assert.match(b.sync.debugInfo(), /warning: settings: HTTP 400 42703/);
+});
+
+test('errors say why: step, HTTP status, server error code and message; retried with backoff and recover by themselves', async () => {
+  const { server, device, login, clock } = setup(); const d = device(); await login(d); d.store.addAttempt(1, T0, RIGHT, 1);
+  server.failNext.push({ match: (m, p) => m === 'POST' && /attempts$/.test(p), status: 400, body: { code: '21000', message: 'ON CONFLICT DO UPDATE command cannot affect row a second time' } });
+  assert.equal(await d.sync.sync(), false); const s = d.sync.status();
+  assert.deepEqual([s.state, s.step], ['error', 'push']); assert.equal(s.error, 'push: HTTP 400 21000 ON CONFLICT DO UPDATE command cannot affect row a second time');
+  assert.equal(d.timers.at(-1).ms, 15000); d.timers.at(-1).fn(); await d.sync.sync(); assert.equal(d.sync.status().state, 'idle'); assert.equal(live(server).length, 1, 'recovered by itself');
+  server.failNext.push({ match: (m, p) => /rest/.test(p) && m === 'GET', status: 503, body: { message: 'upstream down' } });
+  d.store.addAttempt(2, T0 + 1, RIGHT, 1); await d.sync.sync(); assert.match(d.sync.status().error, /^pull: HTTP 503 upstream down$/);
+  server.offline = true; await d.sync.sync(); assert.match(d.sync.status().error, /TypeError fetch failed/); server.offline = false;
+});
+
+test('debug info: counts, steps, statuses and codes only; no tokens, emails, user ids, passwords or answers', async () => {
+  const { server, device, login } = setup(); const d = device('pasado.v1'); d.store.addAttempt(4242, T0 + 777, RIGHT, 1); await login(d, 'secret.person@example.com');
+  server.failNext.push({ match: (m, p) => m === 'POST' && /attempts$/.test(p), status: 403, body: { code: '42501', message: 'row for secret.person@example.com id 00000000-0000-4000-8000-000000000001 token eyJhbGciOi.abc.def' } });
+  d.store.addAttempt(5, T0 + 888, WRONG, 1); await d.sync.sync();
+  const t = d.sync.debugInfo(); const rec = JSON.parse(d.storage.m['pasado.auth']);
+  for (const bad of ['secret.person', rec.access_token, rec.refresh_token, rec.uid, PASSWORD, 'eyJhbGciOi', String(T0 + 777)]) assert.equal(t.includes(bad), false, 'leaked: ' + bad);
+  assert.match(t, /app: pasado\.v1 build \d+/); assert.match(t, /local attempts: 2/); assert.match(t, /outbox: 1/); assert.match(t, /POST rest\/attempts n=1 -> 403 42501/); assert.match(t, /<email>/);
+});
+
+test('build number in src/version.js matches the cache version in sw.js', async () => {
+  const { BUILD } = await import('../../src/version.js'); const { readFileSync } = await import('node:fs');
+  assert.match(readFileSync(new URL('../../sw.js', import.meta.url), 'utf8'), new RegExp('-v' + BUILD + '`'));
+});
+
+// ---- automatic sync: no tap needed -------------------------------------------------------------------------------------------------------
+test('automatic: sign-in syncs at once; app start syncs; answers sync after the debounce; every trigger is non-blocking', async () => {
+  const { server, device, clock } = setup(); const d = device(); d.store.addAttempt(1, T0, RIGHT, 1);
+  await d.sync.signUp('a@example.com', PASSWORD); await new Promise(r => setImmediate(r)); await d.sync.sync();
+  assert.equal(server.rows('pasado.v1').length, 1, 'uploaded right after signing in');
+  const r = d.reopen(); r.store.addAttempt(2, T0 + 1, RIGHT, 1); assert.equal(r.timers.at(-1).ms, 2500); r.timers.at(-1).fn(); await r.sync.sync();
+  assert.equal(server.rows('pasado.v1').length, 2, 'debounced sync after an answer');
+  const p = r.sync.start(); assert.ok(p instanceof Promise); await p;
+});
+
+test('automatic: wake (foreground/focus/pageshow/online) syncs, with a min gap so it does not hammer; errors and pending work shorten the gap', async () => {
+  const { server, device, login, clock } = setup(); const d = device(); await login(d); const calls = () => server.calls.length;
+  clock.tick(60_000); const n0 = calls(); await d.sync.wake(); assert.ok(calls() > n0, 'synced on wake');
+  const n1 = calls(); clock.tick(5_000); await d.sync.wake(); assert.equal(calls(), n1, 'within the min gap: skipped');
+  clock.tick(30_000); await d.sync.wake(); assert.ok(calls() > n1, 'after the gap: synced');
+  const n2 = calls(); d.store.addAttempt(1, T0, RIGHT, 1); clock.tick(6_000); await d.sync.wake(); assert.ok(calls() > n2, 'pending work: short gap');
+  assert.equal(live(server).length, 1);
+  await d.sync.signOut(); const n3 = calls(); await d.sync.wake(); assert.equal(calls(), n3, 'signed out: no network');
+});
+
+test('automatic: a wake recovers from an outage by itself (no tap); backoff never gives up', async () => {
+  const { server, device, login, clock } = setup(); const d = device(); await login(d); d.store.addAttempt(1, T0, RIGHT, 1);
+  server.offline = true; for (let i = 0; i < 12; i++) { await d.sync.sync(); clock.tick(1000); }
+  assert.equal(d.timers.at(-1).ms, 300_000, 'backoff is capped, a retry is always scheduled'); assert.equal(d.sync.status().state, 'offline');
+  server.offline = false; clock.tick(10_000); await d.sync.wake(); assert.equal(d.sync.status().state, 'idle'); assert.equal(live(server).length, 1);
+});
+
+test('automatic: flush when the page is hidden sends the queue at once with keepalive; nothing to flush = no network', async () => {
+  const { server, device, login } = setup(); const seen = [];
+  const d = device('pasado.v1', mem(), { fetch: (u, i) => { seen.push(i); return server.fetch(u, i); } }); await login(d);
+  const n = server.calls.length; assert.equal(await d.sync.flush(), false); assert.equal(server.calls.length, n, 'empty outbox: nothing sent');
+  d.store.addAttempt(1, T0, RIGHT, 1); seen.length = 0; assert.equal(await d.sync.flush(), true);
+  assert.equal(live(server).length, 1); assert.ok(seen.some(i => i.method === 'POST' && i.keepalive === true), 'keepalive on the upload');
+});
+
+test('automatic: while the app stays open and visible a periodic pull brings in the other device\'s answers; hidden = no polling', async () => {
+  const { server, device, login, clock } = setup(); let vis = true;
+  const a = device(), b = device('pasado.v1', mem(), { visible: () => vis }); await login(a); await login(b);
+  b.sync.start(); const poll = () => b.timers.filter(t => t.ms === 180_000).at(-1);
+  assert.ok(poll(), 'a poll timer is armed'); await b.sync.sync();
+  a.store.addAttempt(1, T0, RIGHT, 1); await a.sync.sync(); clock.tick(200_000);
+  vis = false; const n = server.calls.length; poll().fn(); await b.sync.sync().catch(() => {}); 
+  assert.equal(b.store.data.attempts.length, 1, 'sanity: explicit sync pulls'); 
+  const c = device('pasado.v1', mem(), { visible: () => vis }); await login(c); c.sync.start(); a.store.addAttempt(2, T0 + 1, RIGHT, 1); await a.sync.sync();
+  const before = server.calls.length; c.timers.filter(t => t.ms === 180_000).at(-1).fn(); await new Promise(r => setImmediate(r)); assert.equal(server.calls.length, before, 'hidden: poll skips');
+  vis = true; c.timers.filter(t => t.ms === 180_000).at(-1).fn(); await c.sync.sync(); assert.equal(c.store.data.attempts.length, 2, 'visible: poll pulled it');
+  assert.ok(n >= 0);
+});
