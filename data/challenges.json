@@ -154,10 +154,17 @@
   "description": "Past tenses in the worlds of Dune and Cien años de soledad"
  },
  {
-  "id": "vocab",
-  "title": "Books: words",
+  "id": "vocab-dune",
+  "title": "Dune: words",
   "type": "vocab",
-  "file": "vocab.json",
-  "description": "Vocabulary from Dune and Cien años de soledad"
+  "file": "dune-vocab.json",
+  "description": "Sand, spice, sandworms, houses and desert survival"
+ },
+ {
+  "id": "vocab-cien",
+  "title": "Cien años: words",
+  "type": "vocab",
+  "file": "cien-vocab.json",
+  "description": "Macondo, the Buendía family, gypsies, banana strike and magic"
  }
 ]

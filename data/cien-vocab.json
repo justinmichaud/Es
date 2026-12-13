@@ -1,0 +1,1444 @@
+[
+ {
+  "book": "Cien años de soledad",
+  "es": "la aldea",
+  "pos": "noun",
+  "en": "small village",
+  "distractors": [
+   "capital city",
+   "farm",
+   "harbor"
+  ],
+  "example": "Mi abuelo nació en una aldea pequeña entre las montañas.",
+  "example_en": "My grandfather was born in a small village in the mountains.",
+  "id": 5122
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el caserío",
+  "pos": "noun",
+  "en": "hamlet",
+  "distractors": [
+   "mansion",
+   "fortress",
+   "market stall"
+  ],
+  "example": "Desde la colina se veía un caserío con pocas casas blancas.",
+  "example_en": "From the hill you could see a hamlet with a few white houses.",
+  "id": 5123
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la plaza",
+  "pos": "noun",
+  "en": "town square",
+  "distractors": [
+   "bullring",
+   "parking lot",
+   "shopping bag"
+  ],
+  "example": "Los domingos hay música en la plaza del pueblo.",
+  "example_en": "On Sundays there is music in the town square.",
+  "id": 5124
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el patio",
+  "pos": "noun",
+  "en": "courtyard",
+  "distractors": [
+   "attic",
+   "staircase",
+   "basement"
+  ],
+  "example": "Mi tía riega las plantas del patio cada mañana.",
+  "example_en": "My aunt waters the courtyard plants every morning.",
+  "id": 5125
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el castaño",
+  "pos": "noun",
+  "en": "chestnut tree",
+  "distractors": [
+   "oak plank",
+   "walnut shell",
+   "pine cone"
+  ],
+  "example": "Bajo el castaño del jardín siempre hay sombra en verano.",
+  "example_en": "Under the chestnut tree in the garden there is always shade in summer.",
+  "id": 5126
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el jazmín",
+  "pos": "noun",
+  "en": "jasmine",
+  "distractors": [
+   "rose",
+   "lavender",
+   "tulip"
+  ],
+  "example": "El olor del jazmín llenaba la casa por la noche.",
+  "example_en": "The smell of jasmine filled the house at night.",
+  "id": 5127
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el almendro",
+  "pos": "noun",
+  "en": "almond tree",
+  "distractors": [
+   "olive grove",
+   "apple core",
+   "fig leaf"
+  ],
+  "example": "El almendro florece muy temprano, en pleno invierno.",
+  "example_en": "The almond tree blooms very early, in the middle of winter.",
+  "id": 5128
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la hamaca",
+  "pos": "noun",
+  "en": "hammock",
+  "distractors": [
+   "rocking horse",
+   "bunk bed",
+   "beach umbrella"
+  ],
+  "example": "Después de comer, mi padre duerme la siesta en la hamaca.",
+  "example_en": "After lunch, my father takes a nap in the hammock.",
+  "id": 5129
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la mecedora",
+  "pos": "noun",
+  "en": "rocking chair",
+  "distractors": [
+   "footstool",
+   "wardrobe",
+   "carpet"
+  ],
+  "example": "La abuela tejía en su mecedora junto a la ventana.",
+  "example_en": "Grandmother used to knit in her rocking chair by the window.",
+  "id": 5130
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el taller",
+  "pos": "noun",
+  "en": "workshop",
+  "distractors": [
+   "warehouse",
+   "laundry room",
+   "stable"
+  ],
+  "example": "Mi tío arregla relojes en un taller muy pequeño.",
+  "example_en": "My uncle fixes watches in a very small workshop.",
+  "id": 5131
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la bisabuela",
+  "pos": "noun",
+  "en": "great-grandmother",
+  "distractors": [
+   "godmother",
+   "mother-in-law",
+   "stepsister"
+  ],
+  "example": "Mi bisabuela cumplió cien años rodeada de toda la familia.",
+  "example_en": "My great-grandmother turned one hundred surrounded by the whole family.",
+  "id": 5132
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el tatarabuelo",
+  "pos": "noun",
+  "en": "great-great-grandfather",
+  "distractors": [
+   "distant cousin",
+   "grandson",
+   "uncle"
+  ],
+  "example": "Mi tatarabuelo llegó al país en un barco de vapor.",
+  "example_en": "My great-great-grandfather arrived in the country on a steamship.",
+  "id": 5133
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la viuda",
+  "pos": "noun",
+  "en": "widow",
+  "distractors": [
+   "bride",
+   "spinster",
+   "orphan"
+  ],
+  "example": "La viuda vistió de negro durante muchos años.",
+  "example_en": "The widow wore black for many years.",
+  "id": 5134
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el linaje",
+  "pos": "noun",
+  "en": "lineage",
+  "distractors": [
+   "inheritance",
+   "surname",
+   "wedding"
+  ],
+  "example": "Esa familia presume de un linaje muy antiguo.",
+  "example_en": "That family boasts of a very old lineage.",
+  "id": 5135
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el imán",
+  "pos": "noun",
+  "en": "magnet",
+  "distractors": [
+   "compass",
+   "mirror",
+   "battery"
+  ],
+  "example": "El niño pegó un imán en la puerta de la nevera.",
+  "example_en": "The boy stuck a magnet on the refrigerator door.",
+  "id": 5136
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la lupa",
+  "pos": "noun",
+  "en": "magnifying glass",
+  "distractors": [
+   "telescope",
+   "microscope slide",
+   "lantern"
+  ],
+  "example": "Con una lupa se pueden ver los detalles de la hoja.",
+  "example_en": "With a magnifying glass you can see the details of the leaf.",
+  "id": 5137
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la alquimia",
+  "pos": "noun",
+  "en": "alchemy",
+  "distractors": [
+   "astronomy",
+   "pharmacy",
+   "chemistry class"
+  ],
+  "example": "En la Edad Media muchos sabios estudiaban alquimia en secreto.",
+  "example_en": "In the Middle Ages many scholars secretly studied alchemy.",
+  "id": 5138
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el laboratorio",
+  "pos": "noun",
+  "en": "laboratory",
+  "distractors": [
+   "library",
+   "observatory",
+   "pharmacy counter"
+  ],
+  "example": "La científica pasa el día en el laboratorio con sus tubos de ensayo.",
+  "example_en": "The scientist spends the day in the laboratory with her test tubes.",
+  "id": 5139
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el daguerrotipo",
+  "pos": "noun",
+  "en": "daguerreotype",
+  "distractors": [
+   "portrait painting",
+   "film camera",
+   "postcard"
+  ],
+  "example": "En el museo vimos un daguerrotipo de una familia del siglo diecinueve.",
+  "example_en": "At the museum we saw a daguerreotype of a nineteenth-century family.",
+  "id": 5140
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el hielo",
+  "pos": "noun",
+  "en": "ice",
+  "distractors": [
+   "snow",
+   "frost",
+   "steam"
+  ],
+  "example": "Ponga mucho hielo en mi vaso, por favor.",
+  "example_en": "Put a lot of ice in my glass, please.",
+  "id": 5141
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el invento",
+  "pos": "noun",
+  "en": "invention",
+  "distractors": [
+   "discovery",
+   "patent fee",
+   "machine part"
+  ],
+  "example": "El teléfono fue un invento que cambió la vida de todos.",
+  "example_en": "The telephone was an invention that changed everyone's life.",
+  "id": 5142
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el experimento",
+  "pos": "noun",
+  "en": "experiment",
+  "distractors": [
+   "exam",
+   "experience",
+   "expedition"
+  ],
+  "example": "Hicimos un experimento con agua y sal en clase.",
+  "example_en": "We did an experiment with water and salt in class.",
+  "id": 5143
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el fantasma",
+  "pos": "noun",
+  "en": "ghost",
+  "distractors": [
+   "scarecrow",
+   "shadow puppet",
+   "stranger"
+  ],
+  "example": "Los niños creen que hay un fantasma en la casa vacía.",
+  "example_en": "The children believe there is a ghost in the empty house.",
+  "id": 5144
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la profecía",
+  "pos": "noun",
+  "en": "prophecy",
+  "distractors": [
+   "biography",
+   "sermon",
+   "promise"
+  ],
+  "example": "Nadie entendió la profecía hasta que ya era tarde.",
+  "example_en": "Nobody understood the prophecy until it was too late.",
+  "id": 5145
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el pergamino",
+  "pos": "noun",
+  "en": "parchment",
+  "distractors": [
+   "envelope",
+   "newspaper",
+   "scroll case"
+  ],
+  "example": "El museo guarda un pergamino escrito hace mil años.",
+  "example_en": "The museum keeps a parchment written a thousand years ago.",
+  "id": 5146
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el hechizo",
+  "pos": "noun",
+  "en": "spell",
+  "distractors": [
+   "potion bottle",
+   "nightmare",
+   "disguise"
+  ],
+  "example": "La bruja rompió el hechizo con un beso y el príncipe despertó.",
+  "example_en": "The witch broke the spell with a kiss and the prince woke up.",
+  "id": 5147
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el insomnio",
+  "pos": "noun",
+  "en": "insomnia",
+  "distractors": [
+   "nightmare",
+   "fatigue",
+   "dream"
+  ],
+  "example": "Con el insomnio, pasó toda la noche leyendo en la cocina.",
+  "example_en": "With insomnia, he spent the whole night reading in the kitchen.",
+  "id": 5148
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el olvido",
+  "pos": "noun",
+  "en": "forgetfulness",
+  "distractors": [
+   "memory",
+   "regret",
+   "silence"
+  ],
+  "example": "La enfermedad le trajo un olvido terrible: ya no reconocía a nadie.",
+  "example_en": "The illness brought him terrible forgetfulness: he no longer recognized anyone.",
+  "id": 5149
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el coronel",
+  "pos": "noun",
+  "en": "colonel",
+  "distractors": [
+   "captain",
+   "sergeant",
+   "general"
+  ],
+  "example": "El coronel se retiró del ejército y vivió tranquilo en el campo.",
+  "example_en": "The colonel retired from the army and lived quietly in the country.",
+  "id": 5150
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el alzamiento",
+  "pos": "noun",
+  "en": "uprising",
+  "distractors": [
+   "parade",
+   "election",
+   "ceasefire"
+  ],
+  "example": "El alzamiento de los campesinos duró varias semanas.",
+  "example_en": "The peasants' uprising lasted several weeks.",
+  "id": 5151
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el batallón",
+  "pos": "noun",
+  "en": "battalion",
+  "distractors": [
+   "barracks",
+   "flag",
+   "medal"
+  ],
+  "example": "Un batallón entero cruzó el río antes del amanecer.",
+  "example_en": "An entire battalion crossed the river before dawn.",
+  "id": 5152
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el liberal",
+  "pos": "noun",
+  "en": "liberal (party member)",
+  "distractors": [
+   "monarchist",
+   "priest",
+   "landowner"
+  ],
+  "example": "Mi bisabuelo era liberal y no hablaba nunca con los vecinos conservadores.",
+  "example_en": "My great-grandfather was a liberal and never spoke with the conservative neighbors.",
+  "id": 5153
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el conservador",
+  "pos": "noun",
+  "en": "conservative (party member)",
+  "distractors": [
+   "rebel",
+   "mayor",
+   "journalist"
+  ],
+  "example": "Los conservadores ganaron las elecciones en esa región.",
+  "example_en": "The conservatives won the elections in that region.",
+  "id": 5154
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la huelga",
+  "pos": "noun",
+  "en": "strike",
+  "distractors": [
+   "protest song",
+   "holiday",
+   "salary"
+  ],
+  "example": "Los trabajadores hicieron huelga para pedir mejores salarios.",
+  "example_en": "The workers went on strike to ask for better wages.",
+  "id": 5155
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el cuartel",
+  "pos": "noun",
+  "en": "barracks",
+  "distractors": [
+   "prison cell",
+   "town hall",
+   "stadium"
+  ],
+  "example": "Los soldados volvieron al cuartel después del desfile.",
+  "example_en": "The soldiers returned to the barracks after the parade.",
+  "id": 5156
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la plantación",
+  "pos": "noun",
+  "en": "plantation",
+  "distractors": [
+   "greenhouse",
+   "orchard fence",
+   "ranch house"
+  ],
+  "example": "Mi padre trabajó en una plantación de café cuando era joven.",
+  "example_en": "My father worked on a coffee plantation when he was young.",
+  "id": 5157
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el banano",
+  "pos": "noun",
+  "en": "banana tree",
+  "distractors": [
+   "coconut palm",
+   "pineapple plant",
+   "mango tree"
+  ],
+  "example": "En esa región hay bananos en casi todas las colinas.",
+  "example_en": "In that region there are banana trees on almost every hill.",
+  "id": 5158
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la compañía",
+  "pos": "noun",
+  "en": "company",
+  "distractors": [
+   "companion",
+   "guest",
+   "colleague"
+  ],
+  "example": "La compañía abrió una oficina nueva en el puerto.",
+  "example_en": "The company opened a new office at the port.",
+  "id": 5159
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el comerciante",
+  "pos": "noun",
+  "en": "merchant",
+  "distractors": [
+   "customer",
+   "banker",
+   "sailor"
+  ],
+  "example": "El comerciante vende telas y botones en el mercado.",
+  "example_en": "The merchant sells fabric and buttons at the market.",
+  "id": 5160
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la quiebra",
+  "pos": "noun",
+  "en": "bankruptcy",
+  "distractors": [
+   "inheritance",
+   "tax",
+   "auction"
+  ],
+  "example": "Después de la quiebra, tuvieron que vender la tienda.",
+  "example_en": "After the bankruptcy, they had to sell the shop.",
+  "id": 5161
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el diluvio",
+  "pos": "noun",
+  "en": "deluge",
+  "distractors": [
+   "storm cloud",
+   "puddle",
+   "drizzle"
+  ],
+  "example": "Dicen que el diluvio destruyó los cultivos de todo el valle.",
+  "example_en": "They say the flood destroyed the crops of the whole valley.",
+  "id": 5162
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el moho",
+  "pos": "noun",
+  "en": "mold",
+  "distractors": [
+   "rust",
+   "dirt",
+   "stain"
+  ],
+  "example": "La humedad dejó moho en las paredes del sótano.",
+  "example_en": "The dampness left mold on the basement walls.",
+  "id": 5163
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la hormiga",
+  "pos": "noun",
+  "en": "ant",
+  "distractors": [
+   "bee",
+   "cockroach",
+   "spider"
+  ],
+  "example": "Una fila de hormigas llevaba migas de pan hacia el jardín.",
+  "example_en": "A line of ants carried bread crumbs toward the garden.",
+  "id": 5164
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la mariposa",
+  "pos": "noun",
+  "en": "butterfly",
+  "distractors": [
+   "bat",
+   "dragonfly",
+   "firefly"
+  ],
+  "example": "Una mariposa amarilla se posó sobre la flor.",
+  "example_en": "A yellow butterfly landed on the flower.",
+  "id": 5165
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la hierba",
+  "pos": "noun",
+  "en": "grass",
+  "distractors": [
+   "hay",
+   "moss",
+   "leaf"
+  ],
+  "example": "Los niños se tumbaron en la hierba a mirar las nubes.",
+  "example_en": "The children lay on the grass to watch the clouds.",
+  "id": 5166
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la soledad",
+  "pos": "noun",
+  "en": "loneliness",
+  "distractors": [
+   "silence",
+   "freedom",
+   "boredom"
+  ],
+  "example": "Vivir lejos de su familia le producía una gran soledad.",
+  "example_en": "Living far from his family gave him great loneliness.",
+  "id": 5167
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la nostalgia",
+  "pos": "noun",
+  "en": "nostalgia",
+  "distractors": [
+   "homework",
+   "nausea",
+   "anxiety"
+  ],
+  "example": "Siente nostalgia de los veranos en el pueblo de su infancia.",
+  "example_en": "He feels nostalgia for the summers in the village of his childhood.",
+  "id": 5168
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el rencor",
+  "pos": "noun",
+  "en": "resentment",
+  "distractors": [
+   "gratitude",
+   "envy",
+   "remorse"
+  ],
+  "example": "Guardó rencor a su hermano durante treinta años.",
+  "example_en": "He held resentment toward his brother for thirty years.",
+  "id": 5169
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la ternura",
+  "pos": "noun",
+  "en": "tenderness",
+  "distractors": [
+   "toughness",
+   "politeness",
+   "laziness"
+  ],
+  "example": "La madre miraba al bebé con mucha ternura.",
+  "example_en": "The mother looked at the baby with great tenderness.",
+  "id": 5170
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el desdén",
+  "pos": "noun",
+  "en": "disdain",
+  "distractors": [
+   "doubt",
+   "surprise",
+   "pity"
+  ],
+  "example": "Contestó con desdén y salió de la habitación.",
+  "example_en": "He answered with disdain and left the room.",
+  "id": 5171
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la melancolía",
+  "pos": "noun",
+  "en": "melancholy",
+  "distractors": [
+   "madness",
+   "excitement",
+   "calm"
+  ],
+  "example": "La lluvia de otoño le traía una melancolía dulce.",
+  "example_en": "The autumn rain brought him a sweet melancholy.",
+  "id": 5172
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el desvelo",
+  "pos": "noun",
+  "en": "sleeplessness",
+  "distractors": [
+   "daydream",
+   "lullaby",
+   "snoring"
+  ],
+  "example": "Los desvelos de la madre preocupada duraron toda la semana.",
+  "example_en": "The worried mother's sleepless nights lasted the whole week.",
+  "id": 5173
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la lujuria",
+  "pos": "noun",
+  "en": "lust",
+  "distractors": [
+   "luxury",
+   "jealousy",
+   "greed"
+  ],
+  "example": "En ese sermón el cura habló de la lujuria como un pecado.",
+  "example_en": "In that sermon the priest spoke of lust as a sin.",
+  "id": 5174
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el pueblo",
+  "pos": "noun",
+  "en": "town / village",
+  "distractors": [
+   "province",
+   "neighborhood",
+   "border"
+  ],
+  "example": "Todo el pueblo salió a recibir a los músicos.",
+  "example_en": "The whole town went out to welcome the musicians.",
+  "id": 5175
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el fusil",
+  "pos": "noun",
+  "en": "rifle",
+  "distractors": [
+   "cannon",
+   "dagger",
+   "uniform"
+  ],
+  "example": "El soldado guardaba el fusil bajo su cama.",
+  "example_en": "The soldier kept the rifle under his bed.",
+  "id": 5176
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el alcalde",
+  "pos": "noun",
+  "en": "mayor",
+  "distractors": [
+   "governor",
+   "judge",
+   "police chief"
+  ],
+  "example": "El alcalde inauguró la nueva escuela del barrio.",
+  "example_en": "The mayor opened the neighborhood's new school.",
+  "id": 5177
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "la ciénaga",
+  "pos": "noun",
+  "en": "swamp",
+  "distractors": [
+   "desert",
+   "waterfall",
+   "glacier"
+  ],
+  "example": "Cruzar la ciénaga con tanto barro era muy difícil.",
+  "example_en": "Crossing the swamp with so much mud was very difficult.",
+  "id": 5178
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el gitano",
+  "pos": "noun",
+  "en": "Romani man",
+  "distractors": [
+   "sailor",
+   "shepherd",
+   "juggler"
+  ],
+  "example": "Un gitano vendía pulseras de colores en la feria.",
+  "example_en": "A Romani man was selling colorful bracelets at the fair.",
+  "id": 5179
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "el cementerio",
+  "pos": "noun",
+  "en": "cemetery",
+  "distractors": [
+   "church",
+   "chapel",
+   "monument"
+  ],
+  "example": "Llevamos flores al cementerio el día de los difuntos.",
+  "example_en": "We took flowers to the cemetery on All Souls' Day.",
+  "id": 5180
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "fundar",
+  "pos": "verb",
+  "en": "to found",
+  "distractors": [
+   "to find",
+   "to bury",
+   "to melt"
+  ],
+  "example": "Unos inmigrantes fundaron la ciudad hace dos siglos.",
+  "example_en": "Some immigrants founded the city two centuries ago.",
+  "id": 5181
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "heredar",
+  "pos": "verb",
+  "en": "to inherit",
+  "distractors": [
+   "to deserve",
+   "to adopt",
+   "to borrow"
+  ],
+  "example": "Mi hermana heredó la casa de nuestra abuela.",
+  "example_en": "My sister inherited our grandmother's house.",
+  "id": 5182
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "casarse",
+  "pos": "verb",
+  "en": "to get married",
+  "distractors": [
+   "to get divorced",
+   "to get engaged",
+   "to get dressed"
+  ],
+  "example": "Se casaron en una iglesia pequeña frente al mar.",
+  "example_en": "They got married in a small church facing the sea.",
+  "id": 5183
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "enamorarse",
+  "pos": "verb",
+  "en": "to fall in love",
+  "distractors": [
+   "to fall asleep",
+   "to feel ashamed",
+   "to get jealous"
+  ],
+  "example": "Se enamoró de ella en cuanto la vio bailar.",
+  "example_en": "He fell in love with her as soon as he saw her dance.",
+  "id": 5184
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "desposar",
+  "pos": "verb",
+  "en": "to wed",
+  "distractors": [
+   "to dispossess",
+   "to propose",
+   "to bury"
+  ],
+  "example": "El cura desposó a la pareja bajo un cielo gris.",
+  "example_en": "The priest wed the couple under a gray sky.",
+  "id": 5185
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "fusilar",
+  "pos": "verb",
+  "en": "to execute by firing squad",
+  "distractors": [
+   "to fire an employee",
+   "to shoot a film",
+   "to arrest"
+  ],
+  "example": "El gobierno ordenó fusilar a los rebeldes al amanecer.",
+  "example_en": "The government ordered the rebels to be shot by firing squad at dawn.",
+  "id": 5186
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "levitar",
+  "pos": "verb",
+  "en": "to levitate",
+  "distractors": [
+   "to meditate",
+   "to float on water",
+   "to jump"
+  ],
+  "example": "En el espectáculo, el mago hizo levitar a su ayudante.",
+  "example_en": "In the show, the magician made his assistant levitate.",
+  "id": 5187
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "alzarse",
+  "pos": "verb",
+  "en": "to rise up",
+  "distractors": [
+   "to lie down",
+   "to give up",
+   "to run away"
+  ],
+  "example": "Los campesinos se alzaron contra el gobierno.",
+  "example_en": "The peasants rose up against the government.",
+  "id": 5188
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "fundir",
+  "pos": "verb",
+  "en": "to melt down",
+  "distractors": [
+   "to sink",
+   "to weld shut",
+   "to freeze"
+  ],
+  "example": "El herrero fundió el oro para hacer un anillo.",
+  "example_en": "The blacksmith melted the gold down to make a ring.",
+  "id": 5189
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "desenterrar",
+  "pos": "verb",
+  "en": "to dig up",
+  "distractors": [
+   "to plant",
+   "to bury",
+   "to wrap"
+  ],
+  "example": "Los arqueólogos desenterraron una vasija muy antigua.",
+  "example_en": "The archaeologists dug up a very old pot.",
+  "id": 5190
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "vagar",
+  "pos": "verb",
+  "en": "to wander",
+  "distractors": [
+   "to rest",
+   "to hide",
+   "to march"
+  ],
+  "example": "El anciano vagaba por las calles sin saber adónde ir.",
+  "example_en": "The old man wandered through the streets not knowing where to go.",
+  "id": 5191
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "pudrirse",
+  "pos": "verb",
+  "en": "to rot",
+  "distractors": [
+   "to bloom",
+   "to burn",
+   "to melt"
+  ],
+  "example": "La fruta se pudrió porque nadie la recogió.",
+  "example_en": "The fruit rotted because nobody picked it.",
+  "id": 5192
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "agonizar",
+  "pos": "verb",
+  "en": "to be dying",
+  "distractors": [
+   "to be angry",
+   "to faint",
+   "to recover"
+  ],
+  "example": "El abuelo agonizaba y toda la familia estaba a su lado.",
+  "example_en": "Grandfather was dying and the whole family was at his side.",
+  "id": 5193
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "deshacer",
+  "pos": "verb",
+  "en": "to undo",
+  "distractors": [
+   "to redo",
+   "to wrap",
+   "to hide"
+  ],
+  "example": "Cada noche ella deshacía lo que había tejido durante el día.",
+  "example_en": "Every night she undid what she had woven during the day.",
+  "id": 5194
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "tejer",
+  "pos": "verb",
+  "en": "to knit / weave",
+  "distractors": [
+   "to sew on",
+   "to embroider",
+   "to wash"
+  ],
+  "example": "Mi madre teje bufandas de lana para el invierno.",
+  "example_en": "My mother knits wool scarves for the winter.",
+  "id": 5195
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "soñar",
+  "pos": "verb",
+  "en": "to dream",
+  "distractors": [
+   "to sleep",
+   "to remember",
+   "to snore"
+  ],
+  "example": "Anoche soñé que volaba sobre el mar.",
+  "example_en": "Last night I dreamed that I was flying over the sea.",
+  "id": 5196
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "recordar",
+  "pos": "verb",
+  "en": "to remember",
+  "distractors": [
+   "to record",
+   "to forget",
+   "to regret"
+  ],
+  "example": "No puedo recordar el nombre de ese pueblo.",
+  "example_en": "I cannot remember the name of that village.",
+  "id": 5197
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "marchitarse",
+  "pos": "verb",
+  "en": "to wither",
+  "distractors": [
+   "to bloom",
+   "to sprout",
+   "to bend"
+  ],
+  "example": "Las flores se marchitaron por falta de agua.",
+  "example_en": "The flowers withered for lack of water.",
+  "id": 5198
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "asomarse",
+  "pos": "verb",
+  "en": "to lean out",
+  "distractors": [
+   "to hide behind",
+   "to knock on",
+   "to climb over"
+  ],
+  "example": "Se asomó a la ventana para ver quién llegaba.",
+  "example_en": "She leaned out of the window to see who was arriving.",
+  "id": 5199
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "estallar",
+  "pos": "verb",
+  "en": "to break out",
+  "distractors": [
+   "to calm down",
+   "to fall down",
+   "to wear off"
+  ],
+  "example": "La guerra estalló cuando él todavía era un niño.",
+  "example_en": "The war broke out when he was still a child.",
+  "id": 5200
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "sembrar",
+  "pos": "verb",
+  "en": "to sow",
+  "distractors": [
+   "to harvest",
+   "to water",
+   "to prune"
+  ],
+  "example": "En primavera sembramos maíz en el campo de atrás.",
+  "example_en": "In spring we sow corn in the back field.",
+  "id": 5201
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "ahogarse",
+  "pos": "verb",
+  "en": "to drown",
+  "distractors": [
+   "to dive",
+   "to swim",
+   "to float"
+  ],
+  "example": "El niño casi se ahogó en el río crecido.",
+  "example_en": "The boy almost drowned in the swollen river.",
+  "id": 5202
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "lamentar",
+  "pos": "verb",
+  "en": "to regret / be sorry",
+  "distractors": [
+   "to complain",
+   "to deny",
+   "to pardon"
+  ],
+  "example": "Lamento mucho que no pudieras venir a la fiesta.",
+  "example_en": "I am very sorry you could not come to the party.",
+  "id": 5203
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "rezar",
+  "pos": "verb",
+  "en": "to pray",
+  "distractors": [
+   "to shout",
+   "to sing",
+   "to confess"
+  ],
+  "example": "Las mujeres rezaban en voz baja en la iglesia.",
+  "example_en": "The women prayed in a low voice in the church.",
+  "id": 5204
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "desvelarse",
+  "pos": "verb",
+  "en": "to stay awake",
+  "distractors": [
+   "to reveal a secret",
+   "to oversleep",
+   "to wake up early"
+  ],
+  "example": "Me desvelo cuando tengo demasiadas preocupaciones.",
+  "example_en": "I lie awake when I have too many worries.",
+  "id": 5205
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "insomne",
+  "pos": "adjective",
+  "en": "sleepless",
+  "distractors": [
+   "sleepy",
+   "dreamy",
+   "exhausted"
+  ],
+  "example": "Una noche insomne le dejó los ojos rojos.",
+  "example_en": "A sleepless night left his eyes red.",
+  "id": 5206
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "solitario/-a",
+  "pos": "adjective",
+  "en": "solitary",
+  "distractors": [
+   "solid",
+   "solemn",
+   "sociable"
+  ],
+  "example": "Era un hombre solitario que casi nunca salía de su cuarto.",
+  "example_en": "He was a lonely man who almost never left his room.",
+  "id": 5207
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "nostálgico/-a",
+  "pos": "adjective",
+  "en": "nostalgic",
+  "distractors": [
+   "nauseous",
+   "gloomy",
+   "anxious"
+  ],
+  "example": "Cuando escucha ese bolero se pone nostálgico.",
+  "example_en": "When he hears that bolero he becomes nostalgic.",
+  "id": 5208
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "polvoriento/-a",
+  "pos": "adjective",
+  "en": "dusty",
+  "distractors": [
+   "muddy",
+   "rocky",
+   "dry"
+  ],
+  "example": "Un camino polvoriento llevaba hasta el pueblo.",
+  "example_en": "A dusty road led to the village.",
+  "id": 5209
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "húmedo/-a",
+  "pos": "adjective",
+  "en": "damp",
+  "distractors": [
+   "cold",
+   "hot",
+   "soft"
+  ],
+  "example": "El sótano era oscuro y húmedo, con olor a moho.",
+  "example_en": "The basement was dark and damp, with a smell of mold.",
+  "id": 5210
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "sofocante",
+  "pos": "adjective",
+  "en": "stifling",
+  "distractors": [
+   "stinging",
+   "blinding",
+   "freezing"
+  ],
+  "example": "El calor del mediodía era sofocante en la plaza.",
+  "example_en": "The midday heat was stifling in the square.",
+  "id": 5211
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "lluvioso/-a",
+  "pos": "adjective",
+  "en": "rainy",
+  "distractors": [
+   "windy",
+   "foggy",
+   "sunny"
+  ],
+  "example": "Fue un abril lluvioso y no pudimos salir al campo.",
+  "example_en": "It was a rainy April and we could not go out to the countryside.",
+  "id": 5212
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "anciano/-a",
+  "pos": "adjective",
+  "en": "elderly",
+  "distractors": [
+   "childish",
+   "antique",
+   "wise"
+  ],
+  "example": "Una mujer anciana vendía dulces en la esquina.",
+  "example_en": "An elderly woman sold sweets on the corner.",
+  "id": 5213
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "terco/-a",
+  "pos": "adjective",
+  "en": "stubborn",
+  "distractors": [
+   "greedy",
+   "shy",
+   "rude"
+  ],
+  "example": "Es muy terco y nunca cambia de opinión.",
+  "example_en": "He is very stubborn and never changes his mind.",
+  "id": 5214
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "desmesurado/-a",
+  "pos": "adjective",
+  "en": "excessive",
+  "distractors": [
+   "measured",
+   "tiny",
+   "clumsy"
+  ],
+  "example": "Tenía un apetito desmesurado y comía por tres.",
+  "example_en": "He had an excessive appetite and ate enough for three.",
+  "id": 5215
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "tibio/-a",
+  "pos": "adjective",
+  "en": "lukewarm",
+  "distractors": [
+   "boiling",
+   "icy",
+   "salty"
+  ],
+  "example": "El agua del río estaba tibia al atardecer.",
+  "example_en": "The river water was lukewarm at dusk.",
+  "id": 5216
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "lúgubre",
+  "pos": "adjective",
+  "en": "gloomy",
+  "distractors": [
+   "luxurious",
+   "lively",
+   "solemn"
+  ],
+  "example": "La casa vacía tenía un aspecto lúgubre bajo la lluvia.",
+  "example_en": "The empty house looked gloomy in the rain.",
+  "id": 5217
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "rebelde",
+  "pos": "adjective",
+  "en": "rebellious",
+  "distractors": [
+   "obedient",
+   "reliable",
+   "lazy"
+  ],
+  "example": "Era un joven rebelde que discutía con todos sus profesores.",
+  "example_en": "He was a rebellious youth who argued with all his teachers.",
+  "id": 5218
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "fugaz",
+  "pos": "adjective",
+  "en": "fleeting",
+  "distractors": [
+   "permanent",
+   "memorable",
+   "clear"
+  ],
+  "example": "Tuvimos un encuentro fugaz en la estación.",
+  "example_en": "We had a fleeting meeting at the station.",
+  "id": 5219
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "incansable",
+  "pos": "adjective",
+  "en": "tireless",
+  "distractors": [
+   "careless",
+   "helpless",
+   "restless"
+  ],
+  "example": "Era una trabajadora incansable y nunca se quejaba.",
+  "example_en": "She was a tireless worker and never complained.",
+  "id": 5220
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "hacía años",
+  "pos": "phrase",
+  "en": "it had been years (since)",
+  "distractors": [
+   "every year",
+   "next year",
+   "this year"
+  ],
+  "example": "Hacía años que no veía a mi primo cuando lo encontré.",
+  "example_en": "I had not seen my cousin for years when I ran into him.",
+  "id": 5221
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "sin cesar",
+  "pos": "phrase",
+  "en": "without stopping",
+  "distractors": [
+   "without noticing",
+   "without money",
+   "without hope"
+  ],
+  "example": "Llovió sin cesar durante tres días seguidos.",
+  "example_en": "It rained without stopping for three days in a row.",
+  "id": 5222
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "apenas",
+  "pos": "adverb",
+  "en": "hardly",
+  "distractors": [
+   "almost always",
+   "only once",
+   "perhaps"
+  ],
+  "example": "Apenas podía caminar después de la larga marcha.",
+  "example_en": "He could hardly walk after the long march.",
+  "id": 5223
+ },
+ {
+  "book": "Cien años de soledad",
+  "es": "aún",
+  "pos": "adverb",
+  "en": "still / yet",
+  "distractors": [
+   "never",
+   "already",
+   "again"
+  ],
+  "example": "Aún no ha llegado el tren de la tarde.",
+  "example_en": "The afternoon train has not arrived yet.",
+  "id": 5224
+ }
+]
