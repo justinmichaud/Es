@@ -208,18 +208,29 @@ function syncSection(body) {
     syncUI = { update: st => { const [a, b] = syncText(st); line.firstChild.textContent = a; line.lastChild.textContent = b; if (st.signedIn !== s.signedIn) build(); } };
     syncUI.update(s);
     if (s.signedIn) { box.append(button('Sync now', () => sync.sync()), button('Sign out', () => sync.signOut())); return; }
-    // A real <form> with username + password fields so iOS offers to save the password to iCloud Keychain and to fill it.
-    const form = make('form'); form.id = 'sync-form'; form.method = 'post'; form.action = '#';
-    const email = make('input'); email.type = 'email'; email.id = 'sync-email'; email.name = 'username'; email.placeholder = 'Email address'; email.autocomplete = 'username'; email.autocapitalize = 'none'; email.autocorrect = 'off'; email.spellcheck = false; email.required = true;
-    const pw = make('input'); pw.type = 'password'; pw.id = 'sync-password'; pw.name = 'password'; pw.placeholder = 'Password (8+ characters)'; pw.autocomplete = 'current-password'; pw.minLength = 8; pw.required = true;
-    const run = async (fn, newPw) => {
-      note.textContent = ''; pw.autocomplete = newPw ? 'new-password' : 'current-password';
-      try { const r = await fn(email.value, pw.value); if (r && r.confirm) note.textContent = r.message; } catch (e) { note.textContent = e.message; }
+    // A plain login form (labels, username + password, ONE submit button) so password managers (iCloud Keychain, Bitwarden) recognise it.
+    // Create-account is a mode of the same form, not a second button.
+    let creating = false;
+    const form = make('form'); form.id = 'sync-form'; form.method = 'post'; form.action = '#'; form.autocomplete = 'on';
+    const field = (label, id, attrs) => {
+      const l = make('label', '', label); l.htmlFor = id; const i = make('input'); i.id = id; Object.assign(i, attrs); i.required = true;
+      l.style.display = 'block'; l.style.fontSize = '13px'; l.style.marginTop = '8px'; form.append(l, i); return i;
     };
-    const signIn = button('Sign in', () => run(sync.signIn, false)); signIn.type = 'submit'; signIn.id = 'sync-signin';
-    const signUp = button('Create account', () => run(sync.signUp, true), 'secondary'); signUp.id = 'sync-signup';
-    form.onsubmit = e => { e.preventDefault(); };                     // Enter submits via the Sign in button's click
-    form.append(email, pw, signIn, signUp, note); box.append(form);
+    const email = field('Email', 'sync-email', { type: 'text', name: 'username', autocomplete: 'username', autocapitalize: 'none', spellcheck: false });
+    email.inputMode = 'email'; email.setAttribute('autocorrect', 'off');
+    const pw = field('Password', 'sync-password', { type: 'password', name: 'password', autocomplete: 'current-password', minLength: 8 });
+    const submit = button('Sign in', () => {}); submit.type = 'submit'; submit.id = 'sync-signin';
+    const mode = button('Create an account instead', () => {}, 'secondary'); mode.id = 'sync-mode';
+    mode.onclick = () => {
+      creating = !creating; note.textContent = '';
+      pw.autocomplete = creating ? 'new-password' : 'current-password';
+      submit.textContent = creating ? 'Create account' : 'Sign in'; mode.textContent = creating ? 'I already have an account' : 'Create an account instead';
+    };
+    form.onsubmit = async e => {
+      e.preventDefault(); note.textContent = '';
+      try { const r = await (creating ? sync.signUp : sync.signIn)(email.value, pw.value); if (r && r.confirm) note.textContent = r.message; } catch (err) { note.textContent = err.message; }
+    };
+    form.append(submit, mode, note); box.append(form);
   };
   build();
 }

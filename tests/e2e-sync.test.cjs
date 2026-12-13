@@ -34,7 +34,7 @@ async function answerOne(page) {                      // reveal, pick the first 
 }
 async function signIn(page, email, { create = true } = {}) {
   await page.click('#due-btn'); await page.waitForSelector('#sync-email');
-  await page.fill('#sync-email', email); await page.fill('#sync-password', PASSWORD); await page.click(create ? '#sync-signup' : '#sync-signin');
+  await page.fill('#sync-email', email); await page.fill('#sync-password', PASSWORD); if (create) await page.click('#sync-mode'); await page.click('#sync-signin');
   await page.waitForFunction(() => /Signed in as/.test(document.getElementById('sync-status').textContent));
 }
 const until = async (fn, ms = 5000) => { const end = Date.now() + ms; for (;;) { const v = await fn(); if (v) return v; if (Date.now() > end) assert.fail('condition not met in time'); await new Promise(r => setTimeout(r, 50)); } };
@@ -79,9 +79,10 @@ test('sign-in form: password field is a real form with autofill hints; wrong pas
   const { page } = await open(t, fake, { expectedErrors: true });   // the browser logs rejected (400) auth calls
   await page.click('#due-btn'); await page.waitForSelector('#sync-form');
   assert.deepEqual(await page.evaluate(() => { const e = document.getElementById('sync-email'), p = document.getElementById('sync-password');
-    return [e.form === p.form, e.type, e.autocomplete, p.type, p.autocomplete, p.form.tagName]; }), [true, 'email', 'username', 'password', 'current-password', 'FORM']);
-  await page.fill('#sync-email', 'new@example.com'); await page.fill('#sync-password', PASSWORD); await page.click('#sync-signup');
+    return [e.form === p.form, e.type, e.autocomplete, p.type, p.autocomplete, p.form.tagName]; }), [true, 'text', 'username', 'password', 'current-password', 'FORM']);
+  await page.fill('#sync-email', 'new@example.com'); await page.click('#sync-mode'); await page.fill('#sync-password', PASSWORD); await page.click('#sync-signin');
   await until(async () => /Check your email to confirm, then sign in\./.test(await page.textContent('#sync-note')));
+  await page.click('#sync-mode'); assert.equal(await page.textContent('#sync-signin'), 'Sign in');   // back to sign-in mode
   await page.fill('#sync-password', 'wrong password'); await page.click('#sync-signin');
   await until(async () => /Confirm your email|Wrong email or password/.test(await page.textContent('#sync-note')));
   fake.confirm('new@example.com'); await page.fill('#sync-password', 'wrong password'); await page.click('#sync-signin');
