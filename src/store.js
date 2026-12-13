@@ -47,9 +47,10 @@ export function createStore(storage, KEY = DEFAULT_KEY, now = Date.now) {
     }
   } catch { /* unavailable storage */ }
 
-  const mark = (id, ts) => { data.sync.outbox[akey(id, ts)] = now(); };   // remember to upload this attempt (new, edited or deleted)
+  const mark = (id, ts) => { if (s.track) data.sync.outbox[akey(id, ts)] = now(); };   // remember to upload this attempt (new, edited or deleted)
   const changed = () => { s.rebuild(); s.save(); if (s.onChange) s.onChange(); };
   const s = {
+    track: false,                                                     // sync.js turns this on: without sync the outbox stays empty (no extra storage)
     onChange: null,                                                   // set by sync.js: called after every local progress change
     get key() { return KEY; },
     get data() { return data; },
@@ -61,7 +62,7 @@ export function createStore(storage, KEY = DEFAULT_KEY, now = Date.now) {
     setResult(index, result) { const a = data.attempts[index]; a[2] = result; mark(a[0], a[1]); changed(); },
     remove(index) { const [a] = data.attempts.splice(index, 1); mark(a[0], a[1]); changed(); },
     // quiet = the app picked a default (not the learner), so it must not overwrite the synced choice
-    setChallenge(id, quiet = false) { const diff = data.challenge !== id; data.challenge = id; if (diff && !quiet) { data.sync.cAt = now(); data.sync.cDirty = true; } s.save(); if (diff && !quiet && s.onChange) s.onChange(); },
+    setChallenge(id, quiet = false) { const diff = data.challenge !== id; data.challenge = id; if (diff && !quiet && s.track) { data.sync.cAt = now(); data.sync.cDirty = true; } s.save(); if (diff && !quiet && s.onChange) s.onChange(); },
     reset() { data = freshDoc(); locked = false; s.rebuild(); try { storage.removeItem(KEY); } catch { /* ignore */ } },
     exportBackup(at = new Date()) { const { sync, ...rest } = data; return { format: FORMAT, app: KEY, exportedAt: at.toISOString(), ...rest }; },
     importBackup(text) {
@@ -75,7 +76,7 @@ export function createStore(storage, KEY = DEFAULT_KEY, now = Date.now) {
       // come back by that merge unless sync.replaceRemote() tombstones them (explicit confirm in the UI).
       data.sync = { ...freshSync(), uid: prev.uid };
       for (const a of data.attempts) mark(a[0], a[1]);
-      if (data.challenge) { data.sync.cAt = now(); data.sync.cDirty = true; }
+      if (s.track && data.challenge) { data.sync.cAt = now(); data.sync.cDirty = true; }
       changed();
       return { attempts: data.attempts.length, items: Object.keys(s.records).length };
     },

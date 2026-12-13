@@ -89,5 +89,6 @@ test('unconfigured app (the default): no request to any supabase host, no Sync s
   assert.equal(await page.locator('#sync-box').count(), 0); assert.doesNotMatch(await page.textContent('#sheet-body'), /Sync|Sign in/);
   assert.equal(requests.filter(u => /supabase/i.test(u)).length, 0);
   assert.ok(requests.every(u => u.startsWith(server.url) || u.startsWith('data:')), 'only same-origin requests');
+  assert.deepEqual((await attempts(page)).length, 1); assert.deepEqual(await page.evaluate(k => JSON.parse(localStorage.getItem(k)).sync.outbox, KEY), {}, 'outbox not used without sync');
   assert.equal(await page.evaluate(() => Object.keys(localStorage).filter(k => /auth|sync/.test(k)).length), 0);
 });

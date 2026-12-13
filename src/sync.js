@@ -143,7 +143,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     if (!auth) return;
     clearTimer(timer); timer = setTimer(() => { timer = null; sync(); }, delay);
   }
-  store.onChange = () => schedule();
+  store.track = true; store.onChange = () => schedule();
 
   // Make the cloud match local data exactly (import / reset, after an explicit confirm): tombstone every remote attempt we do not have.
   function replaceRemote() {

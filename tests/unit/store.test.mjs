@@ -115,7 +115,7 @@ test('v2 documents (before sync existed) migrate to v3 and keep their attempts a
 });
 
 test('every progress change is queued in the outbox with its edit time; challenge changes mark cDirty unless quiet', () => {
-  let clock = 100; const s = createStore(fake(), KEY, () => clock); let fired = 0; s.onChange = () => fired++;
+  let clock = 100; const s = createStore(fake(), KEY, () => clock); s.track = true; let fired = 0; s.onChange = () => fired++;
   s.addAttempt(4, T, RIGHT, 3); assert.deepEqual(s.data.sync.outbox, { [`4:${T}`]: 100 });
   clock = 200; s.setResult(0, MISSPELLED); assert.equal(s.data.sync.outbox[`4:${T}`], 200);
   clock = 300; s.remove(0); assert.equal(s.data.sync.outbox[`4:${T}`], 300, 'a delete is an edit too'); assert.equal(s.data.attempts.length, 0);
@@ -125,8 +125,13 @@ test('every progress change is queued in the outbox with its edit time; challeng
 });
 
 test('import queues every imported attempt for upload and forces a re-read of the cloud', () => {
-  let clock = 500; const s = createStore(fake(), KEY, () => clock);
+  let clock = 500; const s = createStore(fake(), KEY, () => clock); s.track = true;
   s.data.sync.uid = 'u1'; s.data.sync.since = 'x'; s.addAttempt(9, T, RIGHT, 1); s.data.sync.outbox = {};
   s.importBackup(JSON.stringify({ format: FORMAT, app: KEY, version: 2, base: {}, attempts: [[1, T, 1, 2], [2, T + 1, 0, 3]], challenge: 'p' }));
   assert.deepEqual(s.data.sync, { outbox: { [`1:${T}`]: 500, [`2:${T + 1}`]: 500 }, since: null, uid: 'u1', cAt: 500, cDirty: true });
+});
+
+test('without sync the outbox is not filled (no extra storage for people who never enable it)', () => {
+  const s = createStore(fake()); s.addAttempt(1, T, RIGHT, 1); s.setResult(0, WRONG); s.setChallenge('x');
+  assert.deepEqual(s.data.sync, { outbox: {}, since: null, uid: null, cAt: 0, cDirty: false });
 });

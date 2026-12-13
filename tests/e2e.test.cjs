@@ -268,7 +268,7 @@ test('backup: copy -> reset -> import restores the same history', async t => {
   await openSheet(page); await page.click('button:has-text("Copy backup")');
   const text = await page.inputValue('#backup-text');
   const doc = JSON.parse(text);
-  assert.equal(doc.format, 'pasado-backup'); assert.equal(doc.version, 2); assert.deepEqual(doc.attempts, before);
+  assert.equal(doc.format, 'pasado-backup'); assert.equal(doc.version, 3); assert.deepEqual(doc.attempts, before);
   page.once('dialog', d => d.accept());
   await Promise.all([page.waitForNavigation(), page.click('#reset')]);
   await page.waitForSelector('#sentence:not(:empty)');
@@ -300,7 +300,7 @@ test('a v1 store (old app version) is migrated without losing progress', async t
   const page = await open(t, { challenge: 'Past tenses', seed: { items: old, streak: 5, log: [], challenge: 'past' } });
   await answer(page, true);
   const st = await store(page);
-  assert.equal(st.version, 2); assert.equal(Object.keys(st.base).length, 3); assert.equal(st.streak, undefined);
+  assert.equal(st.version, 3); assert.equal(Object.keys(st.base).length, 3); assert.equal(st.streak, undefined);
   await openSheet(page); assert.match(await page.textContent('#sheet-body'), /4\/469 seen/);
 });
 
