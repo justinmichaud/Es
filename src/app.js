@@ -102,7 +102,7 @@
       else if (o.correct) { b.classList.add('miss'); b.querySelector('.box').textContent = '!'; }
       else if (sel) { b.classList.add('bad'); b.querySelector('.box').textContent = '✕'; }
     });
-    renderSentence(cur.answers.map(a => a.form).join(' / '), !ok);
+    renderSentence(cur.answers.map(a => a.form).join(' / '));
     const r = rec(cur.id); r.seen++;
     store.total++;
     if (ok) { store.right++; store.streak++; r.box = Math.min(5, r.box + 1); }
