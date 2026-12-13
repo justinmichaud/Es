@@ -88,3 +88,9 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 14px;font:inherit;font-size:15px;touch-action:manipulation}
 .btn.danger{color:var(--bad)}
+.gap.verb{color:var(--dim);font-style:italic;font-size:.72em;padding:0 .3em;vertical-align:.1em}
+.word{font-family:ui-serif,"New York",Georgia,serif;font-size:32px;line-height:1.25;margin:10px 0 12px}
+.example{font-size:18px;color:var(--ink);margin:0 0 14px}
+.example mark{background:none;color:var(--accent);font-weight:700}
+.seg button{padding:5px 8px}
+@media (max-width:430px){.brand{display:none}.top{justify-content:space-between}}

@@ -20,7 +20,7 @@
 <div id="app">
   <header class="top">
     <div class="brand">Pasado</div>
-    <div class="seg" role="tablist" aria-label="Question set"><button id="set-everyday" role="tab" type="button">Everyday</button><button id="set-books" title="Dune &amp; Cien años de soledad" role="tab" type="button">Books</button></div>
+    <div class="seg" role="tablist" aria-label="Question set"><button id="set-everyday" role="tab" type="button">Everyday</button><button id="set-books" title="Dune &amp; Cien años de soledad" role="tab" type="button">Books</button><button id="set-words" role="tab" type="button">Words</button></div>
     <button id="stats-btn" class="stats" type="button" aria-label="Progress and mistakes">
       <span id="stat-streak">🔥 0</span><span id="stat-due">0 due</span>
     </button>
@@ -38,7 +38,7 @@
       <dl id="glossary" class="glossary" hidden></dl>
     </section>
     <section id="options-wrap" hidden>
-      <p class="prompt">Select <b>all</b> correct options</p>
+      <p class="prompt" id="prompt">Select <b>all</b> correct options</p>
       <ul id="options" class="options" role="group" aria-label="Opciones"></ul>
     </section>
 
@@ -56,6 +56,7 @@
 </div>
 <script src="data/sentences.js"></script>
 <script src="data/books.js"></script>
+<script src="data/vocab.js"></script>
 <script src="src/app.js"></script>
 </body>
 </html>

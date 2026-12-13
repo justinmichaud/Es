@@ -1,13 +1,14 @@
 (() => {
   'use strict';
-  const SETS = { everyday: window.SENTENCES || [], books: window.BOOK_SENTENCES || [] };
-  const ALL = [...SETS.everyday, ...SETS.books];
+  const SETS = { everyday: window.SENTENCES || [], books: window.BOOK_SENTENCES || [], words: window.VOCAB || [] };
+  const ALL = [...SETS.everyday, ...SETS.books, ...SETS.words];
+  const isV = i => !!i && i.es !== undefined;
   const BY_ID = Object.fromEntries(ALL.map(i => [i.id, i]));
   let ITEMS = SETS.everyday;
   const $ = id => document.getElementById(id);
   const el = { source: $('source'), remaining: $('remaining'), sentence: $('sentence'),
     wrap: $('options-wrap'), options: $('options'), feedback: $('feedback'), verdict: $('verdict'),
-    explanation: $('explanation'), english: $('english'), glossary: $('glossary'), action: $('action'), card: $('card'),
+    explanation: $('explanation'), english: $('english'), hint: $('hint'), prompt: $('prompt'), glossary: $('glossary'), action: $('action'), card: $('card'),
     streak: $('stat-streak'), due: $('stat-due') };
 
   // ---- persistence -------------------------------------------------------
@@ -57,10 +58,17 @@
 
   function renderSentence(fill) {
     el.sentence.textContent = '';
+    if (isV(cur)) {
+      el.sentence.className = 'sentence word';
+      el.sentence.textContent = cur.es + (fill ? ' = ' + fill : '');
+      if (fill) el.sentence.classList.add('revealed');
+      return;
+    }
+    el.sentence.className = 'sentence';
     const [a, b = ''] = cur.text.split('___');
     const gap = document.createElement('span');
-    gap.className = 'gap' + (fill ? ' filled' : '');
-    gap.textContent = fill || '      ';
+    gap.className = 'gap' + (fill ? ' filled' : ' verb');
+    gap.textContent = fill || '(' + cur.infinitive + ')';
     el.sentence.append(a, gap, b);
   }
   function renderStats() {
@@ -77,15 +85,22 @@
       phase = 'idle';
       const nexts = ITEMS.map(i => store.items[i.id] && store.items[i.id].due).filter(Boolean);
       const wait = nexts.length ? Math.max(0, Math.min(...nexts) - Date.now()) : 0;
-      el.source.textContent = 'all caught up'; el.remaining.textContent = '';
+      el.source.textContent = 'all caught up'; el.remaining.textContent = ''; el.hint.hidden = true; el.sentence.className = 'sentence';
       el.sentence.textContent = '🎉 Nothing due in this set. Next review in ' + fmtIn(wait) + '.';
       el.action.textContent = 'Practice anyway'; el.action.disabled = false;
       return;
     }
-    opts = shuffle([...cur.answers.map(o => ({ ...o, correct: true })), ...cur.distractors.map(o => ({ ...o, correct: false }))]);
-    const r = store.items[cur.id];
-    el.source.textContent = cur.source + (r && r.seen ? (r.due <= Date.now() && r.wrong ? ' · review' : '') : ' · new');
-    el.remaining.textContent = cur.infinitive;
+    const r = store.items[cur.id], tag = r && r.seen ? (r.due <= Date.now() && r.wrong ? ' · review' : '') : ' · new';
+    if (isV(cur)) {
+      opts = shuffle([{ form: cur.en, tense: '', correct: true }, ...cur.distractors.slice(0, 3).map(d => ({ form: d, tense: '', correct: false }))]);
+      el.source.textContent = cur.book + tag; el.remaining.textContent = cur.pos;
+      el.hint.textContent = cur.example; el.hint.className = 'example'; el.hint.hidden = false;
+      el.prompt.textContent = 'What does it mean?';
+    } else {
+      opts = shuffle([...cur.answers.map(o => ({ ...o, correct: true })), ...cur.distractors.map(o => ({ ...o, correct: false }))]);
+      el.source.textContent = cur.source + tag; el.remaining.textContent = '';
+      el.hint.hidden = true; el.prompt.innerHTML = 'Select <b>all</b> correct options';
+    }
     renderSentence();
     el.action.textContent = 'I know the answer'; el.action.disabled = false;
   }
@@ -110,7 +125,8 @@
   function toggle(b, o) {
     if (phase !== 'choose') return;
     const k = keyOf(o);
-    selected.has(k) ? selected.delete(k) : selected.add(k);
+    if (isV(cur)) { selected.clear(); el.options.querySelectorAll('.opt').forEach(x => { x.classList.remove('sel'); x.setAttribute('aria-pressed', 'false'); }); selected.add(k); }
+    else selected.has(k) ? selected.delete(k) : selected.add(k);
     b.classList.toggle('sel', selected.has(k));
     b.setAttribute('aria-pressed', selected.has(k));
     el.action.disabled = selected.size === 0;
@@ -119,7 +135,7 @@
   function record(ok) {
     const now = Date.now(), r = rec(cur.id);
     r.seen++; r.last = now; store.total++;
-    const tk = cur.answers[0].tense, t = store.tense[tk] || (store.tense[tk] = { right: 0, total: 0 });
+    const tk = isV(cur) ? 'vocabulary' : cur.answers[0].tense, t = store.tense[tk] || (store.tense[tk] = { right: 0, total: 0 });
     t.total++;
     if (ok) {
       store.right++; store.streak++; r.right++; t.right++;
@@ -129,11 +145,11 @@
       r.box = Math.max(0, r.box - 2);
       if (!retry.some(x => x.id === cur.id)) retry.push({ id: cur.id, wait: 4 });
       // which confusions did the learner make?
-      for (const o of opts) if (!o.correct && selected.has(keyOf(o))) {
+      if (!isV(cur)) for (const o of opts) if (!o.correct && selected.has(keyOf(o))) {
         const k = o.tense === tk ? tk + ' · wrong person/form' : tk + ' → ' + o.tense;
         store.mix[k] = (store.mix[k] || 0) + 1;
       }
-      for (const o of opts) if (o.correct && !selected.has(keyOf(o))) {
+      if (!isV(cur)) for (const o of opts) if (o.correct && !selected.has(keyOf(o))) {
         const k = tk + ' · missed option';
         store.mix[k] = (store.mix[k] || 0) + 1;
       }
@@ -155,20 +171,21 @@
       else if (o.correct) { b.classList.add('miss'); b.querySelector('.box').textContent = '!'; }
       else if (sel) { b.classList.add('bad'); b.querySelector('.box').textContent = '✕'; }
     });
-    renderSentence(cur.answers.map(a => a.form).join(' / '));
+    renderSentence(isV(cur) ? cur.en : cur.answers.map(a => a.form).join(' / '));
     record(ok); renderStats();
     const missed = opts.filter(o => o.correct && !selected.has(keyOf(o))).length;
     const extra = opts.filter(o => !o.correct && selected.has(keyOf(o))).length;
     el.verdict.className = 'verdict ' + (ok ? 'ok' : 'bad');
     const r = store.items[cur.id];
     el.verdict.textContent = (ok ? 'Correct!' :
+      isV(cur) ? 'Not quite' :
       missed && !extra ? 'Almost – you missed ' + (cur.answers.length > 1 ? 'a correct option' : 'the answer') :
       extra && !missed ? 'Not quite – that option doesn’t fit' : 'Not quite') +
       ' · next review ' + (ok ? 'in ' + fmtIn(r.due - Date.now()) : 'soon');
-    el.explanation.textContent = cur.explanation;
-    el.english.textContent = cur.english;
+    el.explanation.textContent = isV(cur) ? '' : cur.explanation;
+    el.english.textContent = isV(cur) ? cur.example_en : cur.english;
     el.glossary.textContent = '';
-    const g = Object.entries(cur.glossary || {});
+    const g = isV(cur) ? [] : Object.entries(cur.glossary || {});
     g.forEach(([w, m]) => { const d = document.createElement('div'), t = document.createElement('dt'), n = document.createElement('dd'); t.textContent = w; n.textContent = '– ' + m; d.append(t, n); el.glossary.append(d); });
     el.glossary.hidden = !g.length;
     el.feedback.hidden = false;
@@ -189,11 +206,13 @@
     store.set = name; ITEMS = SETS[name]; retry.length = 0; recent.length = 0; save();
     $('set-everyday').setAttribute('aria-selected', name === 'everyday');
     $('set-books').setAttribute('aria-selected', name === 'books');
+    $('set-words').setAttribute('aria-selected', name === 'words');
     if (!ITEMS.length) { el.sentence.textContent = 'No sentences loaded.'; el.action.disabled = true; return; }
     showAsk();
   }
   $('set-everyday').onclick = () => useSet('everyday');
   $('set-books').onclick = () => useSet('books');
+  $('set-words').onclick = () => useSet('words');
 
   // ---- progress sheet ----------------------------------------------------
   const sheet = $('sheet'), body = $('sheet-body');
@@ -227,9 +246,11 @@
     if (!wrong.length) body.append(row('No mistakes recorded yet', ''));
     wrong.forEach(i => {
       const r = store.items[i.id], d = document.createElement('div'); d.className = 'mistake';
-      const [a, b = ''] = i.text.split('___'), ans = document.createElement('span'); ans.className = 'ans'; ans.textContent = i.answers.map(x => x.form).join(' / ');
-      const p = document.createElement('div'); p.append(a, ans, b);
-      const s = document.createElement('small'); s.textContent = i.answers[0].tense.replace('pretérito ', '') + ' · missed ' + r.wrong + '× · next review ' + (r.due <= now ? 'now' : 'in ' + fmtIn(r.due - now));
+      const p = document.createElement('div'), s = document.createElement('small');
+      const ans = document.createElement('span'); ans.className = 'ans';
+      if (isV(i)) { ans.textContent = i.en; p.append(i.es + ' = ', ans); }
+      else { const [a, b = ''] = i.text.split('___'); ans.textContent = i.answers.map(x => x.form).join(' / '); p.append(a, ans, b); }
+      s.textContent = (isV(i) ? 'word · ' + i.book : i.answers[0].tense.replace('pretérito ', '')) + ' · missed ' + r.wrong + '× · next review ' + (r.due <= now ? 'now' : 'in ' + fmtIn(r.due - now));
       d.append(p, s); body.append(d);
     });
 
