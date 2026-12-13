@@ -44,11 +44,11 @@ test('sign-up with confirmation off logs in at once; tokens are stored beside (n
   assert.equal(d.sync.status().signedIn, false); assert.equal(await d.sync.sync(), false); assert.equal(server.calls.length, 0, 'signed out: no network');
   assert.deepEqual(await d.sync.signUp(' a@example.com ', PASSWORD), { signedIn: true });
   const s = d.sync.status(); assert.equal(s.signedIn, true); assert.equal(s.email, 'a@example.com');
-  assert.match(d.storage.m['pasado.v1.auth'], /refresh_token/); assert.doesNotMatch(d.storage.m['pasado.v1'] || '', /refresh_token|access_token/);
+  assert.match(d.storage.m['pasado.auth'], /refresh_token/); assert.doesNotMatch(d.storage.m['pasado.v1'] || '', /refresh_token|access_token/);
   assert.doesNotMatch(JSON.stringify(d.storage.m), new RegExp(PASSWORD), 'password is never persisted');
   assert.equal(d.reopen().sync.status().signedIn, true, 'session survives a restart');
   assert.doesNotMatch(JSON.stringify(d.store.exportBackup()), /token/);
-  await d.sync.signOut(); assert.equal(d.sync.status().signedIn, false); assert.equal(d.storage.m['pasado.v1.auth'], undefined);
+  await d.sync.signOut(); assert.equal(d.sync.status().signedIn, false); assert.equal(d.storage.m['pasado.auth'], undefined);
   await d.sync.signIn('a@example.com', PASSWORD); assert.equal(d.sync.status().signedIn, true, 'password grant works after sign-out');
   assert.equal(server.calls.filter(c => c.path === '/auth/v1/token' && c.search === '?grant_type=password').length, 1);
 });
@@ -57,7 +57,7 @@ test('sign-up with confirmation on returns a user only: asks to confirm, then si
   const { server, device } = setup(); server.autoconfirm = false; const d = device();
   const r = await d.sync.signUp('c@example.com', PASSWORD);
   assert.deepEqual([r.signedIn, r.confirm, r.message], [false, true, 'Check your email to confirm, then sign in.']);
-  assert.equal(d.sync.status().signedIn, false); assert.equal(d.storage.m['pasado.v1.auth'], undefined);
+  assert.equal(d.sync.status().signedIn, false); assert.equal(d.storage.m['pasado.auth'], undefined);
   await assert.rejects(d.sync.signIn('c@example.com', PASSWORD), /Confirm your email/);
   server.confirm('c@example.com'); await d.sync.signIn('c@example.com', PASSWORD); assert.equal(d.sync.status().signedIn, true);
 });
@@ -180,7 +180,7 @@ test('RLS: user B cannot read, write or tombstone user A\'s rows; anon key alone
   await login(b, 'b@example.com'); assert.equal(b.store.data.attempts.length, 0, 'b sees nothing of a');
   b.store.addAttempt(1, T0 + 1, WRONG, 9); await b.sync.sync();                        // same (item, ts) key, different user
   assert.deepEqual(server.attempts.map(r => [r.user_id.slice(-1), r.result]).sort(), [['1', 1], ['2', 0]], 'separate rows, a\'s untouched');
-  const tok = JSON.parse(b.storage.m['pasado.v1.auth']).access_token, H = (t, extra) => ({ apikey: server.anonKey, Authorization: 'Bearer ' + t, 'Content-Type': 'application/json', ...extra });
+  const tok = JSON.parse(b.storage.m['pasado.auth']).access_token, H = (t, extra) => ({ apikey: server.anonKey, Authorization: 'Bearer ' + t, 'Content-Type': 'application/json', ...extra });
   const forged = await server.fetch(server.url + '/rest/v1/attempts', { method: 'POST', headers: H(tok), body: JSON.stringify({ user_id: server.users.get('a@example.com').id, app: 'x', item_id: 1, ts: 1, result: 1 }) });
   assert.equal(forged.status, 403);
   assert.equal((await server.fetch(server.url + '/rest/v1/attempts', { headers: H(server.anonKey) })).status, 401, 'anon role: denied');
@@ -190,11 +190,11 @@ test('RLS: user B cannot read, write or tombstone user A\'s rows; anon key alone
 
 test('token refresh: a near-expiry access token is refreshed (and the rotated refresh token stored) before use', async () => {
   const { server, device, login, clock } = setup(); const d = device(); await login(d);
-  const rt1 = JSON.parse(d.storage.m['pasado.v1.auth']).refresh_token;
+  const rt1 = JSON.parse(d.storage.m['pasado.auth']).refresh_token;
   clock.tick(3600 * 1000 - 30_000); d.store.addAttempt(1, clock.t, RIGHT, 1); const n = server.calls.length;
   assert.equal(await d.sync.sync(), true);
   assert.ok(server.calls.slice(n).some(c => c.path === '/auth/v1/token'), 'refreshed first');
-  const a = JSON.parse(d.storage.m['pasado.v1.auth']); assert.notEqual(a.refresh_token, rt1); assert.equal(server.rows('pasado.v1').length, 1);
+  const a = JSON.parse(d.storage.m['pasado.auth']); assert.notEqual(a.refresh_token, rt1); assert.equal(server.rows('pasado.v1').length, 1);
 });
 
 test('a token the server calls expired (clock skew) is refreshed once and the request retried', async () => {
@@ -209,7 +209,7 @@ test('invalid/revoked refresh token: signed out quietly, local progress and outb
   server.revokeRefreshTokens(); server.expireAccessTokens(); d.store.addAttempt(1, T0, RIGHT, 1);
   assert.equal(await d.sync.sync(), false);
   const s = d.sync.status(); assert.deepEqual([s.signedIn, s.state, s.pending], [false, 'signin', 1]);
-  assert.equal(d.storage.m['pasado.v1.auth'], undefined); assert.equal(d.store.data.attempts.length, 1);
+  assert.equal(d.storage.m['pasado.auth'], undefined); assert.equal(d.store.data.attempts.length, 1);
   assert.equal(await d.sync.sync(), false, 'does not hammer the server while signed out');
   await login(d); assert.equal(server.rows('pasado.v1').length, 1); assert.equal(d.sync.status().pending, 0);
 });
@@ -268,4 +268,78 @@ test('large histories are pushed in batches and pulled in pages', async () => {
   for (let i = 0; i < 1250; i++) a.store.data.attempts.push([i % 50 + 1, T0 + i, RIGHT, 3]);   // an old device: attempts but no outbox
   await login(a); assert.equal(server.rows('pasado.v1').length, 1250); assert.ok(server.calls.filter(c => c.method === 'POST' && c.path.includes('attempts')).length >= 3);
   await login(b); assert.equal(b.store.data.attempts.length, 1250);
+});
+
+// ---- one shared session for both apps; refresh safety -------------------------
+const refreshCalls = server => server.calls.filter(c => c.path === '/auth/v1/token' && c.search === '?grant_type=refresh_token').length;
+
+test('one session for both apps: signing in under one app key signs in the other (same storage), progress stays per app; sign-out is shared', async () => {
+  const { server, device, login, clock } = setup(); const es = device('pasado.v1'); await login(es);
+  const fr = device('pasado.fr.v1', es.storage);
+  assert.equal(fr.sync.status().signedIn, true); assert.equal(fr.sync.status().email, 'a@example.com');
+  assert.deepEqual(Object.keys(es.storage.m).filter(k => /auth/.test(k)), ['pasado.auth'], 'a single auth record, not one per app');
+  fr.store.addAttempt(7, clock.now(), RIGHT, 2); assert.equal(await fr.sync.sync(), true);
+  assert.equal(server.rows('pasado.fr.v1').length, 1); assert.equal(server.rows('pasado.v1').length, 0);
+  await es.sync.signOut(); assert.equal(fr.sync.status().signedIn, false, 'the other app sees the sign-out without reloading');
+});
+
+test('the legacy per-app record (<key>.auth) is migrated into the shared one', async () => {
+  const { server, device, login } = setup(); const d = device('pasado.v1'); await login(d);
+  const rec = d.storage.m['pasado.auth']; delete d.storage.m['pasado.auth']; d.storage.m['pasado.v1.auth'] = rec;
+  const again = d.reopen(); assert.equal(again.sync.status().signedIn, true);
+  assert.equal(d.storage.m['pasado.auth'], rec); assert.equal(d.storage.m['pasado.v1.auth'], undefined);
+});
+
+test('refresh adopts a newer record already written by the other app instead of refreshing with a stale token', async () => {
+  const { server, device, login, clock } = setup(); const es = device('pasado.v1'); await login(es);
+  const fr = device('pasado.fr.v1', es.storage);
+  clock.tick(3_600_000 - 30_000);                        // access token about to expire
+  es.store.addAttempt(1, clock.now(), RIGHT, 1); fr.store.addAttempt(2, clock.now(), RIGHT, 1);
+  assert.equal(await es.sync.sync(), true); assert.equal(refreshCalls(server), 1);
+  assert.equal(await fr.sync.sync(), true); assert.equal(refreshCalls(server), 1, 'fr reused the token es rotated');
+  assert.equal(server.rows('pasado.fr.v1').length, 1);
+});
+
+test('refresh rejected only because the other app rotated the token meanwhile: not a sign-out', async () => {
+  const { server, device, login, clock } = setup(); const es = device('pasado.v1'); await login(es);
+  const fr = device('pasado.fr.v1', es.storage);
+  clock.tick(3_600_000 - 30_000);
+  // fr refreshes and stores the rotated record just while es's refresh request is in flight (es sent the old token, server rejects it)
+  const slow = createSync({ store: es.store, storage: es.storage, config: { url: server.url, anonKey: server.anonKey }, now: clock.now,
+    fetch: async (u, i) => { if (/refresh_token/.test(u)) { await fr.sync.sync(); } return server.fetch(u, i); } });
+  es.store.addAttempt(1, clock.now(), RIGHT, 1); fr.store.addAttempt(2, clock.now(), RIGHT, 1);
+  assert.equal(await slow.sync(), true); assert.equal(slow.status().signedIn, true);
+  assert.equal(refreshCalls(server), 2, 'fr rotated; slow\'s request with the old token was rejected but it adopted the new record');
+});
+
+test('a network failure while refreshing keeps the session (offline status, retry later); days offline then refresh succeeds', async () => {
+  const { server, device, login, clock } = setup(); const d = device(); await login(d);
+  const before = d.storage.m['pasado.auth'];
+  d.store.addAttempt(1, clock.now(), RIGHT, 1); clock.tick(5 * 86_400_000); server.expireAccessTokens();   // five days later
+  server.offline = true; assert.equal(await d.sync.sync(), false);
+  assert.equal(d.sync.status().signedIn, true); assert.equal(d.sync.status().state, 'offline'); assert.equal(d.storage.m['pasado.auth'], before);
+  server.offline = false; assert.equal(await d.sync.sync(), true);
+  assert.equal(d.sync.status().signedIn, true); assert.equal(server.rows('pasado.v1').length, 1); assert.notEqual(d.storage.m['pasado.auth'], before);
+});
+
+test('a server error (5xx) while refreshing also keeps the session; only an explicit rejection signs out', async () => {
+  const { server, device, login, clock } = setup(); const d = device(); await login(d);
+  clock.tick(3_600_000); const real = server.fetch;
+  const s = createSync({ store: d.store, storage: d.storage, config: { url: server.url, anonKey: server.anonKey }, now: clock.now,
+    fetch: async (u, i) => /refresh_token/.test(u) ? { ok: false, status: 503, json: async () => ({}) } : real(u, i) });
+  assert.equal(await s.sync(), false); assert.equal(s.status().signedIn, true); assert.ok(d.storage.m['pasado.auth']);
+  server.revokeRefreshTokens(); assert.equal(await d.sync.sync(), false);
+  assert.equal(d.sync.status().signedIn, false); assert.equal(d.storage.m['pasado.auth'], undefined);
+});
+
+test('concurrent syncs on one page share a single refresh request', async () => {
+  const { server, device, login, clock } = setup(); const d = device(); await login(d);
+  clock.tick(3_600_000 - 1000); d.store.addAttempt(1, clock.now(), RIGHT, 1);
+  await Promise.all([d.sync.sync(), d.sync.replaceRemote()]); assert.equal(refreshCalls(server), 1);
+});
+
+test('no email is stored outside the auth record: not in the progress document, no <key>.email entry', async () => {
+  const { device, login } = setup(); const d = device(); await login(d); d.store.addAttempt(1, T0, RIGHT, 1); d.store.save();
+  for (const [k, v] of Object.entries(d.storage.m)) if (k !== 'pasado.auth') { assert.doesNotMatch(k, /email/i); assert.doesNotMatch(v, /a@example\.com/); }
+  assert.match(d.storage.m['pasado.auth'], /a@example\.com/, 'kept only inside the token record, for "Signed in as"');
 });

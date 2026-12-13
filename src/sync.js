@@ -8,6 +8,7 @@
 // Not configured (no url/anonKey) => createSync returns an inert object and nothing touches the network.
 import { akey } from './store.js';
 
+export const SESSION_KEY = 'pasado.auth';   // shared by all apps on the origin
 const BATCH = 500, PAGE = 1000, OVERLAP = 60_000, SKEW = 60_000;
 class SyncError extends Error { constructor(kind, msg) { super(msg || kind); this.kind = kind; } }
 const ms = s => Date.parse(String(s).replace(/(\.\d{3})\d+/, '$1'));   // Safari-safe: timestamptz has microseconds
@@ -19,12 +20,22 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
   setTimer = setTimeout, clearTimer = clearTimeout, onStatus = () => {}, onMerge = () => {} }) {
   const cfg = config || {};
   if (!cfg.url || !cfg.anonKey || !fx || store.locked) return inert;   // a locked store (newer app version's data) must never be synced
-  const base = String(cfg.url).replace(/\/+$/, ''), APP = store.key, authKey = APP + '.auth', debounce = cfg.debounceMs ?? 2500;
-  let auth = (() => { try { const a = JSON.parse(storage.getItem(authKey)); return a && a.refresh_token ? a : null; } catch { return null; } })();
+  const base = String(cfg.url).replace(/\/+$/, ''), APP = store.key, authKey = cfg.authKey || SESSION_KEY, debounce = cfg.debounceMs ?? 2500;
+  // ONE session shared by every app on this origin (root + fr/), stored under authKey (not the per-app progress key). The record in
+  // storage is the truth: every use re-reads it, so a sign-in, sign-out or token rotation done by the other app is picked up.
+  const parse = raw => { try { const a = JSON.parse(raw); return a && a.refresh_token ? a : null; } catch { return null; } };
+  let auth = null, memOnly = false;                                   // memOnly: storage refused a write, so the in-memory copy is all there is
+  const cur = () => { if (!memOnly) try { auth = parse(storage.getItem(authKey)); } catch { /* unreadable: keep the in-memory copy */ } return auth; };
+  try {                                                              // migrate the old per-app record (<key>.auth) into the shared one
+    const old = APP + '.auth', o = parse(storage.getItem(old));
+    if (o && !cur()) storage.setItem(authKey, JSON.stringify(o));
+    if (o) storage.removeItem(old);
+  } catch { /* ignore */ }
+  cur();
   let state = 'idle', error = '', lastSync = null, timer = null, retry = 0, refreshing = null, pending = null, chain = Promise.resolve();
 
-  const saveAuth = a => { auth = a; try { a ? storage.setItem(authKey, JSON.stringify(a)) : storage.removeItem(authKey); } catch { /* private mode */ } };
-  const status = () => ({ enabled: true, signedIn: !!auth, email: auth ? auth.email || '' : '', state, error, lastSync, pending: Object.keys(store.data.sync.outbox).length });
+  const saveAuth = a => { auth = a; try { a ? storage.setItem(authKey, JSON.stringify(a)) : storage.removeItem(authKey); memOnly = false; } catch { memOnly = !!a; } };
+  const status = () => ({ enabled: true, signedIn: !!cur(), email: auth ? auth.email || '' : '', state, error, lastSync, pending: Object.keys(store.data.sync.outbox).length });
   const set = (s, e = '') => { state = s; error = e; onStatus(status()); };
   const tokens = j => ({ access_token: j.access_token, refresh_token: j.refresh_token, expires_at: now() + (j.expires_in || 3600) * 1000,
     uid: (j.user && j.user.id) || (auth && auth.uid), email: (j.user && j.user.email) || (auth && auth.email) });
@@ -40,13 +51,21 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     return { ok: res.ok, status: res.status, json };
   }
 
-  // One refresh at a time (Supabase rotates refresh tokens). A rejected refresh token = signed out; data stays local.
-  function refresh() {
+  // One refresh at a time per page (Supabase rotates refresh tokens). Before refreshing, re-read the shared record: if the other app
+  // already rotated it, adopt that instead of using a stale token. Only an explicit rejection of the refresh token signs out; network
+  // errors throw (=> "offline", session kept) and 5xx/429 just fail this attempt.
+  function refresh(oldAccess) {
     return refreshing || (refreshing = (async () => {
       try {
-        const r = await http('/auth/v1/token?grant_type=refresh_token', { method: 'POST', body: { refresh_token: auth.refresh_token } });
-        if (r.ok && r.json && r.json.access_token) { saveAuth({ ...auth, ...tokens(r.json) }); return true; }
-        if ([400, 401, 403].includes(r.status)) saveAuth(null);
+        const fresh = () => cur() && auth.access_token !== oldAccess && auth.expires_at - now() >= SKEW;
+        if (!cur() || fresh()) return !!auth;
+        const sent = auth.refresh_token;
+        const r = await http('/auth/v1/token?grant_type=refresh_token', { method: 'POST', body: { refresh_token: sent } });
+        if (r.ok && r.json && r.json.access_token) { cur(); saveAuth({ ...(auth || {}), ...tokens(r.json) }); return true; }
+        if ([400, 401, 403].includes(r.status)) {
+          if (cur() && auth.refresh_token !== sent) return fresh() || auth.access_token !== oldAccess;   // the other app rotated it meanwhile: not a rejection
+          saveAuth(null);
+        }
         return false;
       } finally { refreshing = null; }
     })());
@@ -54,8 +73,8 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
 
   async function rest(path, opts = {}) {
     for (let attempt = 0; attempt < 2; attempt++) {
-      if (!auth) throw new SyncError('signin');
-      if ((attempt || auth.expires_at - now() < SKEW) && !(await refresh())) throw new SyncError(auth ? 'http' : 'signin', 'token refresh failed');
+      if (!cur()) throw new SyncError('signin');
+      if ((attempt || auth.expires_at - now() < SKEW) && !(await refresh(auth.access_token))) throw new SyncError(cur() ? 'http' : 'signin', 'token refresh failed');
       const r = await http(path, { ...opts, token: auth.access_token });
       if (r.status !== 401) { if (!r.ok) throw new SyncError('http', 'server said ' + r.status); return r; }
     }
@@ -138,18 +157,18 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
   const enqueue = fn => (chain = chain.then(fn, fn));                // one sync at a time
 
   function sync() {                                                  // coalesced: at most one queued run
-    if (!auth) return Promise.resolve(false);
-    return pending || (pending = enqueue(() => { pending = null; return auth ? guard(async () => { prep(); await push(); await pull(); }) : false; }));
+    if (!cur()) return Promise.resolve(false);
+    return pending || (pending = enqueue(() => { pending = null; return cur() ? guard(async () => { prep(); await push(); await pull(); }) : false; }));
   }
   function schedule(delay = debounce) {
-    if (!auth) return;
+    if (!cur()) return;
     clearTimer(timer); timer = setTimer(() => { timer = null; sync(); }, delay);
   }
   store.track = true; store.onChange = () => schedule();
 
   // Make the cloud match local data exactly (import / reset, after an explicit confirm): tombstone every remote attempt we do not have.
   function replaceRemote() {
-    if (!auth) return Promise.resolve({ ok: false, removed: 0 });
+    if (!cur()) return Promise.resolve({ ok: false, removed: 0 });
     return enqueue(async () => {
       let removed = 0;
       const ok = await guard(async () => {
@@ -195,7 +214,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     return { signedIn: false, confirm: true, message: 'Check your email to confirm, then sign in.' };
   }
   async function signOut() {
-    const token = auth && auth.access_token; clearTimer(timer); timer = null; saveAuth(null); set('idle');   // local data and the outbox stay
+    const token = cur() && auth.access_token; clearTimer(timer); timer = null; saveAuth(null); set('idle');   // local data and the outbox stay
     if (token) try { await http('/auth/v1/logout', { method: 'POST', token }); } catch { /* best effort */ }
   }
 
