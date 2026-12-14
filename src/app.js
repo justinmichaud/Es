@@ -115,12 +115,15 @@ function renderVerdict() {
 
 function grade() {
   phase = 'graded';
-  const ok = shuffled.every((o, i) => o.correct === selected.has(i));
+  // Regional variants (`alt`, e.g. Colombian) are accepted alone or alongside the plain answers, but never required.
+  const hit = o => selected.has(shuffled.indexOf(o));
+  const ok = selected.size > 0 && shuffled.every(o => o.correct || !hit(o))
+    && (shuffled.filter(o => o.correct && !o.alt).every(hit) || shuffled.some(o => o.alt && hit(o)));
   el.options.querySelectorAll('.opt').forEach((b, i) => {
     const o = shuffled[i], picked = selected.has(i), box = b.querySelector('.box');
     b.disabled = true; b.classList.remove('sel');
     if (o.gloss) b.querySelector('.label').textContent = o.gloss;
-    if (o.correct) { b.classList.add(picked ? 'ok' : 'miss'); if (!picked) box.textContent = '!'; }
+    if (o.correct && (picked || !ok || !shuffled.some(x => x.alt))) { b.classList.add(picked ? 'ok' : 'miss'); if (!picked) box.textContent = '!'; }
     else if (picked) { b.classList.add('bad'); box.textContent = '✕'; }
   });
   store.addAttempt(item.id, Date.now(), ok ? RIGHT : WRONG, Math.min(90, Math.round((Date.now() - askedAt) / 1000)));

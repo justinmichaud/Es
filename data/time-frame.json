@@ -1352,6 +1352,11 @@
    {
     "form": "he tomado",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "tomé",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1372,7 +1377,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Todavía no' = unfinished time up to now, so the pretérito perfecto.",
+  "explanation": "'Todavía no' = unfinished time up to now, so the pretérito perfecto. Colombian Spanish often uses the indefinido here, so tomé is accepted too.",
   "id": 10041
  },
  {
@@ -1448,6 +1453,11 @@
    {
     "form": "ha vuelto",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "volvió",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1468,7 +1478,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Este año ... ya' = period not finished, so the pretérito perfecto.",
+  "explanation": "'Este año ... ya' = period not finished, so the pretérito perfecto. Colombian Spanish often uses the indefinido here, so volvió is accepted too.",
   "id": 10044
  },
  {
@@ -1480,6 +1490,11 @@
    {
     "form": "he terminado",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "terminé",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1500,7 +1515,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Ya' = completed before now, so the pretérito perfecto.",
+  "explanation": "'Ya' = completed before now, so the pretérito perfecto. Colombian Spanish often uses the indefinido here, so terminé is accepted too.",
   "id": 10045
  },
  {
@@ -1512,6 +1527,11 @@
    {
     "form": "hemos bebido",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "bebimos",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1532,7 +1552,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto.",
+  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto. Colombian Spanish often uses the indefinido here, so bebimos is accepted too.",
   "id": 10046
  },
  {
@@ -1544,6 +1564,11 @@
    {
     "form": "ha puesto",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "puso",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1564,7 +1589,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' = time not yet over, so the pretérito perfecto.",
+  "explanation": "'Hoy' = time not yet over, so the pretérito perfecto. Colombian Spanish often uses the indefinido here, so puso is accepted too.",
   "id": 10047
  },
  {
@@ -1576,6 +1601,11 @@
    {
     "form": "ha probado",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "probó",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1596,7 +1626,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Alguna vez' = experience up to now, so the pretérito perfecto.",
+  "explanation": "'Alguna vez' = experience up to now, so the pretérito perfecto. Colombian Spanish often uses the indefinido here, so probó is accepted too.",
   "id": 10048
  },
  {
@@ -1608,6 +1638,11 @@
    {
     "form": "he levantado",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "levanté",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1628,7 +1663,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto.",
+  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto. Colombian Spanish often uses the indefinido here, so levanté is accepted too.",
   "id": 10049
  },
  {

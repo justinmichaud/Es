@@ -20,6 +20,11 @@ test('cloze: several answers are all marked correct and joined in `answer`', () 
   assert.equal(n.options.filter(o => o.correct).length, 2); assert.equal(n.answer, 'llamaré / voy a llamar');
 });
 
+test('cloze: a variant answer is correct but flagged alt, so grading never requires it', () => {
+  const n = normalize('cloze', { ...cloze, answers: [{ form: 'he ido', tense: 'pretérito perfecto' }, { form: 'fui', tense: 'pretérito indefinido', variant: 'co' }] });
+  assert.deepEqual(n.options.map(o => [o.text, o.correct, !!o.alt]), [['he ido', true, false], ['fui', true, true], ['iba', false, false], ['voy', false, false]]);
+});
+
 test('vocab: word shown alone, one correct option, single select', () => {
   const n = normalize('vocab', vocab);
   assert.equal(n.text, 'la duna'); assert.ok(!n.text.includes(BLANK)); assert.equal(n.multi, false);

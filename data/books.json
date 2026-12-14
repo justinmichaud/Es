@@ -1528,6 +1528,11 @@
    {
     "form": "ha caído",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "cayó",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1544,7 +1549,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta semana' is an unfinished period → perfecto.",
+  "explanation": "'Esta semana' is an unfinished period → perfecto. Colombian Spanish often uses the indefinido here, so cayó is accepted too.",
   "glossary": {
    "gota": "drop",
    "lluvia": "rain",
@@ -1561,6 +1566,11 @@
    {
     "form": "han extraído",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "extrajeron",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1577,7 +1587,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Este mes' is an unfinished period → perfecto.",
+  "explanation": "'Este mes' is an unfinished period → perfecto. Colombian Spanish often uses the indefinido here, so extrajeron is accepted too.",
   "glossary": {
    "recolectores": "harvesters",
    "informe": "report",
@@ -1594,6 +1604,11 @@
    {
     "form": "he visto",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "vi",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1610,7 +1625,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Todavía no' links the past to now → perfecto.",
+  "explanation": "'Todavía no' links the past to now → perfecto. Colombian Spanish often uses the indefinido here, so vi is accepted too.",
   "glossary": {
    "gusano de arena": "sandworm",
    "de cerca": "up close"
@@ -1626,6 +1641,11 @@
    {
     "form": "ha hecho",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "hizo",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1642,7 +1662,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Todavía no' → perfecto.",
+  "explanation": "'Todavía no' → perfecto. Colombian Spanish often uses the indefinido here, so hizo is accepted too.",
   "glossary": {
    "examen": "exam",
    "concentración": "concentration"
@@ -1721,6 +1741,11 @@
    {
     "form": "ha sufrido",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "sufrió",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1737,7 +1762,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Este año' and 'ya' (unfinished period) → perfecto.",
+  "explanation": "'Este año' and 'ya' (unfinished period) → perfecto. Colombian Spanish often uses the indefinido here, so sufrió is accepted too.",
   "glossary": {
    "casa noble": "noble house",
    "traiciones": "betrayals"
@@ -1756,7 +1781,8 @@
    },
    {
     "form": "dejó",
-    "tense": "pretérito indefinido"
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1793,6 +1819,11 @@
    {
     "form": "han dicho",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "dijeron",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1809,7 +1840,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta semana' is an unfinished period → perfecto.",
+  "explanation": "'Esta semana' is an unfinished period → perfecto. Colombian Spanish often uses the indefinido here, so dijeron is accepted too.",
   "glossary": {
    "fremen": "desert people",
    "oro": "gold"
@@ -1924,6 +1955,11 @@
    {
     "form": "ha vuelto",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "volvió",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -1940,7 +1976,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Hoy' (the day is not over) → perfecto.",
+  "explanation": "'Hoy' (the day is not over) → perfecto. Colombian Spanish often uses the indefinido here, so volvió is accepted too.",
   "glossary": {
    "exilio": "exile",
    "noticias": "news"
@@ -1989,6 +2025,11 @@
    {
     "form": "ha venido",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "vino",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -2005,7 +2046,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta semana' is an unfinished period → perfecto.",
+  "explanation": "'Esta semana' is an unfinished period → perfecto. Colombian Spanish often uses the indefinido here, so vino is accepted too.",
   "glossary": {
    "visión": "vision"
   },
@@ -2020,6 +2061,11 @@
    {
     "form": "hemos puesto",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "pusimos",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -2040,7 +2086,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Ya' with a result relevant now ('podemos despegar') → perfecto.",
+  "explanation": "'Ya' with a result relevant now ('podemos despegar') → perfecto. Colombian Spanish often uses the indefinido here, so pusimos is accepted too.",
   "glossary": {
    "provisiones": "supplies",
    "nave": "ship",
@@ -2057,6 +2103,11 @@
    {
     "form": "han aprendido",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "aprendieron",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -2073,7 +2124,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Todavía no' → perfecto.",
+  "explanation": "'Todavía no' → perfecto. Colombian Spanish often uses the indefinido here, so aprendieron is accepted too.",
   "glossary": {
    "voz de mando": "commanding voice",
    "entrenamiento": "training"
@@ -2882,7 +2933,8 @@
   "answers": [
    {
     "form": "anunció",
-    "tense": "pretérito indefinido"
+    "tense": "pretérito indefinido",
+    "variant": "co"
    },
    {
     "form": "ha anunciado",
@@ -3070,7 +3122,8 @@
    },
    {
     "form": "encontró",
-    "tense": "pretérito indefinido"
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -3358,6 +3411,11 @@
    {
     "form": "he guardado",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "guardé",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -3382,7 +3440,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Todavía no' → perfecto (first person, to the grandfather).",
+  "explanation": "'Todavía no' → perfecto (first person, to the grandfather). Colombian Spanish often uses the indefinido here, so guardé is accepted too.",
   "glossary": {
    "lupa": "magnifying glass"
   },
@@ -3904,6 +3962,11 @@
    {
     "form": "ha florecido",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "floreció",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -3924,7 +3987,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Todavía no' + 'este año' → perfecto.",
+  "explanation": "'Todavía no' + 'este año' → perfecto. Colombian Spanish often uses the indefinido here, so floreció is accepted too.",
   "glossary": {
    "jazmín": "jasmine"
   },
@@ -4011,6 +4074,11 @@
    {
     "form": "has visitado",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "visitaste",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -4031,7 +4099,7 @@
     "tense": "condicional simple"
    }
   ],
-  "explanation": "'Alguna vez' in a question about life experience up to now (tú form) → perfecto.",
+  "explanation": "'Alguna vez' in a question about life experience up to now (tú form) → perfecto. Colombian Spanish often uses the indefinido here, so visitaste is accepted too.",
   "glossary": {
    "cementerio": "cemetery"
   },
@@ -4338,6 +4406,11 @@
    {
     "form": "ha llegado",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "llegó",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -4358,7 +4431,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Todavía no' (now) → perfecto.",
+  "explanation": "'Todavía no' (now) → perfecto. Colombian Spanish often uses the indefinido here, so llegó is accepted too.",
   "glossary": {
    "casa grande": "big family house"
   },
@@ -4450,6 +4523,11 @@
    {
     "form": "he vendido",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "vendí",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -4474,7 +4552,7 @@
     "tense": "condicional simple"
    }
   ],
-  "explanation": "'Desde que... todavía no' → period up to now → perfecto.",
+  "explanation": "'Desde que... todavía no' → period up to now → perfecto. Colombian Spanish often uses the indefinido here, so vendí is accepted too.",
   "glossary": {
    "herramientas": "tools"
   },
@@ -4631,6 +4709,11 @@
    {
     "form": "han ido",
     "tense": "pretérito perfecto"
+   },
+   {
+    "form": "fueron",
+    "tense": "pretérito indefinido",
+    "variant": "co"
    }
   ],
   "distractors": [
@@ -4647,7 +4730,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Todavía no' + 'sigue' → perfecto.",
+  "explanation": "'Todavía no' + 'sigue' → perfecto. Colombian Spanish often uses the indefinido here, so fueron is accepted too.",
   "glossary": {
    "soldados": "soldiers",
    "huelga": "strike"
