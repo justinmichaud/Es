@@ -121,25 +121,30 @@ async function forceItem(t, title, id, item) {
   return page;
 }
 
-test('cloze: with several required answers, selecting only some of them is wrong', async t => {
-  const multi = byTitle['Present · past · future'].items.find(i => i.answers.filter(a => !a.variant).length > 1);
+test('cloze: with several correct answers, picking any one of them is enough', async t => {
+  const multi = byTitle['Present · past · future'].items.find(i => i.answers.length > 1);
   assert.ok(multi, 'dataset should contain a multi-answer item');
   const page = await forceItem(t, 'Present · past · future', 'time-frame', multi);
-  await reveal(page); await pick(page, [multi.answers[0].form]); await page.click('#action');
-  assert.match(await page.textContent('#verdict'), /^Not quite/);
-  assert.equal(await page.$$eval('#options .opt.miss', e => e.length), multi.answers.length - 1);
+  await reveal(page); await pick(page, [multi.answers[1].form]); await page.click('#action');
+  assert.match(await page.textContent('#verdict'), /^Correct/);
+  assert.equal(await page.$$eval('#options .opt.miss', e => e.length), 0);
 });
 
-test('cloze: a Colombian variant is correct on its own, and is not required', async t => {
-  const item = byTitle['Past tenses'].items.find(i => i.answers.some(a => a.variant === 'co') && i.answers.length === 2);
+test('cloze: a Colombian variant picked alone is correct', async t => {
+  const item = byTitle['Past tenses'].items.find(i => i.answers.some(a => a.variant === 'co'));
   assert.ok(item, 'dataset should contain an item with a Colombian variant');
-  const co = item.answers.find(a => a.variant === 'co'), plain = item.answers.find(a => !a.variant);
-  for (const form of [co.form, plain.form]) {
-    const page = await forceItem(t, 'Past tenses', 'past', item);
-    await reveal(page); await pick(page, [form]); await page.click('#action');
-    assert.match(await page.textContent('#verdict'), /^Correct/);
-    assert.equal(await page.$$eval('#options .opt.miss', e => e.length), 0);
-  }
+  const co = item.answers.find(a => a.variant === 'co');
+  const page = await forceItem(t, 'Past tenses', 'past', item);
+  await reveal(page); await pick(page, [co.form]); await page.click('#action');
+  assert.match(await page.textContent('#verdict'), /^Correct/);
+});
+
+test('cloze: a correct pick together with a wrong one is wrong', async t => {
+  const item = byTitle['Past tenses'].items.find(i => i.answers.some(a => a.variant === 'co'));
+  const wrong = item.distractors[0].form;
+  const page = await forceItem(t, 'Past tenses', 'past', item);
+  await reveal(page); await pick(page, [item.answers[0].form, wrong]); await page.click('#action');
+  assert.match(await page.textContent('#verdict'), /^Not quite/);
 });
 
 test('vocab: single select (choosing another option replaces the first) and correct answer is graded', async t => {

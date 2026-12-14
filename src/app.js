@@ -81,7 +81,7 @@ function idle() {
 
 function choose() {
   phase = 'choose';
-  el.prompt.textContent = item.multi ? 'Select all correct options' : 'Pick one';
+  el.prompt.textContent = item.multi ? 'Pick a correct option' : 'Pick one';
   el.options.textContent = '';
   shuffled.forEach((o, i) => {
     const b = make('button', 'opt'); b.type = 'button'; b.setAttribute('aria-pressed', 'false');
@@ -115,15 +115,13 @@ function renderVerdict() {
 
 function grade() {
   phase = 'graded';
-  // Regional variants (`alt`, e.g. Colombian) are accepted alone or alongside the plain answers, but never required.
-  const hit = o => selected.has(shuffled.indexOf(o));
-  const ok = selected.size > 0 && shuffled.every(o => o.correct || !hit(o))
-    && (shuffled.filter(o => o.correct && !o.alt).every(hit) || shuffled.some(o => o.alt && hit(o)));
+  // Every correct option is an equally valid answer: any picks that are all correct are enough.
+  const ok = selected.size > 0 && shuffled.every((o, i) => o.correct || !selected.has(i));
   el.options.querySelectorAll('.opt').forEach((b, i) => {
     const o = shuffled[i], picked = selected.has(i), box = b.querySelector('.box');
     b.disabled = true; b.classList.remove('sel');
     if (o.gloss) b.querySelector('.label').textContent = o.gloss;
-    if (o.correct && (picked || !ok || !shuffled.some(x => x.alt))) { b.classList.add(picked ? 'ok' : 'miss'); if (!picked) box.textContent = '!'; }
+    if (o.correct && (picked || !ok)) { b.classList.add(picked ? 'ok' : 'miss'); if (!picked) box.textContent = '!'; }
     else if (picked) { b.classList.add('bad'); box.textContent = '✕'; }
   });
   store.addAttempt(item.id, Date.now(), ok ? RIGHT : WRONG, Math.min(90, Math.round((Date.now() - askedAt) / 1000)));

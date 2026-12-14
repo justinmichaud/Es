@@ -3,7 +3,7 @@
 // The target-language word of vocab/wordcloze items is `term` (French data) or `es` (Spanish data).
 //   { id, source, tag, text, cue, context, multi, options:[{text,label,gloss,correct}], answer, note, english, glossary }
 // `label` is shown with the options; `gloss` (a translation) only appears after the answer is graded.
-// An answer with a `variant` (e.g. "co", Colombian) is `alt`: accepted on its own, never required, so grading never requires it.
+// Every correct option is an equally valid answer (an answer's optional `variant`, e.g. "co" = Colombian, is only a note): picking any one, and nothing wrong, is correct.
 // `text` containing BLANK is a cloze; otherwise it is a word shown on its own.
 // To add a new item type: add an adapter here and use its name as `type` in data/challenges.json.
 export const BLANK = '___';
@@ -12,7 +12,7 @@ const cloze = it => ({
   id: it.id, source: it.source, tag: '',
   text: it.text, cue: it.infinitive, context: '', multi: true,
   options: [
-    ...it.answers.map(a => ({ text: a.form, label: a.tense, correct: true, ...(a.variant && { alt: true }) })),
+    ...it.answers.map(a => ({ text: a.form, label: a.tense, correct: true })),
     ...it.distractors.map(d => ({ text: d.form, label: d.tense, correct: false })),
   ],
   answer: it.answers.map(a => a.form).join(' / '),

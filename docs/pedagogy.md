@@ -56,7 +56,7 @@ General rule for every item: exactly one defensible answer. If a native speaker 
 ## 3. Item design
 
 - **Options [M]:** 6-8 shuffled. Fewer than 5 permits guessing, more than 9 is a recognition chore.
-- **Multi-select [M]:** Avoid it as the default. Use multi-select only where two forms are genuinely both correct (e.g. Spain/LatAm variants such as perfecto and indefinido with a neutral cue; mark both as accepted). Regional alternatives are flagged `"variant": "co"` on the answer (Colombian Spanish often uses the indefinido with hoy, esta semana, ya, todavía no, alguna vez): such an answer is accepted on its own and never required. Otherwise one correct answer plus plausible distractors works best.
+- **Multi-select [M]:** Avoid it as the default. Use multi-select only where two forms are genuinely both correct (e.g. Spain/LatAm variants such as perfecto and indefinido with a neutral cue; mark both as accepted). Regional alternatives are flagged `"variant": "co"` on the answer (Colombian Spanish often uses the indefinido with hoy, esta semana, ya, todavía no, alguna vez): any one correct answer is enough to pass the card. Otherwise one correct answer plus plausible distractors works best.
 - **Distractor types [H]:**
   1. Same verb, other tense (the contrast under test).
   2. Same tense, wrong person or number.
