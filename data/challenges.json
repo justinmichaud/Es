@@ -63,6 +63,27 @@
   ]
  },
  {
+  "id": "irregular-conjugation",
+  "title": "Irregular verbs: present & past",
+  "type": "cloze",
+  "file": "irregular-conjugation.json",
+  "description": "Irregular presente and pretérito indefinido of 17 common verbs, in all six persons",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
   "id": "imperative",
   "title": "Imperative",
   "type": "cloze",
