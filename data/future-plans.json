@@ -86,10 +86,6 @@
    {
     "form": "podrás",
     "tense": "futuro simple"
-   },
-   {
-    "form": "podréis",
-    "tense": "futuro simple"
    }
   ],
   "explanation": "'El año que viene' is future and 'yo' needs the irregular stem podr- plus -é.",
@@ -1104,10 +1100,6 @@
     "tense": "condicional simple"
    },
    {
-    "form": "podríais",
-    "tense": "condicional simple"
-   },
-   {
     "form": "pudiste",
     "tense": "pretérito indefinido"
    },
@@ -1138,10 +1130,6 @@
    {
     "form": "tuviste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "tendréis",
-    "tense": "futuro simple"
    },
    {
     "form": "tenían",
@@ -1204,10 +1192,6 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "sabríais",
-    "tense": "condicional simple"
-   },
-   {
     "form": "sabían",
     "tense": "pretérito imperfecto"
    }
@@ -1238,10 +1222,6 @@
    {
     "form": "querrían",
     "tense": "condicional simple"
-   },
-   {
-    "form": "querréis",
-    "tense": "futuro simple"
    }
   ],
   "explanation": "A polite request with 'mi hermana y yo' uses querríamos.",
@@ -1456,10 +1436,6 @@
     "tense": "condicional simple"
    },
    {
-    "form": "gustaríais",
-    "tense": "condicional simple"
-   },
-   {
     "form": "gustó",
     "tense": "pretérito indefinido"
    },
@@ -1554,10 +1530,6 @@
    {
     "form": "debieron",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "deberíais",
-    "tense": "condicional simple"
    },
    {
     "form": "debemos",

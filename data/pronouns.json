@@ -224,38 +224,6 @@
   "id": 18007
  },
  {
-  "source": "dialogue",
-  "text": "A vosotros ___ ha caído el móvil, ¿verdad?",
-  "infinitive": "caer",
-  "english": "You dropped your phone, didn't you?",
-  "answers": [
-   {
-    "form": "se os",
-    "tense": "se accidental"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "se les",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "se nos",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "se te",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os se",
-    "tense": "orden incorrecto"
-   }
-  ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
-  "id": 18008
- },
- {
   "source": "email",
   "text": "Mi hermano llegó tarde porque a él ___ olvidó poner el despertador.",
   "infinitive": "olvidar",
@@ -1012,10 +980,6 @@
     "tense": "pronombre incorrecto"
    },
    {
-    "form": "os",
-    "tense": "pronombre incorrecto"
-   },
-   {
     "form": "te",
     "tense": "pronombre incorrecto"
    }
@@ -1118,38 +1082,6 @@
   ],
   "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
   "id": 18035
- },
- {
-  "source": "dialogue",
-  "text": "A vosotros ___ queda muy bien ese color.",
-  "infinitive": "quedar",
-  "english": "That color looks great on you.",
-  "answers": [
-   {
-    "form": "os",
-    "tense": "objeto indirecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "les",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "nos",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "te",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "me",
-    "tense": "pronombre incorrecto"
-   }
-  ],
-  "explanation": "Gustar-type verbs take an indirect pronoun matching the person who experiences the feeling.",
-  "id": 18036
  },
  {
   "source": "dialogue",
@@ -1326,10 +1258,6 @@
    {
     "form": "nos",
     "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
-    "tense": "pronombre incorrecto"
    }
   ],
   "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
@@ -1386,10 +1314,6 @@
    {
     "form": "nos",
     "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
-    "tense": "pronombre incorrecto"
    }
   ],
   "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
@@ -1418,42 +1342,10 @@
    {
     "form": "nos",
     "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
-    "tense": "pronombre incorrecto"
    }
   ],
   "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
   "id": 18045
- },
- {
-  "source": "dialogue",
-  "text": "Vosotros ___ sentáis siempre en la última fila.",
-  "infinitive": "sentarse",
-  "english": "You always sit in the back row.",
-  "answers": [
-   {
-    "form": "os",
-    "tense": "reflexivo"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "se",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "te",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os se",
-    "tense": "orden incorrecto"
-   }
-  ],
-  "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
-  "id": 18046
  },
  {
   "source": "text message",
@@ -1506,10 +1398,6 @@
    {
     "form": "nos",
     "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
-    "tense": "pronombre incorrecto"
    }
   ],
   "explanation": "A reflexive verb uses the pronoun of the same person as the subject.",
@@ -1537,10 +1425,6 @@
    },
    {
     "form": "nos",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
     "tense": "pronombre incorrecto"
    }
   ],
@@ -2274,10 +2158,6 @@
    {
     "form": "nos",
     "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
-    "tense": "pronombre incorrecto"
    }
   ],
   "explanation": "Clitic doubling: a phrase like a mí / a ella still needs its indirect pronoun (me, le...).",
@@ -2297,10 +2177,6 @@
   "distractors": [
    {
     "form": "se",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
     "tense": "pronombre incorrecto"
    },
    {
@@ -2402,10 +2278,6 @@
    {
     "form": "me",
     "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
-    "tense": "pronombre incorrecto"
    }
   ],
   "explanation": "Even after para ellos, parecer takes an indirect pronoun for several people: les.",
@@ -2433,10 +2305,6 @@
    },
    {
     "form": "le",
-    "tense": "pronombre incorrecto"
-   },
-   {
-    "form": "os",
     "tense": "pronombre incorrecto"
    }
   ],

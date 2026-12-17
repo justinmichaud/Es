@@ -2306,10 +2306,6 @@
    {
     "form": "habían visto",
     "tense": "pretérito pluscuamperfecto"
-   },
-   {
-    "form": "veíais",
-    "tense": "pretérito imperfecto"
    }
   ],
   "explanation": "The children were doing something in the background when I arrived → imperfecto.",
@@ -2466,10 +2462,6 @@
    {
     "form": "habías traído",
     "tense": "pretérito pluscuamperfecto"
-   },
-   {
-    "form": "traíais",
-    "tense": "pretérito imperfecto"
    }
   ],
   "explanation": "'Cuando éramos novios' and 'siempre' → habitual past action → imperfecto.",
@@ -2826,38 +2818,6 @@
   ],
   "explanation": "'En mi vida' refers to a life experience that is not finished → perfecto.",
   "id": 84
- },
- {
-  "source": "family dinner",
-  "text": "Chicos, ¿todavía no ___ la mesa? Los invitados están a punto de llegar.",
-  "infinitive": "poner",
-  "english": "Kids, haven't you set the table yet? The guests are about to arrive.",
-  "answers": [
-   {
-    "form": "habéis puesto",
-    "tense": "pretérito perfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "ponías",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habíais puesto",
-    "tense": "pretérito pluscuamperfecto"
-   },
-   {
-    "form": "pondréis",
-    "tense": "futuro simple"
-   },
-   {
-    "form": "has puesto",
-    "tense": "pretérito perfecto"
-   }
-  ],
-  "explanation": "'Todavía no' → perfecto; the subject is vosotros ('chicos').",
-  "id": 85
  },
  {
   "source": "shop assistant",
@@ -3726,38 +3686,6 @@
   ],
   "explanation": "'El año pasado' is a finished time → indefinido.",
   "id": 112
- },
- {
-  "source": "history text",
-  "text": "El viernes pasado, vosotros ___ al museo con la clase de historia.",
-  "infinitive": "venir",
-  "english": "Last Friday you came to the museum with the history class.",
-  "answers": [
-   {
-    "form": "vinisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "veníais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis venido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "vinieron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "habíais venido",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "explanation": "'El viernes pasado' is a finished time → indefinido, vosotros form.",
-  "id": 113
  },
  {
   "source": "news report",
@@ -4660,38 +4588,6 @@
   "id": 141
  },
  {
-  "source": "encyclopedia",
-  "text": "¿Ya ___ vosotros el nuevo museo de la ciudad?",
-  "infinitive": "visitar",
-  "english": "Have you already visited the new museum in the city?",
-  "answers": [
-   {
-    "form": "habéis visitado",
-    "tense": "pretérito perfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "visitaron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "visitabais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habíais visitado",
-    "tense": "pretérito pluscuamperfecto"
-   },
-   {
-    "form": "han visitado",
-    "tense": "pretérito perfecto"
-   }
-  ],
-  "explanation": "'Ya' in a question about now → perfecto, vosotros form.",
-  "id": 142
- },
- {
   "source": "news report",
   "text": "Hoy los trabajadores todavía no ___ la carretera por la nieve.",
   "infinitive": "limpiar",
@@ -5334,38 +5230,6 @@
   ],
   "explanation": "A specific day with a completed duration → indefinido.",
   "id": 162
- },
- {
-  "source": "short story",
-  "text": "Vosotros ___ la carta ayer por la mañana, pero nadie la leyó.",
-  "infinitive": "escribir",
-  "english": "You wrote the letter yesterday morning, but nobody read it.",
-  "answers": [
-   {
-    "form": "escribisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "escribíais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis escrito",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "escribieron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "escribiréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'Ayer por la mañana' marks a finished action → indefinido.",
-  "id": 163
  },
  {
   "source": "joke",
@@ -8136,38 +8000,6 @@
   "id": 248
  },
  {
-  "source": "email",
-  "text": "Ayer vosotros ___ tres horas por el casco antiguo de Sevilla y llegasteis agotados.",
-  "infinitive": "andar",
-  "english": "Yesterday you walked for three hours around the old town of Seville and arrived exhausted.",
-  "answers": [
-   {
-    "form": "anduvisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "andabais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis andado",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "anduvimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "andaréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'Ayer' and a completed sequence of events → indefinido.",
-  "id": 249
- },
- {
   "source": "story",
   "text": "El verano pasado mis primos ___ doscientos kilómetros por el Camino de Santiago.",
   "infinitive": "andar",
@@ -8358,38 +8190,6 @@
   ],
   "explanation": "'El sábado pasado' marks a finished event → indefinido.",
   "id": 255
- },
- {
-  "source": "dialogue",
-  "text": "Ayer vosotros ___ todos en la furgoneta, ¿verdad?",
-  "infinitive": "caber",
-  "english": "Yesterday you all fit in the van, right?",
-  "answers": [
-   {
-    "form": "cupisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "cabéis",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis cabido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "cupimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "cabréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'Ayer' marks a finished event → indefinido.",
-  "id": 256
  },
  {
   "source": "news report",
@@ -8616,38 +8416,6 @@
   "id": 263
  },
  {
-  "source": "email",
-  "text": "El verano pasado vosotros ___ por toda Italia en una furgoneta alquilada.",
-  "infinitive": "conducir",
-  "english": "Last summer you drove all over Italy in a rented van.",
-  "answers": [
-   {
-    "form": "condujisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "conducís",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis conducido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "condujimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "conduciréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'El verano pasado' marks a finished time → indefinido.",
-  "id": 264
- },
- {
   "source": "story",
   "text": "El año pasado mis padres ___ desde Chile hasta Argentina en tres días.",
   "infinitive": "conducir",
@@ -8840,38 +8608,6 @@
   "id": 270
  },
  {
-  "source": "email",
-  "text": "Ayer vosotros nos ___ un regalo precioso por el aniversario.",
-  "infinitive": "dar",
-  "english": "Yesterday you gave us a lovely present for the anniversary.",
-  "answers": [
-   {
-    "form": "disteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "dabais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis dado",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "dimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "daréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'Ayer' marks a finished action → indefinido.",
-  "id": 271
- },
- {
   "source": "story",
   "text": "El domingo pasado mis amigos me ___ una fiesta sorpresa en su casa.",
   "infinitive": "dar",
@@ -8998,38 +8734,6 @@
   ],
   "explanation": "'Ayer' marks a finished action → indefinido.",
   "id": 275
- },
- {
-  "source": "dialogue",
-  "text": "Anoche vosotros me ___ que no queríais cenar y luego pedisteis pizza.",
-  "infinitive": "decir",
-  "english": "Last night you told me you didn't want dinner and then you ordered pizza.",
-  "answers": [
-   {
-    "form": "dijisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "decís",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis dicho",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "dijimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "diréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'Anoche' and the following completed action → indefinido.",
-  "id": 276
  },
  {
   "source": "news report",
@@ -9416,38 +9120,6 @@
   "id": 288
  },
  {
-  "source": "email",
-  "text": "Chicos, ¿por qué no ___ vosotros en la reunión de ayer?",
-  "infinitive": "estar",
-  "english": "Guys, why weren't you at yesterday's meeting?",
-  "answers": [
-   {
-    "form": "estuvisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "estáis",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis estado",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "estuvimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "estaréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'De ayer' is a finished event; vosotros → estuvisteis.",
-  "id": 289
- },
- {
   "source": "news report",
   "text": "Ayer los bomberos ___ en el edificio toda la noche.",
   "infinitive": "estar",
@@ -9798,38 +9470,6 @@
   ],
   "explanation": "'Ayer' marks a finished action → indefinido, tú form (went).",
   "id": 300
- },
- {
-  "source": "email",
-  "text": "Chicos, el mes pasado vosotros ___ a la montaña sin avisarnos.",
-  "infinitive": "ir",
-  "english": "Guys, last month you went to the mountains without telling us.",
-  "answers": [
-   {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "vais",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis ido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "fuimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "iréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'El mes pasado' is a finished time; vosotros of ir → fuisteis.",
-  "id": 301
  },
  {
   "source": "diary entry",
@@ -10216,38 +9856,6 @@
   "id": 313
  },
  {
-  "source": "email",
-  "text": "Chicos, anoche vosotros ___ llegar a tiempo al concierto, ¡qué suerte!",
-  "infinitive": "poder",
-  "english": "Guys, last night you managed to arrive at the concert on time, how lucky!",
-  "answers": [
-   {
-    "form": "pudisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "podíais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis podido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "pudimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "podréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'Anoche' with a successful single achievement; vosotros → pudisteis.",
-  "id": 314
- },
- {
   "source": "news report",
   "text": "Los rescatistas ___ salvar a todos los pasajeros del barco el domingo.",
   "infinitive": "poder",
@@ -10374,38 +9982,6 @@
   ],
   "explanation": "'El domingo' is a finished time; nosotros → pusimos.",
   "id": 318
- },
- {
-  "source": "email",
-  "text": "Gracias, chicos: ayer vosotros ___ todos los libros en su sitio.",
-  "infinitive": "poner",
-  "english": "Thanks, guys: yesterday you put all the books in their place.",
-  "answers": [
-   {
-    "form": "pusisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "poníais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis puesto",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "pusimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "pondréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'Ayer' marks a finished action; vosotros → pusisteis.",
-  "id": 319
  },
  {
   "source": "news report",
@@ -10630,38 +10206,6 @@
   ],
   "explanation": "'De repente' plus a following completed action -> indefinido, nosotros.",
   "id": 326
- },
- {
-  "source": "dialogue",
-  "text": "Ayer vosotros ___ ayudarme con la mudanza, y os lo agradezco mucho.",
-  "infinitive": "querer",
-  "english": "Yesterday you all chose to help me with the move, and I thank you very much.",
-  "answers": [
-   {
-    "form": "quisisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "queréis",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis querido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "quisiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "quisieron",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "'Ayer' marks a finished event; 'vosotros' requires the vosotros form -> indefinido.",
-  "id": 327
  },
  {
   "source": "story",
@@ -10920,38 +10464,6 @@
   "id": 335
  },
  {
-  "source": "dialogue",
-  "text": "Ayer vosotros ___ la noticia antes que nadie, ¿cómo fue?",
-  "infinitive": "saber",
-  "english": "Yesterday you all heard the news before anyone else, how did that happen?",
-  "answers": [
-   {
-    "form": "supisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "sabéis",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis sabido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "supiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "supieron",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "'Ayer' marks a completed event; 'vosotros' -> supisteis (indefinido).",
-  "id": 336
- },
- {
   "source": "news report",
   "text": "Anoche los vecinos ___ por la policía que habían robado en el edificio.",
   "infinitive": "saber",
@@ -11196,10 +10708,6 @@
     "tense": "pretérito perfecto"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "serás",
     "tense": "futuro simple"
    }
@@ -11260,48 +10768,12 @@
     "tense": "pretérito perfecto"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "fuiste",
     "tense": "pretérito indefinido"
    }
   ],
   "explanation": "'Ayer' marks a finished event -> indefinido of ser, nosotros.",
   "id": 346
- },
- {
-  "source": "dialogue",
-  "text": "Anoche vosotros ___ muy amables con mis padres; gracias por la cena.",
-  "infinitive": "ser",
-  "english": "Last night you were very kind to my parents; thanks for dinner.",
-  "answers": [
-   {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "seréis",
-    "tense": "futuro simple"
-   },
-   {
-    "form": "habéis sido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "fuiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "sois",
-    "tense": "presente"
-   }
-  ],
-  "explanation": "'Anoche' marks a finished event; 'vosotros' -> fuisteis.",
-  "id": 347
  },
  {
   "source": "diary entry",
@@ -11322,10 +10794,6 @@
    {
     "form": "han sido",
     "tense": "pretérito perfecto"
-   },
-   {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
    },
    {
     "form": "serían",
@@ -11430,38 +10898,6 @@
   ],
   "explanation": "'Anoche' and the following completed action -> indefinido, ella.",
   "id": 351
- },
- {
-  "source": "email",
-  "text": "El verano pasado vosotros ___ mucha suerte con el tiempo en Asturias.",
-  "infinitive": "tener",
-  "english": "Last summer you were very lucky with the weather in Asturias.",
-  "answers": [
-   {
-    "form": "tuvisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "tenéis",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis tenido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "tuviste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "tuvieron",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "'El verano pasado' marks a finished period; 'vosotros' -> tuvisteis.",
-  "id": 352
  },
  {
   "source": "dialogue",
@@ -11582,46 +11018,10 @@
    {
     "form": "traje",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "trajisteis",
-    "tense": "pretérito indefinido"
    }
   ],
   "explanation": "'El sábado pasado' marks a finished action -> indefinido, nosotros.",
   "id": 356
- },
- {
-  "source": "dialogue",
-  "text": "Anoche vosotros ___ unas pizzas enormes a mi casa; estaban deliciosas.",
-  "infinitive": "traer",
-  "english": "Last night you brought some huge pizzas to my house; they were delicious.",
-  "answers": [
-   {
-    "form": "trajisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "traíais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis traído",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "trajiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "trajeron",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "'Anoche' marks a finished action; 'vosotros' -> trajisteis.",
-  "id": 357
  },
  {
   "source": "dialogue",
@@ -11816,38 +11216,6 @@
   "id": 363
  },
  {
-  "source": "dialogue",
-  "text": "Ayer vosotros ___ el partido en la tele, ¿no?",
-  "infinitive": "ver",
-  "english": "Yesterday you all watched the match on TV, didn't you?",
-  "answers": [
-   {
-    "form": "visteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "veis",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis visto",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "vimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "vieron",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "'Ayer' marks a completed past event → indefinido.",
-  "id": 364
- },
- {
   "source": "story",
   "text": "El sábado pasado mis abuelos ___ una película de terror y no durmieron bien.",
   "infinitive": "ver",
@@ -11976,38 +11344,6 @@
   "id": 368
  },
  {
-  "source": "story",
-  "text": "De pequeños, vosotros ___ al pueblo de vuestros abuelos cada domingo.",
-  "infinitive": "ir",
-  "english": "As children, you all used to go to your grandparents' village every Sunday.",
-  "answers": [
-   {
-    "form": "ibais",
-    "tense": "pretérito imperfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "ibas",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "iban",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis ido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "vais",
-    "tense": "presente"
-   }
-  ],
-  "explanation": "'De pequeños' and 'cada domingo' → habitual past → imperfecto.",
-  "id": 369
- },
- {
   "source": "dialogue",
   "text": "Cuando tú ___ pequeño, vivíamos en un piso muy viejo.",
   "infinitive": "ser",
@@ -12072,38 +11408,6 @@
   "id": 371
  },
  {
-  "source": "email",
-  "text": "Cuando vosotros ___ estudiantes, siempre llegabais tarde a clase.",
-  "infinitive": "ser",
-  "english": "When you were students, you always arrived late to class.",
-  "answers": [
-   {
-    "form": "erais",
-    "tense": "pretérito imperfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "eran",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "sois",
-    "tense": "presente"
-   },
-   {
-    "form": "habéis sido",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "seréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "Description of a past period with 'siempre' → imperfecto.",
-  "id": 372
- },
- {
   "source": "story",
   "text": "Antes, tú ___ a tus primos todos los fines de semana.",
   "infinitive": "ver",
@@ -12134,38 +11438,6 @@
   ],
   "explanation": "'Antes' and 'todos los fines de semana' = habit → imperfecto.",
   "id": 373
- },
- {
-  "source": "diary entry",
-  "text": "En vacaciones, vosotros ___ el mar desde la ventana todas las mañanas.",
-  "infinitive": "ver",
-  "english": "On holiday, you all used to see the sea from the window every morning.",
-  "answers": [
-   {
-    "form": "veíais",
-    "tense": "pretérito imperfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "veían",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "visteis",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "habéis visto",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "veis",
-    "tense": "presente"
-   }
-  ],
-  "explanation": "'Todas las mañanas' = repeated past habit → imperfecto.",
-  "id": 374
  },
  {
   "source": "news report",
@@ -12614,38 +11886,6 @@
   ],
   "explanation": "'Ya' in a question about now → perfecto.",
   "id": 388
- },
- {
-  "source": "email",
-  "text": "Todavía no ___ vosotros el dinero que os presté.",
-  "infinitive": "devolver",
-  "english": "You still haven't returned the money I lent you.",
-  "answers": [
-   {
-    "form": "habéis devuelto",
-    "tense": "pretérito perfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "devolvimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "devolvían",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habíais devuelto",
-    "tense": "pretérito pluscuamperfecto"
-   },
-   {
-    "form": "han devuelto",
-    "tense": "pretérito perfecto"
-   }
-  ],
-  "explanation": "'Todavía no' → perfecto; vosotros.",
-  "id": 389
  },
  {
   "source": "story",
@@ -13416,38 +12656,6 @@
   "id": 413
  },
  {
-  "source": "dialogue",
-  "text": "Antes de que llegaran los invitados, vosotros ya ___ la mesa con un mantel blanco.",
-  "infinitive": "cubrir",
-  "english": "Before the guests arrived, you had already covered the table with a white tablecloth.",
-  "answers": [
-   {
-    "form": "habíais cubierto",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "cubrimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "cubríamos",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis cubierto",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "habían cubierto",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "explanation": "'Antes de que llegaran' + 'ya' → pluscuamperfecto.",
-  "id": 414
- },
- {
   "source": "email",
   "text": "Cuando llegué al pueblo, lo reconocí enseguida porque mi amiga ya me lo ___ con muchos detalles.",
   "infinitive": "describir",
@@ -13734,38 +12942,6 @@
   ],
   "explanation": "'Ya' before 'cuando recibió' → pluscuamperfecto.",
   "id": 423
- },
- {
-  "source": "dialogue",
-  "text": "Cuando llegaron los invitados, vosotros ya ___ toda la comida.",
-  "infinitive": "hacer",
-  "english": "When the guests arrived, you had already made all the food.",
-  "answers": [
-   {
-    "form": "habíais hecho",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "hicimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "hacíamos",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis hecho",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "habían hecho",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "explanation": "'Ya' before 'cuando llegaron' → pluscuamperfecto.",
-  "id": 424
  },
  {
   "source": "dialogue",
@@ -14249,38 +13425,6 @@
  },
  {
   "source": "dialogue",
-  "text": "Cuando la maestra pidió los libros, vosotros ya los ___ a clase.",
-  "infinitive": "traer",
-  "english": "When the teacher asked for the books, you had already brought them to class.",
-  "answers": [
-   {
-    "form": "habíais traído",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "trajimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "traíamos",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis traído",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "habían traído",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "explanation": "'Ya' before 'cuando pidió' → pluscuamperfecto.",
-  "id": 440
- },
- {
-  "source": "dialogue",
   "text": "Cuando me hablaron de la película, yo ya la ___ tres veces.",
   "infinitive": "ver",
   "english": "When they told me about the movie, I had already seen it three times.",
@@ -14344,38 +13488,6 @@
   "id": 442
  },
  {
-  "source": "dialogue",
-  "text": "Vosotros ___ un pastel enorme para la fiesta del sábado pasado.",
-  "infinitive": "hacer",
-  "english": "You all made a huge cake for last Saturday's party.",
-  "answers": [
-   {
-    "form": "hicisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "habéis hecho",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "hicimos",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "hicieron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "haréis",
-    "tense": "futuro simple"
-   }
-  ],
-  "explanation": "'El sábado pasado' marks a finished past moment → indefinido; 'vosotros' → -isteis.",
-  "id": 443
- },
- {
   "source": "email to a friend",
   "text": "Esta semana mi hermana y yo ya ___ tres cartas a la abuela.",
   "infinitive": "escribir",
@@ -14398,10 +13510,6 @@
    {
     "form": "escribiremos",
     "tense": "futuro simple"
-   },
-   {
-    "form": "habéis escrito",
-    "tense": "pretérito perfecto"
    }
   ],
   "explanation": "'Esta semana' + 'ya' with an unfinished period → perfecto; 'mi hermana y yo' → nosotros.",
@@ -14526,10 +13634,6 @@
    {
     "form": "oiremos",
     "tense": "futuro simple"
-   },
-   {
-    "form": "habéis oído",
-    "tense": "pretérito perfecto"
    }
   ],
   "explanation": "'Hasta ahora' + 'nunca' → perfecto; 'nosotros' → hemos; participle oído takes an accent.",
@@ -14694,38 +13798,6 @@
   ],
   "explanation": "'Cuando el jefe llegó... ya' → earlier past action → pluscuamperfecto; irregular participle satisfecho.",
   "id": 453
- },
- {
-  "source": "dialogue",
-  "text": "Cuando os conocí, vosotros ya ___ esa película tres veces.",
-  "infinitive": "ver",
-  "english": "When I met you, you had already seen that movie three times.",
-  "answers": [
-   {
-    "form": "habíais visto",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "habían visto",
-    "tense": "pretérito pluscuamperfecto"
-   },
-   {
-    "form": "había visto",
-    "tense": "pretérito pluscuamperfecto"
-   },
-   {
-    "form": "habéis visto",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "veríais",
-    "tense": "condicional simple"
-   }
-  ],
-  "explanation": "'Cuando os conocí... ya' → pluscuamperfecto; 'vosotros' → habíais; irregular participle visto.",
-  "id": 454
  },
  {
   "source": "diary entry",
@@ -15206,5 +14278,197 @@
   ],
   "explanation": "'Cuando llegó... ya' → earlier past action → pluscuamperfecto; 'los alumnos' → habían; participle roto.",
   "id": 469
+ },
+ {
+  "source": "diary entry",
+  "text": "Cuando amaneció, las nubes ya ___ todo el cielo.",
+  "infinitive": "cubrir",
+  "english": "When day broke, the clouds had already covered the whole sky.",
+  "answers": [
+   {
+    "form": "habían cubierto",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cubrieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cubrían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "han cubierto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había cubierto",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Ya' before 'cuando amaneció' → pluscuamperfecto; irregular participle cubierto; plural subject (las nubes) → habían.",
+  "id": 470
+ },
+ {
+  "source": "dialogue",
+  "text": "Cuando llegaste, nosotros ya ___ toda la comida.",
+  "infinitive": "hacer",
+  "english": "When you arrived, we had already made all the food.",
+  "answers": [
+   {
+    "form": "habíamos hecho",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hicimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hacíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "hemos hecho",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habían hecho",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Ya' before 'cuando llegaste' → pluscuamperfecto; irregular participle hecho; nosotros → habíamos.",
+  "id": 471
+ },
+ {
+  "source": "chat message",
+  "text": "Esta mañana tú ___ las llaves sobre la mesa, ¿verdad?",
+  "infinitive": "poner",
+  "english": "This morning you have put the keys on the table, right?",
+  "answers": [
+   {
+    "form": "has puesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pusiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ponías",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "he puesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habías puesto",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Esta mañana' is a time frame that is not over yet → pretérito perfecto; irregular participle puesto; tú → has.",
+  "id": 472
+ },
+ {
+  "source": "travel",
+  "text": "Antes del viaje, mis padres ya ___ esa ciudad dos veces.",
+  "infinitive": "ver",
+  "english": "Before the trip, my parents had already seen that city twice.",
+  "answers": [
+   {
+    "form": "habían visto",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "veían",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "han visto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había visto",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Antes del viaje… ya' → pluscuamperfecto; irregular participle visto; plural subject → habían.",
+  "id": 473
+ },
+ {
+  "source": "school",
+  "text": "Esta semana nosotros ___ todos los libros a la biblioteca.",
+  "infinitive": "devolver",
+  "english": "This week we have returned all the books to the library.",
+  "answers": [
+   {
+    "form": "hemos devuelto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "devolvimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "devolvíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "habíamos devuelto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "han devuelto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "'Esta semana' is not over yet → pretérito perfecto; irregular participle devuelto; nosotros → hemos.",
+  "id": 474
+ },
+ {
+  "source": "email",
+  "text": "Cuando empezó la fiesta, nosotros ya ___ las bebidas.",
+  "infinitive": "traer",
+  "english": "When the party started, we had already brought the drinks.",
+  "answers": [
+   {
+    "form": "habíamos traído",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "trajimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "traíamos",
+    "tense": "pretérito imperfecto"
+   },
+   {
+    "form": "hemos traído",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habían traído",
+    "tense": "pretérito pluscuamperfecto"
+   }
+  ],
+  "explanation": "'Ya' before 'cuando empezó' → pluscuamperfecto; participle traído (with accent); nosotros → habíamos.",
+  "id": 475
  }
 ]

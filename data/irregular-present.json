@@ -224,38 +224,6 @@
   "id": 11007
  },
  {
-  "source": "chat message",
-  "text": "Chicos, ¿vosotros ___ venir al cine con nosotros esta noche?",
-  "infinitive": "querer",
-  "english": "Guys, do you want to come to the cinema with us tonight?",
-  "answers": [
-   {
-    "form": "queréis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "quieréis",
-    "tense": "presente"
-   },
-   {
-    "form": "quieren",
-    "tense": "presente"
-   },
-   {
-    "form": "queremos",
-    "tense": "presente"
-   },
-   {
-    "form": "queráis",
-    "tense": "presente de subjuntivo"
-   }
-  ],
-  "explanation": "Vosotros keeps the stem (queréis); no e>ie in nosotros/vosotros.",
-  "id": 11008
- },
- {
   "source": "home",
   "text": "Nosotros siempre ___ el sofá de cuero; es más cómodo.",
   "infinitive": "preferir",
@@ -382,38 +350,6 @@
   ],
   "explanation": "Nosotros keeps the stem (cerramos); 'los domingos' = habitual present.",
   "id": 11012
- },
- {
-  "source": "chat message",
-  "text": "Vosotros no ___ nada cuando el profesor habla rápido.",
-  "infinitive": "entender",
-  "english": "You do not understand anything when the teacher speaks fast.",
-  "answers": [
-   {
-    "form": "entendéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "entiendéis",
-    "tense": "presente"
-   },
-   {
-    "form": "entienden",
-    "tense": "presente"
-   },
-   {
-    "form": "entendemos",
-    "tense": "presente"
-   },
-   {
-    "form": "entendisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Vosotros keeps the stem (entendéis); no e>ie here.",
-  "id": 11013
  },
  {
   "source": "dialogue",
@@ -768,38 +704,6 @@
   "id": 11024
  },
  {
-  "source": "chat message",
-  "text": "Chicos, ¿cuándo ___ vosotros a casa normalmente?",
-  "infinitive": "volver",
-  "english": "Guys, when do you normally get back home?",
-  "answers": [
-   {
-    "form": "volvéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "vuelvéis",
-    "tense": "presente"
-   },
-   {
-    "form": "vuelven",
-    "tense": "presente"
-   },
-   {
-    "form": "volvemos",
-    "tense": "presente"
-   },
-   {
-    "form": "volváis",
-    "tense": "presente de subjuntivo"
-   }
-  ],
-  "explanation": "Vosotros keeps the stem (volvéis); 'vuelvéis' is a learner error.",
-  "id": 11025
- },
- {
   "source": "news",
   "text": "Ahora mismo mis vecinos no ___ dormir con tanto ruido.",
   "infinitive": "poder",
@@ -1118,38 +1022,6 @@
   ],
   "explanation": "Nosotros keeps the stem (repetimos); 'repitimos' is wrong in the present.",
   "id": 11035
- },
- {
-  "source": "chat message",
-  "text": "Vosotros siempre ___ postre al final de la comida.",
-  "infinitive": "pedir",
-  "english": "You always order dessert at the end of the meal.",
-  "answers": [
-   {
-    "form": "pedís",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "pidís",
-    "tense": "presente"
-   },
-   {
-    "form": "piden",
-    "tense": "presente"
-   },
-   {
-    "form": "pedimos",
-    "tense": "presente"
-   },
-   {
-    "form": "pidáis",
-    "tense": "presente de subjuntivo"
-   }
-  ],
-  "explanation": "Vosotros keeps the stem (pedís); 'pidís' is a learner error.",
-  "id": 11036
  },
  {
   "source": "diary entry",
@@ -2068,10 +1940,6 @@
     "tense": "presente"
    },
    {
-    "form": "vais",
-    "tense": "presente"
-   },
-   {
     "form": "vayamos",
     "tense": "presente de subjuntivo"
    }
@@ -2187,10 +2055,6 @@
    }
   ],
   "distractors": [
-   {
-    "form": "vais",
-    "tense": "presente"
-   },
    {
     "form": "vamos",
     "tense": "presente"
@@ -2560,38 +2424,6 @@
   "id": 11080
  },
  {
-  "source": "chat message",
-  "text": "Vosotros siempre ___ castillos de arena enormes.",
-  "infinitive": "construir",
-  "english": "You always build enormous sand castles.",
-  "answers": [
-   {
-    "form": "construís",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "construis",
-    "tense": "presente"
-   },
-   {
-    "form": "construyen",
-    "tense": "presente"
-   },
-   {
-    "form": "construimos",
-    "tense": "presente"
-   },
-   {
-    "form": "construyáis",
-    "tense": "presente de subjuntivo"
-   }
-  ],
-  "explanation": "Vosotros form of construir: construís (accent on the i).",
-  "id": 11081
- },
- {
   "source": "dialogue",
   "text": "Tú siempre ___ de los problemas.",
   "infinitive": "huir",
@@ -2817,38 +2649,6 @@
  },
  {
   "source": "chat message",
-  "text": "Vosotros ___ estudiantes de español, ¿verdad?",
-  "infinitive": "ser",
-  "english": "You are Spanish students, right?",
-  "answers": [
-   {
-    "form": "sois",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "estáis",
-    "tense": "presente"
-   },
-   {
-    "form": "somos",
-    "tense": "presente"
-   },
-   {
-    "form": "son",
-    "tense": "presente"
-   },
-   {
-    "form": "hay",
-    "tense": "presente"
-   }
-  ],
-  "explanation": "Identity uses ser; vosotros form is sois.",
-  "id": 11089
- },
- {
-  "source": "chat message",
   "text": "Ahora nosotros ___ en la biblioteca, así que hablamos bajito.",
   "infinitive": "estar",
   "english": "Right now we are in the library, so we speak quietly.",
@@ -2865,10 +2665,6 @@
    },
    {
     "form": "hay",
-    "tense": "presente"
-   },
-   {
-    "form": "estáis",
     "tense": "presente"
    },
    {

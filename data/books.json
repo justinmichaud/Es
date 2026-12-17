@@ -509,42 +509,6 @@
  },
  {
   "source": "Dune",
-  "text": "Anoche vosotros ___ la entrada de la cueva a las diez en punto.",
-  "infinitive": "cerrar",
-  "english": "Last night you closed the entrance to the cave at ten on the dot.",
-  "answers": [
-   {
-    "form": "cerrasteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "cerrabais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "habéis cerrado",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "cerraron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "cerré",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "'Anoche' with an exact time → indefinido.",
-  "glossary": {
-   "entrada": "entrance",
-   "en punto": "on the dot"
-  },
-  "id": 1015
- },
- {
-  "source": "Dune",
   "text": "Aquel día el conspirador ___ la carta y después la quemó.",
   "infinitive": "leer",
   "english": "That day the conspirator read the letter and then burned it.",
@@ -1815,37 +1779,6 @@
    "oro": "gold"
   },
   "id": 1051
- },
- {
-  "source": "Dune",
-  "text": "Vosotros todavía no ___ el agua del depósito, y mañana salimos.",
-  "infinitive": "revisar",
-  "english": "You still haven't checked the water in the tank, and we leave tomorrow.",
-  "answers": [
-   {
-    "form": "habéis revisado",
-    "tense": "pretérito perfecto"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "revisabais",
-    "tense": "pretérito imperfecto"
-   },
-   {
-    "form": "han revisado",
-    "tense": "pretérito perfecto"
-   },
-   {
-    "form": "habíais revisado",
-    "tense": "pretérito pluscuamperfecto"
-   }
-  ],
-  "explanation": "'Todavía no' → perfecto.",
-  "glossary": {
-   "depósito": "tank"
-  },
-  "id": 1052
  },
  {
   "source": "Dune",

@@ -301,7 +301,7 @@ test('a v1 store (old app version) is migrated without losing progress', async t
   await answer(page, true);
   const st = await store(page);
   assert.equal(st.version, 3); assert.equal(Object.keys(st.base).length, 3); assert.equal(st.streak, undefined);
-  await openSheet(page); assert.match(await page.textContent('#sheet-body'), /4\/469 seen/);
+  await openSheet(page); assert.match(await page.textContent('#sheet-body'), /4\/447 seen/);
 });
 
 test('data written by a newer app version is left untouched and the user is warned', async t => {

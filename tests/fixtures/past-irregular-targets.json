@@ -24,11 +24,6 @@
   {
    "infinitive": "ser",
    "tense": "pretérito indefinido",
-   "form": "fuisteis"
-  },
-  {
-   "infinitive": "ser",
-   "tense": "pretérito indefinido",
    "form": "fueron"
   },
   {
@@ -50,11 +45,6 @@
    "infinitive": "ir",
    "tense": "pretérito indefinido",
    "form": "fuimos"
-  },
-  {
-   "infinitive": "ir",
-   "tense": "pretérito indefinido",
-   "form": "fuisteis"
   },
   {
    "infinitive": "ir",
@@ -84,11 +74,6 @@
   {
    "infinitive": "dar",
    "tense": "pretérito indefinido",
-   "form": "disteis"
-  },
-  {
-   "infinitive": "dar",
-   "tense": "pretérito indefinido",
    "form": "dieron"
   },
   {
@@ -110,11 +95,6 @@
    "infinitive": "ver",
    "tense": "pretérito indefinido",
    "form": "vimos"
-  },
-  {
-   "infinitive": "ver",
-   "tense": "pretérito indefinido",
-   "form": "visteis"
   },
   {
    "infinitive": "ver",
@@ -144,11 +124,6 @@
   {
    "infinitive": "estar",
    "tense": "pretérito indefinido",
-   "form": "estuvisteis"
-  },
-  {
-   "infinitive": "estar",
-   "tense": "pretérito indefinido",
    "form": "estuvieron"
   },
   {
@@ -170,11 +145,6 @@
    "infinitive": "tener",
    "tense": "pretérito indefinido",
    "form": "tuvimos"
-  },
-  {
-   "infinitive": "tener",
-   "tense": "pretérito indefinido",
-   "form": "tuvisteis"
   },
   {
    "infinitive": "tener",
@@ -204,11 +174,6 @@
   {
    "infinitive": "hacer",
    "tense": "pretérito indefinido",
-   "form": "hicisteis"
-  },
-  {
-   "infinitive": "hacer",
-   "tense": "pretérito indefinido",
    "form": "hicieron"
   },
   {
@@ -230,11 +195,6 @@
    "infinitive": "poder",
    "tense": "pretérito indefinido",
    "form": "pudimos"
-  },
-  {
-   "infinitive": "poder",
-   "tense": "pretérito indefinido",
-   "form": "pudisteis"
   },
   {
    "infinitive": "poder",
@@ -264,11 +224,6 @@
   {
    "infinitive": "poner",
    "tense": "pretérito indefinido",
-   "form": "pusisteis"
-  },
-  {
-   "infinitive": "poner",
-   "tense": "pretérito indefinido",
    "form": "pusieron"
   },
   {
@@ -290,11 +245,6 @@
    "infinitive": "saber",
    "tense": "pretérito indefinido",
    "form": "supimos"
-  },
-  {
-   "infinitive": "saber",
-   "tense": "pretérito indefinido",
-   "form": "supisteis"
   },
   {
    "infinitive": "saber",
@@ -324,11 +274,6 @@
   {
    "infinitive": "querer",
    "tense": "pretérito indefinido",
-   "form": "quisisteis"
-  },
-  {
-   "infinitive": "querer",
-   "tense": "pretérito indefinido",
    "form": "quisieron"
   },
   {
@@ -350,11 +295,6 @@
    "infinitive": "venir",
    "tense": "pretérito indefinido",
    "form": "vinimos"
-  },
-  {
-   "infinitive": "venir",
-   "tense": "pretérito indefinido",
-   "form": "vinisteis"
   },
   {
    "infinitive": "venir",
@@ -384,11 +324,6 @@
   {
    "infinitive": "decir",
    "tense": "pretérito indefinido",
-   "form": "dijisteis"
-  },
-  {
-   "infinitive": "decir",
-   "tense": "pretérito indefinido",
    "form": "dijeron"
   },
   {
@@ -410,11 +345,6 @@
    "infinitive": "traer",
    "tense": "pretérito indefinido",
    "form": "trajimos"
-  },
-  {
-   "infinitive": "traer",
-   "tense": "pretérito indefinido",
-   "form": "trajisteis"
   },
   {
    "infinitive": "traer",
@@ -444,11 +374,6 @@
   {
    "infinitive": "conducir",
    "tense": "pretérito indefinido",
-   "form": "condujisteis"
-  },
-  {
-   "infinitive": "conducir",
-   "tense": "pretérito indefinido",
    "form": "condujeron"
   },
   {
@@ -474,11 +399,6 @@
   {
    "infinitive": "andar",
    "tense": "pretérito indefinido",
-   "form": "anduvisteis"
-  },
-  {
-   "infinitive": "andar",
-   "tense": "pretérito indefinido",
    "form": "anduvieron"
   },
   {
@@ -500,11 +420,6 @@
    "infinitive": "caber",
    "tense": "pretérito indefinido",
    "form": "cupimos"
-  },
-  {
-   "infinitive": "caber",
-   "tense": "pretérito indefinido",
-   "form": "cupisteis"
   },
   {
    "infinitive": "caber",
@@ -794,11 +709,6 @@
   {
    "infinitive": "ser",
    "tense": "pretérito imperfecto",
-   "form": "erais"
-  },
-  {
-   "infinitive": "ser",
-   "tense": "pretérito imperfecto",
    "form": "eran"
   },
   {
@@ -824,11 +734,6 @@
   {
    "infinitive": "ir",
    "tense": "pretérito imperfecto",
-   "form": "ibais"
-  },
-  {
-   "infinitive": "ir",
-   "tense": "pretérito imperfecto",
    "form": "iban"
   },
   {
@@ -850,11 +755,6 @@
    "infinitive": "ver",
    "tense": "pretérito imperfecto",
    "form": "veíamos"
-  },
-  {
-   "infinitive": "ver",
-   "tense": "pretérito imperfecto",
-   "form": "veíais"
   },
   {
    "infinitive": "ver",

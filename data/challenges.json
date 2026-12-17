@@ -67,7 +67,7 @@
   "title": "Irregular verbs: present & past",
   "type": "cloze",
   "file": "irregular-conjugation.json",
-  "description": "Irregular presente and pretérito indefinido of 17 common verbs, in all six persons",
+  "description": "Irregular presente and pretérito indefinido of 17 common verbs, in all persons except vosotros",
   "labels": [
    "presente",
    "pretérito perfecto",

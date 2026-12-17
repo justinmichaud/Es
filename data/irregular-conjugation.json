@@ -28,7 +28,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of ser in the presente: soy. Ser is irregular in every person. Full tense: soy, eres, es, somos, sois, son.",
+  "explanation": "Yo form of ser in the presente: soy. Ser is irregular in every person. Full tense: soy, eres, es, somos, son.",
   "id": 19001
  },
  {
@@ -48,19 +48,19 @@
     "tense": "presente"
    },
    {
-    "form": "sois",
-    "tense": "presente"
-   },
-   {
     "form": "fuiste",
     "tense": "pretérito indefinido"
    },
    {
     "form": "somos",
     "tense": "presente"
+   },
+   {
+    "form": "fueron",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of ser in the presente: eres. Ser is irregular in every person. Full tense: soy, eres, es, somos, sois, son.",
+  "explanation": "Tú form of ser in the presente: eres. Ser is irregular in every person. Full tense: soy, eres, es, somos, son.",
   "id": 19002
  },
  {
@@ -88,11 +88,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "sois",
-    "tense": "presente"
+    "form": "fui",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of ser in the presente: es. Ser is irregular in every person. Full tense: soy, eres, es, somos, sois, son.",
+  "explanation": "Él/ella form of ser in the presente: es. Ser is irregular in every person. Full tense: soy, eres, es, somos, son.",
   "id": 19003
  },
  {
@@ -112,52 +112,20 @@
     "tense": "presente"
    },
    {
-    "form": "sois",
-    "tense": "presente"
-   },
-   {
     "form": "soy",
     "tense": "presente"
    },
    {
     "form": "fuimos",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of ser in the presente: somos. Ser is irregular in every person. Full tense: soy, eres, es, somos, sois, son.",
-  "id": 19004
- },
- {
-  "source": "everyday",
-  "text": "Normalmente vosotros ___ de buen humor.",
-  "infinitive": "ser",
-  "english": "Usually you all are in a good mood.",
-  "answers": [
-   {
-    "form": "sois",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
+   },
    {
     "form": "son",
     "tense": "presente"
-   },
-   {
-    "form": "eres",
-    "tense": "presente"
-   },
-   {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "soy",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of ser in the presente: sois. Ser is irregular in every person. Full tense: soy, eres, es, somos, sois, son.",
-  "id": 19005
+  "explanation": "Nosotros form of ser in the presente: somos. Ser is irregular in every person. Full tense: soy, eres, es, somos, son.",
+  "id": 19004
  },
  {
   "source": "everyday",
@@ -188,7 +156,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of ser in the presente: son. Ser is irregular in every person. Full tense: soy, eres, es, somos, sois, son.",
+  "explanation": "Ellos/ellas form of ser in the presente: son. Ser is irregular in every person. Full tense: soy, eres, es, somos, son.",
   "id": 19006
  },
  {
@@ -220,7 +188,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of ser in the pretérito indefinido: fui. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Yo form of ser in the pretérito indefinido: fui. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19007
  },
  {
@@ -244,15 +212,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "eres",
     "tense": "presente"
+   },
+   {
+    "form": "fuimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of ser in the pretérito indefinido: fuiste. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Tú form of ser in the pretérito indefinido: fuiste. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19008
  },
  {
@@ -280,11 +248,11 @@
     "tense": "presente"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
+    "form": "soy",
+    "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of ser in the pretérito indefinido: fue. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Él/ella form of ser in the pretérito indefinido: fue. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19009
  },
  {
@@ -304,52 +272,20 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "fui",
     "tense": "pretérito indefinido"
    },
    {
     "form": "somos",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of ser in the pretérito indefinido: fuimos. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
-  "id": 19010
- },
- {
-  "source": "everyday",
-  "text": "Ayer vosotros ___ de los últimos en llegar.",
-  "infinitive": "ser",
-  "english": "Yesterday you all were among the last to arrive.",
-  "answers": [
-   {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
+   },
    {
     "form": "fueron",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "fuiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "sois",
-    "tense": "presente"
-   },
-   {
-    "form": "fui",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of ser in the pretérito indefinido: fuisteis. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
-  "id": 19011
+  "explanation": "Nosotros form of ser in the pretérito indefinido: fuimos. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
+  "id": 19010
  },
  {
   "source": "everyday",
@@ -380,7 +316,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of ser in the pretérito indefinido: fueron. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Ellos/ellas form of ser in the pretérito indefinido: fueron. Ser and ir share the same indefinido forms (fui, fuiste, fue…); context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19012
  },
  {
@@ -412,7 +348,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of ir in the presente: voy. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, vais, van.",
+  "explanation": "Yo form of ir in the presente: voy. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, van.",
   "id": 19013
  },
  {
@@ -436,15 +372,15 @@
     "tense": "presente"
    },
    {
-    "form": "vais",
-    "tense": "presente"
-   },
-   {
     "form": "fuiste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vamos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of ir in the presente: vas. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, vais, van.",
+  "explanation": "Tú form of ir in the presente: vas. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, van.",
   "id": 19014
  },
  {
@@ -472,11 +408,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "vais",
-    "tense": "presente"
+    "form": "fui",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of ir in the presente: va. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, vais, van.",
+  "explanation": "Él/ella form of ir in the presente: va. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, van.",
   "id": 19015
  },
  {
@@ -496,52 +432,20 @@
     "tense": "presente"
    },
    {
-    "form": "vais",
-    "tense": "presente"
-   },
-   {
     "form": "voy",
     "tense": "presente"
    },
    {
     "form": "fuimos",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of ir in the presente: vamos. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, vais, van.",
-  "id": 19016
- },
- {
-  "source": "travel",
-  "text": "Hoy vosotros ___ al mercado.",
-  "infinitive": "ir",
-  "english": "Today you all go to the market.",
-  "answers": [
-   {
-    "form": "vais",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
+   },
    {
     "form": "van",
     "tense": "presente"
-   },
-   {
-    "form": "vas",
-    "tense": "presente"
-   },
-   {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "voy",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of ir in the presente: vais. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, vais, van.",
-  "id": 19017
+  "explanation": "Nosotros form of ir in the presente: vamos. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, van.",
+  "id": 19016
  },
  {
   "source": "travel",
@@ -572,7 +476,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of ir in the presente: van. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, vais, van.",
+  "explanation": "Ellos/ellas form of ir in the presente: van. Ir is irregular in every person (voy, vas, va…). Full tense: voy, vas, va, vamos, van.",
   "id": 19018
  },
  {
@@ -604,7 +508,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of ir in the pretérito indefinido: fui. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Yo form of ir in the pretérito indefinido: fui. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19019
  },
  {
@@ -628,15 +532,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "vas",
     "tense": "presente"
+   },
+   {
+    "form": "fuimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of ir in the pretérito indefinido: fuiste. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Tú form of ir in the pretérito indefinido: fuiste. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19020
  },
  {
@@ -664,11 +568,11 @@
     "tense": "presente"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
+    "form": "voy",
+    "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of ir in the pretérito indefinido: fue. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Él/ella form of ir in the pretérito indefinido: fue. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19021
  },
  {
@@ -688,52 +592,20 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "fui",
     "tense": "pretérito indefinido"
    },
    {
     "form": "vamos",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of ir in the pretérito indefinido: fuimos. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
-  "id": 19022
- },
- {
-  "source": "travel",
-  "text": "Ayer vosotros ___ al cine.",
-  "infinitive": "ir",
-  "english": "Yesterday you all went to the cinema.",
-  "answers": [
-   {
-    "form": "fuisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
+   },
    {
     "form": "fueron",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "fuiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "vais",
-    "tense": "presente"
-   },
-   {
-    "form": "fui",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of ir in the pretérito indefinido: fuisteis. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
-  "id": 19023
+  "explanation": "Nosotros form of ir in the pretérito indefinido: fuimos. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
+  "id": 19022
  },
  {
   "source": "travel",
@@ -764,7 +636,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of ir in the pretérito indefinido: fueron. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+  "explanation": "Ellos/ellas form of ir in the pretérito indefinido: fueron. Ir uses the same indefinido forms as ser; context tells them apart. Full tense: fui, fuiste, fue, fuimos, fueron.",
   "id": 19024
  },
  {
@@ -796,7 +668,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of estar in the presente: estoy. Estar: yo form -oy, and written accents on estás, está, estáis, están. Full tense: estoy, estás, está, estamos, estáis, están.",
+  "explanation": "Yo form of estar in the presente: estoy. Estar: yo form -oy, and written accents on estás, está, están. Full tense: estoy, estás, está, estamos, están.",
   "id": 19025
  },
  {
@@ -820,15 +692,15 @@
     "tense": "presente"
    },
    {
-    "form": "estáis",
-    "tense": "presente"
-   },
-   {
     "form": "estuviste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "estamos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of estar in the presente: estás. Estar: yo form -oy, and written accents on estás, está, estáis, están. Full tense: estoy, estás, está, estamos, estáis, están.",
+  "explanation": "Tú form of estar in the presente: estás. Estar: yo form -oy, and written accents on estás, está, están. Full tense: estoy, estás, está, estamos, están.",
   "id": 19026
  },
  {
@@ -860,7 +732,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of estar in the presente: está. Estar: yo form -oy, and written accents on estás, está, estáis, están. Full tense: estoy, estás, está, estamos, estáis, están.",
+  "explanation": "Él/ella form of estar in the presente: está. Estar: yo form -oy, and written accents on estás, está, están. Full tense: estoy, estás, está, estamos, están.",
   "id": 19027
  },
  {
@@ -876,10 +748,6 @@
   ],
   "distractors": [
    {
-    "form": "estáis",
-    "tense": "presente"
-   },
-   {
     "form": "estoy",
     "tense": "presente"
    },
@@ -890,42 +758,14 @@
    {
     "form": "están",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of estar in the presente: estamos. Estar: yo form -oy, and written accents on estás, está, estáis, están. Full tense: estoy, estás, está, estamos, estáis, están.",
-  "id": 19028
- },
- {
-  "source": "home",
-  "text": "Ahora vosotros ___ en casa.",
-  "infinitive": "estar",
-  "english": "Right now you all are at home.",
-  "answers": [
-   {
-    "form": "estáis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "están",
-    "tense": "presente"
    },
    {
-    "form": "estás",
-    "tense": "presente"
-   },
-   {
-    "form": "estuvisteis",
+    "form": "estuviste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "estoy",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of estar in the presente: estáis. Estar: yo form -oy, and written accents on estás, está, estáis, están. Full tense: estoy, estás, está, estamos, estáis, están.",
-  "id": 19029
+  "explanation": "Nosotros form of estar in the presente: estamos. Estar: yo form -oy, and written accents on estás, está, están. Full tense: estoy, estás, está, estamos, están.",
+  "id": 19028
  },
  {
   "source": "home",
@@ -956,7 +796,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of estar in the presente: están. Estar: yo form -oy, and written accents on estás, está, estáis, están. Full tense: estoy, estás, está, estamos, estáis, están.",
+  "explanation": "Ellos/ellas form of estar in the presente: están. Estar: yo form -oy, and written accents on estás, está, están. Full tense: estoy, estás, está, estamos, están.",
   "id": 19030
  },
  {
@@ -988,7 +828,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of estar in the pretérito indefinido: estuve. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.",
+  "explanation": "Yo form of estar in the pretérito indefinido: estuve. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvieron.",
   "id": 19031
  },
  {
@@ -1012,15 +852,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "estuvisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "estás",
     "tense": "presente"
+   },
+   {
+    "form": "estuvimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of estar in the pretérito indefinido: estuviste. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.",
+  "explanation": "Tú form of estar in the pretérito indefinido: estuviste. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvieron.",
   "id": 19032
  },
  {
@@ -1052,7 +892,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of estar in the pretérito indefinido: estuvo. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.",
+  "explanation": "Él/ella form of estar in the pretérito indefinido: estuvo. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvieron.",
   "id": 19033
  },
  {
@@ -1068,10 +908,6 @@
   ],
   "distractors": [
    {
-    "form": "estuvisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "estuve",
     "tense": "pretérito indefinido"
    },
@@ -1082,42 +918,14 @@
    {
     "form": "estuvieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of estar in the pretérito indefinido: estuvimos. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.",
-  "id": 19034
- },
- {
-  "source": "home",
-  "text": "Anoche vosotros ___ en casa de Rosa.",
-  "infinitive": "estar",
-  "english": "Last night you all were at Rosa's house.",
-  "answers": [
-   {
-    "form": "estuvisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "estuvieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "estuviste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "estáis",
+    "form": "estás",
     "tense": "presente"
-   },
-   {
-    "form": "estuve",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of estar in the pretérito indefinido: estuvisteis. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.",
-  "id": 19035
+  "explanation": "Nosotros form of estar in the pretérito indefinido: estuvimos. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvieron.",
+  "id": 19034
  },
  {
   "source": "home",
@@ -1148,7 +956,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of estar in the pretérito indefinido: estuvieron. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.",
+  "explanation": "Ellos/ellas form of estar in the pretérito indefinido: estuvieron. Estar has the irregular stem estuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: estuve, estuviste, estuvo, estuvimos, estuvieron.",
   "id": 19036
  },
  {
@@ -1180,7 +988,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of tener in the presente: tengo. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: tengo, tienes, tiene, tenemos, tenéis, tienen.",
+  "explanation": "Yo form of tener in the presente: tengo. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: tengo, tienes, tiene, tenemos, tienen.",
   "id": 19037
  },
  {
@@ -1204,15 +1012,15 @@
     "tense": "presente"
    },
    {
-    "form": "tenéis",
-    "tense": "presente"
-   },
-   {
     "form": "tuviste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tenemos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of tener in the presente: tienes. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: tengo, tienes, tiene, tenemos, tenéis, tienen.",
+  "explanation": "Tú form of tener in the presente: tienes. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: tengo, tienes, tiene, tenemos, tienen.",
   "id": 19038
  },
  {
@@ -1244,7 +1052,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of tener in the presente: tiene. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: tengo, tienes, tiene, tenemos, tenéis, tienen.",
+  "explanation": "Él/ella form of tener in the presente: tiene. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: tengo, tienes, tiene, tenemos, tienen.",
   "id": 19039
  },
  {
@@ -1260,10 +1068,6 @@
   ],
   "distractors": [
    {
-    "form": "tenéis",
-    "tense": "presente"
-   },
-   {
     "form": "tengo",
     "tense": "presente"
    },
@@ -1274,42 +1078,14 @@
    {
     "form": "tienen",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of tener in the presente: tenemos. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: tengo, tienes, tiene, tenemos, tenéis, tienen.",
-  "id": 19040
- },
- {
-  "source": "work",
-  "text": "Hoy vosotros ___ mucho trabajo.",
-  "infinitive": "tener",
-  "english": "Today you all have a lot of work.",
-  "answers": [
-   {
-    "form": "tenéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "tienen",
-    "tense": "presente"
    },
    {
-    "form": "tienes",
-    "tense": "presente"
-   },
-   {
-    "form": "tuvisteis",
+    "form": "tuviste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "tengo",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of tener in the presente: tenéis. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: tengo, tienes, tiene, tenemos, tenéis, tienen.",
-  "id": 19041
+  "explanation": "Nosotros form of tener in the presente: tenemos. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: tengo, tienes, tiene, tenemos, tienen.",
+  "id": 19040
  },
  {
   "source": "work",
@@ -1340,7 +1116,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of tener in the presente: tienen. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: tengo, tienes, tiene, tenemos, tenéis, tienen.",
+  "explanation": "Ellos/ellas form of tener in the presente: tienen. Tener: -go in yo (tengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: tengo, tienes, tiene, tenemos, tienen.",
   "id": 19042
  },
  {
@@ -1372,7 +1148,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of tener in the pretérito indefinido: tuve. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.",
+  "explanation": "Yo form of tener in the pretérito indefinido: tuve. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvieron.",
   "id": 19043
  },
  {
@@ -1396,15 +1172,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "tuvisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "tienes",
     "tense": "presente"
+   },
+   {
+    "form": "tuvimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of tener in the pretérito indefinido: tuviste. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.",
+  "explanation": "Tú form of tener in the pretérito indefinido: tuviste. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvieron.",
   "id": 19044
  },
  {
@@ -1436,7 +1212,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of tener in the pretérito indefinido: tuvo. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.",
+  "explanation": "Él/ella form of tener in the pretérito indefinido: tuvo. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvieron.",
   "id": 19045
  },
  {
@@ -1452,10 +1228,6 @@
   ],
   "distractors": [
    {
-    "form": "tuvisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "tuve",
     "tense": "pretérito indefinido"
    },
@@ -1466,42 +1238,14 @@
    {
     "form": "tuvieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of tener in the pretérito indefinido: tuvimos. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.",
-  "id": 19046
- },
- {
-  "source": "work",
-  "text": "Ayer vosotros ___ una reunión muy larga.",
-  "infinitive": "tener",
-  "english": "Yesterday you all had a very long meeting.",
-  "answers": [
-   {
-    "form": "tuvisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "tuvieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "tuviste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "tenéis",
+    "form": "tienes",
     "tense": "presente"
-   },
-   {
-    "form": "tuve",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of tener in the pretérito indefinido: tuvisteis. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.",
-  "id": 19047
+  "explanation": "Nosotros form of tener in the pretérito indefinido: tuvimos. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvieron.",
+  "id": 19046
  },
  {
   "source": "work",
@@ -1532,7 +1276,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of tener in the pretérito indefinido: tuvieron. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.",
+  "explanation": "Ellos/ellas form of tener in the pretérito indefinido: tuvieron. Tener has the irregular stem tuv- with the endings -e, -iste, -o, -imos, -ieron. Full tense: tuve, tuviste, tuvo, tuvimos, tuvieron.",
   "id": 19048
  },
  {
@@ -1564,7 +1308,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of hacer in the presente: hago. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacéis, hacen.",
+  "explanation": "Yo form of hacer in the presente: hago. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacen.",
   "id": 19049
  },
  {
@@ -1584,19 +1328,19 @@
     "tense": "presente"
    },
    {
-    "form": "hacéis",
-    "tense": "presente"
-   },
-   {
     "form": "hiciste",
     "tense": "pretérito indefinido"
    },
    {
     "form": "hacemos",
     "tense": "presente"
+   },
+   {
+    "form": "hicieron",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of hacer in the presente: haces. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacéis, hacen.",
+  "explanation": "Tú form of hacer in the presente: haces. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacen.",
   "id": 19050
  },
  {
@@ -1624,11 +1368,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "hacéis",
-    "tense": "presente"
+    "form": "hice",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of hacer in the presente: hace. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacéis, hacen.",
+  "explanation": "Él/ella form of hacer in the presente: hace. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacen.",
   "id": 19051
  },
  {
@@ -1644,10 +1388,6 @@
   ],
   "distractors": [
    {
-    "form": "hacéis",
-    "tense": "presente"
-   },
-   {
     "form": "hago",
     "tense": "presente"
    },
@@ -1658,42 +1398,14 @@
    {
     "form": "hacen",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of hacer in the presente: hacemos. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacéis, hacen.",
-  "id": 19052
- },
- {
-  "source": "home",
-  "text": "Siempre vosotros ___ la compra los sábados.",
-  "infinitive": "hacer",
-  "english": "You all always do the shopping on Saturdays.",
-  "answers": [
-   {
-    "form": "hacéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "hacen",
-    "tense": "presente"
    },
    {
-    "form": "haces",
-    "tense": "presente"
-   },
-   {
-    "form": "hicisteis",
+    "form": "hiciste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "hago",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of hacer in the presente: hacéis. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacéis, hacen.",
-  "id": 19053
+  "explanation": "Nosotros form of hacer in the presente: hacemos. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacen.",
+  "id": 19052
  },
  {
   "source": "home",
@@ -1724,7 +1436,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of hacer in the presente: hacen. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacéis, hacen.",
+  "explanation": "Ellos/ellas form of hacer in the presente: hacen. Hacer: only the yo form is irregular (hago). Full tense: hago, haces, hace, hacemos, hacen.",
   "id": 19054
  },
  {
@@ -1756,7 +1468,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of hacer in the pretérito indefinido: hice. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicisteis, hicieron.",
+  "explanation": "Yo form of hacer in the pretérito indefinido: hice. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicieron.",
   "id": 19055
  },
  {
@@ -1780,15 +1492,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "hicisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "haces",
     "tense": "presente"
+   },
+   {
+    "form": "hicimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of hacer in the pretérito indefinido: hiciste. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicisteis, hicieron.",
+  "explanation": "Tú form of hacer in the pretérito indefinido: hiciste. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicieron.",
   "id": 19056
  },
  {
@@ -1820,7 +1532,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of hacer in the pretérito indefinido: hizo. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicisteis, hicieron.",
+  "explanation": "Él/ella form of hacer in the pretérito indefinido: hizo. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicieron.",
   "id": 19057
  },
  {
@@ -1836,10 +1548,6 @@
   ],
   "distractors": [
    {
-    "form": "hicisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "hice",
     "tense": "pretérito indefinido"
    },
@@ -1850,42 +1558,14 @@
    {
     "form": "hicieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of hacer in the pretérito indefinido: hicimos. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicisteis, hicieron.",
-  "id": 19058
- },
- {
-  "source": "home",
-  "text": "Ayer vosotros ___ una tarta para la fiesta.",
-  "infinitive": "hacer",
-  "english": "Yesterday you all made a cake for the party.",
-  "answers": [
-   {
-    "form": "hicisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "hicieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "hiciste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "hacéis",
+    "form": "haces",
     "tense": "presente"
-   },
-   {
-    "form": "hice",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of hacer in the pretérito indefinido: hicisteis. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicisteis, hicieron.",
-  "id": 19059
+  "explanation": "Nosotros form of hacer in the pretérito indefinido: hicimos. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicieron.",
+  "id": 19058
  },
  {
   "source": "home",
@@ -1916,7 +1596,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of hacer in the pretérito indefinido: hicieron. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicisteis, hicieron.",
+  "explanation": "Ellos/ellas form of hacer in the pretérito indefinido: hicieron. Hacer has the stem hic- (hiz- in él/ella, to keep the z sound) with the endings -e, -iste, -o, -imos, -ieron. Full tense: hice, hiciste, hizo, hicimos, hicieron.",
   "id": 19060
  },
  {
@@ -1948,7 +1628,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of decir in the presente: digo. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros and vosotros keep the stem. Full tense: digo, dices, dice, decimos, decís, dicen.",
+  "explanation": "Yo form of decir in the presente: digo. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros keeps the stem. Full tense: digo, dices, dice, decimos, dicen.",
   "id": 19061
  },
  {
@@ -1972,15 +1652,15 @@
     "tense": "presente"
    },
    {
-    "form": "decís",
-    "tense": "presente"
-   },
-   {
     "form": "dijiste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "decimos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of decir in the presente: dices. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros and vosotros keep the stem. Full tense: digo, dices, dice, decimos, decís, dicen.",
+  "explanation": "Tú form of decir in the presente: dices. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros keeps the stem. Full tense: digo, dices, dice, decimos, dicen.",
   "id": 19062
  },
  {
@@ -2008,11 +1688,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "decís",
-    "tense": "presente"
+    "form": "dije",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of decir in the presente: dice. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros and vosotros keep the stem. Full tense: digo, dices, dice, decimos, decís, dicen.",
+  "explanation": "Él/ella form of decir in the presente: dice. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros keeps the stem. Full tense: digo, dices, dice, decimos, dicen.",
   "id": 19063
  },
  {
@@ -2028,10 +1708,6 @@
   ],
   "distractors": [
    {
-    "form": "decís",
-    "tense": "presente"
-   },
-   {
     "form": "digo",
     "tense": "presente"
    },
@@ -2042,42 +1718,14 @@
    {
     "form": "dicen",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of decir in the presente: decimos. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros and vosotros keep the stem. Full tense: digo, dices, dice, decimos, decís, dicen.",
-  "id": 19064
- },
- {
-  "source": "dialogue",
-  "text": "Siempre vosotros ___ la verdad.",
-  "infinitive": "decir",
-  "english": "You all always tell the truth.",
-  "answers": [
-   {
-    "form": "decís",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "dicen",
-    "tense": "presente"
    },
    {
-    "form": "dices",
-    "tense": "presente"
-   },
-   {
-    "form": "dijisteis",
+    "form": "dijiste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "digo",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of decir in the presente: decís. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros and vosotros keep the stem. Full tense: digo, dices, dice, decimos, decís, dicen.",
-  "id": 19065
+  "explanation": "Nosotros form of decir in the presente: decimos. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros keeps the stem. Full tense: digo, dices, dice, decimos, dicen.",
+  "id": 19064
  },
  {
   "source": "dialogue",
@@ -2108,7 +1756,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of decir in the presente: dicen. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros and vosotros keep the stem. Full tense: digo, dices, dice, decimos, decís, dicen.",
+  "explanation": "Ellos/ellas form of decir in the presente: dicen. Decir: e>i in yo, tú, él, ellos, and -go in yo (digo); nosotros keeps the stem. Full tense: digo, dices, dice, decimos, dicen.",
   "id": 19066
  },
  {
@@ -2140,7 +1788,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of decir in the pretérito indefinido: dije. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijisteis, dijeron.",
+  "explanation": "Yo form of decir in the pretérito indefinido: dije. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijeron.",
   "id": 19067
  },
  {
@@ -2164,15 +1812,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "dijisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "dices",
     "tense": "presente"
+   },
+   {
+    "form": "dijimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of decir in the pretérito indefinido: dijiste. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijisteis, dijeron.",
+  "explanation": "Tú form of decir in the pretérito indefinido: dijiste. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijeron.",
   "id": 19068
  },
  {
@@ -2204,7 +1852,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of decir in the pretérito indefinido: dijo. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijisteis, dijeron.",
+  "explanation": "Él/ella form of decir in the pretérito indefinido: dijo. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijeron.",
   "id": 19069
  },
  {
@@ -2220,10 +1868,6 @@
   ],
   "distractors": [
    {
-    "form": "dijisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "dije",
     "tense": "pretérito indefinido"
    },
@@ -2234,42 +1878,14 @@
    {
     "form": "dijeron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of decir in the pretérito indefinido: dijimos. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijisteis, dijeron.",
-  "id": 19070
- },
- {
-  "source": "dialogue",
-  "text": "Ayer vosotros ___ que sí.",
-  "infinitive": "decir",
-  "english": "Yesterday you all said yes.",
-  "answers": [
-   {
-    "form": "dijisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "dijeron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "dijiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "decís",
+    "form": "dices",
     "tense": "presente"
-   },
-   {
-    "form": "dije",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of decir in the pretérito indefinido: dijisteis. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijisteis, dijeron.",
-  "id": 19071
+  "explanation": "Nosotros form of decir in the pretérito indefinido: dijimos. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijeron.",
+  "id": 19070
  },
  {
   "source": "dialogue",
@@ -2300,7 +1916,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of decir in the pretérito indefinido: dijeron. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijisteis, dijeron.",
+  "explanation": "Ellos/ellas form of decir in the pretérito indefinido: dijeron. Decir has the stem dij- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: dije, dijiste, dijo, dijimos, dijeron.",
   "id": 19072
  },
  {
@@ -2332,7 +1948,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of poder in the presente: puedo. Poder: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: puedo, puedes, puede, podemos, podéis, pueden.",
+  "explanation": "Yo form of poder in the presente: puedo. Poder: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: puedo, puedes, puede, podemos, pueden.",
   "id": 19073
  },
  {
@@ -2356,15 +1972,15 @@
     "tense": "presente"
    },
    {
-    "form": "podéis",
-    "tense": "presente"
-   },
-   {
     "form": "pudiste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "podemos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of poder in the presente: puedes. Poder: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: puedo, puedes, puede, podemos, podéis, pueden.",
+  "explanation": "Tú form of poder in the presente: puedes. Poder: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: puedo, puedes, puede, podemos, pueden.",
   "id": 19074
  },
  {
@@ -2392,11 +2008,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "podéis",
-    "tense": "presente"
+    "form": "pude",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of poder in the presente: puede. Poder: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: puedo, puedes, puede, podemos, podéis, pueden.",
+  "explanation": "Él/ella form of poder in the presente: puede. Poder: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: puedo, puedes, puede, podemos, pueden.",
   "id": 19075
  },
  {
@@ -2412,10 +2028,6 @@
   ],
   "distractors": [
    {
-    "form": "podéis",
-    "tense": "presente"
-   },
-   {
     "form": "puedo",
     "tense": "presente"
    },
@@ -2426,42 +2038,14 @@
    {
     "form": "pueden",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of poder in the presente: podemos. Poder: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: puedo, puedes, puede, podemos, podéis, pueden.",
-  "id": 19076
- },
- {
-  "source": "work",
-  "text": "Hoy vosotros ___ llegar temprano.",
-  "infinitive": "poder",
-  "english": "Today you all can arrive early.",
-  "answers": [
-   {
-    "form": "podéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "pueden",
-    "tense": "presente"
    },
    {
-    "form": "puedes",
-    "tense": "presente"
-   },
-   {
-    "form": "pudisteis",
+    "form": "pudiste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "puedo",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of poder in the presente: podéis. Poder: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: puedo, puedes, puede, podemos, podéis, pueden.",
-  "id": 19077
+  "explanation": "Nosotros form of poder in the presente: podemos. Poder: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: puedo, puedes, puede, podemos, pueden.",
+  "id": 19076
  },
  {
   "source": "work",
@@ -2492,7 +2076,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of poder in the presente: pueden. Poder: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: puedo, puedes, puede, podemos, podéis, pueden.",
+  "explanation": "Ellos/ellas form of poder in the presente: pueden. Poder: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: puedo, puedes, puede, podemos, pueden.",
   "id": 19078
  },
  {
@@ -2524,7 +2108,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of poder in the pretérito indefinido: pude. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudisteis, pudieron.",
+  "explanation": "Yo form of poder in the pretérito indefinido: pude. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudieron.",
   "id": 19079
  },
  {
@@ -2548,15 +2132,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "pudisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "puedes",
     "tense": "presente"
+   },
+   {
+    "form": "pudimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of poder in the pretérito indefinido: pudiste. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudisteis, pudieron.",
+  "explanation": "Tú form of poder in the pretérito indefinido: pudiste. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudieron.",
   "id": 19080
  },
  {
@@ -2588,7 +2172,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of poder in the pretérito indefinido: pudo. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudisteis, pudieron.",
+  "explanation": "Él/ella form of poder in the pretérito indefinido: pudo. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudieron.",
   "id": 19081
  },
  {
@@ -2604,10 +2188,6 @@
   ],
   "distractors": [
    {
-    "form": "pudisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "pude",
     "tense": "pretérito indefinido"
    },
@@ -2618,42 +2198,14 @@
    {
     "form": "pudieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of poder in the pretérito indefinido: pudimos. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudisteis, pudieron.",
-  "id": 19082
- },
- {
-  "source": "work",
-  "text": "Ayer vosotros ___ llegar temprano.",
-  "infinitive": "poder",
-  "english": "Yesterday you all managed to arrive early.",
-  "answers": [
-   {
-    "form": "pudisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "pudieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "pudiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "podéis",
+    "form": "puedes",
     "tense": "presente"
-   },
-   {
-    "form": "pude",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of poder in the pretérito indefinido: pudisteis. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudisteis, pudieron.",
-  "id": 19083
+  "explanation": "Nosotros form of poder in the pretérito indefinido: pudimos. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudieron.",
+  "id": 19082
  },
  {
   "source": "work",
@@ -2684,7 +2236,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of poder in the pretérito indefinido: pudieron. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudisteis, pudieron.",
+  "explanation": "Ellos/ellas form of poder in the pretérito indefinido: pudieron. Poder has the irregular stem pud- with the endings -e, -iste, -o, -imos, -ieron. Full tense: pude, pudiste, pudo, pudimos, pudieron.",
   "id": 19084
  },
  {
@@ -2716,7 +2268,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of querer in the presente: quiero. Querer: e>ie in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: quiero, quieres, quiere, queremos, queréis, quieren.",
+  "explanation": "Yo form of querer in the presente: quiero. Querer: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: quiero, quieres, quiere, queremos, quieren.",
   "id": 19085
  },
  {
@@ -2740,15 +2292,15 @@
     "tense": "presente"
    },
    {
-    "form": "queréis",
-    "tense": "presente"
-   },
-   {
     "form": "quisiste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "queremos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of querer in the presente: quieres. Querer: e>ie in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: quiero, quieres, quiere, queremos, queréis, quieren.",
+  "explanation": "Tú form of querer in the presente: quieres. Querer: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: quiero, quieres, quiere, queremos, quieren.",
   "id": 19086
  },
  {
@@ -2776,11 +2328,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "queréis",
-    "tense": "presente"
+    "form": "quise",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of querer in the presente: quiere. Querer: e>ie in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: quiero, quieres, quiere, queremos, queréis, quieren.",
+  "explanation": "Él/ella form of querer in the presente: quiere. Querer: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: quiero, quieres, quiere, queremos, quieren.",
   "id": 19087
  },
  {
@@ -2796,10 +2348,6 @@
   ],
   "distractors": [
    {
-    "form": "queréis",
-    "tense": "presente"
-   },
-   {
     "form": "quiero",
     "tense": "presente"
    },
@@ -2810,42 +2358,14 @@
    {
     "form": "quieren",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of querer in the presente: queremos. Querer: e>ie in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: quiero, quieres, quiere, queremos, queréis, quieren.",
-  "id": 19088
- },
- {
-  "source": "dialogue",
-  "text": "Hoy vosotros ___ un café con leche.",
-  "infinitive": "querer",
-  "english": "Today you all want a coffee with milk.",
-  "answers": [
-   {
-    "form": "queréis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "quieren",
-    "tense": "presente"
    },
    {
-    "form": "quieres",
-    "tense": "presente"
-   },
-   {
-    "form": "quisisteis",
+    "form": "quisiste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "quiero",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of querer in the presente: queréis. Querer: e>ie in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: quiero, quieres, quiere, queremos, queréis, quieren.",
-  "id": 19089
+  "explanation": "Nosotros form of querer in the presente: queremos. Querer: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: quiero, quieres, quiere, queremos, quieren.",
+  "id": 19088
  },
  {
   "source": "dialogue",
@@ -2876,7 +2396,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of querer in the presente: quieren. Querer: e>ie in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: quiero, quieres, quiere, queremos, queréis, quieren.",
+  "explanation": "Ellos/ellas form of querer in the presente: quieren. Querer: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: quiero, quieres, quiere, queremos, quieren.",
   "id": 19090
  },
  {
@@ -2908,7 +2428,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of querer in the pretérito indefinido: quise. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisisteis, quisieron.",
+  "explanation": "Yo form of querer in the pretérito indefinido: quise. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisieron.",
   "id": 19091
  },
  {
@@ -2932,15 +2452,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "quisisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "quieres",
     "tense": "presente"
+   },
+   {
+    "form": "quisimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of querer in the pretérito indefinido: quisiste. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisisteis, quisieron.",
+  "explanation": "Tú form of querer in the pretérito indefinido: quisiste. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisieron.",
   "id": 19092
  },
  {
@@ -2972,7 +2492,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of querer in the pretérito indefinido: quiso. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisisteis, quisieron.",
+  "explanation": "Él/ella form of querer in the pretérito indefinido: quiso. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisieron.",
   "id": 19093
  },
  {
@@ -2988,10 +2508,6 @@
   ],
   "distractors": [
    {
-    "form": "quisisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "quise",
     "tense": "pretérito indefinido"
    },
@@ -3002,42 +2518,14 @@
    {
     "form": "quisieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of querer in the pretérito indefinido: quisimos. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisisteis, quisieron.",
-  "id": 19094
- },
- {
-  "source": "dialogue",
-  "text": "Ayer vosotros ___ salir temprano.",
-  "infinitive": "querer",
-  "english": "Yesterday you all wanted to leave early.",
-  "answers": [
-   {
-    "form": "quisisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "quisieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "quisiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "queréis",
+    "form": "quieres",
     "tense": "presente"
-   },
-   {
-    "form": "quise",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of querer in the pretérito indefinido: quisisteis. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisisteis, quisieron.",
-  "id": 19095
+  "explanation": "Nosotros form of querer in the pretérito indefinido: quisimos. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisieron.",
+  "id": 19094
  },
  {
   "source": "dialogue",
@@ -3068,7 +2556,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of querer in the pretérito indefinido: quisieron. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisisteis, quisieron.",
+  "explanation": "Ellos/ellas form of querer in the pretérito indefinido: quisieron. Querer has the irregular stem quis- with the endings -e, -iste, -o, -imos, -ieron. Full tense: quise, quisiste, quiso, quisimos, quisieron.",
   "id": 19096
  },
  {
@@ -3100,7 +2588,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of venir in the presente: vengo. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: vengo, vienes, viene, venimos, venís, vienen.",
+  "explanation": "Yo form of venir in the presente: vengo. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: vengo, vienes, viene, venimos, vienen.",
   "id": 19097
  },
  {
@@ -3124,15 +2612,15 @@
     "tense": "presente"
    },
    {
-    "form": "venís",
-    "tense": "presente"
-   },
-   {
     "form": "viniste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "venimos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of venir in the presente: vienes. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: vengo, vienes, viene, venimos, venís, vienen.",
+  "explanation": "Tú form of venir in the presente: vienes. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: vengo, vienes, viene, venimos, vienen.",
   "id": 19098
  },
  {
@@ -3160,11 +2648,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "venís",
-    "tense": "presente"
+    "form": "vine",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of venir in the presente: viene. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: vengo, vienes, viene, venimos, venís, vienen.",
+  "explanation": "Él/ella form of venir in the presente: viene. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: vengo, vienes, viene, venimos, vienen.",
   "id": 19099
  },
  {
@@ -3180,10 +2668,6 @@
   ],
   "distractors": [
    {
-    "form": "venís",
-    "tense": "presente"
-   },
-   {
     "form": "vengo",
     "tense": "presente"
    },
@@ -3194,42 +2678,14 @@
    {
     "form": "vienen",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of venir in the presente: venimos. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: vengo, vienes, viene, venimos, venís, vienen.",
-  "id": 19100
- },
- {
-  "source": "school",
-  "text": "Todos los lunes vosotros ___ a clase en bici.",
-  "infinitive": "venir",
-  "english": "Every Monday you all come to class by bike.",
-  "answers": [
-   {
-    "form": "venís",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "vienen",
-    "tense": "presente"
    },
    {
-    "form": "vienes",
-    "tense": "presente"
-   },
-   {
-    "form": "vinisteis",
+    "form": "viniste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "vengo",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of venir in the presente: venís. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: vengo, vienes, viene, venimos, venís, vienen.",
-  "id": 19101
+  "explanation": "Nosotros form of venir in the presente: venimos. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: vengo, vienes, viene, venimos, vienen.",
+  "id": 19100
  },
  {
   "source": "school",
@@ -3260,7 +2716,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of venir in the presente: vienen. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros and vosotros keep the stem. Full tense: vengo, vienes, viene, venimos, venís, vienen.",
+  "explanation": "Ellos/ellas form of venir in the presente: vienen. Venir: -go in yo (vengo) and e>ie in tú, él, ellos; nosotros keeps the stem. Full tense: vengo, vienes, viene, venimos, vienen.",
   "id": 19102
  },
  {
@@ -3292,7 +2748,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of venir in the pretérito indefinido: vine. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: vine, viniste, vino, vinimos, vinisteis, vinieron.",
+  "explanation": "Yo form of venir in the pretérito indefinido: vine. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -ieron. Full tense: vine, viniste, vino, vinimos, vinieron.",
   "id": 19103
  },
  {
@@ -3316,15 +2772,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "vinisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "vienes",
     "tense": "presente"
+   },
+   {
+    "form": "vinimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of venir in the pretérito indefinido: viniste. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: vine, viniste, vino, vinimos, vinisteis, vinieron.",
+  "explanation": "Tú form of venir in the pretérito indefinido: viniste. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -ieron. Full tense: vine, viniste, vino, vinimos, vinieron.",
   "id": 19104
  },
  {
@@ -3356,7 +2812,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of venir in the pretérito indefinido: vino. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: vine, viniste, vino, vinimos, vinisteis, vinieron.",
+  "explanation": "Él/ella form of venir in the pretérito indefinido: vino. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -ieron. Full tense: vine, viniste, vino, vinimos, vinieron.",
   "id": 19105
  },
  {
@@ -3372,10 +2828,6 @@
   ],
   "distractors": [
    {
-    "form": "vinisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "vine",
     "tense": "pretérito indefinido"
    },
@@ -3386,42 +2838,14 @@
    {
     "form": "vinieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of venir in the pretérito indefinido: vinimos. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: vine, viniste, vino, vinimos, vinisteis, vinieron.",
-  "id": 19106
- },
- {
-  "source": "school",
-  "text": "Ayer vosotros ___ a clase en tren.",
-  "infinitive": "venir",
-  "english": "Yesterday you all came to class by train.",
-  "answers": [
-   {
-    "form": "vinisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "vinieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "viniste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "venís",
+    "form": "vienes",
     "tense": "presente"
-   },
-   {
-    "form": "vine",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of venir in the pretérito indefinido: vinisteis. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: vine, viniste, vino, vinimos, vinisteis, vinieron.",
-  "id": 19107
+  "explanation": "Nosotros form of venir in the pretérito indefinido: vinimos. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -ieron. Full tense: vine, viniste, vino, vinimos, vinieron.",
+  "id": 19106
  },
  {
   "source": "school",
@@ -3452,7 +2876,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of venir in the pretérito indefinido: vinieron. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: vine, viniste, vino, vinimos, vinisteis, vinieron.",
+  "explanation": "Ellos/ellas form of venir in the pretérito indefinido: vinieron. Venir has the irregular stem vin- with the endings -e, -iste, -o, -imos, -ieron. Full tense: vine, viniste, vino, vinimos, vinieron.",
   "id": 19108
  },
  {
@@ -3484,7 +2908,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of poner in the presente: pongo. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponéis, ponen.",
+  "explanation": "Yo form of poner in the presente: pongo. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponen.",
   "id": 19109
  },
  {
@@ -3504,19 +2928,19 @@
     "tense": "presente"
    },
    {
-    "form": "ponéis",
-    "tense": "presente"
-   },
-   {
     "form": "pusiste",
     "tense": "pretérito indefinido"
    },
    {
     "form": "ponemos",
     "tense": "presente"
+   },
+   {
+    "form": "pusieron",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of poner in the presente: pones. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponéis, ponen.",
+  "explanation": "Tú form of poner in the presente: pones. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponen.",
   "id": 19110
  },
  {
@@ -3544,11 +2968,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "ponéis",
-    "tense": "presente"
+    "form": "puse",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of poner in the presente: pone. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponéis, ponen.",
+  "explanation": "Él/ella form of poner in the presente: pone. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponen.",
   "id": 19111
  },
  {
@@ -3564,10 +2988,6 @@
   ],
   "distractors": [
    {
-    "form": "ponéis",
-    "tense": "presente"
-   },
-   {
     "form": "pongo",
     "tense": "presente"
    },
@@ -3578,42 +2998,14 @@
    {
     "form": "ponen",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of poner in the presente: ponemos. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponéis, ponen.",
-  "id": 19112
- },
- {
-  "source": "home",
-  "text": "Siempre vosotros ___ la mesa antes de comer.",
-  "infinitive": "poner",
-  "english": "You all always set the table before eating.",
-  "answers": [
-   {
-    "form": "ponéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "ponen",
-    "tense": "presente"
    },
    {
-    "form": "pones",
-    "tense": "presente"
-   },
-   {
-    "form": "pusisteis",
+    "form": "pusiste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "pongo",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of poner in the presente: ponéis. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponéis, ponen.",
-  "id": 19113
+  "explanation": "Nosotros form of poner in the presente: ponemos. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponen.",
+  "id": 19112
  },
  {
   "source": "home",
@@ -3644,7 +3036,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of poner in the presente: ponen. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponéis, ponen.",
+  "explanation": "Ellos/ellas form of poner in the presente: ponen. Poner: only the yo form is irregular (pongo). Full tense: pongo, pones, pone, ponemos, ponen.",
   "id": 19114
  },
  {
@@ -3676,7 +3068,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of poner in the pretérito indefinido: puse. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: puse, pusiste, puso, pusimos, pusisteis, pusieron.",
+  "explanation": "Yo form of poner in the pretérito indefinido: puse. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -ieron. Full tense: puse, pusiste, puso, pusimos, pusieron.",
   "id": 19115
  },
  {
@@ -3700,15 +3092,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "pusisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "pones",
     "tense": "presente"
+   },
+   {
+    "form": "pusimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of poner in the pretérito indefinido: pusiste. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: puse, pusiste, puso, pusimos, pusisteis, pusieron.",
+  "explanation": "Tú form of poner in the pretérito indefinido: pusiste. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -ieron. Full tense: puse, pusiste, puso, pusimos, pusieron.",
   "id": 19116
  },
  {
@@ -3740,7 +3132,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of poner in the pretérito indefinido: puso. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: puse, pusiste, puso, pusimos, pusisteis, pusieron.",
+  "explanation": "Él/ella form of poner in the pretérito indefinido: puso. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -ieron. Full tense: puse, pusiste, puso, pusimos, pusieron.",
   "id": 19117
  },
  {
@@ -3756,10 +3148,6 @@
   ],
   "distractors": [
    {
-    "form": "pusisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "puse",
     "tense": "pretérito indefinido"
    },
@@ -3770,42 +3158,14 @@
    {
     "form": "pusieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of poner in the pretérito indefinido: pusimos. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: puse, pusiste, puso, pusimos, pusisteis, pusieron.",
-  "id": 19118
- },
- {
-  "source": "home",
-  "text": "Anoche vosotros ___ la mesa para ocho personas.",
-  "infinitive": "poner",
-  "english": "Last night you all set the table for eight people.",
-  "answers": [
-   {
-    "form": "pusisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "pusieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "pusiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "ponéis",
+    "form": "pones",
     "tense": "presente"
-   },
-   {
-    "form": "puse",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of poner in the pretérito indefinido: pusisteis. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: puse, pusiste, puso, pusimos, pusisteis, pusieron.",
-  "id": 19119
+  "explanation": "Nosotros form of poner in the pretérito indefinido: pusimos. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -ieron. Full tense: puse, pusiste, puso, pusimos, pusieron.",
+  "id": 19118
  },
  {
   "source": "home",
@@ -3836,7 +3196,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of poner in the pretérito indefinido: pusieron. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -isteis, -ieron. Full tense: puse, pusiste, puso, pusimos, pusisteis, pusieron.",
+  "explanation": "Ellos/ellas form of poner in the pretérito indefinido: pusieron. Poner has the irregular stem pus- with the endings -e, -iste, -o, -imos, -ieron. Full tense: puse, pusiste, puso, pusimos, pusieron.",
   "id": 19120
  },
  {
@@ -3868,7 +3228,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of saber in the presente: sé. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, sabéis, saben.",
+  "explanation": "Yo form of saber in the presente: sé. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, saben.",
   "id": 19121
  },
  {
@@ -3892,15 +3252,15 @@
     "tense": "presente"
    },
    {
-    "form": "sabéis",
-    "tense": "presente"
-   },
-   {
     "form": "supiste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sabemos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of saber in the presente: sabes. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, sabéis, saben.",
+  "explanation": "Tú form of saber in the presente: sabes. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, saben.",
   "id": 19122
  },
  {
@@ -3928,11 +3288,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "sabéis",
-    "tense": "presente"
+    "form": "supe",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of saber in the presente: sabe. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, sabéis, saben.",
+  "explanation": "Él/ella form of saber in the presente: sabe. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, saben.",
   "id": 19123
  },
  {
@@ -3948,10 +3308,6 @@
   ],
   "distractors": [
    {
-    "form": "sabéis",
-    "tense": "presente"
-   },
-   {
     "form": "sé",
     "tense": "presente"
    },
@@ -3962,42 +3318,14 @@
    {
     "form": "saben",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of saber in the presente: sabemos. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, sabéis, saben.",
-  "id": 19124
- },
- {
-  "source": "school",
-  "text": "Hoy vosotros ___ la respuesta.",
-  "infinitive": "saber",
-  "english": "Today you all know the answer.",
-  "answers": [
-   {
-    "form": "sabéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "saben",
-    "tense": "presente"
    },
    {
-    "form": "sabes",
-    "tense": "presente"
-   },
-   {
-    "form": "supisteis",
+    "form": "supiste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "sé",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of saber in the presente: sabéis. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, sabéis, saben.",
-  "id": 19125
+  "explanation": "Nosotros form of saber in the presente: sabemos. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, saben.",
+  "id": 19124
  },
  {
   "source": "school",
@@ -4028,7 +3356,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of saber in the presente: saben. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, sabéis, saben.",
+  "explanation": "Ellos/ellas form of saber in the presente: saben. Saber: only the yo form is irregular (sé, with an accent to tell it from se). Full tense: sé, sabes, sabe, sabemos, saben.",
   "id": 19126
  },
  {
@@ -4060,7 +3388,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of saber in the pretérito indefinido: supe. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -isteis, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supisteis, supieron.",
+  "explanation": "Yo form of saber in the pretérito indefinido: supe. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supieron.",
   "id": 19127
  },
  {
@@ -4084,15 +3412,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "supisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "sabes",
     "tense": "presente"
+   },
+   {
+    "form": "supimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of saber in the pretérito indefinido: supiste. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -isteis, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supisteis, supieron.",
+  "explanation": "Tú form of saber in the pretérito indefinido: supiste. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supieron.",
   "id": 19128
  },
  {
@@ -4124,7 +3452,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of saber in the pretérito indefinido: supo. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -isteis, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supisteis, supieron.",
+  "explanation": "Él/ella form of saber in the pretérito indefinido: supo. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supieron.",
   "id": 19129
  },
  {
@@ -4140,10 +3468,6 @@
   ],
   "distractors": [
    {
-    "form": "supisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "supe",
     "tense": "pretérito indefinido"
    },
@@ -4154,42 +3478,14 @@
    {
     "form": "supieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of saber in the pretérito indefinido: supimos. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -isteis, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supisteis, supieron.",
-  "id": 19130
- },
- {
-  "source": "school",
-  "text": "Ayer vosotros ___ la noticia por la radio.",
-  "infinitive": "saber",
-  "english": "Yesterday you all found out the news on the radio.",
-  "answers": [
-   {
-    "form": "supisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "supieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "supiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "sabéis",
+    "form": "sabes",
     "tense": "presente"
-   },
-   {
-    "form": "supe",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of saber in the pretérito indefinido: supisteis. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -isteis, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supisteis, supieron.",
-  "id": 19131
+  "explanation": "Nosotros form of saber in the pretérito indefinido: supimos. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supieron.",
+  "id": 19130
  },
  {
   "source": "school",
@@ -4220,7 +3516,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of saber in the pretérito indefinido: supieron. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -isteis, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supisteis, supieron.",
+  "explanation": "Ellos/ellas form of saber in the pretérito indefinido: supieron. Saber has the irregular stem sup- with the endings -e, -iste, -o, -imos, -ieron. In the indefinido it means \"found out\". Full tense: supe, supiste, supo, supimos, supieron.",
   "id": 19132
  },
  {
@@ -4252,7 +3548,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of dar in the presente: doy. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dais, dan.",
+  "explanation": "Yo form of dar in the presente: doy. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dan.",
   "id": 19133
  },
  {
@@ -4272,19 +3568,19 @@
     "tense": "presente"
    },
    {
-    "form": "dais",
-    "tense": "presente"
-   },
-   {
     "form": "diste",
     "tense": "pretérito indefinido"
    },
    {
     "form": "damos",
     "tense": "presente"
+   },
+   {
+    "form": "dieron",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of dar in the presente: das. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dais, dan.",
+  "explanation": "Tú form of dar in the presente: das. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dan.",
   "id": 19134
  },
  {
@@ -4312,11 +3608,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "dais",
-    "tense": "presente"
+    "form": "di",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of dar in the presente: da. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dais, dan.",
+  "explanation": "Él/ella form of dar in the presente: da. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dan.",
   "id": 19135
  },
  {
@@ -4332,10 +3628,6 @@
   ],
   "distractors": [
    {
-    "form": "dais",
-    "tense": "presente"
-   },
-   {
     "form": "doy",
     "tense": "presente"
    },
@@ -4346,42 +3638,14 @@
    {
     "form": "dan",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of dar in the presente: damos. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dais, dan.",
-  "id": 19136
- },
- {
-  "source": "home",
-  "text": "Siempre vosotros ___ un regalo a la abuela.",
-  "infinitive": "dar",
-  "english": "You all always give a gift to Grandma.",
-  "answers": [
-   {
-    "form": "dais",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "dan",
-    "tense": "presente"
    },
    {
-    "form": "das",
-    "tense": "presente"
-   },
-   {
-    "form": "disteis",
+    "form": "diste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "doy",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of dar in the presente: dais. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dais, dan.",
-  "id": 19137
+  "explanation": "Nosotros form of dar in the presente: damos. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dan.",
+  "id": 19136
  },
  {
   "source": "home",
@@ -4412,7 +3676,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of dar in the presente: dan. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dais, dan.",
+  "explanation": "Ellos/ellas form of dar in the presente: dan. Dar: only the yo form is irregular (doy). Full tense: doy, das, da, damos, dan.",
   "id": 19138
  },
  {
@@ -4444,7 +3708,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of dar in the pretérito indefinido: di. Dar takes the -er/-ir endings (di, diste, dio, dimos, disteis, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, disteis, dieron.",
+  "explanation": "Yo form of dar in the pretérito indefinido: di. Dar takes the -er/-ir endings (di, diste, dio, dimos, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, dieron.",
   "id": 19139
  },
  {
@@ -4468,15 +3732,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "disteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "das",
     "tense": "presente"
+   },
+   {
+    "form": "dimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of dar in the pretérito indefinido: diste. Dar takes the -er/-ir endings (di, diste, dio, dimos, disteis, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, disteis, dieron.",
+  "explanation": "Tú form of dar in the pretérito indefinido: diste. Dar takes the -er/-ir endings (di, diste, dio, dimos, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, dieron.",
   "id": 19140
  },
  {
@@ -4508,7 +3772,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of dar in the pretérito indefinido: dio. Dar takes the -er/-ir endings (di, diste, dio, dimos, disteis, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, disteis, dieron.",
+  "explanation": "Él/ella form of dar in the pretérito indefinido: dio. Dar takes the -er/-ir endings (di, diste, dio, dimos, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, dieron.",
   "id": 19141
  },
  {
@@ -4524,10 +3788,6 @@
   ],
   "distractors": [
    {
-    "form": "disteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "di",
     "tense": "pretérito indefinido"
    },
@@ -4538,42 +3798,14 @@
    {
     "form": "dieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of dar in the pretérito indefinido: dimos. Dar takes the -er/-ir endings (di, diste, dio, dimos, disteis, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, disteis, dieron.",
-  "id": 19142
- },
- {
-  "source": "home",
-  "text": "Ayer vosotros ___ un regalo a la abuela.",
-  "infinitive": "dar",
-  "english": "Yesterday you all gave a gift to Grandma.",
-  "answers": [
-   {
-    "form": "disteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "dieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "diste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "dais",
+    "form": "das",
     "tense": "presente"
-   },
-   {
-    "form": "di",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of dar in the pretérito indefinido: disteis. Dar takes the -er/-ir endings (di, diste, dio, dimos, disteis, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, disteis, dieron.",
-  "id": 19143
+  "explanation": "Nosotros form of dar in the pretérito indefinido: dimos. Dar takes the -er/-ir endings (di, diste, dio, dimos, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, dieron.",
+  "id": 19142
  },
  {
   "source": "home",
@@ -4604,7 +3836,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of dar in the pretérito indefinido: dieron. Dar takes the -er/-ir endings (di, diste, dio, dimos, disteis, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, disteis, dieron.",
+  "explanation": "Ellos/ellas form of dar in the pretérito indefinido: dieron. Dar takes the -er/-ir endings (di, diste, dio, dimos, dieron); di and dio have no written accent. Full tense: di, diste, dio, dimos, dieron.",
   "id": 19144
  },
  {
@@ -4636,7 +3868,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of ver in the presente: veo. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, veis, ven.",
+  "explanation": "Yo form of ver in the presente: veo. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, ven.",
   "id": 19145
  },
  {
@@ -4656,19 +3888,19 @@
     "tense": "presente"
    },
    {
-    "form": "veis",
-    "tense": "presente"
-   },
-   {
     "form": "viste",
     "tense": "pretérito indefinido"
    },
    {
     "form": "vemos",
     "tense": "presente"
+   },
+   {
+    "form": "vieron",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of ver in the presente: ves. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, veis, ven.",
+  "explanation": "Tú form of ver in the presente: ves. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, ven.",
   "id": 19146
  },
  {
@@ -4696,11 +3928,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "veis",
-    "tense": "presente"
+    "form": "vi",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of ver in the presente: ve. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, veis, ven.",
+  "explanation": "Él/ella form of ver in the presente: ve. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, ven.",
   "id": 19147
  },
  {
@@ -4716,10 +3948,6 @@
   ],
   "distractors": [
    {
-    "form": "veis",
-    "tense": "presente"
-   },
-   {
     "form": "veo",
     "tense": "presente"
    },
@@ -4730,42 +3958,14 @@
    {
     "form": "ven",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of ver in the presente: vemos. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, veis, ven.",
-  "id": 19148
- },
- {
-  "source": "travel",
-  "text": "Cada mañana vosotros ___ el mar desde la ventana.",
-  "infinitive": "ver",
-  "english": "Every morning you all see the sea from the window.",
-  "answers": [
-   {
-    "form": "veis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "ven",
-    "tense": "presente"
    },
    {
-    "form": "ves",
-    "tense": "presente"
-   },
-   {
-    "form": "visteis",
+    "form": "viste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "veo",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of ver in the presente: veis. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, veis, ven.",
-  "id": 19149
+  "explanation": "Nosotros form of ver in the presente: vemos. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, ven.",
+  "id": 19148
  },
  {
   "source": "travel",
@@ -4796,7 +3996,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of ver in the presente: ven. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, veis, ven.",
+  "explanation": "Ellos/ellas form of ver in the presente: ven. Ver: only the yo form is irregular (veo). Full tense: veo, ves, ve, vemos, ven.",
   "id": 19150
  },
  {
@@ -4828,7 +4028,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of ver in the pretérito indefinido: vi. Ver takes the -er/-ir endings (vi, viste, vio, vimos, visteis, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, visteis, vieron.",
+  "explanation": "Yo form of ver in the pretérito indefinido: vi. Ver takes the -er/-ir endings (vi, viste, vio, vimos, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, vieron.",
   "id": 19151
  },
  {
@@ -4848,19 +4048,19 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "visteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "ves",
     "tense": "presente"
    },
    {
     "form": "vimos",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ven",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of ver in the pretérito indefinido: viste. Ver takes the -er/-ir endings (vi, viste, vio, vimos, visteis, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, visteis, vieron.",
+  "explanation": "Tú form of ver in the pretérito indefinido: viste. Ver takes the -er/-ir endings (vi, viste, vio, vimos, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, vieron.",
   "id": 19152
  },
  {
@@ -4892,7 +4092,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of ver in the pretérito indefinido: vio. Ver takes the -er/-ir endings (vi, viste, vio, vimos, visteis, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, visteis, vieron.",
+  "explanation": "Él/ella form of ver in the pretérito indefinido: vio. Ver takes the -er/-ir endings (vi, viste, vio, vimos, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, vieron.",
   "id": 19153
  },
  {
@@ -4908,10 +4108,6 @@
   ],
   "distractors": [
    {
-    "form": "visteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "vi",
     "tense": "pretérito indefinido"
    },
@@ -4922,42 +4118,14 @@
    {
     "form": "vieron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of ver in the pretérito indefinido: vimos. Ver takes the -er/-ir endings (vi, viste, vio, vimos, visteis, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, visteis, vieron.",
-  "id": 19154
- },
- {
-  "source": "travel",
-  "text": "Ayer vosotros ___ una película muy buena.",
-  "infinitive": "ver",
-  "english": "Yesterday you all saw a very good film.",
-  "answers": [
-   {
-    "form": "visteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "vieron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "viste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "veis",
+    "form": "ves",
     "tense": "presente"
-   },
-   {
-    "form": "vi",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of ver in the pretérito indefinido: visteis. Ver takes the -er/-ir endings (vi, viste, vio, vimos, visteis, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, visteis, vieron.",
-  "id": 19155
+  "explanation": "Nosotros form of ver in the pretérito indefinido: vimos. Ver takes the -er/-ir endings (vi, viste, vio, vimos, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, vieron.",
+  "id": 19154
  },
  {
   "source": "travel",
@@ -4988,7 +4156,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of ver in the pretérito indefinido: vieron. Ver takes the -er/-ir endings (vi, viste, vio, vimos, visteis, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, visteis, vieron.",
+  "explanation": "Ellos/ellas form of ver in the pretérito indefinido: vieron. Ver takes the -er/-ir endings (vi, viste, vio, vimos, vieron); vi and vio have no written accent. Full tense: vi, viste, vio, vimos, vieron.",
   "id": 19156
  },
  {
@@ -5020,7 +4188,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of traer in the presente: traigo. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traéis, traen.",
+  "explanation": "Yo form of traer in the presente: traigo. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traen.",
   "id": 19157
  },
  {
@@ -5040,19 +4208,19 @@
     "tense": "presente"
    },
    {
-    "form": "traéis",
-    "tense": "presente"
-   },
-   {
     "form": "trajiste",
     "tense": "pretérito indefinido"
    },
    {
     "form": "traemos",
     "tense": "presente"
+   },
+   {
+    "form": "trajeron",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of traer in the presente: traes. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traéis, traen.",
+  "explanation": "Tú form of traer in the presente: traes. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traen.",
   "id": 19158
  },
  {
@@ -5080,11 +4248,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "traéis",
-    "tense": "presente"
+    "form": "traje",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of traer in the presente: trae. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traéis, traen.",
+  "explanation": "Él/ella form of traer in the presente: trae. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traen.",
   "id": 19159
  },
  {
@@ -5100,10 +4268,6 @@
   ],
   "distractors": [
    {
-    "form": "traéis",
-    "tense": "presente"
-   },
-   {
     "form": "traigo",
     "tense": "presente"
    },
@@ -5114,42 +4278,14 @@
    {
     "form": "traen",
     "tense": "presente"
-   }
-  ],
-  "explanation": "Nosotros form of traer in the presente: traemos. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traéis, traen.",
-  "id": 19160
- },
- {
-  "source": "home",
-  "text": "Hoy vosotros ___ el pan para el desayuno.",
-  "infinitive": "traer",
-  "english": "Today you all bring the bread for breakfast.",
-  "answers": [
-   {
-    "form": "traéis",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "traen",
-    "tense": "presente"
    },
    {
-    "form": "traes",
-    "tense": "presente"
-   },
-   {
-    "form": "trajisteis",
+    "form": "trajiste",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "traigo",
-    "tense": "presente"
    }
   ],
-  "explanation": "Vosotros form of traer in the presente: traéis. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traéis, traen.",
-  "id": 19161
+  "explanation": "Nosotros form of traer in the presente: traemos. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traen.",
+  "id": 19160
  },
  {
   "source": "home",
@@ -5180,7 +4316,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of traer in the presente: traen. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traéis, traen.",
+  "explanation": "Ellos/ellas form of traer in the presente: traen. Traer: only the yo form is irregular (traigo). Full tense: traigo, traes, trae, traemos, traen.",
   "id": 19162
  },
  {
@@ -5212,7 +4348,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Yo form of traer in the pretérito indefinido: traje. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajisteis, trajeron.",
+  "explanation": "Yo form of traer in the pretérito indefinido: traje. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajeron.",
   "id": 19163
  },
  {
@@ -5236,15 +4372,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "trajisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "traes",
     "tense": "presente"
+   },
+   {
+    "form": "trajimos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of traer in the pretérito indefinido: trajiste. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajisteis, trajeron.",
+  "explanation": "Tú form of traer in the pretérito indefinido: trajiste. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajeron.",
   "id": 19164
  },
  {
@@ -5276,7 +4412,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of traer in the pretérito indefinido: trajo. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajisteis, trajeron.",
+  "explanation": "Él/ella form of traer in the pretérito indefinido: trajo. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajeron.",
   "id": 19165
  },
  {
@@ -5292,10 +4428,6 @@
   ],
   "distractors": [
    {
-    "form": "trajisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "traje",
     "tense": "pretérito indefinido"
    },
@@ -5306,42 +4438,14 @@
    {
     "form": "trajeron",
     "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Nosotros form of traer in the pretérito indefinido: trajimos. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajisteis, trajeron.",
-  "id": 19166
- },
- {
-  "source": "home",
-  "text": "Ayer vosotros ___ el pan para la cena.",
-  "infinitive": "traer",
-  "english": "Yesterday you all brought the bread for dinner.",
-  "answers": [
-   {
-    "form": "trajisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "trajeron",
-    "tense": "pretérito indefinido"
    },
    {
-    "form": "trajiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "traéis",
+    "form": "traes",
     "tense": "presente"
-   },
-   {
-    "form": "traje",
-    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Vosotros form of traer in the pretérito indefinido: trajisteis. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajisteis, trajeron.",
-  "id": 19167
+  "explanation": "Nosotros form of traer in the pretérito indefinido: trajimos. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajeron.",
+  "id": 19166
  },
  {
   "source": "home",
@@ -5372,7 +4476,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of traer in the pretérito indefinido: trajeron. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -isteis, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajisteis, trajeron.",
+  "explanation": "Ellos/ellas form of traer in the pretérito indefinido: trajeron. Traer has the stem traj- with the endings -e, -iste, -o, -imos, -eron (no i in -eron). Full tense: traje, trajiste, trajo, trajimos, trajeron.",
   "id": 19168
  },
  {
@@ -5404,7 +4508,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of oír in the presente: oigo. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros and vosotros keep the i (oímos, oís). Full tense: oigo, oyes, oye, oímos, oís, oyen.",
+  "explanation": "Yo form of oír in the presente: oigo. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros keeps the i (oímos). Full tense: oigo, oyes, oye, oímos, oyen.",
   "id": 19169
  },
  {
@@ -5428,15 +4532,15 @@
     "tense": "presente"
    },
    {
-    "form": "oís",
-    "tense": "presente"
-   },
-   {
     "form": "oíste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "oímos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of oír in the presente: oyes. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros and vosotros keep the i (oímos, oís). Full tense: oigo, oyes, oye, oímos, oís, oyen.",
+  "explanation": "Tú form of oír in the presente: oyes. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros keeps the i (oímos). Full tense: oigo, oyes, oye, oímos, oyen.",
   "id": 19170
  },
  {
@@ -5464,11 +4568,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "oís",
-    "tense": "presente"
+    "form": "oí",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of oír in the presente: oye. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros and vosotros keep the i (oímos, oís). Full tense: oigo, oyes, oye, oímos, oís, oyen.",
+  "explanation": "Él/ella form of oír in the presente: oye. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros keeps the i (oímos). Full tense: oigo, oyes, oye, oímos, oyen.",
   "id": 19171
  },
  {
@@ -5484,10 +4588,6 @@
   ],
   "distractors": [
    {
-    "form": "oís",
-    "tense": "presente"
-   },
-   {
     "form": "oigo",
     "tense": "presente"
    },
@@ -5500,40 +4600,8 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Nosotros form of oír in the presente: oímos. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros and vosotros keep the i (oímos, oís). Full tense: oigo, oyes, oye, oímos, oís, oyen.",
+  "explanation": "Nosotros form of oír in the presente: oímos. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros keeps the i (oímos). Full tense: oigo, oyes, oye, oímos, oyen.",
   "id": 19172
- },
- {
-  "source": "news",
-  "text": "Desde aquí vosotros ___ la música de la fiesta.",
-  "infinitive": "oír",
-  "english": "From here you all hear the music from the party.",
-  "answers": [
-   {
-    "form": "oís",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "oyen",
-    "tense": "presente"
-   },
-   {
-    "form": "oyes",
-    "tense": "presente"
-   },
-   {
-    "form": "oísteis",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "oigo",
-    "tense": "presente"
-   }
-  ],
-  "explanation": "Vosotros form of oír in the presente: oís. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros and vosotros keep the i (oímos, oís). Full tense: oigo, oyes, oye, oímos, oís, oyen.",
-  "id": 19173
  },
  {
   "source": "news",
@@ -5564,7 +4632,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of oír in the presente: oyen. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros and vosotros keep the i (oímos, oís). Full tense: oigo, oyes, oye, oímos, oís, oyen.",
+  "explanation": "Ellos/ellas form of oír in the presente: oyen. Oír: -igo in yo, y between vowels in tú, él, ellos; nosotros keeps the i (oímos). Full tense: oigo, oyes, oye, oímos, oyen.",
   "id": 19174
  },
  {
@@ -5596,7 +4664,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of oír in the pretérito indefinido: oí. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oísteis, oyeron.",
+  "explanation": "Yo form of oír in the pretérito indefinido: oí. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oyeron.",
   "id": 19175
  },
  {
@@ -5620,15 +4688,15 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "oísteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "oyes",
     "tense": "presente"
+   },
+   {
+    "form": "oímos",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of oír in the pretérito indefinido: oíste. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oísteis, oyeron.",
+  "explanation": "Tú form of oír in the pretérito indefinido: oíste. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oyeron.",
   "id": 19176
  },
  {
@@ -5660,7 +4728,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of oír in the pretérito indefinido: oyó. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oísteis, oyeron.",
+  "explanation": "Él/ella form of oír in the pretérito indefinido: oyó. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oyeron.",
   "id": 19177
  },
  {
@@ -5676,10 +4744,6 @@
   ],
   "distractors": [
    {
-    "form": "oísteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "oí",
     "tense": "pretérito indefinido"
    },
@@ -5692,40 +4756,8 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Nosotros form of oír in the pretérito indefinido: oímos. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oísteis, oyeron.",
+  "explanation": "Nosotros form of oír in the pretérito indefinido: oímos. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oyeron.",
   "id": 19178
- },
- {
-  "source": "news",
-  "text": "Anoche vosotros ___ un ruido raro.",
-  "infinitive": "oír",
-  "english": "Last night you all heard a strange noise.",
-  "answers": [
-   {
-    "form": "oísteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "oyeron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "oíste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "oís",
-    "tense": "presente"
-   },
-   {
-    "form": "oí",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Vosotros form of oír in the pretérito indefinido: oísteis. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oísteis, oyeron.",
-  "id": 19179
  },
  {
   "source": "news",
@@ -5756,7 +4788,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of oír in the pretérito indefinido: oyeron. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oísteis, oyeron.",
+  "explanation": "Ellos/ellas form of oír in the pretérito indefinido: oyeron. Oír: i becomes y between vowels in él and ellos (oyó, oyeron); the other persons keep the accent on í. Full tense: oí, oíste, oyó, oímos, oyeron.",
   "id": 19180
  },
  {
@@ -5788,7 +4820,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of dormir in the presente: duermo. Dormir: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: duermo, duermes, duerme, dormimos, dormís, duermen.",
+  "explanation": "Yo form of dormir in the presente: duermo. Dormir: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: duermo, duermes, duerme, dormimos, duermen.",
   "id": 19181
  },
  {
@@ -5812,15 +4844,15 @@
     "tense": "presente"
    },
    {
-    "form": "dormís",
-    "tense": "presente"
-   },
-   {
     "form": "dormiste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dormimos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of dormir in the presente: duermes. Dormir: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: duermo, duermes, duerme, dormimos, dormís, duermen.",
+  "explanation": "Tú form of dormir in the presente: duermes. Dormir: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: duermo, duermes, duerme, dormimos, duermen.",
   "id": 19182
  },
  {
@@ -5848,11 +4880,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "dormís",
-    "tense": "presente"
+    "form": "dormí",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of dormir in the presente: duerme. Dormir: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: duermo, duermes, duerme, dormimos, dormís, duermen.",
+  "explanation": "Él/ella form of dormir in the presente: duerme. Dormir: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: duermo, duermes, duerme, dormimos, duermen.",
   "id": 19183
  },
  {
@@ -5868,10 +4900,6 @@
   ],
   "distractors": [
    {
-    "form": "dormís",
-    "tense": "presente"
-   },
-   {
     "form": "duermo",
     "tense": "presente"
    },
@@ -5884,40 +4912,8 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Nosotros form of dormir in the presente: dormimos. Dormir: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: duermo, duermes, duerme, dormimos, dormís, duermen.",
+  "explanation": "Nosotros form of dormir in the presente: dormimos. Dormir: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: duermo, duermes, duerme, dormimos, duermen.",
   "id": 19184
- },
- {
-  "source": "home",
-  "text": "Normalmente vosotros ___ ocho horas.",
-  "infinitive": "dormir",
-  "english": "You all usually sleep eight hours.",
-  "answers": [
-   {
-    "form": "dormís",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "duermen",
-    "tense": "presente"
-   },
-   {
-    "form": "duermes",
-    "tense": "presente"
-   },
-   {
-    "form": "dormisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "duermo",
-    "tense": "presente"
-   }
-  ],
-  "explanation": "Vosotros form of dormir in the presente: dormís. Dormir: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: duermo, duermes, duerme, dormimos, dormís, duermen.",
-  "id": 19185
  },
  {
   "source": "home",
@@ -5948,7 +4944,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of dormir in the presente: duermen. Dormir: o>ue in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: duermo, duermes, duerme, dormimos, dormís, duermen.",
+  "explanation": "Ellos/ellas form of dormir in the presente: duermen. Dormir: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: duermo, duermes, duerme, dormimos, duermen.",
   "id": 19186
  },
  {
@@ -5980,7 +4976,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of dormir in the pretérito indefinido: dormí. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+  "explanation": "Yo form of dormir in the pretérito indefinido: dormí. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, durmieron.",
   "id": 19187
  },
  {
@@ -6000,19 +4996,19 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "dormisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "duermes",
     "tense": "presente"
    },
    {
     "form": "dormimos",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "duermen",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of dormir in the pretérito indefinido: dormiste. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+  "explanation": "Tú form of dormir in the pretérito indefinido: dormiste. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, durmieron.",
   "id": 19188
  },
  {
@@ -6044,7 +5040,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of dormir in the pretérito indefinido: durmió. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+  "explanation": "Él/ella form of dormir in the pretérito indefinido: durmió. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, durmieron.",
   "id": 19189
  },
  {
@@ -6060,10 +5056,6 @@
   ],
   "distractors": [
    {
-    "form": "dormisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "dormí",
     "tense": "pretérito indefinido"
    },
@@ -6076,40 +5068,8 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Nosotros form of dormir in the pretérito indefinido: dormimos. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+  "explanation": "Nosotros form of dormir in the pretérito indefinido: dormimos. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, durmieron.",
   "id": 19190
- },
- {
-  "source": "home",
-  "text": "Anoche vosotros ___ ocho horas.",
-  "infinitive": "dormir",
-  "english": "Last night you all slept eight hours.",
-  "answers": [
-   {
-    "form": "dormisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "durmieron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "dormiste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "dormís",
-    "tense": "presente"
-   },
-   {
-    "form": "dormí",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Vosotros form of dormir in the pretérito indefinido: dormisteis. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
-  "id": 19191
  },
  {
   "source": "home",
@@ -6140,7 +5100,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of dormir in the pretérito indefinido: durmieron. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, dormisteis, durmieron.",
+  "explanation": "Ellos/ellas form of dormir in the pretérito indefinido: durmieron. Dormir: o>u only in él and ellos (durmió, durmieron); the other persons keep o. Full tense: dormí, dormiste, durmió, dormimos, durmieron.",
   "id": 19192
  },
  {
@@ -6172,7 +5132,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of pedir in the presente: pido. Pedir: e>i in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: pido, pides, pide, pedimos, pedís, piden.",
+  "explanation": "Yo form of pedir in the presente: pido. Pedir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pido, pides, pide, pedimos, piden.",
   "id": 19193
  },
  {
@@ -6196,15 +5156,15 @@
     "tense": "presente"
    },
    {
-    "form": "pedís",
-    "tense": "presente"
-   },
-   {
     "form": "pediste",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "pedimos",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of pedir in the presente: pides. Pedir: e>i in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: pido, pides, pide, pedimos, pedís, piden.",
+  "explanation": "Tú form of pedir in the presente: pides. Pedir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pido, pides, pide, pedimos, piden.",
   "id": 19194
  },
  {
@@ -6232,11 +5192,11 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "pedís",
-    "tense": "presente"
+    "form": "pedí",
+    "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of pedir in the presente: pide. Pedir: e>i in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: pido, pides, pide, pedimos, pedís, piden.",
+  "explanation": "Él/ella form of pedir in the presente: pide. Pedir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pido, pides, pide, pedimos, piden.",
   "id": 19195
  },
  {
@@ -6252,10 +5212,6 @@
   ],
   "distractors": [
    {
-    "form": "pedís",
-    "tense": "presente"
-   },
-   {
     "form": "pido",
     "tense": "presente"
    },
@@ -6268,40 +5224,8 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Nosotros form of pedir in the presente: pedimos. Pedir: e>i in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: pido, pides, pide, pedimos, pedís, piden.",
+  "explanation": "Nosotros form of pedir in the presente: pedimos. Pedir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pido, pides, pide, pedimos, piden.",
   "id": 19196
- },
- {
-  "source": "travel",
-  "text": "En el restaurante vosotros siempre ___ la sopa.",
-  "infinitive": "pedir",
-  "english": "At the restaurant you all always order the soup.",
-  "answers": [
-   {
-    "form": "pedís",
-    "tense": "presente"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "piden",
-    "tense": "presente"
-   },
-   {
-    "form": "pides",
-    "tense": "presente"
-   },
-   {
-    "form": "pedisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "pido",
-    "tense": "presente"
-   }
-  ],
-  "explanation": "Vosotros form of pedir in the presente: pedís. Pedir: e>i in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: pido, pides, pide, pedimos, pedís, piden.",
-  "id": 19197
  },
  {
   "source": "travel",
@@ -6332,7 +5256,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of pedir in the presente: piden. Pedir: e>i in yo, tú, él, ellos; nosotros and vosotros keep the stem. Full tense: pido, pides, pide, pedimos, pedís, piden.",
+  "explanation": "Ellos/ellas form of pedir in the presente: piden. Pedir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pido, pides, pide, pedimos, piden.",
   "id": 19198
  },
  {
@@ -6364,7 +5288,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of pedir in the pretérito indefinido: pedí. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pedisteis, pidieron.",
+  "explanation": "Yo form of pedir in the pretérito indefinido: pedí. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pidieron.",
   "id": 19199
  },
  {
@@ -6384,19 +5308,19 @@
     "tense": "pretérito indefinido"
    },
    {
-    "form": "pedisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "pides",
     "tense": "presente"
    },
    {
     "form": "pedimos",
     "tense": "pretérito indefinido"
+   },
+   {
+    "form": "piden",
+    "tense": "presente"
    }
   ],
-  "explanation": "Tú form of pedir in the pretérito indefinido: pediste. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pedisteis, pidieron.",
+  "explanation": "Tú form of pedir in the pretérito indefinido: pediste. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pidieron.",
   "id": 19200
  },
  {
@@ -6428,7 +5352,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of pedir in the pretérito indefinido: pidió. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pedisteis, pidieron.",
+  "explanation": "Él/ella form of pedir in the pretérito indefinido: pidió. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pidieron.",
   "id": 19201
  },
  {
@@ -6444,10 +5368,6 @@
   ],
   "distractors": [
    {
-    "form": "pedisteis",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "pedí",
     "tense": "pretérito indefinido"
    },
@@ -6460,40 +5380,8 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Nosotros form of pedir in the pretérito indefinido: pedimos. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pedisteis, pidieron.",
+  "explanation": "Nosotros form of pedir in the pretérito indefinido: pedimos. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pidieron.",
   "id": 19202
- },
- {
-  "source": "travel",
-  "text": "Anoche vosotros ___ la sopa del día.",
-  "infinitive": "pedir",
-  "english": "Last night you all ordered the soup of the day.",
-  "answers": [
-   {
-    "form": "pedisteis",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "distractors": [
-   {
-    "form": "pidieron",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "pediste",
-    "tense": "pretérito indefinido"
-   },
-   {
-    "form": "pedís",
-    "tense": "presente"
-   },
-   {
-    "form": "pedí",
-    "tense": "pretérito indefinido"
-   }
-  ],
-  "explanation": "Vosotros form of pedir in the pretérito indefinido: pedisteis. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pedisteis, pidieron.",
-  "id": 19203
  },
  {
   "source": "travel",
@@ -6524,7 +5412,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Ellos/ellas form of pedir in the pretérito indefinido: pidieron. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pedisteis, pidieron.",
+  "explanation": "Ellos/ellas form of pedir in the pretérito indefinido: pidieron. Pedir: e>i only in él and ellos (pidió, pidieron); the other persons keep e. Full tense: pedí, pediste, pidió, pedimos, pidieron.",
   "id": 19204
  }
 ]
