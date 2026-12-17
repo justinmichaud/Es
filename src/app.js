@@ -197,7 +197,7 @@ const closeSheet = () => { el.sheet.hidden = true; syncUI = null; clearInterval(
 // ---- sync section (only when Supabase is configured) -------------------------
 const ago = t => { const d = Math.max(0, Math.round((Date.now() - t) / 1000)); return d < 10 ? 'just now' : d < 60 ? d + ' s ago' : d < 3600 ? Math.round(d / 60) + ' min ago' : d < 86400 ? Math.round(d / 3600) + ' h ago' : Math.round(d / 86400) + ' d ago'; };
 function syncText(s) {
-  if (!s.signedIn) return ['Not signed in', s.state === 'signin' ? 'Signed out. Sign in again.' + (s.error ? ' (' + s.error + ')' : '') : 'Progress stays on this device.'];
+  if (!s.signedIn) return ['Not signed in', s.state === 'signin' ? 'Signed out. Sign in again.' + (s.error ? ' (' + s.error + ')' : '') : s.lost ? `Signed out by the server ${ago(s.lost.t)} (${s.lost.step}: HTTP ${s.lost.status}${s.lost.code ? ' ' + s.lost.code : ''}). Progress stays on this device.` : 'Progress stays on this device.'];
   const wait = s.pending ? `${s.pending} waiting` : '';
   const ok = s.lastSync ? 'Synced ' + ago(s.lastSync) : 'Waiting for the first sync';
   const detail = { syncing: 'Syncing…', offline: ['Offline', wait, s.error].filter(Boolean).join(' · ') + ' · retrying automatically', error: 'Sync problem: ' + s.error + ' · retrying automatically' }[s.state]

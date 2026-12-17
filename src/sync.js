@@ -47,8 +47,13 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
   const trace = [];                                                  // recent requests for "Copy debug info": no tokens, emails, ids or answers
   const note = e => { trace.push({ t: now(), ...e }); if (trace.length > 40) trace.shift(); };
 
+  // Why the SERVER ended the session (never a manual sign-out): kept across reloads so "Copy debug info" can say what happened.
+  const LOST_KEY = authKey + '.lost';
+  let lost = null; try { lost = JSON.parse(storage.getItem(LOST_KEY)); } catch { /* none */ }
+  const setLost = l => { lost = l; try { l ? storage.setItem(LOST_KEY, JSON.stringify(l)) : storage.removeItem(LOST_KEY); } catch { /* best effort */ } };
+  const lose = (st, r) => { const x = r ? reason(r) : {}; setLost({ t: now(), step: st, status: r ? r.status : 0, code: x.code || '', msg: x.msg || '' }); saveAuth(null); };
   const saveAuth = a => { auth = a; try { a ? storage.setItem(authKey, JSON.stringify(a)) : storage.removeItem(authKey); memOnly = false; } catch { memOnly = !!a; } };
-  const status = () => ({ enabled: true, signedIn: !!cur(), email: auth ? auth.email || '' : '', state, error, step, warning, lastSync, pending: Object.keys(store.data.sync.outbox).length });
+  const status = () => ({ enabled: true, signedIn: !!cur(), lost: !cur() && lost ? lost : null, email: auth ? auth.email || '' : '', state, error, step, warning, lastSync, pending: Object.keys(store.data.sync.outbox).length });
   const set = (s, e = '', st = '', w = '') => { state = s; error = e; step = st; warning = w; onStatus(status()); };
   const tokens = j => ({ access_token: j.access_token, refresh_token: j.refresh_token, expires_at: now() + (j.expires_in || 3600) * 1000,
     uid: (j.user && j.user.id) || (auth && auth.uid), email: (j.user && j.user.email) || (auth && auth.email) });
@@ -74,8 +79,11 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
   // One refresh at a time per page (Supabase rotates refresh tokens). Before refreshing, re-read the shared record: if the other app
   // already rotated it, adopt that instead of using a stale token. Only an explicit rejection of the refresh token signs out; network
   // errors throw (=> "offline", session kept) and 5xx/429 just fail this attempt.
+  // Refresh tokens rotate and a reused one revokes the whole session, so two windows (or both apps) must never refresh at the same
+  // time: Web Locks serialise them across every tab on this origin (the state is re-read inside the lock). No Web Locks: run directly.
+  const withLock = fn => { const L = globalThis.navigator && globalThis.navigator.locks; return L && L.request ? L.request('pasado-auth-refresh', fn) : fn(); };
   function refresh(oldAccess) {
-    return refreshing || (refreshing = (async () => {
+    return refreshing || (refreshing = withLock(async () => {
       try {
         const fresh = () => cur() && auth.access_token !== oldAccess && auth.expires_at - now() >= SKEW;
         if (!cur() || fresh()) return !!auth;
@@ -84,11 +92,11 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
         if (r.ok && r.json && r.json.access_token) { cur(); saveAuth({ ...(auth || {}), ...tokens(r.json) }); return true; }
         if ([400, 401, 403].includes(r.status)) {
           if (cur() && auth.refresh_token !== sent) return fresh() || auth.access_token !== oldAccess;   // the other app rotated it meanwhile: not a rejection
-          saveAuth(null);
+          lose('refresh', r);
         }
         return false;
       } finally { refreshing = null; }
-    })());
+    }));
   }
 
   async function rest(path, opts = {}) {
@@ -102,7 +110,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
       const r = await http(path, { ...opts, token: auth.access_token });
       if (r.status !== 401) { if (!r.ok) throw httpError(st, r); return r; }
     }
-    saveAuth(null); throw new SyncError('signin', 'token refused after refresh', st);   // a freshly refreshed token was still refused
+    lose(st, { status: 401, json: null }); throw new SyncError('signin', 'token refused after refresh', st);   // a freshly refreshed token was still refused
   }
 
   // Every row of the user's rows for this app, newest cursor last. KEYSET paging on (synced_at, item_id, ts): the rows change
@@ -273,7 +281,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
   function debugInfo() {
     const sy = store.data.sync, iso = t => t ? new Date(t).toISOString() : 'never', L = [];
     L.push('Pasado sync debug report', `app: ${APP} build ${BUILD}`, `time: ${iso(now())}`,
-      `signed in: ${cur() ? 'yes' : 'no'}`, `state: ${state}${step ? ' (step: ' + step + ')' : ''}`, `error: ${error || 'none'}`, `warning: ${warning || 'none'}`, `last sync: ${iso(lastSync)}`,
+      `signed in: ${cur() ? 'yes' : 'no'}`, `session ended by the server: ${lost ? `${iso(lost.t)} at ${lost.step} HTTP ${lost.status}${lost.code ? ' ' + lost.code : ''}${lost.msg ? ' ' + lost.msg : ''}` : 'no'}`, `state: ${state}${step ? ' (step: ' + step + ')' : ''}`, `error: ${error || 'none'}`, `warning: ${warning || 'none'}`, `last sync: ${iso(lastSync)}`,
       `local attempts: ${store.data.attempts.length}`, `outbox: ${Object.keys(sy.outbox).length} (deletions queued: ${Object.keys(sy.dels).length})`,
       `first sync pending: ${sy.fresh ? 'yes' : 'no'}`, `challenge set: ${store.data.challenge !== null ? 'yes' : 'no'} (unsent: ${sy.cDirty ? 'yes' : 'no'})`, `pull cursor: ${sy.since || 'none'}`, `retry in: ${retry ? retry / 1000 + 's' : 'none'}`, '', 'recent requests (oldest first):');
     for (const e of trace) L.push(`${iso(e.t)} ${e.step || '-'} ${e.op} ${e.n !== undefined ? 'n=' + e.n + ' ' : ''}-> ${e.status || 'no response'}${e.code ? ' ' + e.code : ''}${e.msg ? ' ' + e.msg : ''}`);
@@ -300,7 +308,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
     if (!r.ok) throw new Error(authError(r));
     return { r, email };
   }
-  function open(j, email) { saveAuth({ ...tokens(j), email }); set('idle'); sync(); }
+  function open(j, email) { setLost(null); saveAuth({ ...tokens(j), email }); set('idle'); sync(); }
   async function signIn(email, password) {
     const { r, email: e } = await credentials('/auth/v1/token?grant_type=password', email, password, 'sign-in');
     if (!r.json || !r.json.access_token || !r.json.refresh_token) throw new Error('Unexpected reply from the server.');
@@ -314,7 +322,7 @@ export function createSync({ store, storage, config, fetch: fx = globalThis.fetc
   }
   async function signOut() {
     const token = cur() && auth.access_token; clearTimer(timer); timer = null; saveAuth(null); set('idle');   // local data and the outbox stay
-    if (token) try { await http('/auth/v1/logout', { method: 'POST', token, st: 'sign-out' }); } catch { /* best effort */ }
+    if (token) try { await http('/auth/v1/logout?scope=local', { method: 'POST', token, st: 'sign-out' }); } catch { /* best effort */ }
   }
 
   return { enabled: true, status, sync, schedule, replaceRemote, signIn, signUp, signOut, debugInfo, wake, flush, start: () => { poll(); return sync(); } };

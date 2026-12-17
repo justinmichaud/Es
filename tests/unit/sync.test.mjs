@@ -214,6 +214,30 @@ test('invalid/revoked refresh token: signed out quietly, local progress and outb
   await login(d); assert.equal(server.rows('pasado.v1').length, 1); assert.equal(d.sync.status().pending, 0);
 });
 
+test('a session the server ended is remembered (non-sensitive) after a reload, shown in the status and the debug report, cleared by signing in', async () => {
+  const { server, device, login } = setup(); const d = device(); await login(d);
+  server.revokeRefreshTokens(); server.expireAccessTokens(); await d.sync.sync();
+  const again = d.reopen(), s = again.sync.status();
+  assert.equal(s.signedIn, false); assert.equal(s.lost.step, 'refresh'); assert.ok([400, 401, 403].includes(s.lost.status));
+  assert.match(again.sync.debugInfo(), /session ended by the server: \d{4}-.*at refresh HTTP/);
+  assert.doesNotMatch(d.storage.m['pasado.auth.lost'], /eyJ|@|[A-Za-z0-9_-]{32,}/);
+  await login(again); assert.equal(again.sync.status().lost, null); assert.match(again.sync.debugInfo(), /session ended by the server: no/);
+});
+
+test('sign-out ends this device only (logout scope=local) so other devices stay signed in', async () => {
+  const { server, device, login } = setup(); const d = device(); await login(d); await d.sync.signOut();
+  const c = server.calls.find(c => c.path === '/auth/v1/logout'); assert.ok(c); assert.equal(c.search, '?scope=local');
+});
+
+test('refreshes go through navigator.locks when the browser has it (one refresh across tabs and apps)', async () => {
+  const { server, device, login } = setup(); const used = [];
+  const had = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
+  Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { locks: { request: (name, fn) => { used.push(name); return fn(); } } } });
+  try { const d = device(); await login(d); server.expireAccessTokens(); d.store.addAttempt(1, T0, RIGHT, 1); await d.sync.sync(); }
+  finally { if (had) Object.defineProperty(globalThis, 'navigator', had); else delete globalThis.navigator; }
+  assert.deepEqual(used, ['pasado-auth-refresh']);
+});
+
 test('a token that stays invalid after a refresh also ends in sign-in state', async () => {
   const { server, device, login } = setup(); const d = device(); await login(d);
   const real = server.fetch; d.store.addAttempt(1, T0, RIGHT, 1);
