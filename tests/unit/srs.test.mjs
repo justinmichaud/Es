@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { review, pickNext, nextDue, dueItems, isDue, isNeverMissed, isMastered, formatWait, INTERVALS, MIN, DAY, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../../src/srs.js';
+import { review, pickNext, nextDue, dueItems, isDue, isNeverMissed, isMastered, formatWait, INTERVALS, MIN, DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../../src/srs.js';
 
 const NOW = 1_000_000_000_000;
 
 test('interval ladder is increasing, starts with a same-session step and ends at 120 days', () => {
   assert.equal(INTERVALS[0], 10 * MIN); assert.equal(INTERVALS[1], DAY); assert.equal(INTERVALS.at(-1), 120 * DAY);
   for (let i = 1; i < INTERVALS.length; i++) assert.ok(INTERVALS[i] > INTERVALS[i - 1]);
-  assert.ok(NEW_PER_DAY > 0 && MAX_DUE_FOR_NEW < DAILY_BUDGET);
+  assert.ok(MAX_DUE_FOR_NEW < DAILY_BUDGET);
 });
 test('review: first correct answer -> box 1, due in 1 day', () => {
   const r = review(undefined, true, NOW);
@@ -55,6 +55,10 @@ test('pickNext: skips recent ids, but falls back to a due recent one rather than
   assert.equal(pickNext(items, recs, [1], NOW, () => 0.5)?.id, 1);
   assert.equal(pickNext(items, { ...recs, 1: missed(NOW - 1), 2: missed(NOW - 2) }, [2], NOW, () => 0.5).id, 1);
 });
+test('pickNext: an unseen item in the recent window is still shown when nothing else is left', () => {
+  const recs = { 1: review(undefined, true, NOW), 2: review(undefined, true, NOW), 3: review(undefined, true, NOW) };
+  assert.equal(pickNext(items, recs, [4], NOW).id, 4);
+});
 test('pickNext: null when everything is seen and not due', () => {
   const recs = Object.fromEntries(items.map(i => [i.id, { seen: 1, due: NOW + DAY }]));
   assert.equal(pickNext(items, recs, [], NOW), null);
@@ -72,7 +76,7 @@ test('never-missed items are held back while the challenge has new items, howeve
   const later = NOW + 100 * DAY, recs = { 1: review(undefined, true, NOW), 2: review(undefined, true, NOW), 3: review(undefined, true, NOW) };
   assert.deepEqual(dueItems(items, recs, later), []);
   for (const r of [0, 0.5, 0.99]) assert.equal(pickNext(items, recs, [], later, () => r).id, 4);
-  assert.equal(pickNext(items, recs, [], later, () => 0, false), null, 'also when the daily limit of new items is reached');
+  assert.equal(pickNext(items, recs, [], later, () => 0, false), null, 'also when new items are paused');
   recs[2] = review(recs[2], false, NOW + DAY);
   assert.deepEqual(dueItems(items, recs, later).map(i => i.id), [2], 'a missed item still comes back');
 });

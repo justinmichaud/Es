@@ -16,16 +16,12 @@ A card missed or "marked for review" even once is never held back: it returns af
 
 ## Sized for 30 minutes a day
 
-At roughly 25 s per card, 30 minutes is about **72 cards**. Unlimited new items would bury a learner in reviews, so intake is throttled:
+At roughly 25 s per card, 30 minutes is about **72 cards**. There is no daily limit on new items. New ones only pause while 40 or more cards of the same challenge are due (`MAX_DUE_FOR_NEW`), so there is always a card to show until every card in the challenge has been seen.
 
-* `NEW_PER_DAY = 15` new items per day;
-* no new items while 40 or more cards are already due;
-* when the cap is hit the app says so, and "Learn new items anyway" overrides it.
-
-`tools/simulate-srs.mjs` simulates the real scheduler (assumptions: recall = exp(−Δt/S), initial S 6 days, ×2.4 on a correct answer, ×0.4 on a miss, 25 s/card). Results with never-missed cards held back, treating all 1,400 items as one challenge: at 15 new/day the 72-card session fills within about two weeks, recall is ~81–89% and the deck is introduced in roughly 125 days; then about 650 held cards are due at once and modelled recall falls to 30–40%. Real challenges are smaller and run out separately, so each one's reviews start sooner. This trade-off was chosen on purpose: new material first. (Before, with reviews mixed in, 15/day filled the 72-card session at ~84–86% recall and introduced the deck in about 170 days.)
+`tools/simulate-srs.mjs` simulates the real scheduler (assumptions: recall = exp(−Δt/S), initial S 6 days, ×2.4 on a correct answer, ×0.4 on a miss, 25 s/card). Results with never-missed cards held back and no daily limit, treating all 1,400 items as one challenge: the 72-card session is full from the first day, recall is ~82–85% and the deck is introduced in roughly 125 days; then about 700 held cards are due at once and modelled recall falls to 25–35%. Real challenges are smaller and run out separately, so each one's reviews start sooner. This trade-off was chosen on purpose: new material first. (Before, with reviews mixed in, 15/day filled the 72-card session at ~84–86% recall and introduced the deck in about 170 days.)
 
 ## Caveats
 
-* The intervals and the simulation's memory model come from research summaries (the research agent read only one source page in full), not from measuring this learner. The research suggested 7 new/day; 15 is my choice from the simulation, to use the full 30 minutes.
+* The intervals and the simulation's memory model come from research summaries (the research agent read only one source page in full), not from measuring this learner. The research suggested 7 new/day; the app sets no daily limit and relies on the backlog rule.
 * Each attempt logs seconds taken and result, so real seconds-per-card and miss rate can be measured later; because schedules are derived from the log, retuning the constants re-schedules everything.
 * Not built: leech handling (extra drilling for items missed 4+ times) and hysteresis on the new-item cap.

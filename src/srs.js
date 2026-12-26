@@ -5,10 +5,9 @@ export const MIN = 60e3, DAY = 864e5;
 export const INTERVALS = [10 * MIN, DAY, 3 * DAY, 7 * DAY, 16 * DAY, 35 * DAY, 77 * DAY, 120 * DAY];
 export const MASTERED_BOX = 4;
 export const RECENT = 4; // an item is not repeated within this many cards
-// Workload for a 30 min/day habit at ~25 s/card = ~72 cards. New items are throttled so the reviews they create fit:
-// at most NEW_PER_DAY a day, and none while MAX_DUE_FOR_NEW items are already due (see docs/scheduler.md, tools/simulate-srs.mjs).
+// Workload for a 30 min/day habit at ~25 s/card = ~72 cards. There is no daily limit on new items;
+// new ones only pause while MAX_DUE_FOR_NEW items of the challenge are due (see docs/scheduler.md, tools/simulate-srs.mjs).
 export const DAILY_BUDGET = 72;       // cards per day that fit in the time budget (shown as the daily goal)
-export const NEW_PER_DAY = 15;
 export const MAX_DUE_FOR_NEW = 40;
 
 export const isSeen = rec => !!(rec && rec.seen);
@@ -45,7 +44,7 @@ export function pickNext(items, records, recentIds, now, rand = Math.random, all
   const fresh = allowNew ? ok.filter(i => !isSeen(records[i.id])) : [];
   if (due.length && (!fresh.length || rand() < 0.75)) return due[0];
   if (fresh.length) return fresh[Math.floor(rand() * fresh.length)];
-  return allDue[0] || null; // only recent ones are left
+  return allDue[0] || (allowNew && items.find(i => !isSeen(records[i.id]))) || null; // only recent ones are left
 }
 
 export function nextDue(items, records) {

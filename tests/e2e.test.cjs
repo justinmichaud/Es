@@ -163,7 +163,7 @@ test('progress sheet shows today and per-challenge stats; reset erases everythin
   await answer(page, false);
   await openSheet(page);
   const body = await page.textContent('#sheet-body');
-  assert.match(body, /1 answers/); assert.match(body, /1\/15 new items/); assert.match(body, /Past tenses/); assert.match(body, /0% of 1 answers/);
+  assert.match(body, /1 answers/); assert.match(body, /1 new items/); assert.match(body, /Past tenses/); assert.match(body, /0% of 1 answers/);
   await page.click('#sheet-close'); assert.equal(await page.isVisible('#sheet'), false);
   await openSheet(page);
   page.once('dialog', d => d.accept());
@@ -312,15 +312,22 @@ test('data written by a newer app version is left untouched and the user is warn
   await openSheet(page); assert.match(await page.textContent('#sheet-body'), /newer version/);
 });
 
-test('daily new-item limit: a done-for-today screen, with an explicit override', async t => {
-  const past = byTitle['Past tenses'].items, now = NOW();
-  const attempts = past.slice(0, 15).map((i, n) => [i.id, now - 60000 + n, 1, 20]);
+test('no daily limit: new cards keep coming after many new ones today', async t => {
+  const past = byTitle['Past tenses'].items, now = NOW(), seen = past.slice(0, 80).map(i => i.id);
+  const attempts = seen.map((id, n) => [id, now - 60000 + n, 1, 20]);
   const page = await open(t, { seed: { version: 2, challenge: 'past', base: {}, attempts } });
-  assert.match(await page.textContent('#sentence'), /Daily limit of new items reached\. Cards you never missed come back once/);
-  assert.equal(await page.textContent('#action'), 'Learn new items anyway');
-  await page.click('#action');
-  await page.waitForSelector('#sentence .gap');
-  assert.equal(await page.textContent('#action'), 'I know the answer');
+  for (let n = 0; n < 3; n++) {
+    assert.equal(await page.textContent('#action'), 'I know the answer');
+    const s = await answer(page, true); assert.ok(!seen.includes(s.it.id), 'a new card'); seen.push(s.it.id);
+    await page.click('#action');
+  }
+  await openSheet(page); assert.match(await page.textContent('#sheet-body'), /83 new items/);
+});
+
+test('a backlog in another challenge does not stop new cards in this one', async t => {
+  const attempts = byTitle['Dune: words (easy)'].items.slice(0, 45).map((i, n) => [i.id, NOW() - 60000 + n, 0, 20]);
+  const page = await open(t, { seed: { version: 3, challenge: 'past', base: {}, attempts } });
+  await shown(page); assert.equal(await page.textContent('#action'), 'I know the answer');
 });
 
 test('a card missed before and then answered right is scheduled by the review intervals, among new cards', async t => {
