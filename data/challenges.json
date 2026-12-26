@@ -84,6 +84,90 @@
   ]
  },
  {
+  "id": "irregular-past-common",
+  "title": "Irregular past: common",
+  "type": "cloze",
+  "file": "irregular-past-common.json",
+  "description": "89 common irregular verbs, pretérito indefinido and irregular participles",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "irregular-past-rare",
+  "title": "Irregular past: rarer",
+  "type": "cloze",
+  "file": "irregular-past-rare.json",
+  "description": "109 less common irregular verbs, pretérito indefinido and irregular participles",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "irregular-present-common",
+  "title": "Irregular present: common",
+  "type": "cloze",
+  "file": "irregular-present-common.json",
+  "description": "163 common irregular verbs, presente",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
+  "id": "irregular-present-rare",
+  "title": "Irregular present: rarer",
+  "type": "cloze",
+  "file": "irregular-present-rare.json",
+  "description": "263 less common irregular verbs, presente",
+  "labels": [
+   "presente",
+   "pretérito perfecto",
+   "pretérito indefinido",
+   "pretérito imperfecto",
+   "pretérito pluscuamperfecto",
+   "futuro simple",
+   "condicional simple",
+   "ir a + infinitivo",
+   "estar + gerundio",
+   "imperativo afirmativo",
+   "imperativo negativo",
+   "presente de subjuntivo"
+  ]
+ },
+ {
   "id": "imperative",
   "title": "Imperative",
   "type": "cloze",

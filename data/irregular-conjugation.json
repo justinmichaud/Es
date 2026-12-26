@@ -1,9 +1,9 @@
 [
  {
   "source": "everyday",
-  "text": "Normalmente yo ___ de buen humor.",
+  "text": "Yo ___ de Colombia.",
   "infinitive": "ser",
-  "english": "Usually I am in a good mood.",
+  "english": "I am from Colombia.",
   "answers": [
    {
     "form": "soy",
@@ -33,9 +33,9 @@
  },
  {
   "source": "everyday",
-  "text": "Normalmente tú ___ de buen humor.",
+  "text": "Tú ___ de Colombia.",
   "infinitive": "ser",
-  "english": "Usually you are in a good mood.",
+  "english": "You are from Colombia.",
   "answers": [
    {
     "form": "eres",
@@ -65,9 +65,9 @@
  },
  {
   "source": "everyday",
-  "text": "Normalmente él ___ de buen humor.",
+  "text": "Él ___ de Colombia.",
   "infinitive": "ser",
-  "english": "Usually he is in a good mood.",
+  "english": "He is from Colombia.",
   "answers": [
    {
     "form": "es",
@@ -97,9 +97,9 @@
  },
  {
   "source": "everyday",
-  "text": "Normalmente nosotros ___ de buen humor.",
+  "text": "Nosotros ___ de Colombia.",
   "infinitive": "ser",
-  "english": "Usually we are in a good mood.",
+  "english": "We are from Colombia.",
   "answers": [
    {
     "form": "somos",
@@ -129,9 +129,9 @@
  },
  {
   "source": "everyday",
-  "text": "Normalmente ellos ___ de buen humor.",
+  "text": "Ellos ___ de Colombia.",
   "infinitive": "ser",
-  "english": "Usually they are in a good mood.",
+  "english": "They are from Colombia.",
   "answers": [
    {
     "form": "son",
@@ -321,9 +321,9 @@
  },
  {
   "source": "travel",
-  "text": "Hoy yo ___ al mercado.",
+  "text": "Todos los sábados yo ___ al mercado.",
   "infinitive": "ir",
-  "english": "Today I go to the market.",
+  "english": "Every Saturday I go to the market.",
   "answers": [
    {
     "form": "voy",
@@ -353,9 +353,9 @@
  },
  {
   "source": "travel",
-  "text": "Hoy tú ___ al mercado.",
+  "text": "Todos los sábados tú ___ al mercado.",
   "infinitive": "ir",
-  "english": "Today you go to the market.",
+  "english": "Every Saturday you go to the market.",
   "answers": [
    {
     "form": "vas",
@@ -385,9 +385,9 @@
  },
  {
   "source": "travel",
-  "text": "Hoy él ___ al mercado.",
+  "text": "Todos los sábados él ___ al mercado.",
   "infinitive": "ir",
-  "english": "Today he goes to the market.",
+  "english": "Every Saturday he goes to the market.",
   "answers": [
    {
     "form": "va",
@@ -417,9 +417,9 @@
  },
  {
   "source": "travel",
-  "text": "Hoy nosotros ___ al mercado.",
+  "text": "Todos los sábados nosotros ___ al mercado.",
   "infinitive": "ir",
-  "english": "Today we go to the market.",
+  "english": "Every Saturday we go to the market.",
   "answers": [
    {
     "form": "vamos",
@@ -449,9 +449,9 @@
  },
  {
   "source": "travel",
-  "text": "Hoy ellos ___ al mercado.",
+  "text": "Todos los sábados ellos ___ al mercado.",
   "infinitive": "ir",
-  "english": "Today they go to the market.",
+  "english": "Every Saturday they go to the market.",
   "answers": [
    {
     "form": "van",
@@ -961,9 +961,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy yo ___ mucho trabajo.",
+  "text": "Ahora mismo yo ___ mucho trabajo.",
   "infinitive": "tener",
-  "english": "Today I have a lot of work.",
+  "english": "Right now I have a lot of work.",
   "answers": [
    {
     "form": "tengo",
@@ -993,9 +993,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy tú ___ mucho trabajo.",
+  "text": "Ahora mismo tú ___ mucho trabajo.",
   "infinitive": "tener",
-  "english": "Today you have a lot of work.",
+  "english": "Right now you have a lot of work.",
   "answers": [
    {
     "form": "tienes",
@@ -1025,9 +1025,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy él ___ mucho trabajo.",
+  "text": "Ahora mismo él ___ mucho trabajo.",
   "infinitive": "tener",
-  "english": "Today he has a lot of work.",
+  "english": "Right now he has a lot of work.",
   "answers": [
    {
     "form": "tiene",
@@ -1057,9 +1057,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy nosotros ___ mucho trabajo.",
+  "text": "Ahora mismo nosotros ___ mucho trabajo.",
   "infinitive": "tener",
-  "english": "Today we have a lot of work.",
+  "english": "Right now we have a lot of work.",
   "answers": [
    {
     "form": "tenemos",
@@ -1089,9 +1089,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy ellos ___ mucho trabajo.",
+  "text": "Ahora mismo ellos ___ mucho trabajo.",
   "infinitive": "tener",
-  "english": "Today they have a lot of work.",
+  "english": "Right now they have a lot of work.",
   "answers": [
    {
     "form": "tienen",
@@ -1281,9 +1281,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre yo ___ la compra los sábados.",
+  "text": "Normalmente yo ___ la compra los sábados.",
   "infinitive": "hacer",
-  "english": "I always do the shopping on Saturdays.",
+  "english": "Normally I do the shopping on Saturdays.",
   "answers": [
    {
     "form": "hago",
@@ -1313,9 +1313,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre tú ___ la compra los sábados.",
+  "text": "Normalmente tú ___ la compra los sábados.",
   "infinitive": "hacer",
-  "english": "You always do the shopping on Saturdays.",
+  "english": "Normally you do the shopping on Saturdays.",
   "answers": [
    {
     "form": "haces",
@@ -1345,9 +1345,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre él ___ la compra los sábados.",
+  "text": "Normalmente él ___ la compra los sábados.",
   "infinitive": "hacer",
-  "english": "He always does the shopping on Saturdays.",
+  "english": "Normally he does the shopping on Saturdays.",
   "answers": [
    {
     "form": "hace",
@@ -1377,9 +1377,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre nosotros ___ la compra los sábados.",
+  "text": "Normalmente nosotros ___ la compra los sábados.",
   "infinitive": "hacer",
-  "english": "We always do the shopping on Saturdays.",
+  "english": "Normally we do the shopping on Saturdays.",
   "answers": [
    {
     "form": "hacemos",
@@ -1409,9 +1409,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre ellos ___ la compra los sábados.",
+  "text": "Normalmente ellos ___ la compra los sábados.",
   "infinitive": "hacer",
-  "english": "They always do the shopping on Saturdays.",
+  "english": "Normally they do the shopping on Saturdays.",
   "answers": [
    {
     "form": "hacen",
@@ -1601,9 +1601,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Siempre yo ___ la verdad.",
+  "text": "Normalmente yo ___ la verdad.",
   "infinitive": "decir",
-  "english": "I always tell the truth.",
+  "english": "Normally I tell the truth.",
   "answers": [
    {
     "form": "digo",
@@ -1633,9 +1633,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Siempre tú ___ la verdad.",
+  "text": "Normalmente tú ___ la verdad.",
   "infinitive": "decir",
-  "english": "You always tell the truth.",
+  "english": "Normally you tell the truth.",
   "answers": [
    {
     "form": "dices",
@@ -1665,9 +1665,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Siempre él ___ la verdad.",
+  "text": "Normalmente él ___ la verdad.",
   "infinitive": "decir",
-  "english": "He always tells the truth.",
+  "english": "Normally he tells the truth.",
   "answers": [
    {
     "form": "dice",
@@ -1697,9 +1697,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Siempre nosotros ___ la verdad.",
+  "text": "Normalmente nosotros ___ la verdad.",
   "infinitive": "decir",
-  "english": "We always tell the truth.",
+  "english": "Normally we tell the truth.",
   "answers": [
    {
     "form": "decimos",
@@ -1729,9 +1729,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Siempre ellos ___ la verdad.",
+  "text": "Normalmente ellos ___ la verdad.",
   "infinitive": "decir",
-  "english": "They always tell the truth.",
+  "english": "Normally they tell the truth.",
   "answers": [
    {
     "form": "dicen",
@@ -1921,9 +1921,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy yo ___ llegar temprano.",
+  "text": "Mañana yo ___ llegar temprano.",
   "infinitive": "poder",
-  "english": "Today I can arrive early.",
+  "english": "Tomorrow I can arrive early.",
   "answers": [
    {
     "form": "puedo",
@@ -1953,9 +1953,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy tú ___ llegar temprano.",
+  "text": "Mañana tú ___ llegar temprano.",
   "infinitive": "poder",
-  "english": "Today you can arrive early.",
+  "english": "Tomorrow you can arrive early.",
   "answers": [
    {
     "form": "puedes",
@@ -1985,9 +1985,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy él ___ llegar temprano.",
+  "text": "Mañana él ___ llegar temprano.",
   "infinitive": "poder",
-  "english": "Today he can arrive early.",
+  "english": "Tomorrow he can arrive early.",
   "answers": [
    {
     "form": "puede",
@@ -2017,9 +2017,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy nosotros ___ llegar temprano.",
+  "text": "Mañana nosotros ___ llegar temprano.",
   "infinitive": "poder",
-  "english": "Today we can arrive early.",
+  "english": "Tomorrow we can arrive early.",
   "answers": [
    {
     "form": "podemos",
@@ -2049,9 +2049,9 @@
  },
  {
   "source": "work",
-  "text": "Hoy ellos ___ llegar temprano.",
+  "text": "Mañana ellos ___ llegar temprano.",
   "infinitive": "poder",
-  "english": "Today they can arrive early.",
+  "english": "Tomorrow they can arrive early.",
   "answers": [
    {
     "form": "pueden",
@@ -2241,9 +2241,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Hoy yo ___ un café con leche.",
+  "text": "Ahora mismo yo ___ un café con leche.",
   "infinitive": "querer",
-  "english": "Today I want a coffee with milk.",
+  "english": "Right now I want a coffee with milk.",
   "answers": [
    {
     "form": "quiero",
@@ -2273,9 +2273,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Hoy tú ___ un café con leche.",
+  "text": "Ahora mismo tú ___ un café con leche.",
   "infinitive": "querer",
-  "english": "Today you want a coffee with milk.",
+  "english": "Right now you want a coffee with milk.",
   "answers": [
    {
     "form": "quieres",
@@ -2305,9 +2305,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Hoy él ___ un café con leche.",
+  "text": "Ahora mismo él ___ un café con leche.",
   "infinitive": "querer",
-  "english": "Today he wants a coffee with milk.",
+  "english": "Right now he wants a coffee with milk.",
   "answers": [
    {
     "form": "quiere",
@@ -2337,9 +2337,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Hoy nosotros ___ un café con leche.",
+  "text": "Ahora mismo nosotros ___ un café con leche.",
   "infinitive": "querer",
-  "english": "Today we want a coffee with milk.",
+  "english": "Right now we want a coffee with milk.",
   "answers": [
    {
     "form": "queremos",
@@ -2369,9 +2369,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Hoy ellos ___ un café con leche.",
+  "text": "Ahora mismo ellos ___ un café con leche.",
   "infinitive": "querer",
-  "english": "Today they want a coffee with milk.",
+  "english": "Right now they want a coffee with milk.",
   "answers": [
    {
     "form": "quieren",
@@ -2881,9 +2881,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre yo ___ la mesa antes de comer.",
+  "text": "Normalmente yo ___ la mesa antes de comer.",
   "infinitive": "poner",
-  "english": "I always set the table before eating.",
+  "english": "Normally I set the table before eating.",
   "answers": [
    {
     "form": "pongo",
@@ -2913,9 +2913,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre tú ___ la mesa antes de comer.",
+  "text": "Normalmente tú ___ la mesa antes de comer.",
   "infinitive": "poner",
-  "english": "You always set the table before eating.",
+  "english": "Normally you set the table before eating.",
   "answers": [
    {
     "form": "pones",
@@ -2945,9 +2945,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre él ___ la mesa antes de comer.",
+  "text": "Normalmente él ___ la mesa antes de comer.",
   "infinitive": "poner",
-  "english": "He always sets the table before eating.",
+  "english": "Normally he sets the table before eating.",
   "answers": [
    {
     "form": "pone",
@@ -2977,9 +2977,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre nosotros ___ la mesa antes de comer.",
+  "text": "Normalmente nosotros ___ la mesa antes de comer.",
   "infinitive": "poner",
-  "english": "We always set the table before eating.",
+  "english": "Normally we set the table before eating.",
   "answers": [
    {
     "form": "ponemos",
@@ -3009,9 +3009,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre ellos ___ la mesa antes de comer.",
+  "text": "Normalmente ellos ___ la mesa antes de comer.",
   "infinitive": "poner",
-  "english": "They always set the table before eating.",
+  "english": "Normally they set the table before eating.",
   "answers": [
    {
     "form": "ponen",
@@ -3201,9 +3201,9 @@
  },
  {
   "source": "school",
-  "text": "Hoy yo ___ la respuesta.",
+  "text": "Ahora yo ___ la respuesta.",
   "infinitive": "saber",
-  "english": "Today I know the answer.",
+  "english": "Now I know the answer.",
   "answers": [
    {
     "form": "sé",
@@ -3233,9 +3233,9 @@
  },
  {
   "source": "school",
-  "text": "Hoy tú ___ la respuesta.",
+  "text": "Ahora tú ___ la respuesta.",
   "infinitive": "saber",
-  "english": "Today you know the answer.",
+  "english": "Now you know the answer.",
   "answers": [
    {
     "form": "sabes",
@@ -3265,9 +3265,9 @@
  },
  {
   "source": "school",
-  "text": "Hoy él ___ la respuesta.",
+  "text": "Ahora él ___ la respuesta.",
   "infinitive": "saber",
-  "english": "Today he knows the answer.",
+  "english": "Now he knows the answer.",
   "answers": [
    {
     "form": "sabe",
@@ -3297,9 +3297,9 @@
  },
  {
   "source": "school",
-  "text": "Hoy nosotros ___ la respuesta.",
+  "text": "Ahora nosotros ___ la respuesta.",
   "infinitive": "saber",
-  "english": "Today we know the answer.",
+  "english": "Now we know the answer.",
   "answers": [
    {
     "form": "sabemos",
@@ -3329,9 +3329,9 @@
  },
  {
   "source": "school",
-  "text": "Hoy ellos ___ la respuesta.",
+  "text": "Ahora ellos ___ la respuesta.",
   "infinitive": "saber",
-  "english": "Today they know the answer.",
+  "english": "Now they know the answer.",
   "answers": [
    {
     "form": "saben",
@@ -3521,9 +3521,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre yo ___ un regalo a la abuela.",
+  "text": "Normalmente yo le ___ un regalo a la abuela.",
   "infinitive": "dar",
-  "english": "I always give a gift to Grandma.",
+  "english": "Normally I give a gift to Grandma.",
   "answers": [
    {
     "form": "doy",
@@ -3553,9 +3553,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre tú ___ un regalo a la abuela.",
+  "text": "Normalmente tú le ___ un regalo a la abuela.",
   "infinitive": "dar",
-  "english": "You always give a gift to Grandma.",
+  "english": "Normally you give a gift to Grandma.",
   "answers": [
    {
     "form": "das",
@@ -3585,9 +3585,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre él ___ un regalo a la abuela.",
+  "text": "Normalmente él le ___ un regalo a la abuela.",
   "infinitive": "dar",
-  "english": "He always gives a gift to Grandma.",
+  "english": "Normally he gives a gift to Grandma.",
   "answers": [
    {
     "form": "da",
@@ -3617,9 +3617,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre nosotros ___ un regalo a la abuela.",
+  "text": "Normalmente nosotros le ___ un regalo a la abuela.",
   "infinitive": "dar",
-  "english": "We always give a gift to Grandma.",
+  "english": "Normally we give a gift to Grandma.",
   "answers": [
    {
     "form": "damos",
@@ -3649,9 +3649,9 @@
  },
  {
   "source": "home",
-  "text": "Siempre ellos ___ un regalo a la abuela.",
+  "text": "Normalmente ellos le ___ un regalo a la abuela.",
   "infinitive": "dar",
-  "english": "They always give a gift to Grandma.",
+  "english": "Normally they give a gift to Grandma.",
   "answers": [
    {
     "form": "dan",
@@ -3681,7 +3681,7 @@
  },
  {
   "source": "home",
-  "text": "Ayer yo ___ un regalo a la abuela.",
+  "text": "Ayer yo le ___ un regalo a la abuela.",
   "infinitive": "dar",
   "english": "Yesterday I gave a gift to Grandma.",
   "answers": [
@@ -3713,7 +3713,7 @@
  },
  {
   "source": "home",
-  "text": "Ayer tú ___ un regalo a la abuela.",
+  "text": "Ayer tú le ___ un regalo a la abuela.",
   "infinitive": "dar",
   "english": "Yesterday you gave a gift to Grandma.",
   "answers": [
@@ -3745,7 +3745,7 @@
  },
  {
   "source": "home",
-  "text": "Ayer ella ___ un regalo a la abuela.",
+  "text": "Ayer ella le ___ un regalo a la abuela.",
   "infinitive": "dar",
   "english": "Yesterday she gave a gift to Grandma.",
   "answers": [
@@ -3777,7 +3777,7 @@
  },
  {
   "source": "home",
-  "text": "Ayer nosotros ___ un regalo a la abuela.",
+  "text": "Ayer nosotros le ___ un regalo a la abuela.",
   "infinitive": "dar",
   "english": "Yesterday we gave a gift to Grandma.",
   "answers": [
@@ -3809,7 +3809,7 @@
  },
  {
   "source": "home",
-  "text": "Ayer ellas ___ un regalo a la abuela.",
+  "text": "Ayer ellas le ___ un regalo a la abuela.",
   "infinitive": "dar",
   "english": "Yesterday they gave a gift to Grandma.",
   "answers": [
@@ -4161,9 +4161,9 @@
  },
  {
   "source": "home",
-  "text": "Hoy yo ___ el pan para el desayuno.",
+  "text": "Normalmente yo ___ el pan para el desayuno.",
   "infinitive": "traer",
-  "english": "Today I bring the bread for breakfast.",
+  "english": "Usually I bring the bread for breakfast.",
   "answers": [
    {
     "form": "traigo",
@@ -4193,9 +4193,9 @@
  },
  {
   "source": "home",
-  "text": "Hoy tú ___ el pan para el desayuno.",
+  "text": "Normalmente tú ___ el pan para el desayuno.",
   "infinitive": "traer",
-  "english": "Today you bring the bread for breakfast.",
+  "english": "Usually you bring the bread for breakfast.",
   "answers": [
    {
     "form": "traes",
@@ -4225,9 +4225,9 @@
  },
  {
   "source": "home",
-  "text": "Hoy él ___ el pan para el desayuno.",
+  "text": "Normalmente él ___ el pan para el desayuno.",
   "infinitive": "traer",
-  "english": "Today he brings the bread for breakfast.",
+  "english": "Usually he brings the bread for breakfast.",
   "answers": [
    {
     "form": "trae",
@@ -4257,9 +4257,9 @@
  },
  {
   "source": "home",
-  "text": "Hoy nosotros ___ el pan para el desayuno.",
+  "text": "Normalmente nosotros ___ el pan para el desayuno.",
   "infinitive": "traer",
-  "english": "Today we bring the bread for breakfast.",
+  "english": "Usually we bring the bread for breakfast.",
   "answers": [
    {
     "form": "traemos",
@@ -4289,9 +4289,9 @@
  },
  {
   "source": "home",
-  "text": "Hoy ellos ___ el pan para el desayuno.",
+  "text": "Normalmente ellos ___ el pan para el desayuno.",
   "infinitive": "traer",
-  "english": "Today they bring the bread for breakfast.",
+  "english": "Usually they bring the bread for breakfast.",
   "answers": [
    {
     "form": "traen",
@@ -4481,9 +4481,9 @@
  },
  {
   "source": "news",
-  "text": "Desde aquí yo ___ la música de la fiesta.",
+  "text": "Ahora mismo yo ___ la música de la fiesta.",
   "infinitive": "oír",
-  "english": "From here I hear the music from the party.",
+  "english": "Right now I can hear the music from the party.",
   "answers": [
    {
     "form": "oigo",
@@ -4513,9 +4513,9 @@
  },
  {
   "source": "news",
-  "text": "Desde aquí tú ___ la música de la fiesta.",
+  "text": "Ahora mismo tú ___ la música de la fiesta.",
   "infinitive": "oír",
-  "english": "From here you hear the music from the party.",
+  "english": "Right now you can hear the music from the party.",
   "answers": [
    {
     "form": "oyes",
@@ -4545,9 +4545,9 @@
  },
  {
   "source": "news",
-  "text": "Desde aquí él ___ la música de la fiesta.",
+  "text": "Ahora mismo él ___ la música de la fiesta.",
   "infinitive": "oír",
-  "english": "From here he hears the music from the party.",
+  "english": "Right now he can hear the music from the party.",
   "answers": [
    {
     "form": "oye",
@@ -4577,9 +4577,9 @@
  },
  {
   "source": "news",
-  "text": "Desde aquí nosotros ___ la música de la fiesta.",
+  "text": "Ahora mismo nosotros ___ la música de la fiesta.",
   "infinitive": "oír",
-  "english": "From here we hear the music from the party.",
+  "english": "Right now we can hear the music from the party.",
   "answers": [
    {
     "form": "oímos",
@@ -4605,9 +4605,9 @@
  },
  {
   "source": "news",
-  "text": "Desde aquí ellos ___ la música de la fiesta.",
+  "text": "Ahora mismo ellos ___ la música de la fiesta.",
   "infinitive": "oír",
-  "english": "From here they hear the music from the party.",
+  "english": "Right now they can hear the music from the party.",
   "answers": [
    {
     "form": "oyen",
@@ -5105,9 +5105,9 @@
  },
  {
   "source": "travel",
-  "text": "En el restaurante yo siempre ___ la sopa.",
+  "text": "Normalmente yo ___ la sopa en este restaurante.",
   "infinitive": "pedir",
-  "english": "At the restaurant I always order the soup.",
+  "english": "Normally I order the soup in this restaurant.",
   "answers": [
    {
     "form": "pido",
@@ -5137,9 +5137,9 @@
  },
  {
   "source": "travel",
-  "text": "En el restaurante tú siempre ___ la sopa.",
+  "text": "Normalmente tú ___ la sopa en este restaurante.",
   "infinitive": "pedir",
-  "english": "At the restaurant you always order the soup.",
+  "english": "Normally you order the soup in this restaurant.",
   "answers": [
    {
     "form": "pides",
@@ -5169,9 +5169,9 @@
  },
  {
   "source": "travel",
-  "text": "En el restaurante él siempre ___ la sopa.",
+  "text": "Normalmente él ___ la sopa en este restaurante.",
   "infinitive": "pedir",
-  "english": "At the restaurant he always orders the soup.",
+  "english": "Normally he orders the soup in this restaurant.",
   "answers": [
    {
     "form": "pide",
@@ -5201,9 +5201,9 @@
  },
  {
   "source": "travel",
-  "text": "En el restaurante nosotros siempre ___ la sopa.",
+  "text": "Normalmente nosotros ___ la sopa en este restaurante.",
   "infinitive": "pedir",
-  "english": "At the restaurant we always order the soup.",
+  "english": "Normally we order the soup in this restaurant.",
   "answers": [
    {
     "form": "pedimos",
@@ -5229,9 +5229,9 @@
  },
  {
   "source": "travel",
-  "text": "En el restaurante ellos siempre ___ la sopa.",
+  "text": "Normalmente ellos ___ la sopa en este restaurante.",
   "infinitive": "pedir",
-  "english": "At the restaurant they always order the soup.",
+  "english": "Normally they order the soup in this restaurant.",
   "answers": [
    {
     "form": "piden",

@@ -1,0 +1,4162 @@
+[
+ {
+  "source": "everyday",
+  "text": "Anoche mi hija ___ un cuento entero ella sola.",
+  "infinitive": "leer",
+  "english": "Last night my daughter read a whole story by herself.",
+  "answers": [
+   {
+    "form": "leyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "leió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "leyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "lee",
+    "tense": "presente"
+   },
+   {
+    "form": "leí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of leer in the pretérito indefinido: leyó. Leer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: leí, leíste, leyó, leímos, leyeron.",
+  "id": 30001
+ },
+ {
+  "source": "everyday",
+  "text": "El mes pasado los alumnos ___ su primera novela en español.",
+  "infinitive": "leer",
+  "english": "Last month the students read their first novel in Spanish.",
+  "answers": [
+   {
+    "form": "leyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "leieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "leyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "leen",
+    "tense": "presente"
+   },
+   {
+    "form": "leímos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of leer in the pretérito indefinido: leyeron. Leer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: leí, leíste, leyó, leímos, leyeron.",
+  "id": 30002
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer la policía no ___ la historia del ladrón.",
+  "infinitive": "creer",
+  "english": "Yesterday the police did not believe the thief's story.",
+  "answers": [
+   {
+    "form": "creyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "creió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "creyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cree",
+    "tense": "presente"
+   },
+   {
+    "form": "creí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of creer in the pretérito indefinido: creyó. Creer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: creí, creíste, creyó, creímos, creyeron.",
+  "id": 30003
+ },
+ {
+  "source": "everyday",
+  "text": "Al principio mis padres no me ___, pero luego vieron las fotos.",
+  "infinitive": "creer",
+  "english": "At first my parents didn't believe me, but then they saw the photos.",
+  "answers": [
+   {
+    "form": "creyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "creieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "creyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "creen",
+    "tense": "presente"
+   },
+   {
+    "form": "creímos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of creer in the pretérito indefinido: creyeron. Creer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: creí, creíste, creyó, creímos, creyeron.",
+  "id": 30004
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer yo ___ diez kilómetros por la costa.",
+  "infinitive": "andar",
+  "english": "Yesterday I walked ten kilometres along the coast.",
+  "answers": [
+   {
+    "form": "anduve",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "andé",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "anduviste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ando",
+    "tense": "presente"
+   },
+   {
+    "form": "anduvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of andar in the pretérito indefinido: anduve. Andar: irregular stem anduv- (not andé, andó). Full tense: anduve, anduviste, anduvo, anduvimos, anduvieron.",
+  "id": 30005
+ },
+ {
+  "source": "everyday",
+  "text": "El domingo pasado mis tíos ___ hasta el faro.",
+  "infinitive": "andar",
+  "english": "Last Sunday my aunt and uncle walked to the lighthouse.",
+  "answers": [
+   {
+    "form": "anduvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "andaron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "anduvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "andan",
+    "tense": "presente"
+   },
+   {
+    "form": "anduvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of andar in the pretérito indefinido: anduvieron. Andar: irregular stem anduv- (not andé, andó). Full tense: anduve, anduviste, anduvo, anduvimos, anduvieron.",
+  "id": 30006
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche el vaso ___ al suelo y se rompió.",
+  "infinitive": "caer",
+  "english": "Last night the glass fell to the floor and broke.",
+  "answers": [
+   {
+    "form": "cayó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "caió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cayeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cae",
+    "tense": "presente"
+   },
+   {
+    "form": "caí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of caer in the pretérito indefinido: cayó. Caer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: caí, caíste, cayó, caímos, cayeron.",
+  "id": 30007
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer ___ las primeras hojas del otoño.",
+  "infinitive": "caer",
+  "english": "Yesterday the first leaves of autumn fell.",
+  "answers": [
+   {
+    "form": "cayeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "caieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cayó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "caen",
+    "tense": "presente"
+   },
+   {
+    "form": "caímos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of caer in the pretérito indefinido: cayeron. Caer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: caí, caíste, cayó, caímos, cayeron.",
+  "id": 30008
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el perro me ___ hasta la puerta de casa.",
+  "infinitive": "seguir",
+  "english": "Yesterday the dog followed me to my front door.",
+  "answers": [
+   {
+    "form": "siguió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "seguió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "siguieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sigue",
+    "tense": "presente"
+   },
+   {
+    "form": "seguí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of seguir in the pretérito indefinido: siguió. Seguir: e>i only in él/ella and ellos; the other persons are regular. Full tense: seguí, seguiste, siguió, seguimos, siguieron.",
+  "id": 30009
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche, después de la cena, los invitados ___ hablando hasta las dos.",
+  "infinitive": "seguir",
+  "english": "Last night, after dinner, the guests went on talking until two.",
+  "answers": [
+   {
+    "form": "siguieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "seguieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "siguió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "siguen",
+    "tense": "presente"
+   },
+   {
+    "form": "seguimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of seguir in the pretérito indefinido: siguieron. Seguir: e>i only in él/ella and ellos; the other persons are regular. Full tense: seguí, seguiste, siguió, seguimos, siguieron.",
+  "id": 30010
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado mi hermana ___ un trabajo en Bilbao.",
+  "infinitive": "conseguir",
+  "english": "Last year my sister got a job in Bilbao.",
+  "answers": [
+   {
+    "form": "consiguió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conseguió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "consiguieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "consigue",
+    "tense": "presente"
+   },
+   {
+    "form": "conseguí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of conseguir in the pretérito indefinido: consiguió. Conseguir: e>i only in él/ella and ellos; the other persons are regular. Full tense: conseguí, conseguiste, consiguió, conseguimos, consiguieron.",
+  "id": 30011
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer, al final, los vecinos ___ abrir la puerta.",
+  "infinitive": "conseguir",
+  "english": "Yesterday the neighbours managed in the end to open the door.",
+  "answers": [
+   {
+    "form": "consiguieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conseguieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "consiguió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "consiguen",
+    "tense": "presente"
+   },
+   {
+    "form": "conseguimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of conseguir in the pretérito indefinido: consiguieron. Conseguir: e>i only in él/ella and ellos; the other persons are regular. Full tense: conseguí, conseguiste, consiguió, conseguimos, consiguieron.",
+  "id": 30012
+ },
+ {
+  "source": "everyday",
+  "text": "Durante la crisis de 2009 la empresa ___ todos los empleos.",
+  "infinitive": "mantener",
+  "english": "During the 2009 crisis the company kept all the jobs.",
+  "answers": [
+   {
+    "form": "mantuvo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mantenió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mantuvieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mantiene",
+    "tense": "presente"
+   },
+   {
+    "form": "mantuve",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of mantener in the pretérito indefinido: mantuvo. Mantener: like tener: stem tuv-. Full tense: mantuve, mantuviste, mantuvo, mantuvimos, mantuvieron.",
+  "id": 30013
+ },
+ {
+  "source": "everyday",
+  "text": "En aquel viaje nosotros ___ la calma en todo momento.",
+  "infinitive": "mantener",
+  "english": "On that trip we stayed calm at all times.",
+  "answers": [
+   {
+    "form": "mantuvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mantenimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mantuve",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mantenemos",
+    "tense": "presente"
+   },
+   {
+    "form": "mantuvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Nosotros form of mantener in the pretérito indefinido: mantuvimos. Mantener: like tener: stem tuv-. Full tense: mantuve, mantuviste, mantuvo, mantuvimos, mantuvieron.",
+  "id": 30014
+ },
+ {
+  "source": "everyday",
+  "text": "El pasado junio yo ___ la mejor nota de la clase.",
+  "infinitive": "obtener",
+  "english": "Last June I got the best mark in the class.",
+  "answers": [
+   {
+    "form": "obtuve",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "obtení",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "obtuviste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "obtengo",
+    "tense": "presente"
+   },
+   {
+    "form": "obtuvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of obtener in the pretérito indefinido: obtuve. Obtener: like tener: stem tuv-. Full tense: obtuve, obtuviste, obtuvo, obtuvimos, obtuvieron.",
+  "id": 30015
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado los investigadores ___ un premio importante.",
+  "infinitive": "obtener",
+  "english": "Last year the researchers won an important prize.",
+  "answers": [
+   {
+    "form": "obtuvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "obtenieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "obtuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "obtienen",
+    "tense": "presente"
+   },
+   {
+    "form": "obtuvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of obtener in the pretérito indefinido: obtuvieron. Obtener: like tener: stem tuv-. Full tense: obtuve, obtuviste, obtuvo, obtuvimos, obtuvieron.",
+  "id": 30016
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche Marta ___ un dolor fuerte en la espalda.",
+  "infinitive": "sentir",
+  "english": "Last night Marta felt a sharp pain in her back.",
+  "answers": [
+   {
+    "form": "sintió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sentió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sintieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "siente",
+    "tense": "presente"
+   },
+   {
+    "form": "sentí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of sentir in the pretérito indefinido: sintió. Sentir: e>i only in él/ella and ellos; the other persons are regular. Full tense: sentí, sentiste, sintió, sentimos, sintieron.",
+  "id": 30017
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer los turistas ___ un pequeño terremoto.",
+  "infinitive": "sentir",
+  "english": "Yesterday the tourists felt a small earthquake.",
+  "answers": [
+   {
+    "form": "sintieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sentieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sintió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sienten",
+    "tense": "presente"
+   },
+   {
+    "form": "sentimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of sentir in the pretérito indefinido: sintieron. Sentir: e>i only in él/ella and ellos; the other persons are regular. Full tense: sentí, sentiste, sintió, sentimos, sintieron.",
+  "id": 30018
+ },
+ {
+  "source": "everyday",
+  "text": "El escritor ___ en París en 1938.",
+  "infinitive": "morir",
+  "english": "The writer died in Paris in 1938.",
+  "answers": [
+   {
+    "form": "murió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "morió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "murieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "muere",
+    "tense": "presente"
+   },
+   {
+    "form": "morí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of morir in the pretérito indefinido: murió. Morir: o>u only in él/ella and ellos. Full tense: morí, moriste, murió, morimos, murieron.",
+  "id": 30019
+ },
+ {
+  "source": "everyday",
+  "text": "Muchos soldados ___ en aquella batalla.",
+  "infinitive": "morir",
+  "english": "Many soldiers died in that battle.",
+  "answers": [
+   {
+    "form": "murieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "morieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "murió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mueren",
+    "tense": "presente"
+   },
+   {
+    "form": "morimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of morir in the pretérito indefinido: murieron. Morir: o>u only in él/ella and ellos. Full tense: morí, moriste, murió, morimos, murieron.",
+  "id": 30020
+ },
+ {
+  "source": "everyday",
+  "text": "El sábado pasado la novia ___ un vestido muy sencillo.",
+  "infinitive": "elegir",
+  "english": "Last Saturday the bride chose a very simple dress.",
+  "answers": [
+   {
+    "form": "eligió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "elegió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "eligieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "elige",
+    "tense": "presente"
+   },
+   {
+    "form": "elegí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of elegir in the pretérito indefinido: eligió. Elegir: e>i only in él/ella and ellos; the other persons are regular. Full tense: elegí, elegiste, eligió, elegimos, eligieron.",
+  "id": 30021
+ },
+ {
+  "source": "everyday",
+  "text": "Hace dos años los ciudadanos ___ a una nueva alcaldesa.",
+  "infinitive": "elegir",
+  "english": "Two years ago the citizens elected a new mayor.",
+  "answers": [
+   {
+    "form": "eligieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "elegieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "eligió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "eligen",
+    "tense": "presente"
+   },
+   {
+    "form": "elegimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of elegir in the pretérito indefinido: eligieron. Elegir: e>i only in él/ella and ellos; the other persons are regular. Full tense: elegí, elegiste, eligió, elegimos, eligieron.",
+  "id": 30022
+ },
+ {
+  "source": "everyday",
+  "text": "En 1950 mi abuelo ___ esta casa con sus manos.",
+  "infinitive": "construir",
+  "english": "In 1950 my grandfather built this house with his own hands.",
+  "answers": [
+   {
+    "form": "construyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "construió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "construyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "construye",
+    "tense": "presente"
+   },
+   {
+    "form": "construí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of construir in the pretérito indefinido: construyó. Construir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: construí, construiste, construyó, construimos, construyeron.",
+  "id": 30023
+ },
+ {
+  "source": "everyday",
+  "text": "Los romanos ___ este puente hace dos mil años.",
+  "infinitive": "construir",
+  "english": "The Romans built this bridge two thousand years ago.",
+  "answers": [
+   {
+    "form": "construyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "construieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "construyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "construyen",
+    "tense": "presente"
+   },
+   {
+    "form": "construimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of construir in the pretérito indefinido: construyeron. Construir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: construí, construiste, construyó, construimos, construyeron.",
+  "id": 30024
+ },
+ {
+  "source": "everyday",
+  "text": "El mes pasado la tienda ___ los precios a la mitad.",
+  "infinitive": "reducir",
+  "english": "Last month the shop cut its prices by half.",
+  "answers": [
+   {
+    "form": "redujo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "redució",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "redujeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "reduce",
+    "tense": "presente"
+   },
+   {
+    "form": "reduje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of reducir in the pretérito indefinido: redujo. Reducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: reduje, redujiste, redujo, redujimos, redujeron.",
+  "id": 30025
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado nosotros ___ mucho los gastos.",
+  "infinitive": "reducir",
+  "english": "Last year we cut our expenses a lot.",
+  "answers": [
+   {
+    "form": "redujimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reduje",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "reducimos",
+    "tense": "presente"
+   },
+   {
+    "form": "redujeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "redujo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Nosotros form of reducir in the pretérito indefinido: redujimos. Reducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: reduje, redujiste, redujo, redujimos, redujeron.",
+  "id": 30026
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado la región ___ mucho aceite.",
+  "infinitive": "producir",
+  "english": "Last year the region produced a lot of oil.",
+  "answers": [
+   {
+    "form": "produjo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "produció",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "produjeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "produce",
+    "tense": "presente"
+   },
+   {
+    "form": "produje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of producir in the pretérito indefinido: produjo. Producir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: produje, produjiste, produjo, produjimos, produjeron.",
+  "id": 30027
+ },
+ {
+  "source": "everyday",
+  "text": "Las tormentas de ayer ___ muchos daños.",
+  "infinitive": "producir",
+  "english": "Yesterday's storms caused a lot of damage.",
+  "answers": [
+   {
+    "form": "produjeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "producieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "produjo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "producen",
+    "tense": "presente"
+   },
+   {
+    "form": "produjimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of producir in the pretérito indefinido: produjeron. Producir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: produje, produjiste, produjo, produjimos, produjeron.",
+  "id": 30028
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche el camarero nos ___ una sopa fría.",
+  "infinitive": "servir",
+  "english": "Last night the waiter served us a cold soup.",
+  "answers": [
+   {
+    "form": "sirvió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "servió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sirvieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sirve",
+    "tense": "presente"
+   },
+   {
+    "form": "serví",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of servir in the pretérito indefinido: sirvió. Servir: e>i only in él/ella and ellos; the other persons are regular. Full tense: serví, serviste, sirvió, servimos, sirvieron.",
+  "id": 30029
+ },
+ {
+  "source": "everyday",
+  "text": "Tus consejos me ___ mucho en la entrevista de ayer.",
+  "infinitive": "servir",
+  "english": "Your advice helped me a lot in yesterday's interview.",
+  "answers": [
+   {
+    "form": "sirvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "servieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sirvió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sirven",
+    "tense": "presente"
+   },
+   {
+    "form": "servimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of servir in the pretérito indefinido: sirvieron. Servir: e>i only in él/ella and ellos; the other persons are regular. Full tense: serví, serviste, sirvió, servimos, sirvieron.",
+  "id": 30030
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche la policía ___ a dos hombres en el puerto.",
+  "infinitive": "detener",
+  "english": "Last night the police arrested two men at the port.",
+  "answers": [
+   {
+    "form": "detuvo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "detenió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "detuvieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "detiene",
+    "tense": "presente"
+   },
+   {
+    "form": "detuve",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of detener in the pretérito indefinido: detuvo. Detener: like tener: stem tuv-. Full tense: detuve, detuviste, detuvo, detuvimos, detuvieron.",
+  "id": 30031
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer los agentes ___ el tráfico durante una hora.",
+  "infinitive": "detener",
+  "english": "Yesterday the officers stopped the traffic for an hour.",
+  "answers": [
+   {
+    "form": "detuvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "detenieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "detuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "detienen",
+    "tense": "presente"
+   },
+   {
+    "form": "detuvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of detener in the pretérito indefinido: detuvieron. Detener: like tener: stem tuv-. Full tense: detuve, detuviste, detuvo, detuvimos, detuvieron.",
+  "id": 30032
+ },
+ {
+  "source": "everyday",
+  "text": "En 1906 un terremoto ___ gran parte de la ciudad.",
+  "infinitive": "destruir",
+  "english": "In 1906 an earthquake destroyed much of the city.",
+  "answers": [
+   {
+    "form": "destruyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "destruió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "destruyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "destruye",
+    "tense": "presente"
+   },
+   {
+    "form": "destruí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of destruir in the pretérito indefinido: destruyó. Destruir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: destruí, destruiste, destruyó, destruimos, destruyeron.",
+  "id": 30033
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el profesor ___ mi texto en la revista del colegio.",
+  "infinitive": "incluir",
+  "english": "Yesterday the teacher included my text in the school magazine.",
+  "answers": [
+   {
+    "form": "incluyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "incluió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "incluyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "incluye",
+    "tense": "presente"
+   },
+   {
+    "form": "incluí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of incluir in the pretérito indefinido: incluyó. Incluir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: incluí, incluiste, incluyó, incluimos, incluyeron.",
+  "id": 30034
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche yo ___ seis horas sin parar.",
+  "infinitive": "conducir",
+  "english": "Last night I drove for six hours without stopping.",
+  "answers": [
+   {
+    "form": "conduje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conducí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "condujiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "conduzco",
+    "tense": "presente"
+   },
+   {
+    "form": "condujimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of conducir in the pretérito indefinido: conduje. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "id": 30035
+ },
+ {
+  "source": "everyday",
+  "text": "¿Quién llevó el coche ayer? ¿___ tú?",
+  "infinitive": "conducir",
+  "english": "Who took the car yesterday? Did you drive?",
+  "answers": [
+   {
+    "form": "Condujiste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "Conduciste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "Condujo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "Conduces",
+    "tense": "presente"
+   },
+   {
+    "form": "Condujimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Tú form of conducir in the pretérito indefinido: condujiste. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "id": 30036
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer mi madre ___ hasta el aeropuerto.",
+  "infinitive": "conducir",
+  "english": "Yesterday my mother drove to the airport.",
+  "answers": [
+   {
+    "form": "condujo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "condució",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "condujeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "conduce",
+    "tense": "presente"
+   },
+   {
+    "form": "conduje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of conducir in the pretérito indefinido: condujo. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "id": 30037
+ },
+ {
+  "source": "everyday",
+  "text": "El verano pasado mis primos ___ por toda Portugal.",
+  "infinitive": "conducir",
+  "english": "Last summer my cousins drove all over Portugal.",
+  "answers": [
+   {
+    "form": "condujeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conducieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "condujo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "conducen",
+    "tense": "presente"
+   },
+   {
+    "form": "condujimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of conducir in the pretérito indefinido: condujeron. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "id": 30038
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer la profesora ___ la pregunta tres veces.",
+  "infinitive": "repetir",
+  "english": "Yesterday the teacher repeated the question three times.",
+  "answers": [
+   {
+    "form": "repitió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "repetió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "repitieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "repite",
+    "tense": "presente"
+   },
+   {
+    "form": "repetí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of repetir in the pretérito indefinido: repitió. Repetir: e>i only in él/ella and ellos; the other persons are regular. Full tense: repetí, repetiste, repitió, repetimos, repitieron.",
+  "id": 30039
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche los niños ___ postre.",
+  "infinitive": "repetir",
+  "english": "Last night the children had seconds of dessert.",
+  "answers": [
+   {
+    "form": "repitieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "repetieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "repitió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "repiten",
+    "tense": "presente"
+   },
+   {
+    "form": "repetimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of repetir in the pretérito indefinido: repitieron. Repetir: e>i only in él/ella and ellos; the other persons are regular. Full tense: repetí, repetiste, repitió, repetimos, repitieron.",
+  "id": 30040
+ },
+ {
+  "source": "everyday",
+  "text": "En 2015 mi tía ___ el garaje en un estudio.",
+  "infinitive": "convertir",
+  "english": "In 2015 my aunt turned the garage into a studio.",
+  "answers": [
+   {
+    "form": "convirtió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "convertió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "convirtieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "convierte",
+    "tense": "presente"
+   },
+   {
+    "form": "convertí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of convertir in the pretérito indefinido: convirtió. Convertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: convertí, convertiste, convirtió, convertimos, convirtieron.",
+  "id": 30041
+ },
+ {
+  "source": "everyday",
+  "text": "Hace años ellos ___ la vieja fábrica en un museo.",
+  "infinitive": "convertir",
+  "english": "Years ago they turned the old factory into a museum.",
+  "answers": [
+   {
+    "form": "convirtieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "convertieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "convirtió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "convierten",
+    "tense": "presente"
+   },
+   {
+    "form": "convertimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of convertir in the pretérito indefinido: convirtieron. Convertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: convertí, convertiste, convirtió, convertimos, convirtieron.",
+  "id": 30042
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado mi jefe ___ mucho dinero en energía solar.",
+  "infinitive": "invertir",
+  "english": "Last year my boss invested a lot of money in solar energy.",
+  "answers": [
+   {
+    "form": "invirtió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "invertió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "invirtieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "invierte",
+    "tense": "presente"
+   },
+   {
+    "form": "invertí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of invertir in the pretérito indefinido: invirtió. Invertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: invertí, invertiste, invirtió, invertimos, invirtieron.",
+  "id": 30043
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer la nieve ___ la salida de los trenes.",
+  "infinitive": "impedir",
+  "english": "Yesterday the snow prevented the trains from leaving.",
+  "answers": [
+   {
+    "form": "impidió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "impedió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "impidieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "impide",
+    "tense": "presente"
+   },
+   {
+    "form": "impedí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of impedir in the pretérito indefinido: impidió. Impedir: e>i only in él/ella and ellos; the other persons are regular. Full tense: impedí, impediste, impidió, impedimos, impidieron.",
+  "id": 30044
+ },
+ {
+  "source": "everyday",
+  "text": "Aquella vacuna ___ miles de muertes el invierno pasado.",
+  "infinitive": "prevenir",
+  "english": "That vaccine prevented thousands of deaths last winter.",
+  "answers": [
+   {
+    "form": "previno",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prevenió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "previnieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "previene",
+    "tense": "presente"
+   },
+   {
+    "form": "previne",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of prevenir in the pretérito indefinido: previno. Prevenir: like venir: stem vin-. Full tense: previne, previniste, previno, previnimos, previnieron.",
+  "id": 30045
+ },
+ {
+  "source": "everyday",
+  "text": "El domingo pasado los dos hermanos ___ en la misma carrera.",
+  "infinitive": "competir",
+  "english": "Last Sunday the two brothers competed in the same race.",
+  "answers": [
+   {
+    "form": "compitieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "competieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "compitió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "compiten",
+    "tense": "presente"
+   },
+   {
+    "form": "competimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of competir in the pretérito indefinido: compitieron. Competir: e>i only in él/ella and ellos; the other persons are regular. Full tense: competí, competiste, compitió, competimos, compitieron.",
+  "id": 30046
+ },
+ {
+  "source": "everyday",
+  "text": "El mes pasado cada vecino ___ con diez euros.",
+  "infinitive": "contribuir",
+  "english": "Last month each neighbour contributed ten euros.",
+  "answers": [
+   {
+    "form": "contribuyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contribuió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "contribuyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "contribuye",
+    "tense": "presente"
+   },
+   {
+    "form": "contribuí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of contribuir in the pretérito indefinido: contribuyó. Contribuir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: contribuí, contribuiste, contribuyó, contribuimos, contribuyeron.",
+  "id": 30047
+ },
+ {
+  "source": "everyday",
+  "text": "En 2020 el gobierno ___ normas muy estrictas.",
+  "infinitive": "imponer",
+  "english": "In 2020 the government imposed very strict rules.",
+  "answers": [
+   {
+    "form": "impuso",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "imponió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "impusieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "impone",
+    "tense": "presente"
+   },
+   {
+    "form": "impuse",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of imponer in the pretérito indefinido: impuso. Imponer: like poner: stem pus-. Full tense: impuse, impusiste, impuso, impusimos, impusieron.",
+  "id": 30048
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche el ladrón ___ por la ventana.",
+  "infinitive": "huir",
+  "english": "Last night the thief escaped through the window.",
+  "answers": [
+   {
+    "form": "huyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "huió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "huyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "huye",
+    "tense": "presente"
+   },
+   {
+    "form": "huí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of huir in the pretérito indefinido: huyó. Huir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: huí, huiste, huyó, huimos, huyeron.",
+  "id": 30049
+ },
+ {
+  "source": "everyday",
+  "text": "En 1939 mis bisabuelos ___ a Francia.",
+  "infinitive": "huir",
+  "english": "In 1939 my great-grandparents fled to France.",
+  "answers": [
+   {
+    "form": "huyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "huieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "huyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "huyen",
+    "tense": "presente"
+   },
+   {
+    "form": "huimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of huir in the pretérito indefinido: huyeron. Huir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: huí, huiste, huyó, huimos, huyeron.",
+  "id": 30050
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el carpintero ___ las paredes de la cocina.",
+  "infinitive": "medir",
+  "english": "Yesterday the carpenter measured the kitchen walls.",
+  "answers": [
+   {
+    "form": "midió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "medió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "midieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mide",
+    "tense": "presente"
+   },
+   {
+    "form": "medí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of medir in the pretérito indefinido: midió. Medir: e>i only in él/ella and ellos; the other persons are regular. Full tense: medí, mediste, midió, medimos, midieron.",
+  "id": 30051
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer Pablo me ___ sobre su edad.",
+  "infinitive": "mentir",
+  "english": "Yesterday Pablo lied to me about his age.",
+  "answers": [
+   {
+    "form": "mintió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mentió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mintieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "miente",
+    "tense": "presente"
+   },
+   {
+    "form": "mentí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of mentir in the pretérito indefinido: mintió. Mentir: e>i only in él/ella and ellos; the other persons are regular. Full tense: mentí, mentiste, mintió, mentimos, mintieron.",
+  "id": 30052
+ },
+ {
+  "source": "everyday",
+  "text": "En el juicio de ayer los testigos ___.",
+  "infinitive": "mentir",
+  "english": "At yesterday's trial the witnesses lied.",
+  "answers": [
+   {
+    "form": "mintieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mentieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mintió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "mienten",
+    "tense": "presente"
+   },
+   {
+    "form": "mentimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of mentir in the pretérito indefinido: mintieron. Mentir: e>i only in él/ella and ellos; the other persons are regular. Full tense: mentí, mentiste, mintió, mentimos, mintieron.",
+  "id": 30053
+ },
+ {
+  "source": "everyday",
+  "text": "En la reunión de ayer su respuesta no ___ a nadie.",
+  "infinitive": "satisfacer",
+  "english": "At yesterday's meeting his answer satisfied no one.",
+  "answers": [
+   {
+    "form": "satisfizo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "satisfació",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "satisficieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "satisface",
+    "tense": "presente"
+   },
+   {
+    "form": "satisfice",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of satisfacer in the pretérito indefinido: satisfizo. Satisfacer: like hacer: stem -ic-, and -izo in él/ella. Full tense: satisfice, satisficiste, satisfizo, satisficimos, satisficieron.",
+  "id": 30054
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche el público ___ durante toda la obra.",
+  "infinitive": "reír",
+  "english": "Last night the audience laughed throughout the play.",
+  "answers": [
+   {
+    "form": "rio",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "rieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ríe",
+    "tense": "presente"
+   },
+   {
+    "form": "reí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of reír in the pretérito indefinido: rio. Reír: the e disappears in él/ella and ellos (rio, no accent). Full tense: reí, reíste, rio, reímos, rieron.",
+  "id": 30055
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer mis amigos se ___ mucho con mi historia.",
+  "infinitive": "reír",
+  "english": "Yesterday my friends laughed a lot at my story.",
+  "answers": [
+   {
+    "form": "rieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "rio",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "ríen",
+    "tense": "presente"
+   },
+   {
+    "form": "reímos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of reír in the pretérito indefinido: rieron. Reír: the e disappears in él/ella and ellos (rio, no accent). Full tense: reí, reíste, rio, reímos, rieron.",
+  "id": 30056
+ },
+ {
+  "source": "everyday",
+  "text": "El festival del año pasado ___ a miles de turistas.",
+  "infinitive": "atraer",
+  "english": "Last year's festival attracted thousands of tourists.",
+  "answers": [
+   {
+    "form": "atrajo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "atraió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "atrajeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "atrae",
+    "tense": "presente"
+   },
+   {
+    "form": "atraje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of atraer in the pretérito indefinido: atrajo. Atraer: like traer: stem traj-, and -eron without i. Full tense: atraje, atrajiste, atrajo, atrajimos, atrajeron.",
+  "id": 30057
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche los bomberos ___ el incendio en dos horas.",
+  "infinitive": "contener",
+  "english": "Last night the firefighters contained the fire within two hours.",
+  "answers": [
+   {
+    "form": "contuvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contenieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "contuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "contienen",
+    "tense": "presente"
+   },
+   {
+    "form": "contuvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of contener in the pretérito indefinido: contuvieron. Contener: like tener: stem tuv-. Full tense: contuve, contuviste, contuvo, contuvimos, contuvieron.",
+  "id": 30058
+ },
+ {
+  "source": "everyday",
+  "text": "Los españoles ___ el caballo en América hace cinco siglos.",
+  "infinitive": "introducir",
+  "english": "The Spanish introduced the horse to America five centuries ago.",
+  "answers": [
+   {
+    "form": "introdujeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "introducieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "introdujo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "introducen",
+    "tense": "presente"
+   },
+   {
+    "form": "introdujimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of introducir in the pretérito indefinido: introdujeron. Introducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: introduje, introdujiste, introdujo, introdujimos, introdujeron.",
+  "id": 30059
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado el paro ___ un poco.",
+  "infinitive": "disminuir",
+  "english": "Last year unemployment went down a little.",
+  "answers": [
+   {
+    "form": "disminuyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "disminuió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "disminuyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "disminuye",
+    "tense": "presente"
+   },
+   {
+    "form": "disminuí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of disminuir in the pretérito indefinido: disminuyó. Disminuir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: disminuí, disminuiste, disminuyó, disminuimos, disminuyeron.",
+  "id": 30060
+ },
+ {
+  "source": "everyday",
+  "text": "En 1945 los soldados se ___.",
+  "infinitive": "rendir",
+  "english": "In 1945 the soldiers surrendered.",
+  "answers": [
+   {
+    "form": "rindieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "rendieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "rindió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "rinden",
+    "tense": "presente"
+   },
+   {
+    "form": "rendimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of rendir in the pretérito indefinido: rindieron. Rendir: e>i only in él/ella and ellos; the other persons are regular. Full tense: rendí, rendiste, rindió, rendimos, rindieron.",
+  "id": 30061
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer dos expertos ___ en el debate.",
+  "infinitive": "intervenir",
+  "english": "Yesterday two experts took part in the debate.",
+  "answers": [
+   {
+    "form": "intervinieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "intervenieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "intervino",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "intervienen",
+    "tense": "presente"
+   },
+   {
+    "form": "intervinimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of intervenir in the pretérito indefinido: intervinieron. Intervenir: like venir: stem vin-. Full tense: intervine, interviniste, intervino, intervinimos, intervinieron.",
+  "id": 30062
+ },
+ {
+  "source": "everyday",
+  "text": "En la reunión de ayer yo ___ una idea nueva.",
+  "infinitive": "proponer",
+  "english": "At yesterday's meeting I proposed a new idea.",
+  "answers": [
+   {
+    "form": "propuse",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "proponí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "propusiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "propongo",
+    "tense": "presente"
+   },
+   {
+    "form": "propusimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of proponer in the pretérito indefinido: propuse. Proponer: like poner: stem pus-. Full tense: propuse, propusiste, propuso, propusimos, propusieron.",
+  "id": 30063
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer mis compañeros ___ cenar fuera.",
+  "infinitive": "proponer",
+  "english": "Yesterday my colleagues suggested eating out.",
+  "answers": [
+   {
+    "form": "propusieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "proponieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "propuso",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "proponen",
+    "tense": "presente"
+   },
+   {
+    "form": "propusimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of proponer in the pretérito indefinido: propusieron. Proponer: like poner: stem pus-. Full tense: propuse, propusiste, propuso, propusimos, propusieron.",
+  "id": 30064
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche la profesora ___ todos los exámenes.",
+  "infinitive": "corregir",
+  "english": "Last night the teacher marked all the exams.",
+  "answers": [
+   {
+    "form": "corrigió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "corregió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "corrigieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "corrige",
+    "tense": "presente"
+   },
+   {
+    "form": "corregí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of corregir in the pretérito indefinido: corrigió. Corregir: e>i only in él/ella and ellos; the other persons are regular. Full tense: corregí, corregiste, corrigió, corregimos, corrigieron.",
+  "id": 30065
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el padre ___ al bebé en brazos por primera vez.",
+  "infinitive": "sostener",
+  "english": "Yesterday the father held the baby in his arms for the first time.",
+  "answers": [
+   {
+    "form": "sostuvo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sostenió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sostuvieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sostiene",
+    "tense": "presente"
+   },
+   {
+    "form": "sostuve",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of sostener in the pretérito indefinido: sostuvo. Sostener: like tener: stem tuv-. Full tense: sostuve, sostuviste, sostuvo, sostuvimos, sostuvieron.",
+  "id": 30066
+ },
+ {
+  "source": "everyday",
+  "text": "El mes pasado la pintora ___ sus cuadros en Madrid.",
+  "infinitive": "exponer",
+  "english": "Last month the painter exhibited her pictures in Madrid.",
+  "answers": [
+   {
+    "form": "expuso",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "exponió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "expusieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "expone",
+    "tense": "presente"
+   },
+   {
+    "form": "expuse",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of exponer in the pretérito indefinido: expuso. Exponer: like poner: stem pus-. Full tense: expuse, expusiste, expuso, expusimos, expusieron.",
+  "id": 30067
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche, al ver la luz apagada, yo ___ que dormías.",
+  "infinitive": "suponer",
+  "english": "Last night, seeing the light off, I assumed you were asleep.",
+  "answers": [
+   {
+    "form": "supuse",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "suponí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "supusiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "supongo",
+    "tense": "presente"
+   },
+   {
+    "form": "supusimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of suponer in the pretérito indefinido: supuse. Suponer: like poner: stem pus-. Full tense: supuse, supusiste, supuso, supusimos, supusieron.",
+  "id": 30068
+ },
+ {
+  "source": "everyday",
+  "text": "Aquella mañana el niño se ___ solo por primera vez.",
+  "infinitive": "vestir",
+  "english": "That morning the boy got dressed by himself for the first time.",
+  "answers": [
+   {
+    "form": "vistió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vestió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vistieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "viste",
+    "tense": "presente"
+   },
+   {
+    "form": "vestí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of vestir in the pretérito indefinido: vistió. Vestir: e>i only in él/ella and ellos; the other persons are regular. Full tense: vestí, vestiste, vistió, vestimos, vistieron.",
+  "id": 30069
+ },
+ {
+  "source": "everyday",
+  "text": "Para la boda de ayer, mis hermanas se ___ de verde.",
+  "infinitive": "vestir",
+  "english": "For yesterday's wedding, my sisters dressed in green.",
+  "answers": [
+   {
+    "form": "vistieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vestieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "vistió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "visten",
+    "tense": "presente"
+   },
+   {
+    "form": "vestimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of vestir in the pretérito indefinido: vistieron. Vestir: e>i only in él/ella and ellos; the other persons are regular. Full tense: vestí, vestiste, vistió, vestimos, vistieron.",
+  "id": 30070
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche el anfitrión ___ las sillas en círculo.",
+  "infinitive": "disponer",
+  "english": "Last night the host arranged the chairs in a circle.",
+  "answers": [
+   {
+    "form": "dispuso",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "disponió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dispusieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dispone",
+    "tense": "presente"
+   },
+   {
+    "form": "dispuse",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of disponer in the pretérito indefinido: dispuso. Disponer: like poner: stem pus-. Full tense: dispuse, dispusiste, dispuso, dispusimos, dispusieron.",
+  "id": 30071
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer mi perro ___ a un gato por todo el parque.",
+  "infinitive": "perseguir",
+  "english": "Yesterday my dog chased a cat all over the park.",
+  "answers": [
+   {
+    "form": "persiguió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "perseguió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "persiguieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "persigue",
+    "tense": "presente"
+   },
+   {
+    "form": "perseguí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of perseguir in the pretérito indefinido: persiguió. Perseguir: e>i only in él/ella and ellos; the other persons are regular. Full tense: perseguí, perseguiste, persiguió, perseguimos, persiguieron.",
+  "id": 30072
+ },
+ {
+  "source": "everyday",
+  "text": "La reunión de ayer ___ a las siete.",
+  "infinitive": "concluir",
+  "english": "Yesterday's meeting ended at seven.",
+  "answers": [
+   {
+    "form": "concluyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "concluió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "concluyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "concluye",
+    "tense": "presente"
+   },
+   {
+    "form": "concluí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of concluir in the pretérito indefinido: concluyó. Concluir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: concluí, concluiste, concluyó, concluimos, concluyeron.",
+  "id": 30073
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado yo ___ un libro de cocina.",
+  "infinitive": "traducir",
+  "english": "Last year I translated a cookbook.",
+  "answers": [
+   {
+    "form": "traduje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "traducí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tradujiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "traduzco",
+    "tense": "presente"
+   },
+   {
+    "form": "tradujimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of traducir in the pretérito indefinido: traduje. Traducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: traduje, tradujiste, tradujo, tradujimos, tradujeron.",
+  "id": 30074
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer mi amiga me ___ la carta al inglés.",
+  "infinitive": "traducir",
+  "english": "Yesterday my friend translated the letter into English for me.",
+  "answers": [
+   {
+    "form": "tradujo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tradució",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tradujeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "traduce",
+    "tense": "presente"
+   },
+   {
+    "form": "traduje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of traducir in the pretérito indefinido: tradujo. Traducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: traduje, tradujiste, tradujo, tradujimos, tradujeron.",
+  "id": 30075
+ },
+ {
+  "source": "everyday",
+  "text": "En el partido de ayer Ana ___ a la capitana.",
+  "infinitive": "sustituir",
+  "english": "In yesterday's match Ana replaced the captain.",
+  "answers": [
+   {
+    "form": "sustituyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sustituió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sustituyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sustituye",
+    "tense": "presente"
+   },
+   {
+    "form": "sustituí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of sustituir in the pretérito indefinido: sustituyó. Sustituir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: sustituí, sustituiste, sustituyó, sustituimos, sustituyeron.",
+  "id": 30076
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el dentista me ___ una muela.",
+  "infinitive": "extraer",
+  "english": "Yesterday the dentist took out one of my teeth.",
+  "answers": [
+   {
+    "form": "extrajo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "extraió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "extrajeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "extrae",
+    "tense": "presente"
+   },
+   {
+    "form": "extraje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of extraer in the pretérito indefinido: extrajo. Extraer: like traer: stem traj-, and -eron without i. Full tense: extraje, extrajiste, extrajo, extrajimos, extrajeron.",
+  "id": 30077
+ },
+ {
+  "source": "everyday",
+  "text": "Aquel viaje ___ mucho en su primera novela.",
+  "infinitive": "influir",
+  "english": "That trip had a big influence on her first novel.",
+  "answers": [
+   {
+    "form": "influyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "influió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "influyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "influye",
+    "tense": "presente"
+   },
+   {
+    "form": "influí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of influir in the pretérito indefinido: influyó. Influir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: influí, influiste, influyó, influimos, influyeron.",
+  "id": 30078
+ },
+ {
+  "source": "everyday",
+  "text": "Después de la guerra, los vecinos ___ el pueblo.",
+  "infinitive": "reconstruir",
+  "english": "After the war, the residents rebuilt the village.",
+  "answers": [
+   {
+    "form": "reconstruyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reconstruieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "reconstruyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "reconstruyen",
+    "tense": "presente"
+   },
+   {
+    "form": "reconstruimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of reconstruir in the pretérito indefinido: reconstruyeron. Reconstruir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: reconstruí, reconstruiste, reconstruyó, reconstruimos, reconstruyeron.",
+  "id": 30079
+ },
+ {
+  "source": "everyday",
+  "text": "El viernes pasado la empresa ___ a veinte trabajadores.",
+  "infinitive": "despedir",
+  "english": "Last Friday the company laid off twenty workers.",
+  "answers": [
+   {
+    "form": "despidió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "despedió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "despidieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "despide",
+    "tense": "presente"
+   },
+   {
+    "form": "despedí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of despedir in the pretérito indefinido: despidió. Despedir: e>i only in él/ella and ellos; the other persons are regular. Full tense: despedí, despediste, despidió, despedimos, despidieron.",
+  "id": 30080
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche mis primos se ___ de nosotros en la estación.",
+  "infinitive": "despedir",
+  "english": "Last night my cousins said goodbye to us at the station.",
+  "answers": [
+   {
+    "form": "despidieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "despedieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "despidió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "despiden",
+    "tense": "presente"
+   },
+   {
+    "form": "despedimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of despedir in the pretérito indefinido: despidieron. Despedir: e>i only in él/ella and ellos; the other persons are regular. Full tense: despedí, despediste, despidió, despedimos, despidieron.",
+  "id": 30081
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer los voluntarios ___ comida y mantas.",
+  "infinitive": "distribuir",
+  "english": "Yesterday the volunteers handed out food and blankets.",
+  "answers": [
+   {
+    "form": "distribuyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "distribuieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "distribuyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "distribuyen",
+    "tense": "presente"
+   },
+   {
+    "form": "distribuimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of distribuir in the pretérito indefinido: distribuyeron. Distribuir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: distribuí, distribuiste, distribuyó, distribuimos, distribuyeron.",
+  "id": 30082
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el periódico ___ toda la entrevista.",
+  "infinitive": "reproducir",
+  "english": "Yesterday the newspaper reproduced the whole interview.",
+  "answers": [
+   {
+    "form": "reprodujo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reprodució",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "reprodujeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "reproduce",
+    "tense": "presente"
+   },
+   {
+    "form": "reproduje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of reproducir in the pretérito indefinido: reprodujo. Reproducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: reproduje, reprodujiste, reprodujo, reprodujimos, reprodujeron.",
+  "id": 30083
+ },
+ {
+  "source": "everyday",
+  "text": "Cuando vio el regalo, la niña ___.",
+  "infinitive": "sonreír",
+  "english": "When she saw the present, the girl smiled.",
+  "answers": [
+   {
+    "form": "sonrió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sonreió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sonrieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sonríe",
+    "tense": "presente"
+   },
+   {
+    "form": "sonreí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of sonreír in the pretérito indefinido: sonrió. Sonreír: the e disappears in él/ella and ellos. Full tense: sonreí, sonreíste, sonrió, sonreímos, sonrieron.",
+  "id": 30084
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer, al vernos llegar, los abuelos ___.",
+  "infinitive": "sonreír",
+  "english": "Yesterday, when they saw us arrive, our grandparents smiled.",
+  "answers": [
+   {
+    "form": "sonrieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sonreió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sonrió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sonríen",
+    "tense": "presente"
+   },
+   {
+    "form": "sonreímos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of sonreír in the pretérito indefinido: sonrieron. Sonreír: the e disappears in él/ella and ellos. Full tense: sonreí, sonreíste, sonrió, sonreímos, sonrieron.",
+  "id": 30085
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el médico me ___ más descanso.",
+  "infinitive": "sugerir",
+  "english": "Yesterday the doctor suggested more rest for me.",
+  "answers": [
+   {
+    "form": "sugirió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sugerió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sugirieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "sugiere",
+    "tense": "presente"
+   },
+   {
+    "form": "sugerí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of sugerir in the pretérito indefinido: sugirió. Sugerir: e>i only in él/ella and ellos; the other persons are regular. Full tense: sugerí, sugeriste, sugirió, sugerimos, sugirieron.",
+  "id": 30086
+ },
+ {
+  "source": "everyday",
+  "text": "Durante el viaje de 2018 una empresa local nos ___ de agua.",
+  "infinitive": "proveer",
+  "english": "During the 2018 trip a local company provided us with water.",
+  "answers": [
+   {
+    "form": "proveyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "proveió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "proveyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "provee",
+    "tense": "presente"
+   },
+   {
+    "form": "proveí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of proveer in the pretérito indefinido: proveyó. Proveer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: proveí, proveíste, proveyó, proveímos, proveyeron.",
+  "id": 30087
+ },
+ {
+  "source": "everyday",
+  "text": "En el siglo XIX esta familia ___ medio pueblo.",
+  "infinitive": "poseer",
+  "english": "In the nineteenth century this family owned half the village.",
+  "answers": [
+   {
+    "form": "poseyó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "poseió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "poseyeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "posee",
+    "tense": "presente"
+   },
+   {
+    "form": "poseí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of poseer in the pretérito indefinido: poseyó. Poseer: i>y in él/ella (-yó) and ellos (-yeron). Full tense: poseí, poseíste, poseyó, poseímos, poseyeron.",
+  "id": 30088
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer los guardias ___ a los pasajeros durante una hora.",
+  "infinitive": "retener",
+  "english": "Yesterday the guards held the passengers for an hour.",
+  "answers": [
+   {
+    "form": "retuvieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "retenieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "retuvo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "retienen",
+    "tense": "presente"
+   },
+   {
+    "form": "retuvimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of retener in the pretérito indefinido: retuvieron. Retener: like tener: stem tuv-. Full tense: retuve, retuviste, retuvo, retuvimos, retuvieron.",
+  "id": 30089
+ },
+ {
+  "source": "everyday",
+  "text": "En 2007 el economista ___ la crisis.",
+  "infinitive": "predecir",
+  "english": "In 2007 the economist predicted the crisis.",
+  "answers": [
+   {
+    "form": "predijo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "predeció",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "predijeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "predice",
+    "tense": "presente"
+   },
+   {
+    "form": "predije",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of predecir in the pretérito indefinido: predijo. Predecir: like decir: stem dij-, and -eron without i. Full tense: predije, predijiste, predijo, predijimos, predijeron.",
+  "id": 30090
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer una piedra ___ a un ciclista.",
+  "infinitive": "herir",
+  "english": "Yesterday a stone injured a cyclist.",
+  "answers": [
+   {
+    "form": "hirió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "herió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hirieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hiere",
+    "tense": "presente"
+   },
+   {
+    "form": "herí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of herir in the pretérito indefinido: hirió. Herir: e>i only in él/ella and ellos; the other persons are regular. Full tense: herí, heriste, hirió, herimos, hirieron.",
+  "id": 30091
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el banco ___ el dinero a mi cuenta.",
+  "infinitive": "transferir",
+  "english": "Yesterday the bank transferred the money to my account.",
+  "answers": [
+   {
+    "form": "transfirió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "transferió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "transfirieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "transfiere",
+    "tense": "presente"
+   },
+   {
+    "form": "transferí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of transferir in the pretérito indefinido: transfirió. Transferir: e>i only in él/ella and ellos; the other persons are regular. Full tense: transferí, transferiste, transfirió, transferimos, transfirieron.",
+  "id": 30092
+ },
+ {
+  "source": "everyday",
+  "text": "En 1995 tres amigos ___ la empresa.",
+  "infinitive": "constituir",
+  "english": "In 1995 three friends set up the company.",
+  "answers": [
+   {
+    "form": "constituyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "constituieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "constituyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "constituyen",
+    "tense": "presente"
+   },
+   {
+    "form": "constituimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of constituir in the pretérito indefinido: constituyeron. Constituir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: constituí, constituiste, constituyó, constituimos, constituyeron.",
+  "id": 30093
+ },
+ {
+  "source": "everyday",
+  "text": "En 2021 el nuevo alcalde ___ la decisión.",
+  "infinitive": "revertir",
+  "english": "In 2021 the new mayor reversed the decision.",
+  "answers": [
+   {
+    "form": "revirtió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "revertió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "revirtieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "revierte",
+    "tense": "presente"
+   },
+   {
+    "form": "revertí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of revertir in the pretérito indefinido: revirtió. Revertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: revertí, revertiste, revirtió, revertimos, revirtieron.",
+  "id": 30094
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el guía nos ___ del peligro.",
+  "infinitive": "advertir",
+  "english": "Yesterday the guide warned us of the danger.",
+  "answers": [
+   {
+    "form": "advirtió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "advertió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "advirtieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "advierte",
+    "tense": "presente"
+   },
+   {
+    "form": "advertí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of advertir in the pretérito indefinido: advirtió. Advertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: advertí, advertiste, advirtió, advertimos, advirtieron.",
+  "id": 30095
+ },
+ {
+  "source": "everyday",
+  "text": "La semana pasada mis padres me ___ del riesgo.",
+  "infinitive": "advertir",
+  "english": "Last week my parents warned me about the risk.",
+  "answers": [
+   {
+    "form": "advirtieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "advertieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "advirtió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "advierten",
+    "tense": "presente"
+   },
+   {
+    "form": "advertimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of advertir in the pretérito indefinido: advirtieron. Advertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: advertí, advertiste, advirtió, advertimos, advirtieron.",
+  "id": 30096
+ },
+ {
+  "source": "everyday",
+  "text": "El año pasado mi primo ___ una canción para su novia.",
+  "infinitive": "componer",
+  "english": "Last year my cousin composed a song for his girlfriend.",
+  "answers": [
+   {
+    "form": "compuso",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "componió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "compusieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "compone",
+    "tense": "presente"
+   },
+   {
+    "form": "compuse",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of componer in the pretérito indefinido: compuso. Componer: like poner: stem pus-. Full tense: compuse, compusiste, compuso, compusimos, compusieron.",
+  "id": 30097
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer, al ver sus zapatos en la entrada, yo ___ que Ana estaba en casa.",
+  "infinitive": "deducir",
+  "english": "Yesterday, seeing her shoes in the hall, I worked out that Ana was at home.",
+  "answers": [
+   {
+    "form": "deduje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "deducí",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "dedujiste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "deduzco",
+    "tense": "presente"
+   },
+   {
+    "form": "dedujimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of deducir in the pretérito indefinido: deduje. Deducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: deduje, dedujiste, dedujo, dedujimos, dedujeron.",
+  "id": 30098
+ },
+ {
+  "source": "everyday",
+  "text": "La operación de ayer ___ ocho horas.",
+  "infinitive": "requerir",
+  "english": "Yesterday's operation required eight hours.",
+  "answers": [
+   {
+    "form": "requirió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "requerió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "requirieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "requiere",
+    "tense": "presente"
+   },
+   {
+    "form": "requerí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of requerir in the pretérito indefinido: requirió. Requerir: e>i only in él/ella and ellos; the other persons are regular. Full tense: requerí, requeriste, requirió, requerimos, requirieron.",
+  "id": 30099
+ },
+ {
+  "source": "everyday",
+  "text": "En 1980 mis padres ___ matrimonio en Sevilla.",
+  "infinitive": "contraer",
+  "english": "In 1980 my parents got married in Seville.",
+  "answers": [
+   {
+    "form": "contrajeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contraieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "contrajo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "contraen",
+    "tense": "presente"
+   },
+   {
+    "form": "contrajimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of contraer in the pretérito indefinido: contrajeron. Contraer: like traer: stem traj-, and -eron without i. Full tense: contraje, contrajiste, contrajo, contrajimos, contrajeron.",
+  "id": 30100
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer una radio pirata ___ en la señal.",
+  "infinitive": "interferir",
+  "english": "Yesterday a pirate radio station interfered with the signal.",
+  "answers": [
+   {
+    "form": "interfirió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "interferió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "interfirieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "interfiere",
+    "tense": "presente"
+   },
+   {
+    "form": "interferí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of interferir in the pretérito indefinido: interfirió. Interferir: e>i only in él/ella and ellos; the other persons are regular. Full tense: interferí, interferiste, interfirió, interferimos, interfirieron.",
+  "id": 30101
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer yo ___ la maleta nada más llegar.",
+  "infinitive": "deshacer",
+  "english": "Yesterday I unpacked my suitcase as soon as I arrived.",
+  "answers": [
+   {
+    "form": "deshice",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "deshací",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "deshiciste",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "deshago",
+    "tense": "presente"
+   },
+   {
+    "form": "deshicimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Yo form of deshacer in the pretérito indefinido: deshice. Deshacer: like hacer: stem -ic-, and -izo in él/ella. Full tense: deshice, deshiciste, deshizo, deshicimos, deshicieron.",
+  "id": 30102
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer los organizadores ___ a dos equipos.",
+  "infinitive": "excluir",
+  "english": "Yesterday the organisers excluded two teams.",
+  "answers": [
+   {
+    "form": "excluyeron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "excluieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "excluyó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "excluyen",
+    "tense": "presente"
+   },
+   {
+    "form": "excluimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of excluir in the pretérito indefinido: excluyeron. Excluir: i>y in él/ella (-yó) and ellos (-yeron). Full tense: excluí, excluiste, excluyó, excluimos, excluyeron.",
+  "id": 30103
+ },
+ {
+  "source": "everyday",
+  "text": "El arquitecto ___ el edificio en 1960.",
+  "infinitive": "concebir",
+  "english": "The architect conceived the building in 1960.",
+  "answers": [
+   {
+    "form": "concibió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "concebió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "concibieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "concibe",
+    "tense": "presente"
+   },
+   {
+    "form": "concebí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of concebir in the pretérito indefinido: concibió. Concebir: e>i only in él/ella and ellos; the other persons are regular. Full tense: concebí, concebiste, concibió, concebimos, concibieron.",
+  "id": 30104
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el ruido me ___ durante el examen.",
+  "infinitive": "distraer",
+  "english": "Yesterday the noise distracted me during the exam.",
+  "answers": [
+   {
+    "form": "distrajo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "distraió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "distrajeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "distrae",
+    "tense": "presente"
+   },
+   {
+    "form": "distraje",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of distraer in the pretérito indefinido: distrajo. Distraer: like traer: stem traj-, and -eron without i. Full tense: distraje, distrajiste, distrajo, distrajimos, distrajeron.",
+  "id": 30105
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche Laura ___ quedarse en casa.",
+  "infinitive": "preferir",
+  "english": "Last night Laura preferred to stay at home.",
+  "answers": [
+   {
+    "form": "prefirió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preferió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "prefirieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "prefiere",
+    "tense": "presente"
+   },
+   {
+    "form": "preferí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of preferir in the pretérito indefinido: prefirió. Preferir: e>i only in él/ella and ellos; the other persons are regular. Full tense: preferí, preferiste, prefirió, preferimos, prefirieron.",
+  "id": 30106
+ },
+ {
+  "source": "everyday",
+  "text": "El verano pasado mis hijos ___ la montaña a la playa.",
+  "infinitive": "preferir",
+  "english": "Last summer my children preferred the mountains to the beach.",
+  "answers": [
+   {
+    "form": "prefirieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preferieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "prefirió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "prefieren",
+    "tense": "presente"
+   },
+   {
+    "form": "preferimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of preferir in the pretérito indefinido: prefirieron. Preferir: e>i only in él/ella and ellos; the other persons are regular. Full tense: preferí, preferiste, prefirió, preferimos, prefirieron.",
+  "id": 30107
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer el agua ___ en dos minutos.",
+  "infinitive": "hervir",
+  "english": "Yesterday the water boiled in two minutes.",
+  "answers": [
+   {
+    "form": "hirvió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hervió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hirvieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hierve",
+    "tense": "presente"
+   },
+   {
+    "form": "herví",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of hervir in the pretérito indefinido: hirvió. Hervir: e>i only in él/ella and ellos; the other persons are regular. Full tense: herví, herviste, hirvió, hervimos, hirvieron.",
+  "id": 30109
+ },
+ {
+  "source": "everyday",
+  "text": "En 2019 nadie ___ aquella situación.",
+  "infinitive": "prever",
+  "english": "In 2019 nobody foresaw that situation.",
+  "answers": [
+   {
+    "form": "previó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "previeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "prevé",
+    "tense": "presente"
+   },
+   {
+    "form": "preví",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "previste",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of prever in the pretérito indefinido: previó. Prever: like ver, but with accents in yo and él/ella (preví, previó). Full tense: preví, previste, previó, previmos, previeron.",
+  "id": 30110
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer no ___ todas las maletas en el coche.",
+  "infinitive": "caber",
+  "english": "Yesterday not all the suitcases fitted in the car.",
+  "answers": [
+   {
+    "form": "cupieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cabieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cupo",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "caben",
+    "tense": "presente"
+   },
+   {
+    "form": "cupimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of caber in the pretérito indefinido: cupieron. Caber: stem cup-. Full tense: cupe, cupiste, cupo, cupimos, cupieron.",
+  "id": 30126
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche el sofá no ___ por la puerta.",
+  "infinitive": "caber",
+  "english": "Last night the sofa didn't fit through the door.",
+  "answers": [
+   {
+    "form": "cupo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cabió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cupieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cabe",
+    "tense": "presente"
+   },
+   {
+    "form": "cupe",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of caber in the pretérito indefinido: cupo. Caber: stem cup-. Full tense: cupe, cupiste, cupo, cupimos, cupieron.",
+  "id": 30127
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer nosotros cinco ___ en el ascensor.",
+  "infinitive": "caber",
+  "english": "Yesterday the five of us fitted in the lift.",
+  "answers": [
+   {
+    "form": "cupimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cabimos",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cupe",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "cabemos",
+    "tense": "presente"
+   },
+   {
+    "form": "cupieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Nosotros form of caber in the pretérito indefinido: cupimos. Caber: stem cup-. Full tense: cupe, cupiste, cupo, cupimos, cupieron.",
+  "id": 30128
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche mi abuela se ___ mucho en la fiesta.",
+  "infinitive": "divertir",
+  "english": "Last night my grandmother had a great time at the party.",
+  "answers": [
+   {
+    "form": "divirtió",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "divertió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "divirtieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "divierte",
+    "tense": "presente"
+   },
+   {
+    "form": "divertí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of divertir in the pretérito indefinido: divirtió. Divertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: divertí, divertiste, divirtió, divertimos, divirtieron.",
+  "id": 30129
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer los niños se ___ en la piscina.",
+  "infinitive": "divertir",
+  "english": "Yesterday the children had fun at the pool.",
+  "answers": [
+   {
+    "form": "divirtieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "divertieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "divirtió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "divierten",
+    "tense": "presente"
+   },
+   {
+    "form": "divertimos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of divertir in the pretérito indefinido: divirtieron. Divertir: e>i only in él/ella and ellos; the other persons are regular. Full tense: divertí, divertiste, divirtió, divertimos, divirtieron.",
+  "id": 30130
+ },
+ {
+  "source": "everyday",
+  "text": "Anoche mi padre ___ unos huevos para cenar.",
+  "infinitive": "freír",
+  "english": "Last night my father fried some eggs for dinner.",
+  "answers": [
+   {
+    "form": "frio",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "freió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "frieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "fríe",
+    "tense": "presente"
+   },
+   {
+    "form": "freí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of freír in the pretérito indefinido: frio. Freír: the e disappears in él/ella and ellos (frio, no accent). Full tense: freí, freíste, frio, freímos, frieron.",
+  "id": 30135
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer los cocineros ___ el pescado en aceite de oliva.",
+  "infinitive": "freír",
+  "english": "Yesterday the cooks fried the fish in olive oil.",
+  "answers": [
+   {
+    "form": "frieron",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "freió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "frio",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "fríen",
+    "tense": "presente"
+   },
+   {
+    "form": "freímos",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Ellos/ellas form of freír in the pretérito indefinido: frieron. Freír: the e disappears in él/ella and ellos (frio, no accent). Full tense: freí, freíste, frio, freímos, frieron.",
+  "id": 30136
+ },
+ {
+  "source": "everyday",
+  "text": "El domingo pasado el cura ___ a los animales.",
+  "infinitive": "bendecir",
+  "english": "Last Sunday the priest blessed the animals.",
+  "answers": [
+   {
+    "form": "bendijo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bendeció",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "bendijeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "bendice",
+    "tense": "presente"
+   },
+   {
+    "form": "bendije",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of bendecir in the pretérito indefinido: bendijo. Bendecir: like decir: stem dij-, and -eron without i. Full tense: bendije, bendijiste, bendijo, bendijimos, bendijeron.",
+  "id": 30139
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer mi hermana se ___ el pelo de azul.",
+  "infinitive": "teñir",
+  "english": "Yesterday my sister dyed her hair blue.",
+  "answers": [
+   {
+    "form": "tiñó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "teñó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tiñeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "tiñe",
+    "tense": "presente"
+   },
+   {
+    "form": "teñí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of teñir in the pretérito indefinido: tiñó. Teñir: e>i only in él/ella and ellos; the other persons are regular; after ñ the i of the ending disappears. Full tense: teñí, teñiste, tiñó, teñimos, tiñeron.",
+  "id": 30151
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer mi madre me ___ por llegar tarde.",
+  "infinitive": "reñir",
+  "english": "Yesterday my mother told me off for arriving late.",
+  "answers": [
+   {
+    "form": "riñó",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reñó",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "riñeron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "riñe",
+    "tense": "presente"
+   },
+   {
+    "form": "reñí",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "explanation": "Él/ella form of reñir in the pretérito indefinido: riñó. Reñir: e>i only in él/ella and ellos; the other persons are regular; after ñ the i of the ending disappears. Full tense: reñí, reñiste, riñó, reñimos, riñeron.",
+  "id": 30185
+ },
+ {
+  "source": "everyday",
+  "text": "Ayer ___ un accidente en la autopista.",
+  "infinitive": "haber",
+  "english": "Yesterday there was an accident on the motorway.",
+  "answers": [
+   {
+    "form": "hubo",
+    "tense": "pretérito indefinido"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hubieron",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "habió",
+    "tense": "pretérito indefinido"
+   },
+   {
+    "form": "hay",
+    "tense": "presente"
+   },
+   {
+    "form": "haya",
+    "tense": "presente de subjuntivo"
+   }
+  ],
+  "explanation": "'There was/were' for a past event is always hubo, never hubieron, even with a plural noun: hubo un accidente, hubo dos accidentes.",
+  "id": 30214
+ },
+ {
+  "source": "everyday",
+  "text": "Esta semana yo me ___ en un curso de cocina.",
+  "infinitive": "inscribir",
+  "english": "This week I have enrolled on a cookery course.",
+  "answers": [
+   {
+    "form": "he inscrito",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "he inscribido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "ha inscrito",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había inscrito",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has inscrito",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Yo form of inscribir in the pretérito perfecto: he inscrito. The participle is irregular: inscrito, not inscribido.",
+  "id": 30301
+ },
+ {
+  "source": "everyday",
+  "text": "Este mes nosotros nos ___ a una revista.",
+  "infinitive": "suscribir",
+  "english": "This month we have subscribed to a magazine.",
+  "answers": [
+   {
+    "form": "hemos suscrito",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hemos suscribido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he suscrito",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habíamos suscrito",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has suscrito",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Nosotros form of suscribir in the pretérito perfecto: hemos suscrito. The participle is irregular: suscrito, not suscribido.",
+  "id": 30302
+ },
+ {
+  "source": "everyday",
+  "text": "Esta tarde la policía ___ la manifestación.",
+  "infinitive": "disolver",
+  "english": "This afternoon the police have broken up the demonstration.",
+  "answers": [
+   {
+    "form": "ha disuelto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ha disolvido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he disuelto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había disuelto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has disuelto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Él/ella form of disolver in the pretérito perfecto: ha disuelto. The participle is irregular: disuelto, not disolvido.",
+  "id": 30309
+ },
+ {
+  "source": "everyday",
+  "text": "Esta tarde yo ___ todos los regalos.",
+  "infinitive": "envolver",
+  "english": "This afternoon I have wrapped all the presents.",
+  "answers": [
+   {
+    "form": "he envuelto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "he envolvido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "ha envuelto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había envuelto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has envuelto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Yo form of envolver in the pretérito perfecto: he envuelto. The participle is irregular: envuelto, not envolvido.",
+  "id": 30311
+ },
+ {
+  "source": "everyday",
+  "text": "Esta semana nosotros ___ tres soluciones.",
+  "infinitive": "proponer",
+  "english": "This week we have proposed three solutions.",
+  "answers": [
+   {
+    "form": "hemos propuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hemos proponido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he propuesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habíamos propuesto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has propuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Nosotros form of proponer in the pretérito perfecto: hemos propuesto. The participle is irregular: propuesto, not proponido.",
+  "id": 30313
+ },
+ {
+  "source": "everyday",
+  "text": "Este año la mudanza ___ muchos gastos.",
+  "infinitive": "suponer",
+  "english": "This year the move has meant a lot of expense.",
+  "answers": [
+   {
+    "form": "ha supuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ha suponido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he supuesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había supuesto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has supuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Él/ella form of suponer in the pretérito perfecto: ha supuesto. The participle is irregular: supuesto, not suponido.",
+  "id": 30314
+ },
+ {
+  "source": "everyday",
+  "text": "Este año la directora ___ nuevas normas.",
+  "infinitive": "imponer",
+  "english": "This year the headteacher has imposed new rules.",
+  "answers": [
+   {
+    "form": "ha impuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ha imponido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he impuesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había impuesto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has impuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Él/ella form of imponer in the pretérito perfecto: ha impuesto. The participle is irregular: impuesto, not imponido.",
+  "id": 30315
+ },
+ {
+  "source": "everyday",
+  "text": "Este año mis amigas ___ sus fotos dos veces.",
+  "infinitive": "exponer",
+  "english": "This year my friends have exhibited their photos twice.",
+  "answers": [
+   {
+    "form": "han expuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "han exponido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he expuesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habían expuesto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has expuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Ellos/ellas form of exponer in the pretérito perfecto: han expuesto. The participle is irregular: expuesto, not exponido.",
+  "id": 30316
+ },
+ {
+  "source": "everyday",
+  "text": "Hoy el camarero ___ las mesas en la terraza.",
+  "infinitive": "disponer",
+  "english": "Today the waiter has set out the tables on the terrace.",
+  "answers": [
+   {
+    "form": "ha dispuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ha disponido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he dispuesto",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "había dispuesto",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has dispuesto",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Él/ella form of disponer in the pretérito perfecto: ha dispuesto. The participle is irregular: dispuesto, not disponido.",
+  "id": 30317
+ },
+ {
+  "source": "everyday",
+  "text": "Este año los expertos ___ un verano muy seco.",
+  "infinitive": "predecir",
+  "english": "This year the experts have predicted a very dry summer.",
+  "answers": [
+   {
+    "form": "han predicho",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "han predecido",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "he predicho",
+    "tense": "pretérito perfecto"
+   },
+   {
+    "form": "habían predicho",
+    "tense": "pretérito pluscuamperfecto"
+   },
+   {
+    "form": "has predicho",
+    "tense": "pretérito perfecto"
+   }
+  ],
+  "explanation": "Ellos/ellas form of predecir in the pretérito perfecto: han predicho. The participle is irregular: predicho, not predecido.",
+  "id": 30322
+ }
+]
