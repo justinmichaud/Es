@@ -2,7 +2,7 @@
 // MODEL ASSUMPTIONS (not measured): recall probability = exp(-elapsed/S); S starts at 6 days, x2.4 after a correct
 // answer, x0.4 (min 2 d) after a miss; 25 s per card. Treat results as relative comparisons, not predictions.
 // usage: node tools/simulate-srs.mjs [days=180] [minutesPerDay=30] [items=1400]
-import { pickNext, review, isDue, isSeen, DAY, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../src/srs.js';
+import { pickNext, review, dueItems, isSeen, DAY, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../src/srs.js';
 
 const days = +process.argv[2] || 180, minutes = +process.argv[3] || 30, N = +process.argv[4] || 1400, SEC = 25;
 let seed = 12345; const rand = () => (seed = (seed * 1664525 + 1013904223) % 2 ** 32) / 2 ** 32; // deterministic
@@ -13,10 +13,10 @@ function run(policy) {
   const rows = []; let acc = [0, 0], newTotal = 0;
   for (let d = 0; d < days; d++) {
     const day0 = d * DAY + 8 * 3600e3; let now = day0, done = 0, newToday = 0, wrong = 0;
-    const dueStart = items.filter(i => isDue(records[i.id], now)).length;
+    const dueStart = dueItems(items, records, now).length;
     const recent = [];
     while (done < minutes * 60 / SEC) {
-      const dueNow = items.filter(i => isDue(records[i.id], now)).length;
+      const dueNow = dueItems(items, records, now).length;
       const allowNew = policy === 'old' ? true : newToday < policy.cap && dueNow < (policy.backlog ?? MAX_DUE_FOR_NEW);
       const it = pickNext(items, records, recent, now, rand, allowNew);
       if (!it) break;
