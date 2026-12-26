@@ -782,7 +782,7 @@
  {
   "target": "pudrirse",
   "source": "Cien años de soledad",
-  "text": "Si dejas las manzanas demasiado tiempo fuera del frigorífico, se ___ y huelen mal.",
+  "text": "Si dejas las manzanas demasiado tiempo fuera del refrigerador, se ___ y huelen mal.",
   "english": "If you leave apples out of the fridge too long, they rot and smell bad.",
   "options": [
    {
@@ -842,7 +842,7 @@
  {
   "target": "tejer",
   "source": "Cien años de soledad",
-  "text": "Mientras habla, mi abuela ___ un jersey de lana con dos agujas.",
+  "text": "Mientras habla, mi abuela ___ un suéter de lana con dos agujas.",
   "english": "While she talks, my grandmother knits a wool sweater with two needles.",
   "options": [
    {

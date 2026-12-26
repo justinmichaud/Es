@@ -33,7 +33,7 @@
  },
  {
   "source": "dialogue (mother and son)",
-  "text": "Hijo, ___ los deberes antes de jugar con la tableta.",
+  "text": "Hijo, ___ la tarea antes de jugar con la tableta.",
   "infinitive": "hacer",
   "english": "Son, do your homework before playing on the tablet.",
   "answers": [
@@ -289,7 +289,7 @@
  },
  {
   "source": "recipe (grandmother to granddaughter)",
-  "text": "Nieta, primero ___ las patatas en rodajas muy finas.",
+  "text": "Nieta, primero ___ las papas en rodajas muy finas.",
   "infinitive": "cortar",
   "english": "Granddaughter, first cut the potatoes into very thin slices.",
   "answers": [
@@ -641,7 +641,7 @@
  },
  {
   "source": "directions (a friend explaining the way)",
-  "text": "Tomás, ___ todo recto hasta el semáforo y allí está el banco.",
+  "text": "Tomás, ___ derecho hasta el semáforo y allí está el banco.",
   "infinitive": "seguir",
   "english": "Tomás, keep going straight to the traffic light and the bank is there.",
   "answers": [
@@ -833,7 +833,7 @@
  },
  {
   "source": "text message",
-  "text": "Javi, no ___ en coche, aparcar aquí es imposible.",
+  "text": "Javi, no ___ en carro, estacionar aquí es imposible.",
   "infinitive": "venir",
   "english": "Javi, don't come by car, parking here is impossible.",
   "answers": [
@@ -1345,7 +1345,7 @@
  },
  {
   "source": "text message (two friends)",
-  "text": "Isa, no ___ tarde a la cena, que mi madre se enfada.",
+  "text": "Isa, no ___ tarde a la cena, que mi madre se enoja.",
   "infinitive": "llegar",
   "english": "Isa, don't be late for dinner, my mother gets annoyed.",
   "answers": [
@@ -1409,7 +1409,7 @@
  },
  {
   "source": "dialogue (a father and his son)",
-  "text": "Hijo, no ___ con el balón dentro de casa, por favor.",
+  "text": "Hijo, no ___ con la pelota dentro de casa, por favor.",
   "infinitive": "jugar",
   "english": "Son, don't play with the ball inside the house, please.",
   "answers": [
@@ -1793,7 +1793,7 @@
  },
  {
   "source": "office (receptionist and visitor)",
-  "text": "Señor Molina, ___ por aquí, el director lo espera en su despacho.",
+  "text": "Señor Molina, ___ por aquí, el director lo espera en su oficina.",
   "infinitive": "pasar",
   "english": "Mr Molina, come this way, the director is waiting for you in his office.",
   "answers": [
@@ -1825,7 +1825,7 @@
  },
  {
   "source": "street directions (a passer-by to a tourist)",
-  "text": "Señor, ___ recto dos manzanas y verá la catedral a la derecha.",
+  "text": "Señor, ___ derecho dos cuadras y verá la catedral a la derecha.",
   "infinitive": "seguir",
   "english": "Sir, go straight on for two blocks and you will see the cathedral on your right.",
   "answers": [
@@ -2084,7 +2084,7 @@
     "tense": "condicional simple"
    }
   ],
-  "explanation": "Sign addressed to one driver (usted): negative command to usted (no + subjunctive-type form) = 'conduzca'. Not the tú form 'conduzcas'.",
+  "explanation": "Sign addressed to one driver (usted): negative command to usted (no + subjunctive-type form) = 'conduzca'. Not the tú form 'conduzcas'. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 12065
  },
  {
@@ -2217,7 +2217,7 @@
  },
  {
   "source": "sign in a hospital",
-  "text": "Estimado visitante, no ___ el teléfono móvil dentro de esta sala.",
+  "text": "Estimado visitante, no ___ el teléfono celular dentro de esta sala.",
   "infinitive": "usar",
   "english": "Dear visitor, do not use your mobile phone inside this room.",
   "answers": [

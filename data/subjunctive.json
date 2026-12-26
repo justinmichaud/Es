@@ -225,7 +225,7 @@
  },
  {
   "source": "restaurant scene",
-  "text": "Quiero que el camarero nos ___ la cuenta ya.",
+  "text": "Quiero que el mesero nos ___ la cuenta ya.",
   "infinitive": "traer",
   "english": "I want the waiter to bring us the bill now.",
   "answers": [
@@ -417,7 +417,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Necesito que tú ___ el coche al taller.",
+  "text": "Necesito que tú ___ el carro al taller.",
   "infinitive": "llevar",
   "english": "I need you to take the car to the garage.",
   "answers": [
@@ -961,7 +961,7 @@
  },
  {
   "source": "travel blog",
-  "text": "Ojalá que nosotros ___ billetes baratos.",
+  "text": "Ojalá que nosotros ___ boletos baratos.",
   "infinitive": "conseguir",
   "english": "I hope we get cheap tickets.",
   "answers": [

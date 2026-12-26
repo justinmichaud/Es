@@ -1093,7 +1093,7 @@
  },
  {
   "book": "Cien años de soledad",
-  "es": "echar de menos",
+  "es": "extrañar",
   "pos": "phrase",
   "en": "to miss (someone)",
   "distractors": [
@@ -1101,7 +1101,7 @@
    "to look down on",
    "to take the blame"
   ],
-  "example": "Después de tantos años, todavía echaba de menos a su hermano.",
+  "example": "Después de tantos años, todavía extrañaba a su hermano.",
   "example_en": "After so many years, he still missed his brother.",
   "id": 17072
  },

@@ -65,7 +65,7 @@
  },
  {
   "source": "everyday",
-  "text": "Yo nunca ___ aparcar cerca de casa.",
+  "text": "Yo nunca ___ estacionar cerca de casa.",
   "infinitive": "conseguir",
   "english": "I never manage to park near home.",
   "answers": [
@@ -385,7 +385,7 @@
  },
  {
   "source": "everyday",
-  "text": "La valla ___ el paso de los coches.",
+  "text": "La cerca ___ el paso de los carros.",
   "infinitive": "impedir",
   "english": "The fence prevents cars from getting through.",
   "answers": [
@@ -737,7 +737,7 @@
  },
  {
   "source": "everyday",
-  "text": "Este zumo no ___ azúcar.",
+  "text": "Este jugo no ___ azúcar.",
   "infinitive": "contener",
   "english": "This juice doesn't contain sugar.",
   "answers": [
@@ -1217,9 +1217,9 @@
  },
  {
   "source": "everyday",
-  "text": "Yo siempre me ___ con dos besos.",
+  "text": "Yo siempre me ___ con un beso.",
   "infinitive": "despedir",
-  "english": "I always say goodbye with two kisses.",
+  "english": "I always say goodbye with a kiss.",
   "answers": [
    {
     "form": "despido",
@@ -1729,7 +1729,7 @@
  },
  {
   "source": "everyday",
-  "text": "El móvil ___ con los aparatos del avión.",
+  "text": "El celular ___ con los aparatos del avión.",
   "infinitive": "interferir",
   "english": "The phone interferes with the plane's equipment.",
   "answers": [
@@ -2081,7 +2081,7 @@
  },
  {
   "source": "everyday",
-  "text": "Yo ___ las patatas en aceite de oliva.",
+  "text": "Yo ___ las papas en aceite de oliva.",
   "infinitive": "freír",
   "english": "I fry the potatoes in olive oil.",
   "answers": [
@@ -2177,7 +2177,7 @@
  },
  {
   "source": "everyday",
-  "text": "Mis hijos ___ por el mando de la tele.",
+  "text": "Mis hijos ___ por el control de la tele.",
   "infinitive": "reñir",
   "english": "My children fight over the TV remote.",
   "answers": [
@@ -2689,7 +2689,7 @@
  },
  {
   "source": "everyday",
-  "text": "Cuando hay que fregar, yo ___.",
+  "text": "Cuando hay que lavar los platos, yo ___.",
   "infinitive": "desaparecer",
   "english": "When there's washing-up to do, I disappear.",
   "answers": [
@@ -2945,7 +2945,7 @@
  },
  {
   "source": "everyday",
-  "text": "En verano ___ muy pronto.",
+  "text": "En verano ___ muy temprano.",
   "infinitive": "amanecer",
   "english": "In summer it gets light very early.",
   "answers": [
@@ -3201,7 +3201,7 @@
  },
  {
   "source": "everyday",
-  "text": "El reglamento ___ los móviles en clase.",
+  "text": "El reglamento ___ los celulares en clase.",
   "infinitive": "prohibir",
   "english": "The rules forbid phones in class.",
   "answers": [
@@ -3521,9 +3521,9 @@
  },
  {
   "source": "everyday",
-  "text": "Yo no ___ para los negocios.",
+  "text": "Yo no ___ menos que nadie.",
   "infinitive": "valer",
-  "english": "I'm no good at business.",
+  "english": "I'm worth no less than anybody else.",
   "answers": [
    {
     "form": "valgo",
@@ -4929,7 +4929,7 @@
  },
  {
   "source": "everyday",
-  "text": "Yo ___ el lavavajillas cada mañana.",
+  "text": "Yo ___ el lavaplatos cada mañana.",
   "infinitive": "vaciar",
   "english": "I empty the dishwasher every morning.",
   "answers": [
@@ -5153,9 +5153,9 @@
  },
  {
   "source": "everyday",
-  "text": "Yo ___ los platos y tú los secas.",
+  "text": "Yo ___ las ollas y tú las secas.",
   "infinitive": "fregar",
-  "english": "I wash the dishes and you dry them.",
+  "english": "I scrub the pots and you dry them.",
   "answers": [
    {
     "form": "friego",
@@ -5409,9 +5409,9 @@
  },
  {
   "source": "everyday",
-  "text": "¿Te ___ un helado?",
+  "text": "Hoy no me ___ comer nada dulce.",
   "infinitive": "apetecer",
-  "english": "Do you fancy an ice cream?",
+  "english": "I don't feel like eating anything sweet today.",
   "answers": [
    {
     "form": "apetece",
@@ -5436,7 +5436,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "Él/ella form of apetecer in the presente: apetece. Apetecer: -zco in yo, the rest is regular. Full tense: apetezco, apeteces, apetece, apetecemos, apetecen.",
+  "explanation": "Él/ella form of apetecer in the presente: apetece. Apetecer: -zco in yo, the rest is regular. Full tense: apetezco, apeteces, apetece, apetecemos, apetecen. In everyday Latin American Spanish 'tener ganas de' is far more common.",
   "id": 31352
  },
  {

@@ -3233,9 +3233,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta mañana la secretaria ___ toda la entrevista.",
+  "text": "Hasta ahora la secretaria ___ la mitad de la entrevista.",
   "infinitive": "transcribir",
-  "english": "This morning the secretary has transcribed the whole interview.",
+  "english": "So far the secretary has transcribed half of the interview.",
   "answers": [
    {
     "form": "ha transcrito",
@@ -3265,9 +3265,9 @@
  },
  {
   "source": "everyday",
-  "text": "Hoy la médica me ___ un jarabe.",
+  "text": "Hasta ahora la médica solo me ___ un jarabe.",
   "infinitive": "prescribir",
-  "english": "Today the doctor has prescribed me a syrup.",
+  "english": "So far the doctor has only prescribed me a syrup.",
   "answers": [
    {
     "form": "ha prescrito",
@@ -3297,9 +3297,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta semana yo ___ el primer capítulo.",
+  "text": "Hasta ahora yo ___ el primer capítulo cinco veces.",
   "infinitive": "reescribir",
-  "english": "This week I have rewritten the first chapter.",
+  "english": "So far I have rewritten the first chapter five times.",
   "answers": [
    {
     "form": "he reescrito",
@@ -3361,9 +3361,9 @@
  },
  {
   "source": "everyday",
-  "text": "Este mes los dueños ___ el restaurante.",
+  "text": "Hasta ahora los dueños no ___ el restaurante.",
   "infinitive": "reabrir",
-  "english": "This month the owners have reopened the restaurant.",
+  "english": "So far the owners haven't reopened the restaurant.",
   "answers": [
    {
     "form": "han reabierto",
@@ -3393,9 +3393,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta mañana mi hija ___ la ventana.",
+  "text": "Hasta ahora mi hija solo ___ la ventana.",
   "infinitive": "entreabrir",
-  "english": "This morning my daughter has opened the window a crack.",
+  "english": "So far my daughter has only opened the window a crack.",
   "answers": [
    {
     "form": "ha entreabierto",
@@ -3425,9 +3425,9 @@
  },
  {
   "source": "everyday",
-  "text": "Hoy el juez ___ a los acusados.",
+  "text": "Hasta ahora el juez no ___ a ningún acusado.",
   "infinitive": "absolver",
-  "english": "Today the judge has acquitted the defendants.",
+  "english": "So far the judge hasn't acquitted any defendant.",
   "answers": [
    {
     "form": "ha absuelto",
@@ -3457,9 +3457,9 @@
  },
  {
   "source": "everyday",
-  "text": "Hoy los niños ___ toda la casa.",
+  "text": "En lo que va del día, los niños ___ la casa tres veces.",
   "infinitive": "revolver",
-  "english": "Today the children have turned the whole house upside down.",
+  "english": "So far today, the children have turned the house upside down three times.",
   "answers": [
    {
     "form": "han revuelto",
@@ -3489,9 +3489,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta semana los vecinos se ___ al plan.",
+  "text": "Hasta ahora los vecinos siempre se ___ al plan.",
   "infinitive": "oponer",
-  "english": "This week the residents have opposed the plan.",
+  "english": "So far the residents have always opposed the plan.",
   "answers": [
    {
     "form": "han opuesto",
@@ -3521,9 +3521,9 @@
  },
  {
   "source": "everyday",
-  "text": "Hoy ellos ___ la reunión otra vez.",
+  "text": "Hasta ahora ellos ___ la reunión tres veces.",
   "infinitive": "posponer",
-  "english": "Today they have postponed the meeting again.",
+  "english": "So far they have postponed the meeting three times.",
   "answers": [
    {
     "form": "han pospuesto",
@@ -3553,9 +3553,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta semana yo ___ el informe dos veces.",
+  "text": "Hasta ahora yo ___ el informe dos veces.",
   "infinitive": "rehacer",
-  "english": "This week I have redone the report twice.",
+  "english": "So far I have redone the report twice.",
   "answers": [
    {
     "form": "he rehecho",
@@ -3585,9 +3585,9 @@
  },
  {
   "source": "everyday",
-  "text": "Hoy el ministro ___ a la presidenta.",
+  "text": "Hasta ahora el ministro nunca ___ a la presidenta.",
   "infinitive": "contradecir",
-  "english": "Today the minister has contradicted the president.",
+  "english": "So far the minister has never contradicted the president.",
   "answers": [
    {
     "form": "ha contradicho",
@@ -3617,9 +3617,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta mañana yo ___ el mar entre los pinos.",
+  "text": "Hasta ahora yo solo ___ el mar entre los pinos.",
   "infinitive": "entrever",
-  "english": "This morning I have glimpsed the sea through the pines.",
+  "english": "So far I have only glimpsed the sea through the pines.",
   "answers": [
    {
     "form": "he entrevisto",

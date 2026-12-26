@@ -833,7 +833,7 @@
  },
  {
   "source": "everyday",
-  "text": "El conductor ___ cada vez que hay atasco.",
+  "text": "El conductor ___ cada vez que hay embotellamiento.",
   "infinitive": "maldecir",
   "english": "The driver curses every time there is a traffic jam.",
   "answers": [
@@ -993,7 +993,7 @@
  },
  {
   "source": "everyday",
-  "text": "Yo siempre ___ el zumo con agua.",
+  "text": "Yo siempre ___ el jugo con agua.",
   "infinitive": "diluir",
   "english": "I always dilute juice with water.",
   "answers": [
@@ -1121,7 +1121,7 @@
  },
  {
   "source": "everyday",
-  "text": "Estas pegatinas se ___ a cualquier superficie.",
+  "text": "Estas calcomanías se ___ a cualquier superficie.",
   "infinitive": "adherir",
   "english": "These stickers stick to any surface.",
   "answers": [
@@ -1505,7 +1505,7 @@
  },
  {
   "source": "everyday",
-  "text": "El toro ___ contra la valla.",
+  "text": "El toro ___ contra la cerca.",
   "infinitive": "embestir",
   "english": "The bull is charging at the fence.",
   "answers": [
@@ -1825,7 +1825,7 @@
  },
  {
   "source": "everyday",
-  "text": "El agua ___ las setas secas.",
+  "text": "El agua ___ los hongos secos.",
   "infinitive": "reconstituir",
   "english": "Water rehydrates dried mushrooms.",
   "answers": [
@@ -3169,9 +3169,9 @@
  },
  {
   "source": "everyday",
-  "text": "Con tantos números, yo me ___.",
+  "text": "Yo ___ los cigarros a mano, como mi abuelo.",
   "infinitive": "liar",
-  "english": "With so many numbers, I get confused.",
+  "english": "I roll cigars by hand, like my grandfather.",
   "answers": [
    {
     "form": "lío",
@@ -4417,7 +4417,7 @@
  },
  {
   "source": "everyday",
-  "text": "Al subir, yo me ___ a la barandilla.",
+  "text": "Al subir, yo me ___ a la baranda.",
   "infinitive": "asir",
   "english": "When I go up, I hold on to the handrail.",
   "answers": [
@@ -4577,7 +4577,7 @@
  },
  {
   "source": "everyday",
-  "text": "Las luces del coche me ___.",
+  "text": "Las luces del carro me ___.",
   "infinitive": "cegar",
   "english": "The car's lights are blinding me.",
   "answers": [
@@ -6369,7 +6369,7 @@
  },
  {
   "source": "everyday",
-  "text": "Yo siempre ___ las gafas.",
+  "text": "Yo siempre ___ los lentes.",
   "infinitive": "extraviar",
   "english": "I always mislay my glasses.",
   "answers": [
@@ -6497,7 +6497,7 @@
  },
  {
   "source": "everyday",
-  "text": "El cubo de basura ___.",
+  "text": "El bote de basura ___.",
   "infinitive": "heder",
   "english": "The rubbish bin stinks.",
   "answers": [
@@ -6561,7 +6561,7 @@
  },
  {
   "source": "everyday",
-  "text": "Mi coche se ___ cada dos por tres.",
+  "text": "Mi carro se ___ a cada rato.",
   "infinitive": "averiar",
   "english": "My car breaks down every five minutes.",
   "answers": [
@@ -8001,7 +8001,7 @@
  },
  {
   "source": "everyday",
-  "text": "En este juego, si toco una seta, yo ___.",
+  "text": "En este juego, si toco un hongo, yo ___.",
   "infinitive": "decrecer",
   "english": "In this game, if I touch a mushroom, I shrink.",
   "answers": [

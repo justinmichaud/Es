@@ -1715,10 +1715,6 @@
   "english": "This morning the spy left a note under the door.",
   "answers": [
    {
-    "form": "ha dejado",
-    "tense": "pretérito perfecto"
-   },
-   {
     "form": "dejó",
     "tense": "pretérito indefinido"
    }
@@ -1741,7 +1737,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "'Esta mañana' allows both perfecto and indefinido (regional preference).",
+  "explanation": "'Esta mañana' + a finished action → indefinido in Latin American Spanish.",
   "glossary": {
    "espía": "spy",
    "nota": "note"
@@ -1850,9 +1846,9 @@
  },
  {
   "source": "Dune",
-  "text": "Hoy no ___ nadie del exilio; seguimos sin noticias.",
+  "text": "Hasta ahora no ___ nadie del exilio; seguimos sin noticias.",
   "infinitive": "volver",
-  "english": "Nobody has come back from exile today; we still have no news.",
+  "english": "So far nobody has come back from exile; we still have no news.",
   "answers": [
    {
     "form": "ha vuelto",
@@ -1873,7 +1869,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Hoy' (the day is not over) → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto.",
   "glossary": {
    "exilio": "exile",
    "noticias": "news"
@@ -1946,9 +1942,9 @@
  },
  {
   "source": "Dune",
-  "text": "Mi equipo y yo ya ___ todas las provisiones en la nave; podemos despegar.",
+  "text": "Hasta ahora mi equipo y yo ___ la mitad de las provisiones en la nave; no podemos despegar.",
   "infinitive": "poner",
-  "english": "My team and I have already put all the supplies on the ship; we can take off.",
+  "english": "So far my team and I have put half of the supplies on the ship; we can't take off.",
   "answers": [
    {
     "form": "hemos puesto",
@@ -1973,7 +1969,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Ya' with a result relevant now ('podemos despegar') → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; mi equipo y yo → hemos.",
   "glossary": {
    "provisiones": "supplies",
    "nave": "ship",
@@ -2816,10 +2812,6 @@
    {
     "form": "anunció",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "ha anunciado",
-    "tense": "pretérito perfecto"
    }
   ],
   "distractors": [
@@ -2840,7 +2832,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "'Esta mañana' can take indefinido or perfecto; both are natural.",
+  "explanation": "'Esta mañana' + a finished action → indefinido in Latin American Spanish.",
   "glossary": {
    "huelga": "strike",
    "costa": "coast"
@@ -2998,10 +2990,6 @@
   "english": "This morning my mother found a yellow butterfly in the kitchen and says it brings good luck.",
   "answers": [
    {
-    "form": "ha encontrado",
-    "tense": "pretérito perfecto"
-   },
-   {
     "form": "encontró",
     "tense": "pretérito indefinido"
    }
@@ -3024,7 +3012,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "'Esta mañana' (unfinished period) allows perfecto (Spain) or indefinido (Latin America); both are natural.",
+  "explanation": "'Esta mañana' + a finished action → indefinido in Latin American Spanish.",
   "glossary": {
    "mariposa amarilla": "yellow butterfly",
    "suerte": "luck"
@@ -3284,9 +3272,9 @@
  },
  {
   "source": "Cien años de soledad",
-  "text": "—¿Has guardado la lupa? —Todavía no la ___, abuelo; la sigo usando.",
+  "text": "—¿Ya guardaste la lupa? —Todavía no la ___, abuelo; la sigo usando.",
   "infinitive": "guardar",
-  "english": "\"Have you put away the magnifying glass?\" \"Not yet, Grandpa; I'm still using it.\"",
+  "english": "\"Did you put away the magnifying glass?\" \"Not yet, Grandpa; I'm still using it.\"",
   "answers": [
    {
     "form": "he guardado",

@@ -201,9 +201,9 @@
  },
  {
   "source": "postcard",
-  "text": "¡Hola desde Cádiz! Hoy ___ por la playa y hemos comido pescado fresco.",
+  "text": "¡Hola desde Cartagena! En estos días ___ mucho por la playa y hemos comido pescado fresco.",
   "infinitive": "pasear",
-  "english": "Hello from Cádiz! Today we have walked along the beach and have eaten fresh fish.",
+  "english": "Hello from Cartagena! These days we have walked a lot along the beach and have eaten fresh fish.",
   "answers": [
    {
     "form": "hemos paseado",
@@ -228,7 +228,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "'Hoy' and the parallel 'hemos comido' point to perfecto.",
+  "explanation": "'En estos días' (still going) and the parallel 'hemos comido' → perfecto.",
   "id": 7
  },
  {
@@ -652,10 +652,6 @@
   ],
   "distractors": [
    {
-    "form": "estuvo",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "estaba",
     "tense": "pretérito imperfecto"
    },
@@ -885,7 +881,7 @@
  },
  {
   "source": "blog post",
-  "text": "En lo que va del mes ___ tres libros, y todos me han encantado.",
+  "text": "En lo que va del mes ___ tres libros, y todos me encantaron.",
   "infinitive": "leer",
   "english": "So far this month I have read three books, and I've loved them all.",
   "answers": [
@@ -1307,12 +1303,8 @@
   "source": "text message",
   "text": "Hoy no ___ comer nada, así que ahora tengo mucha hambre.",
   "infinitive": "poder",
-  "english": "I haven't been able to eat anything today, so now I'm very hungry.",
+  "english": "I couldn't eat anything today, so now I'm very hungry.",
   "answers": [
-   {
-    "form": "he podido",
-    "tense": "pretérito perfecto"
-   },
    {
     "form": "pude",
     "tense": "pretérito indefinido"
@@ -1336,7 +1328,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Hoy' with a present result: perfecto (Spain) or indefinido (much of Latin America).",
+  "explanation": "Latin American Spanish uses the indefinido for a finished action, even with 'hoy'; the subject is yo → pude.",
   "id": 39
  },
  {
@@ -1416,10 +1408,6 @@
    {
     "form": "dio",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "ha dado",
-    "tense": "pretérito perfecto"
    }
   ],
   "distractors": [
@@ -1440,7 +1428,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Esta mañana' can take indefinido or perfecto depending on region.",
+  "explanation": "'Esta mañana' + a finished action → indefinido in Latin American Spanish.",
   "id": 42
  },
  {
@@ -1631,10 +1619,6 @@
    }
   ],
   "distractors": [
-   {
-    "form": "hablaron",
-    "tense": "pretérito indefinido"
-   },
    {
     "form": "habían hablado",
     "tense": "pretérito pluscuamperfecto"
@@ -1889,7 +1873,7 @@
  },
  {
   "source": "radio",
-  "text": "Última hora: anoche, a las once, un coche ___ contra un árbol en la carretera de Toledo.",
+  "text": "Última hora: anoche, a las once, un carro ___ contra un árbol en la carretera de Toledo.",
   "infinitive": "chocar",
   "english": "Breaking news: last night at eleven, a car crashed into a tree on the Toledo road.",
   "answers": [
@@ -1989,7 +1973,7 @@
  },
  {
   "source": "family dinner",
-  "text": "La semana pasada mi hermana ___ una tarta enorme para el cumpleaños de papá.",
+  "text": "La semana pasada mi hermana ___ un pastel enorme para el cumpleaños de papá.",
   "infinitive": "hacer",
   "english": "Last week my sister made a huge cake for Dad's birthday.",
   "answers": [
@@ -2185,7 +2169,7 @@
  },
  {
   "source": "voicemail",
-  "text": "Mamá, el sábado pasado Carlos y yo ___ las llaves del coche y tuvimos que volver andando.",
+  "text": "Mamá, el sábado pasado Carlos y yo ___ las llaves del carro y tuvimos que volver a pie.",
   "infinitive": "perder",
   "english": "Mum, last Saturday Carlos and I lost the car keys and had to walk back.",
   "answers": [
@@ -2313,7 +2297,7 @@
  },
  {
   "source": "podcast",
-  "text": "En los años ochenta, mucha gente no ___ ordenador en casa y todo se escribía a mano.",
+  "text": "En los años ochenta, mucha gente no ___ computadora en casa y todo se escribía a mano.",
   "infinitive": "tener",
   "english": "In the eighties, many people did not have a computer at home and everything was written by hand.",
   "answers": [
@@ -2693,9 +2677,9 @@
  },
  {
   "source": "dialogue",
-  "text": "—¿Quieres otro café? —No, gracias. Hoy ya ___ tres tazas.",
+  "text": "—¿Quieres otro café? —No, gracias. En lo que va del día ___ tres tazas.",
   "infinitive": "tomar",
-  "english": "\"Do you want another coffee?\" \"No, thanks. I've already had three cups today.\"",
+  "english": "\"Do you want another coffee?\" \"No, thanks. So far today I've had three cups.\"",
   "answers": [
    {
     "form": "he tomado",
@@ -2720,14 +2704,14 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy ya' refers to an unfinished period → perfecto.",
+  "explanation": "'En lo que va del día' is a period still open → perfecto.",
   "id": 81
  },
  {
   "source": "voicemail",
-  "text": "Hola, Sergio, soy Ana. Te ___ varias veces esta mañana, pero tienes el móvil apagado.",
+  "text": "Hola, Sergio, soy Ana. Últimamente te ___ varias veces, pero siempre tienes el celular apagado.",
   "infinitive": "llamar",
-  "english": "Hi Sergio, it's Ana. I've called you several times this morning, but your phone is off.",
+  "english": "Hi Sergio, it's Ana. I've called you several times lately, but your phone is always off.",
   "answers": [
    {
     "form": "he llamado",
@@ -2752,7 +2736,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Esta mañana' (today) with a result that still matters → perfecto.",
+  "explanation": "'Últimamente' is a period reaching the present → perfecto.",
   "id": 82
  },
  {
@@ -2853,9 +2837,9 @@
  },
  {
   "source": "phone call",
-  "text": "Hoy se me ___ el móvil, así que te escribo desde el ordenador.",
+  "text": "Últimamente se me ___ todo: primero el celular y después la computadora.",
   "infinitive": "romper",
-  "english": "Today my phone broke, so I'm writing to you from the computer.",
+  "english": "Lately everything has been breaking on me: first my phone and then my computer.",
   "answers": [
    {
     "form": "ha roto",
@@ -2880,7 +2864,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' with a present result → perfecto.",
+  "explanation": "'Últimamente' is a period reaching the present → perfecto; 'todo' is singular.",
   "id": 87
  },
  {
@@ -2917,9 +2901,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Este año mis primos ___ una casa en las afueras de Madrid y están encantados.",
+  "text": "Hasta ahora mis primos no ___ ninguna casa; siguen buscando en las afueras de Madrid.",
   "infinitive": "comprar",
-  "english": "This year my cousins have bought a house on the outskirts of Madrid and they are delighted.",
+  "english": "So far my cousins haven't bought a house; they're still looking on the outskirts of Madrid.",
   "answers": [
    {
     "form": "han comprado",
@@ -2944,7 +2928,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Este año' (unfinished) with a present result ('están encantados') → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; plural subject.",
   "id": 89
  },
  {
@@ -4212,10 +4196,6 @@
   ],
   "distractors": [
    {
-    "form": "abrió",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "abría",
     "tense": "pretérito imperfecto"
    },
@@ -4243,10 +4223,6 @@
    }
   ],
   "distractors": [
-   {
-    "form": "nevó",
-    "tense": "pretérito indefinido"
-   },
    {
     "form": "nevaba",
     "tense": "pretérito imperfecto"
@@ -4308,10 +4284,6 @@
   ],
   "distractors": [
    {
-    "form": "escribió",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "escribía",
     "tense": "pretérito imperfecto"
    },
@@ -4372,10 +4344,6 @@
   ],
   "distractors": [
    {
-    "form": "entendió",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "entendía",
     "tense": "pretérito imperfecto"
    },
@@ -4393,17 +4361,13 @@
  },
  {
   "source": "news report",
-  "text": "Esta mañana, el alcalde ___ que la fiesta continúa.",
+  "text": "Hasta ahora, el alcalde solo ___ que la fiesta continúa.",
   "infinitive": "decir",
-  "english": "This morning the mayor has said that the festival continues.",
+  "english": "So far the mayor has only said that the festival continues.",
   "answers": [
    {
     "form": "ha dicho",
     "tense": "pretérito perfecto"
-   },
-   {
-    "form": "dijo",
-    "tense": "pretérito indefinido"
    }
   ],
   "distractors": [
@@ -4424,7 +4388,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Esta mañana' can use perfecto or indefinido; the other tenses do not fit.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; irregular participle dicho.",
   "id": 136
  },
  {
@@ -4439,10 +4403,6 @@
    }
   ],
   "distractors": [
-   {
-    "form": "comprobaron",
-    "tense": "pretérito indefinido"
-   },
    {
     "form": "comprobaban",
     "tense": "pretérito imperfecto"
@@ -4471,10 +4431,6 @@
    }
   ],
   "distractors": [
-   {
-    "form": "fue",
-    "tense": "pretérito indefinido"
-   },
    {
     "form": "era",
     "tense": "pretérito imperfecto"
@@ -4568,10 +4524,6 @@
   ],
   "distractors": [
    {
-    "form": "vivió",
-    "tense": "pretérito indefinido"
-   },
-   {
     "form": "vivía",
     "tense": "pretérito imperfecto"
    },
@@ -4628,10 +4580,6 @@
    {
     "form": "levanté",
     "tense": "pretérito indefinido"
-   },
-   {
-    "form": "he levantado",
-    "tense": "pretérito perfecto"
    }
   ],
   "distractors": [
@@ -4652,7 +4600,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Esta mañana' allows indefinido or perfecto; 'me' requires the yo form.",
+  "explanation": "'Esta mañana' + a finished action → indefinido in Latin American Spanish; 'me' requires the yo form.",
   "id": 144
  },
  {
@@ -5489,7 +5437,7 @@
  },
  {
   "source": "joke",
-  "text": "Mi hijo siempre me decía que no ___ hacer los deberes porque su perro se los comía.",
+  "text": "Mi hijo siempre me decía que no ___ hacer la tarea porque su perro se la comía.",
   "infinitive": "poder",
   "english": "My son always told me he couldn't do his homework because his dog ate it.",
   "answers": [
@@ -5873,9 +5821,9 @@
  },
  {
   "source": "short story",
-  "text": "Mira, Lucía ___ una carta para ti; está encima de la mesa.",
+  "text": "En lo que va del año Lucía te ___ varias cartas, y tú no le contestas.",
   "infinitive": "escribir",
-  "english": "Look, Lucía has written a letter for you; it's on the table.",
+  "english": "So far this year Lucía has written you several letters, and you don't answer her.",
   "answers": [
    {
     "form": "ha escrito",
@@ -5900,7 +5848,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "The action has a result in the present (the letter is here now) → perfecto.",
+  "explanation": "'En lo que va del año' is a period still open → perfecto.",
   "id": 184
  },
  {
@@ -5969,9 +5917,9 @@
  },
  {
   "source": "mystery",
-  "text": "Hoy el inspector ya ___ con todos los testigos, pero nadie vio nada.",
+  "text": "Hasta ahora el inspector ___ con diez testigos, pero nadie vio nada.",
   "infinitive": "hablar",
-  "english": "Today the inspector has already talked to all the witnesses, but nobody saw anything.",
+  "english": "So far the inspector has talked to ten witnesses, but nobody saw anything.",
   "answers": [
    {
     "form": "ha hablado",
@@ -5996,7 +5944,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy ya' marks an unfinished day → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto.",
   "id": 187
  },
  {
@@ -6097,9 +6045,9 @@
  },
  {
   "source": "mystery",
-  "text": "Ya ___ todos los cajones y no encontramos la carta.",
+  "text": "Hasta ahora ___ diez cajones y todavía no encontramos la carta.",
   "infinitive": "abrir",
-  "english": "We have already opened all the drawers and we can't find the letter.",
+  "english": "So far we have opened ten drawers and we still can't find the letter.",
   "answers": [
    {
     "form": "hemos abierto",
@@ -6124,7 +6072,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with a present result (we can't find it) → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; 'encontramos' shows nosotros.",
   "id": 191
  },
  {
@@ -6417,7 +6365,7 @@
  },
  {
   "source": "product review",
-  "text": "La semana pasada ___ estos auriculares en una tienda de Bogotá.",
+  "text": "La semana pasada ___ estos audífonos en una tienda de Bogotá.",
   "infinitive": "comprar",
   "english": "Last week I bought these headphones in a shop in Bogotá.",
   "answers": [
@@ -6513,7 +6461,7 @@
  },
  {
   "source": "incident report",
-  "text": "A las 10:15 un empleado se ___ en el almacén y se hizo daño en la pierna.",
+  "text": "A las 10:15 un empleado se ___ en el almacén y se lastimó la pierna.",
   "infinitive": "caer",
   "english": "At 10:15 an employee fell in the warehouse and hurt his leg.",
   "answers": [
@@ -7421,7 +7369,7 @@
  },
  {
   "source": "product review",
-  "text": "Llevo un mes con el móvil y todavía no ___ ningún problema.",
+  "text": "Llevo un mes con el celular y todavía no ___ ningún problema.",
   "infinitive": "tener",
   "english": "I've had the phone for a month and I still haven't had any problems.",
   "answers": [
@@ -7453,9 +7401,9 @@
  },
  {
   "source": "work email",
-  "text": "Querido equipo: esta mañana yo ___ el informe final y ya está en la carpeta.",
+  "text": "Querido equipo: hasta ahora yo no ___ el informe final, pero mañana se lo envío.",
   "infinitive": "terminar",
-  "english": "Dear team: this morning I finished the final report and it's already in the folder.",
+  "english": "Dear team: I haven't finished the final report so far, but I'll send it to you tomorrow.",
   "answers": [
    {
     "form": "he terminado",
@@ -7480,7 +7428,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Esta mañana' with present relevance ('ya está') -> perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto.",
   "id": 232
  },
  {
@@ -7613,9 +7561,9 @@
  },
  {
   "source": "forum post",
-  "text": "¿Alguien ___ ya la última actualización del juego?",
+  "text": "Hasta ahora nadie ___ la última actualización del juego.",
   "infinitive": "probar",
-  "english": "Has anyone tried the latest game update yet?",
+  "english": "So far nobody has tried the latest game update.",
   "answers": [
    {
     "form": "ha probado",
@@ -7640,7 +7588,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' in a question about now -> perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; 'nadie' is singular.",
   "id": 237
  },
  {
@@ -7677,14 +7625,10 @@
  },
  {
   "source": "gym diary",
-  "text": "Hoy no ___ nada de comer porque me duele el estómago.",
+  "text": "Hoy no ___ nada en el desayuno porque me dolía el estómago.",
   "infinitive": "comer",
-  "english": "Today I haven't eaten anything because my stomach hurts.",
+  "english": "I didn't eat anything at breakfast today because my stomach hurt.",
   "answers": [
-   {
-    "form": "he comido",
-    "tense": "pretérito perfecto"
-   },
    {
     "form": "comí",
     "tense": "pretérito indefinido"
@@ -7708,7 +7652,7 @@
     "tense": "condicional simple"
    }
   ],
-  "explanation": "'Hoy' with present relevance; both perfecto and indefinido are used.",
+  "explanation": "A finished action earlier today → indefinido in Latin American Spanish.",
   "id": 239
  },
  {
@@ -8033,7 +7977,7 @@
  },
  {
   "source": "diary entry",
-  "text": "El lunes yo ___ un piso nuevo y ese mismo día firmé el contrato.",
+  "text": "El lunes yo ___ un apartamento nuevo y ese mismo día firmé el contrato.",
   "infinitive": "buscar",
   "english": "On Monday I looked for a new flat and signed the contract that same day.",
   "answers": [
@@ -8097,7 +8041,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Ayer tú no ___ en el coche con todas las maletas, así que dejaste una en casa.",
+  "text": "Ayer tú no ___ en el carro con todas las maletas, así que dejaste una en casa.",
   "infinitive": "caber",
   "english": "Yesterday you didn't fit in the car with all the suitcases, so you left one at home.",
   "answers": [
@@ -8316,7 +8260,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Ayer' with a bounded time (cinco horas) → indefinido.",
+  "explanation": "'Ayer' with a bounded time (cinco horas) → indefinido. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 260
  },
  {
@@ -8348,7 +8292,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'El sábado' and a completed purpose → indefinido.",
+  "explanation": "'El sábado' and a completed purpose → indefinido. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 261
  },
  {
@@ -8380,7 +8324,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'El mes pasado' and 'por primera vez' → indefinido.",
+  "explanation": "'El mes pasado' and 'por primera vez' → indefinido. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 262
  },
  {
@@ -8412,7 +8356,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'Anoche' with a bounded duration → indefinido.",
+  "explanation": "'Anoche' with a bounded duration → indefinido. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 263
  },
  {
@@ -8444,7 +8388,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "'El año pasado' and 'en tres días' → indefinido.",
+  "explanation": "'El año pasado' and 'en tres días' → indefinido. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 265
  },
  {
@@ -8481,7 +8425,7 @@
  },
  {
   "source": "story",
-  "text": "Ayer los vecinos ___ por fin mi explicación y dejaron de enfadarse.",
+  "text": "Ayer los vecinos ___ por fin mi explicación y dejaron de enojarse.",
   "infinitive": "creer",
   "english": "Yesterday the neighbours finally believed my explanation and stopped being angry.",
   "answers": [
@@ -8577,7 +8521,7 @@
  },
  {
   "source": "story",
-  "text": "Ayer nosotros le ___ una sorpresa a la abuela con una tarta.",
+  "text": "Ayer nosotros le ___ una sorpresa a la abuela con un pastel.",
   "infinitive": "dar",
   "english": "Yesterday we gave Grandma a surprise with a cake.",
   "answers": [
@@ -8641,7 +8585,7 @@
  },
  {
   "source": "diary entry",
-  "text": "Ayer yo le ___ la verdad a mi jefe y no se enfadó.",
+  "text": "Ayer yo le ___ la verdad a mi jefe y no se enojó.",
   "infinitive": "decir",
   "english": "Yesterday I told my boss the truth and he did not get angry.",
   "answers": [
@@ -8865,7 +8809,7 @@
  },
  {
   "source": "story",
-  "text": "El sábado pasado mis primos se ___ mucho en el parque de atracciones.",
+  "text": "El sábado pasado mis primos se ___ mucho en el parque de diversiones.",
   "infinitive": "divertir",
   "english": "Last Saturday my cousins had a lot of fun at the amusement park.",
   "answers": [
@@ -9569,7 +9513,7 @@
  },
  {
   "source": "story",
-  "text": "Anoche el niño ___ a sus padres y dijo que ya había hecho los deberes.",
+  "text": "Anoche el niño ___ a sus padres y dijo que ya había hecho la tarea.",
   "infinitive": "mentir",
   "english": "Last night the boy lied to his parents and said he had already done his homework.",
   "answers": [
@@ -9729,9 +9673,9 @@
  },
  {
   "source": "dialogue",
-  "text": "—¿Qué ___ tus amigos anoche en el bar? —Dos cervezas y unas tapas.",
+  "text": "—¿Qué ___ tus amigos anoche en el bar? —Dos cervezas y unas empanadas.",
   "infinitive": "pedir",
-  "english": "—What did your friends order last night at the bar? —Two beers and some tapas.",
+  "english": "—What did your friends order last night at the bar? —Two beers and some empanadas.",
   "answers": [
    {
     "form": "pidieron",
@@ -9953,7 +9897,7 @@
  },
  {
   "source": "diary entry",
-  "text": "El domingo pasado mi hermano y yo ___ las maletas en el coche muy temprano.",
+  "text": "El domingo pasado mi hermano y yo ___ las maletas en el carro muy temprano.",
   "infinitive": "poner",
   "english": "Last Sunday my brother and I put the suitcases in the car very early.",
   "answers": [
@@ -9985,7 +9929,7 @@
  },
  {
   "source": "news report",
-  "text": "Anoche los obreros ___ una valla nueva alrededor del parque.",
+  "text": "Anoche los obreros ___ una cerca nueva alrededor del parque.",
   "infinitive": "poner",
   "english": "Last night the workers put a new fence around the park.",
   "answers": [
@@ -10209,7 +10153,7 @@
  },
  {
   "source": "story",
-  "text": "Una mañana, mis primos ___ vivir en Buenos Aires y compraron los billetes ese mismo día.",
+  "text": "Una mañana, mis primos ___ vivir en Buenos Aires y compraron los boletos ese mismo día.",
   "infinitive": "querer",
   "english": "One morning my cousins decided they wanted to live in Buenos Aires and bought the tickets that same day.",
   "answers": [
@@ -10561,7 +10505,7 @@
  },
  {
   "source": "news report",
-  "text": "Ayer los turistas ___ al guía por todo el casco antiguo y después comieron en una plaza.",
+  "text": "Ayer los turistas ___ al guía por todo el centro histórico y después comieron en una plaza.",
   "infinitive": "seguir",
   "english": "Yesterday the tourists followed the guide around the whole old town and then ate in a square.",
   "answers": [
@@ -10805,7 +10749,7 @@
  },
  {
   "source": "story",
-  "text": "Anoche el camarero nos ___ la sopa muy caliente y la cena empezó tarde.",
+  "text": "Anoche el mesero nos ___ la sopa muy caliente y la cena empezó tarde.",
   "infinitive": "servir",
   "english": "Last night the waiter served us the soup very hot and dinner started late.",
   "answers": [
@@ -10837,7 +10781,7 @@
  },
  {
   "source": "news report",
-  "text": "En la boda de ayer, los camareros ___ el postre a las once.",
+  "text": "En la boda de ayer, los meseros ___ el postre a las once.",
   "infinitive": "servir",
   "english": "At yesterday's wedding the waiters served dessert at eleven.",
   "answers": [
@@ -10901,7 +10845,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Ayer mis padres ___ una discusión por el coche, pero ya se arreglaron.",
+  "text": "Ayer mis padres ___ una discusión por el carro, pero ya se arreglaron.",
   "infinitive": "tener",
   "english": "Yesterday my parents had an argument about the car, but they've already made up.",
   "answers": [
@@ -11345,7 +11289,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Cuando tú ___ pequeño, vivíamos en un piso muy viejo.",
+  "text": "Cuando tú ___ pequeño, vivíamos en un apartamento muy viejo.",
   "infinitive": "ser",
   "english": "When you were little, we lived in a very old flat.",
   "answers": [
@@ -11473,9 +11417,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Mi padre ya ___ tres canciones para el concierto de esta noche.",
+  "text": "Hasta ahora mi padre ___ tres canciones para el concierto del sábado.",
   "infinitive": "componer",
-  "english": "My father has already composed three songs for tonight's concert.",
+  "english": "So far my father has composed three songs for Saturday's concert.",
   "answers": [
    {
     "form": "ha compuesto",
@@ -11500,7 +11444,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present relevance → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto.",
   "id": 376
  },
  {
@@ -11601,9 +11545,9 @@
  },
  {
   "source": "news report",
-  "text": "Hoy la nieve ya ___ todas las calles del pueblo.",
+  "text": "En lo que va del invierno, la nieve ___ las calles del pueblo tres veces.",
   "infinitive": "cubrir",
-  "english": "Today the snow has already covered all the streets of the village.",
+  "english": "So far this winter, the snow has covered the streets of the village three times.",
   "answers": [
    {
     "form": "ha cubierto",
@@ -11628,14 +11572,14 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' and 'ya' → perfecto.",
+  "explanation": "'En lo que va del invierno' is a period still open → perfecto.",
   "id": 380
  },
  {
   "source": "dialogue",
-  "text": "Nosotros ya ___ la mesa con un mantel; podéis traer los platos.",
+  "text": "Hasta ahora nosotros solo ___ una mesa con mantel; faltan tres.",
   "infinitive": "cubrir",
-  "english": "We have already covered the table with a tablecloth; you can bring the plates.",
+  "english": "So far we have only covered one table with a tablecloth; there are three to go.",
   "answers": [
    {
     "form": "hemos cubierto",
@@ -11660,14 +11604,14 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present relevance → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; nosotros → hemos.",
   "id": 381
  },
  {
   "source": "diary entry",
-  "text": "Hoy en clase el profesor nos ___ su ciudad natal con muchos detalles.",
+  "text": "En lo que va del curso, el profesor nos ___ su ciudad natal varias veces.",
   "infinitive": "describir",
-  "english": "Today in class the teacher has described his hometown to us in great detail.",
+  "english": "So far in the course, the teacher has described his hometown to us several times.",
   "answers": [
    {
     "form": "ha descrito",
@@ -11692,7 +11636,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' (unfinished day) → perfecto.",
+  "explanation": "'En lo que va del curso' is a period still open → perfecto.",
   "id": 382
  },
  {
@@ -11761,9 +11705,9 @@
  },
  {
   "source": "dialogue",
-  "text": "¡Mira, ya ___ dónde escondió mi hermano las llaves!",
+  "text": "Hasta ahora yo no ___ dónde escondió mi hermano las llaves.",
   "infinitive": "descubrir",
-  "english": "Look, I have already found out where my brother hid the keys!",
+  "english": "So far I haven't found out where my brother hid the keys.",
   "answers": [
    {
     "form": "he descubierto",
@@ -11788,7 +11732,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present relevance, subject yo → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; subject yo.",
   "id": 385
  },
  {
@@ -11825,9 +11769,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Los niños ya ___ la cama y hay sábanas por todo el suelo.",
+  "text": "Hasta ahora los niños no ___ las maletas y hay ropa por todo el cuarto.",
   "infinitive": "deshacer",
-  "english": "The children have already messed up the bed and there are sheets all over the floor.",
+  "english": "So far the children haven't unpacked the suitcases and there are clothes all over the room.",
   "answers": [
    {
     "form": "han deshecho",
@@ -11852,14 +11796,14 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present result → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; plural subject.",
   "id": 387
  },
  {
   "source": "dialogue",
-  "text": "¿Ya ___ tú los libros a la biblioteca?",
+  "text": "Hasta ahora tú no ___ los libros a la biblioteca, ¿verdad?",
   "infinitive": "devolver",
-  "english": "Have you already returned the books to the library?",
+  "english": "You haven't returned the books to the library so far, have you?",
   "answers": [
    {
     "form": "has devuelto",
@@ -11884,14 +11828,14 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' in a question about now → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; tú → has.",
   "id": 388
  },
  {
   "source": "story",
-  "text": "Hoy mi abuelo ___ una carta larguísima a su hermana.",
+  "text": "En lo que va del mes, mi abuelo ___ cinco cartas a su hermana.",
   "infinitive": "escribir",
-  "english": "Today my grandfather has written a very long letter to his sister.",
+  "english": "So far this month, my grandfather has written five letters to his sister.",
   "answers": [
    {
     "form": "ha escrito",
@@ -11916,7 +11860,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' (unfinished day) → perfecto.",
+  "explanation": "'En lo que va del mes' is a period still open → perfecto.",
   "id": 390
  },
  {
@@ -11953,9 +11897,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Mis plantas ya ___ por falta de agua; tendré que comprar otras.",
+  "text": "En lo que va del año ___ cinco de mis plantas por falta de agua.",
   "infinitive": "morir",
-  "english": "My plants have already died from lack of water; I'll have to buy others.",
+  "english": "So far this year five of my plants have died from lack of water.",
   "answers": [
    {
     "form": "han muerto",
@@ -11980,7 +11924,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present result → perfecto.",
+  "explanation": "'En lo que va del año' is a period still open → perfecto; 'cinco de mis plantas' is plural.",
   "id": 392
  },
  {
@@ -12017,9 +11961,9 @@
  },
  {
   "source": "news report",
-  "text": "Los meteorólogos ya ___ lluvia para el domingo y avisan a todos.",
+  "text": "Hasta ahora los meteorólogos no ___ lluvia para el domingo.",
   "infinitive": "prever",
-  "english": "The forecasters have already predicted rain for Sunday and are warning everyone.",
+  "english": "So far the forecasters haven't predicted rain for Sunday.",
   "answers": [
    {
     "form": "han previsto",
@@ -12044,7 +11988,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present relevance → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; plural subject.",
   "id": 394
  },
  {
@@ -12081,9 +12025,9 @@
  },
  {
   "source": "news report",
-  "text": "Por fin el técnico ___ el problema de internet y podemos trabajar.",
+  "text": "Hasta ahora el técnico no ___ el problema de internet, así que no podemos trabajar.",
   "infinitive": "resolver",
-  "english": "At last the technician has already solved the internet problem and we can work.",
+  "english": "So far the technician hasn't solved the internet problem, so we can't work.",
   "answers": [
    {
     "form": "ha resuelto",
@@ -12108,7 +12052,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present relevance → perfecto.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto.",
   "id": 396
  },
  {
@@ -12145,9 +12089,9 @@
  },
  {
   "source": "diary entry",
-  "text": "Hoy me ___ muchísimo en el trabajo con las bromas de Álex.",
+  "text": "Yo nunca me ___ tanto en el trabajo como en estos días con Álex.",
   "infinitive": "reír",
-  "english": "Today I have laughed so much at work at Álex's jokes.",
+  "english": "I have never laughed so much at work as these days with Álex.",
   "answers": [
    {
     "form": "he reído",
@@ -12172,7 +12116,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' (unfinished day), yo → perfecto.",
+  "explanation": "'Nunca' up to now, 'en estos días' → perfecto; yo.",
   "id": 398
  },
  {
@@ -12209,9 +12153,9 @@
  },
  {
   "source": "dialogue",
-  "text": "¡Mamá, Pablo ya ___ el vaso favorito de la abuela!",
+  "text": "¡Mamá, Pablo ___ tres vasos en lo que va de la semana!",
   "infinitive": "romper",
-  "english": "Mum, Pablo has already broken Grandma's favourite glass!",
+  "english": "Mum, Pablo has broken three glasses so far this week!",
   "answers": [
    {
     "form": "ha roto",
@@ -12236,7 +12180,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Ya' with present result → perfecto.",
+  "explanation": "'En lo que va de la semana' is a period still open → perfecto.",
   "id": 400
  },
  {
@@ -13549,9 +13493,9 @@
  },
  {
   "source": "diary entry",
-  "text": "Hoy, sin querer, yo ___ dos vasos en la cocina.",
+  "text": "En lo que va del mes, yo ___ cuatro vasos en la cocina.",
   "infinitive": "romper",
-  "english": "Today, by accident, I have broken two glasses in the kitchen.",
+  "english": "So far this month, I have broken four glasses in the kitchen.",
   "answers": [
    {
     "form": "he roto",
@@ -13576,7 +13520,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' is still ongoing → perfecto; 'yo' → he; irregular participle roto.",
+  "explanation": "'En lo que va del mes' is a period still open → perfecto; 'yo' → he; irregular participle roto.",
   "id": 446
  },
  {
@@ -13769,7 +13713,7 @@
  },
  {
   "source": "restaurant review",
-  "text": "Cuando el jefe llegó, los camareros ya ___ a todos los clientes.",
+  "text": "Cuando el jefe llegó, los meseros ya ___ a todos los clientes.",
   "infinitive": "satisfacer",
   "english": "When the boss arrived, the waiters had already satisfied all the customers.",
   "answers": [
@@ -14185,9 +14129,9 @@
  },
  {
   "source": "diary entry",
-  "text": "Esta semana los niños ya ___ todos los deberes antes de cenar.",
+  "text": "En lo que va de la semana, los niños ___ la tarea todos los días.",
   "infinitive": "hacer",
-  "english": "This week the children have already done all their homework before dinner.",
+  "english": "So far this week, the children have done their homework every day.",
   "answers": [
    {
     "form": "han hecho",
@@ -14212,7 +14156,7 @@
     "tense": "presente"
    }
   ],
-  "explanation": "'Esta semana' + 'ya' → perfecto; 'los niños' → han; irregular participle hecho.",
+  "explanation": "'En lo que va de la semana' is a period still open → perfecto; 'los niños' → han; irregular participle hecho.",
   "id": 467
  },
  {
@@ -14249,7 +14193,7 @@
  },
  {
   "source": "short story",
-  "text": "Cuando llegó la profesora, los alumnos ya ___ el cristal de la ventana.",
+  "text": "Cuando llegó la profesora, los alumnos ya ___ el vidrio de la ventana.",
   "infinitive": "romper",
   "english": "When the teacher arrived, the students had already broken the window glass.",
   "answers": [
@@ -14345,9 +14289,9 @@
  },
  {
   "source": "chat message",
-  "text": "Esta mañana tú ___ las llaves sobre la mesa, ¿verdad?",
+  "text": "Hasta ahora tú nunca ___ las llaves en su lugar.",
   "infinitive": "poner",
-  "english": "This morning you have put the keys on the table, right?",
+  "english": "So far you have never put the keys in their place.",
   "answers": [
    {
     "form": "has puesto",
@@ -14355,10 +14299,6 @@
    }
   ],
   "distractors": [
-   {
-    "form": "pusiste",
-    "tense": "pretérito indefinido"
-   },
    {
     "form": "ponías",
     "tense": "pretérito imperfecto"
@@ -14372,7 +14312,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta mañana' is a time frame that is not over yet → pretérito perfecto; irregular participle puesto; tú → has.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; irregular participle puesto; tú → has.",
   "id": 472
  },
  {
@@ -14409,9 +14349,9 @@
  },
  {
   "source": "school",
-  "text": "Esta semana nosotros ___ todos los libros a la biblioteca.",
+  "text": "Hasta ahora nosotros no ___ los libros a la biblioteca.",
   "infinitive": "devolver",
-  "english": "This week we have returned all the books to the library.",
+  "english": "So far we haven't returned the books to the library.",
   "answers": [
    {
     "form": "hemos devuelto",
@@ -14419,10 +14359,6 @@
    }
   ],
   "distractors": [
-   {
-    "form": "devolvimos",
-    "tense": "pretérito indefinido"
-   },
    {
     "form": "devolvíamos",
     "tense": "pretérito imperfecto"
@@ -14436,7 +14372,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Esta semana' is not over yet → pretérito perfecto; irregular participle devuelto; nosotros → hemos.",
+  "explanation": "'Hasta ahora' links the past to the present → perfecto; irregular participle devuelto; nosotros → hemos.",
   "id": 474
  },
  {

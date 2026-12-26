@@ -897,7 +897,7 @@
  },
  {
   "source": "everyday",
-  "text": "Anoche el camarero nos ___ una sopa fría.",
+  "text": "Anoche el mesero nos ___ una sopa fría.",
   "infinitive": "servir",
   "english": "Last night the waiter served us a cold soup.",
   "answers": [
@@ -1116,12 +1116,12 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Yo form of conducir in the pretérito indefinido: conduje. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "explanation": "Yo form of conducir in the pretérito indefinido: conduje. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 30035
  },
  {
   "source": "everyday",
-  "text": "¿Quién llevó el coche ayer? ¿___ tú?",
+  "text": "¿Quién llevó el carro ayer? ¿___ tú?",
   "infinitive": "conducir",
   "english": "Who took the car yesterday? Did you drive?",
   "answers": [
@@ -1148,7 +1148,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Tú form of conducir in the pretérito indefinido: condujiste. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "explanation": "Tú form of conducir in the pretérito indefinido: condujiste. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 30036
  },
  {
@@ -1180,7 +1180,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Él/ella form of conducir in the pretérito indefinido: condujo. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "explanation": "Él/ella form of conducir in the pretérito indefinido: condujo. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 30037
  },
  {
@@ -1212,7 +1212,7 @@
     "tense": "pretérito indefinido"
    }
   ],
-  "explanation": "Ellos/ellas form of conducir in the pretérito indefinido: condujeron. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron.",
+  "explanation": "Ellos/ellas form of conducir in the pretérito indefinido: condujeron. Conducir: verbs in -ducir have the stem -duj-, and -eron without i. Full tense: conduje, condujiste, condujo, condujimos, condujeron. In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 30038
  },
  {
@@ -1889,7 +1889,7 @@
  },
  {
   "source": "everyday",
-  "text": "El año pasado el paro ___ un poco.",
+  "text": "El año pasado el desempleo ___ un poco.",
   "infinitive": "disminuir",
   "english": "Last year unemployment went down a little.",
   "answers": [
@@ -2593,7 +2593,7 @@
  },
  {
   "source": "everyday",
-  "text": "Ayer los voluntarios ___ comida y mantas.",
+  "text": "Ayer los voluntarios ___ comida y cobijas.",
   "infinitive": "distribuir",
   "english": "Yesterday the volunteers handed out food and blankets.",
   "answers": [
@@ -3233,7 +3233,7 @@
  },
  {
   "source": "everyday",
-  "text": "Ayer yo ___ la maleta nada más llegar.",
+  "text": "Ayer yo ___ la maleta apenas llegué.",
   "infinitive": "deshacer",
   "english": "Yesterday I unpacked my suitcase as soon as I arrived.",
   "answers": [
@@ -3489,7 +3489,7 @@
  },
  {
   "source": "everyday",
-  "text": "Ayer no ___ todas las maletas en el coche.",
+  "text": "Ayer no ___ todas las maletas en el carro.",
   "infinitive": "caber",
   "english": "Yesterday not all the suitcases fitted in the car.",
   "answers": [
@@ -3777,9 +3777,9 @@
  },
  {
   "source": "everyday",
-  "text": "Ayer mi madre me ___ por llegar tarde.",
+  "text": "Ayer mi hermano ___ con su novia por celos.",
   "infinitive": "reñir",
-  "english": "Yesterday my mother told me off for arriving late.",
+  "english": "Yesterday my brother quarrelled with his girlfriend out of jealousy.",
   "answers": [
    {
     "form": "riñó",
@@ -3841,9 +3841,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta semana yo me ___ en un curso de cocina.",
+  "text": "Hasta ahora yo no me ___ en ningún curso de cocina.",
   "infinitive": "inscribir",
-  "english": "This week I have enrolled on a cookery course.",
+  "english": "So far I haven't enrolled on any cookery course.",
   "answers": [
    {
     "form": "he inscrito",
@@ -3873,9 +3873,9 @@
  },
  {
   "source": "everyday",
-  "text": "Este mes nosotros nos ___ a una revista.",
+  "text": "Hasta ahora nosotros no nos ___ a ninguna revista.",
   "infinitive": "suscribir",
-  "english": "This month we have subscribed to a magazine.",
+  "english": "So far we haven't subscribed to any magazine.",
   "answers": [
    {
     "form": "hemos suscrito",
@@ -3905,9 +3905,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta tarde la policía ___ la manifestación.",
+  "text": "Hasta ahora la policía no ___ la manifestación.",
   "infinitive": "disolver",
-  "english": "This afternoon the police have broken up the demonstration.",
+  "english": "So far the police haven't broken up the demonstration.",
   "answers": [
    {
     "form": "ha disuelto",
@@ -3937,9 +3937,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta tarde yo ___ todos los regalos.",
+  "text": "Hasta ahora yo solo ___ dos regalos.",
   "infinitive": "envolver",
-  "english": "This afternoon I have wrapped all the presents.",
+  "english": "So far I have only wrapped two presents.",
   "answers": [
    {
     "form": "he envuelto",
@@ -3969,9 +3969,9 @@
  },
  {
   "source": "everyday",
-  "text": "Esta semana nosotros ___ tres soluciones.",
+  "text": "Hasta ahora nosotros ___ tres soluciones.",
   "infinitive": "proponer",
-  "english": "This week we have proposed three solutions.",
+  "english": "So far we have proposed three solutions.",
   "answers": [
    {
     "form": "hemos propuesto",
@@ -4001,9 +4001,9 @@
  },
  {
   "source": "everyday",
-  "text": "Este año la mudanza ___ muchos gastos.",
+  "text": "Hasta ahora la mudanza ___ muchos gastos.",
   "infinitive": "suponer",
-  "english": "This year the move has meant a lot of expense.",
+  "english": "So far the move has meant a lot of expense.",
   "answers": [
    {
     "form": "ha supuesto",
@@ -4033,9 +4033,9 @@
  },
  {
   "source": "everyday",
-  "text": "Este año la directora ___ nuevas normas.",
+  "text": "En lo que va del año, la directora ___ muchas normas nuevas.",
   "infinitive": "imponer",
-  "english": "This year the headteacher has imposed new rules.",
+  "english": "So far this year, the headteacher has imposed many new rules.",
   "answers": [
    {
     "form": "ha impuesto",
@@ -4097,9 +4097,9 @@
  },
  {
   "source": "everyday",
-  "text": "Hoy el camarero ___ las mesas en la terraza.",
+  "text": "Hasta ahora el mesero solo ___ dos mesas en la terraza.",
   "infinitive": "disponer",
-  "english": "Today the waiter has set out the tables on the terrace.",
+  "english": "So far the waiter has only set out two tables on the terrace.",
   "answers": [
    {
     "form": "ha dispuesto",
@@ -4129,9 +4129,9 @@
  },
  {
   "source": "everyday",
-  "text": "Este año los expertos ___ un verano muy seco.",
+  "text": "En lo que va del año, los expertos ___ dos tormentas fuertes.",
   "infinitive": "predecir",
-  "english": "This year the experts have predicted a very dry summer.",
+  "english": "So far this year, the experts have predicted two strong storms.",
   "answers": [
    {
     "form": "han predicho",
