@@ -316,14 +316,22 @@ test('daily new-item limit: a done-for-today screen, with an explicit override',
   const past = byTitle['Past tenses'].items, now = NOW();
   const attempts = past.slice(0, 15).map((i, n) => [i.id, now - 60000 + n, 1, 20]);
   const page = await open(t, { seed: { version: 2, challenge: 'past', base: {}, attempts } });
-  assert.match(await page.textContent('#sentence'), /Daily limit of new items reached\. Cards you remembered come back once/);
+  assert.match(await page.textContent('#sentence'), /Daily limit of new items reached\. Cards you never missed come back once/);
   assert.equal(await page.textContent('#action'), 'Learn new items anyway');
   await page.click('#action');
   await page.waitForSelector('#sentence .gap');
   assert.equal(await page.textContent('#action'), 'I know the answer');
 });
 
-test('a remembered card is not shown again while there are new cards, even long overdue', async t => {
+test('a card missed before and then answered right is scheduled by the review intervals, among new cards', async t => {
+  const past = byTitle['Past tenses'].items, old = NOW() - 2 * 864e5, id = past[0].id;
+  const page = await open(t, { random: 0.5, seed: { version: 3, challenge: 'past', base: {}, attempts: [[id, old, 0, 20], [id, old + 60000, 1, 20], [past[1].id, old, 1, 20]] } });
+  assert.equal(await page.textContent('#due-btn'), '1 due');
+  assert.equal((await answer(page, true)).it.id, id);
+  assert.equal(await page.textContent('#verdict'), 'Correct · next review in 3 days');
+});
+
+test('a never-missed card is not shown again while there are new cards, even long overdue', async t => {
   const past = byTitle['Past tenses'].items, old = NOW() - 90 * 864e5;
   const attempts = past.slice(0, 60).map((i, n) => [i.id, old + n, 1, 20]), seen = new Set(attempts.map(a => a[0]));
   const page = await open(t, { random: 0.5, seed: { version: 3, challenge: 'past', base: {}, attempts } });

@@ -13,8 +13,8 @@ export const MAX_DUE_FOR_NEW = 40;
 
 export const isSeen = rec => !!(rec && rec.seen);
 export const isDue = (rec, now) => isSeen(rec) && rec.due <= now;
-// Last answer was right (a miss sets due = lastWrong; a right answer always moves due past it).
-export const isRemembered = rec => isSeen(rec) && rec.due > (rec.lastWrong || 0);
+// Seen and right every time. One miss (or "marked for review") puts an item on the normal review intervals for good.
+export const isNeverMissed = rec => isSeen(rec) && !rec.wrong;
 export const hasNew = (items, records) => items.some(i => !isSeen(records[i.id]));
 export const isMastered = rec => isSeen(rec) && rec.box >= MASTERED_BOX;
 
@@ -28,12 +28,13 @@ export function review(rec, ok, now) {
   return r;
 }
 
-// Items of one challenge to review now. Remembered items are held back while the challenge still has new ones, however
-// old their due date is; missed items are never held back.
-export function dueItems(items, records, now) {
+// Items of one challenge that are in the review rotation. Never-missed items are held back while the challenge still has
+// new ones, however old their due date is; items missed at least once always follow their intervals.
+export function reviewItems(items, records) {
   const hold = hasNew(items, records);
-  return items.filter(i => isDue(records[i.id], now) && !(hold && isRemembered(records[i.id])));
+  return items.filter(i => isSeen(records[i.id]) && !(hold && isNeverMissed(records[i.id])));
 }
+export const dueItems = (items, records, now) => reviewItems(items, records).filter(i => isDue(records[i.id], now));
 
 // Next item: due items first (oldest due), mixed with new ones (25% of the time when both exist).
 // Returns null when nothing is due and nothing is new.
@@ -48,7 +49,7 @@ export function pickNext(items, records, recentIds, now, rand = Math.random, all
 }
 
 export function nextDue(items, records) {
-  const t = items.filter(i => isSeen(records[i.id])).map(i => records[i.id].due);
+  const t = reviewItems(items, records).map(i => records[i.id].due);
   return t.length ? Math.min(...t) : null;
 }
 

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { review, pickNext, nextDue, dueItems, isDue, isRemembered, isMastered, formatWait, INTERVALS, MIN, DAY, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../../src/srs.js';
+import { review, pickNext, nextDue, dueItems, isDue, isNeverMissed, isMastered, formatWait, INTERVALS, MIN, DAY, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../../src/srs.js';
 
 const NOW = 1_000_000_000_000;
 
@@ -33,7 +33,7 @@ test('isDue / isMastered', () => {
 });
 
 const items = ['a', 'b', 'c', 'd'].map((x, i) => ({ id: i + 1 }));
-const missed = t => ({ seen: 1, due: t, lastWrong: t });   // what review() leaves after a wrong answer
+const missed = t => ({ seen: 1, wrong: 1, due: t, lastWrong: t });   // what review() leaves after a wrong answer
 test('pickNext: oldest-due item first when due items exist (rand < .75)', () => {
   const recs = { 1: missed(NOW - 10), 2: missed(NOW - 50), 3: { seen: 1, due: NOW + 1000 } };
   assert.equal(pickNext(items, recs, [], NOW, () => 0.5).id, 2);
@@ -64,11 +64,11 @@ test('pickNext: a missed item comes back after the recent window', () => {
   assert.notEqual(pickNext(items, recs, [1], NOW, () => 0.5)?.id, 1); // still in the recent window
   assert.equal(pickNext(items, recs, [], NOW, () => 0.5).id, 1);
 });
-test('isRemembered follows the latest answer', () => {
+test('isNeverMissed: one miss is enough, a later right answer does not undo it', () => {
   const right = review(undefined, true, NOW), wrong = review(right, false, NOW + DAY), again = review(wrong, true, NOW + 2 * DAY);
-  assert.deepEqual([undefined, right, wrong, again].map(isRemembered), [false, true, false, true]);
+  assert.deepEqual([undefined, right, wrong, again].map(isNeverMissed), [false, true, false, false]);
 });
-test('remembered items are held back while the challenge has new items, however overdue', () => {
+test('never-missed items are held back while the challenge has new items, however overdue', () => {
   const later = NOW + 100 * DAY, recs = { 1: review(undefined, true, NOW), 2: review(undefined, true, NOW), 3: review(undefined, true, NOW) };
   assert.deepEqual(dueItems(items, recs, later), []);
   for (const r of [0, 0.5, 0.99]) assert.equal(pickNext(items, recs, [], later, () => r).id, 4);
@@ -76,7 +76,16 @@ test('remembered items are held back while the challenge has new items, however 
   recs[2] = review(recs[2], false, NOW + DAY);
   assert.deepEqual(dueItems(items, recs, later).map(i => i.id), [2], 'a missed item still comes back');
 });
-test('remembered items return, oldest due first, once every item has been seen', () => {
+test('an item missed once and then right follows the intervals, new items or not', () => {
+  const rec = review(review(undefined, false, NOW), true, NOW), recs = { 1: rec, 2: review(undefined, true, NOW) };
+  assert.equal(rec.due, NOW + DAY);
+  assert.deepEqual(dueItems(items, recs, NOW + DAY - 1), []);
+  assert.deepEqual(dueItems(items, recs, NOW + DAY).map(i => i.id), [1]);
+  assert.equal(nextDue(items, recs), NOW + DAY);
+  assert.equal(nextDue(items, { 2: recs[2] }), null, 'held items have no next review yet');
+  recs[1] = review(rec, true, NOW + DAY); assert.equal(recs[1].due, NOW + 4 * DAY);
+});
+test('never-missed items return, oldest due first, once every item has been seen', () => {
   const recs = { 1: review(undefined, true, NOW + 9), 2: review(undefined, true, NOW), 3: review(undefined, true, NOW + 5), 4: review(undefined, true, NOW + 7) };
   assert.equal(dueItems(items, recs, NOW + 2 * DAY).length, 4);
   assert.equal(pickNext(items, recs, [], NOW + 2 * DAY).id, 2);
@@ -84,7 +93,7 @@ test('remembered items return, oldest due first, once every item has been seen',
 });
 test('nextDue', () => {
   assert.equal(nextDue(items, {}), null);
-  assert.equal(nextDue(items, { 1: { seen: 1, due: 50 }, 2: { seen: 1, due: 20 } }), 20);
+  assert.equal(nextDue(items, { 1: missed(50), 2: missed(20) }), 20);
 });
 test('formatWait', () => {
   assert.equal(formatWait(10 * MIN), '10 min'); assert.equal(formatWait(0), '1 min');

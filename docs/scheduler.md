@@ -8,9 +8,11 @@ Leitner boxes (`src/srs.js`). Correct: next box. Wrong or marked misspelled: bac
 
 "Mastered" = box 4 or higher.
 
-## New cards before remembered ones
+## New cards before never-missed ones
 
-A card whose latest answer was right is held back while its challenge still has cards never seen, however long ago its wait ended. Once the challenge has no new cards, the waits above apply and overdue cards come back oldest first. Missed or "marked for review" cards are never held back. Held cards are not counted as due. This is `dueItems` in `src/srs.js`; it is derived, so nothing stored changes.
+A card that has been right every time is held back while its challenge still has cards never seen, however long ago its wait ended. Once the challenge has no new cards, the waits above apply and overdue cards come back oldest first.
+
+A card missed or "marked for review" even once is never held back: it returns after a few cards, and after a right answer it follows the waits above (1 d, 3 d, 7 d...), mixed in with new cards. Held cards are not counted as due. This is `dueItems` in `src/srs.js`; it is derived, so nothing stored changes.
 
 ## Sized for 30 minutes a day
 
@@ -20,7 +22,7 @@ At roughly 25 s per card, 30 minutes is about **72 cards**. Unlimited new items 
 * no new items while 40 or more cards are already due;
 * when the cap is hit the app says so, and "Learn new items anyway" overrides it.
 
-`tools/simulate-srs.mjs` simulates the real scheduler (assumptions: recall = exp(−Δt/S), initial S 6 days, ×2.4 on a correct answer, ×0.4 on a miss, 25 s/card). Results with new cards first, treating all 1,400 items as one challenge: at 15 new/day a session is only ~25 cards (new ones plus misses) and the deck is introduced in about 95 days; then nearly everything is due at once and modelled recall is very low (under 5%). Real challenges are smaller and run out separately, so each one's reviews start sooner. This trade-off was chosen on purpose: new material first. (Before, with reviews mixed in, 15/day filled the 72-card session at ~84–86% recall and introduced the deck in about 170 days.)
+`tools/simulate-srs.mjs` simulates the real scheduler (assumptions: recall = exp(−Δt/S), initial S 6 days, ×2.4 on a correct answer, ×0.4 on a miss, 25 s/card). Results with never-missed cards held back, treating all 1,400 items as one challenge: at 15 new/day the 72-card session fills within about two weeks, recall is ~81–89% and the deck is introduced in roughly 125 days; then about 650 held cards are due at once and modelled recall falls to 30–40%. Real challenges are smaller and run out separately, so each one's reviews start sooner. This trade-off was chosen on purpose: new material first. (Before, with reviews mixed in, 15/day filled the 72-card session at ~84–86% recall and introduced the deck in about 170 days.)
 
 ## Caveats
 
