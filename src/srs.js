@@ -13,6 +13,9 @@ export const MAX_DUE_FOR_NEW = 40;
 
 export const isSeen = rec => !!(rec && rec.seen);
 export const isDue = (rec, now) => isSeen(rec) && rec.due <= now;
+// Last answer was right (a miss sets due = lastWrong; a right answer always moves due past it).
+export const isRemembered = rec => isSeen(rec) && rec.due > (rec.lastWrong || 0);
+export const hasNew = (items, records) => items.some(i => !isSeen(records[i.id]));
 export const isMastered = rec => isSeen(rec) && rec.box >= MASTERED_BOX;
 
 // New record after one answer. Right: climb a box and wait. Wrong: drop two boxes and come back soon.
@@ -25,17 +28,23 @@ export function review(rec, ok, now) {
   return r;
 }
 
-// Next item: overdue items first (oldest due), mixed with new ones (25% of the time when both exist).
+// Items of one challenge to review now. Remembered items are held back while the challenge still has new ones, however
+// old their due date is; missed items are never held back.
+export function dueItems(items, records, now) {
+  const hold = hasNew(items, records);
+  return items.filter(i => isDue(records[i.id], now) && !(hold && isRemembered(records[i.id])));
+}
+
+// Next item: due items first (oldest due), mixed with new ones (25% of the time when both exist).
 // Returns null when nothing is due and nothing is new.
 export function pickNext(items, records, recentIds, now, rand = Math.random, allowNew = true) {
   const ok = items.filter(i => !recentIds.includes(i.id));
-  const byDue = list => list.sort((a, b) => records[a.id].due - records[b.id].due);
-  const due = byDue(ok.filter(i => isDue(records[i.id], now)));
+  const allDue = dueItems(items, records, now).sort((a, b) => records[a.id].due - records[b.id].due);
+  const due = allDue.filter(i => !recentIds.includes(i.id));
   const fresh = allowNew ? ok.filter(i => !isSeen(records[i.id])) : [];
   if (due.length && (!fresh.length || rand() < 0.75)) return due[0];
   if (fresh.length) return fresh[Math.floor(rand() * fresh.length)];
-  const anyDue = byDue(items.filter(i => isDue(records[i.id], now))); // only recent ones are left
-  return anyDue[0] || null;
+  return allDue[0] || null; // only recent ones are left
 }
 
 export function nextDue(items, records) {

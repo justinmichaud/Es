@@ -8,6 +8,10 @@ Leitner boxes (`src/srs.js`). Correct: next box. Wrong or marked misspelled: bac
 
 "Mastered" = box 4 or higher.
 
+## New cards before remembered ones
+
+A card whose latest answer was right is held back while its challenge still has cards never seen, however long ago its wait ended. Once the challenge has no new cards, the waits above apply and overdue cards come back oldest first. Missed or "marked for review" cards are never held back. Held cards are not counted as due. This is `dueItems` in `src/srs.js`; it is derived, so nothing stored changes.
+
 ## Sized for 30 minutes a day
 
 At roughly 25 s per card, 30 minutes is about **72 cards**. Unlimited new items would bury a learner in reviews, so intake is throttled:
@@ -16,7 +20,7 @@ At roughly 25 s per card, 30 minutes is about **72 cards**. Unlimited new items 
 * no new items while 40 or more cards are already due;
 * when the cap is hit the app says so, and "Learn new items anyway" overrides it.
 
-`tools/simulate-srs.mjs` simulates the real scheduler (assumptions: recall = exp(−Δt/S), initial S 6 days, ×2.4 on a correct answer, ×0.4 on a miss, 25 s/card). Results: unlimited intake leaves ~1,200 due by day 75 with 6–13% recall; 7 new/day with a 72 backlog gives ~90% recall but leaves time unused; **15/day with a 40 backlog fills the 72-card session with ~84–86% recall and introduces the deck in about 170 days.**
+`tools/simulate-srs.mjs` simulates the real scheduler (assumptions: recall = exp(−Δt/S), initial S 6 days, ×2.4 on a correct answer, ×0.4 on a miss, 25 s/card). Results with new cards first, treating all 1,400 items as one challenge: at 15 new/day a session is only ~25 cards (new ones plus misses) and the deck is introduced in about 95 days; then nearly everything is due at once and modelled recall is very low (under 5%). Real challenges are smaller and run out separately, so each one's reviews start sooner. This trade-off was chosen on purpose: new material first. (Before, with reviews mixed in, 15/day filled the 72-card session at ~84–86% recall and introduced the deck in about 170 days.)
 
 ## Caveats
 

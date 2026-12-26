@@ -97,7 +97,7 @@ test('cloze: selecting exactly the correct set is graded correct and the attempt
   assert.equal(await page.textContent('#sentence .gap'), s.it.answers.map(a => a.form).join(' / '));
   const [a] = await attemptsFor(page, s.it.id);
   assert.equal(a[2], 1); assert.ok(a[1] <= NOW() && a[3] >= 0, 'attempt records time and seconds taken');
-  assert.match(await page.textContent('#verdict'), /next review in 24 h/);
+  assert.match(await page.textContent('#verdict'), /^Correct · back after the new cards$/);
   assert.equal(await page.textContent('#due-btn'), '0 due');
 });
 
@@ -316,11 +316,32 @@ test('daily new-item limit: a done-for-today screen, with an explicit override',
   const past = byTitle['Past tenses'].items, now = NOW();
   const attempts = past.slice(0, 15).map((i, n) => [i.id, now - 60000 + n, 1, 20]);
   const page = await open(t, { seed: { version: 2, challenge: 'past', base: {}, attempts } });
-  assert.match(await page.textContent('#sentence'), /Daily limit of new items reached/);
+  assert.match(await page.textContent('#sentence'), /Daily limit of new items reached\. Cards you remembered come back once/);
   assert.equal(await page.textContent('#action'), 'Learn new items anyway');
   await page.click('#action');
   await page.waitForSelector('#sentence .gap');
   assert.equal(await page.textContent('#action'), 'I know the answer');
+});
+
+test('a remembered card is not shown again while there are new cards, even long overdue', async t => {
+  const past = byTitle['Past tenses'].items, old = NOW() - 90 * 864e5;
+  const attempts = past.slice(0, 60).map((i, n) => [i.id, old + n, 1, 20]), seen = new Set(attempts.map(a => a[0]));
+  const page = await open(t, { random: 0.5, seed: { version: 3, challenge: 'past', base: {}, attempts } });
+  assert.equal(await page.textContent('#due-btn'), '0 due');
+  for (let n = 0; n < 5; n++) {
+    const s = await answer(page, true);
+    assert.ok(!seen.has(s.it.id), 'a new card'); seen.add(s.it.id);
+    assert.equal(await page.textContent('#verdict'), 'Correct · back after the new cards');
+    await page.click('#action');
+  }
+});
+
+test('remembered cards come back once the challenge has no new cards', async t => {
+  const past = byTitle['Past tenses'].items, old = NOW() - 90 * 864e5;
+  const page = await open(t, { seed: { version: 3, challenge: 'past', base: {}, attempts: past.map((i, n) => [i.id, old + n, 1, 20]) } });
+  assert.equal(await page.textContent('#due-btn'), past.length + ' due');
+  assert.equal((await answer(page, true)).it.id, past[0].id, 'oldest first');
+  assert.match(await page.textContent('#verdict'), /^Correct · next review in 3 days/);
 });
 
 test('caught-up state: nothing due and nothing new shows the wait and disables the button', async t => {

@@ -1,5 +1,5 @@
 import { BLANK, normalize } from './types.js';
-import { pickNext, nextDue, isDue, isSeen, isMastered, formatWait, RECENT, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from './srs.js';
+import { pickNext, nextDue, dueItems, hasNew, isSeen, isMastered, formatWait, RECENT, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from './srs.js';
 import { RIGHT, WRONG, MISSPELLED, isRight, todayStats } from './history.js';
 import { createStore } from './store.js';
 import { createSync } from './sync.js';
@@ -41,12 +41,12 @@ function select(id, quiet) {
 
 // ---- one card: ask -> choose -> graded -------------------------------------
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const allItems = () => challenges.flatMap(c => c.items);
-const dueIn = items => items.filter(i => isDue(store.records[i.id], Date.now())).length;
+const dueIn = items => dueItems(items, store.records, Date.now()).length;   // items of ONE challenge
+const dueTotal = () => challenges.reduce((n, c) => n + dueIn(c.items), 0);
 const renderDue = () => { el['due-btn'].textContent = dueIn(current.items) + ' due'; };
 
 // New items are throttled (daily cap + backlog rule) unless the learner asks to continue.
-const newAllowed = () => learnMore || (todayStats(store.data.attempts, store.records, Date.now()).newItems < NEW_PER_DAY && dueIn(allItems()) < MAX_DUE_FOR_NEW);
+const newAllowed = () => learnMore || (todayStats(store.data.attempts, store.records, Date.now()).newItems < NEW_PER_DAY && dueTotal() < MAX_DUE_FOR_NEW);
 
 function renderText(solved) {
   const s = el.sentence;
@@ -72,10 +72,11 @@ function ask() {
 
 function idle() {
   phase = 'idle';
-  const t = nextDue(current.items, store.records), more = current.items.some(i => !isSeen(store.records[i.id]));
+  const t = nextDue(current.items, store.records), more = hasNew(current.items, store.records);
   el.source.textContent = more ? 'done for today' : 'all caught up'; el.tag.textContent = ''; el.context.hidden = true;
   el.sentence.className = 'sentence';
-  el.sentence.textContent = (more ? 'Daily limit of new items reached. ' : 'Nothing due here. ') + 'Next review in ' + (t ? formatWait(t - Date.now()) : '—') + '.';
+  el.sentence.textContent = more ? 'Daily limit of new items reached. Cards you remembered come back once there are no new ones left.'
+    : 'Nothing due here. Next review in ' + (t ? formatWait(t - Date.now()) : '—') + '.';
   el.action.textContent = more ? 'Learn new items anyway' : 'Nothing due'; el.action.disabled = !more;
 }
 
@@ -108,7 +109,7 @@ function renderVerdict() {
   if (!attempt) { el.mark.hidden = true; return; }
   const result = attempt[2];
   el.verdict.className = 'verdict ' + (result === RIGHT ? 'ok' : 'bad');
-  el.verdict.textContent = result === RIGHT ? 'Correct · next review in ' + formatWait(r.due - Date.now())
+  el.verdict.textContent = result === RIGHT ? 'Correct · ' + (hasNew(current.items, store.records) ? 'back after the new cards' : 'next review in ' + formatWait(r.due - Date.now()))
     : result === MISSPELLED ? 'Marked for review (spelling) · coming back soon' : 'Not quite · coming back soon';
   el.mark.hidden = result !== RIGHT;
 }
