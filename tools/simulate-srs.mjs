@@ -2,7 +2,7 @@
 // MODEL ASSUMPTIONS (not measured): recall probability = exp(-elapsed/S); S starts at 6 days, x2.4 after a correct
 // answer, x0.4 (min 2 d) after a miss; 25 s per card. Treat results as relative comparisons, not predictions.
 // usage: node tools/simulate-srs.mjs [days=180] [minutesPerDay=30] [items=1400]
-import { pickNext, review, dueItems, isSeen, DAY, NEW_PER_DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../src/srs.js';
+import { pickNext, review, dueItems, isSeen, DAY, MAX_DUE_FOR_NEW, DAILY_BUDGET } from '../src/srs.js';
 
 const days = +process.argv[2] || 180, minutes = +process.argv[3] || 30, N = +process.argv[4] || 1400, SEC = 25;
 let seed = 12345; const rand = () => (seed = (seed * 1664525 + 1013904223) % 2 ** 32) / 2 ** 32; // deterministic
@@ -38,8 +38,8 @@ function run(policy) {
   return rows;
 }
 
-const policies = process.env.COMPARE ? JSON.parse(process.env.COMPARE) : ['old', { cap: NEW_PER_DAY, backlog: MAX_DUE_FOR_NEW }];
+const policies = process.env.COMPARE ? JSON.parse(process.env.COMPARE) : ['old', { cap: Infinity, backlog: MAX_DUE_FOR_NEW }];
 for (const policy of policies) {
-  console.log(`\n== ${policy === 'old' ? 'OLD intake (no cap, new items mixed in 25% of the time)' : `cap ${policy.cap} new/day, no new items while >= ${policy.backlog ?? MAX_DUE_FOR_NEW} are due`} — ${minutes} min/day, ${N} items`);
+  console.log(`\n== ${policy === 'old' ? 'OLD intake (no cap, new items mixed in 25% of the time)' : `${policy.cap === Infinity ? 'no daily cap' : 'cap ' + policy.cap + ' new/day'}, no new items while >= ${policy.backlog ?? MAX_DUE_FOR_NEW} are due`} — ${minutes} min/day, ${N} items`);
   console.table(run(policy));
 }
