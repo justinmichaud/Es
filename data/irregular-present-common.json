@@ -1,0 +1,5474 @@
+[
+ {
+  "source": "everyday",
+  "text": "Mi hijo siempre ___ los guantes.",
+  "infinitive": "perder",
+  "english": "My son always loses his gloves.",
+  "answers": [
+   {
+    "form": "pierde",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "perde",
+    "tense": "presente"
+   },
+   {
+    "form": "pierden",
+    "tense": "presente"
+   },
+   {
+    "form": "pierda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "pierdo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of perder in the presente: pierde. Perder: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pierdo, pierdes, pierde, perdemos, pierden.",
+  "id": 31001
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ el autobús casi todos los días.",
+  "infinitive": "perder",
+  "english": "I miss the bus almost every day.",
+  "answers": [
+   {
+    "form": "pierdo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "perdo",
+    "tense": "presente"
+   },
+   {
+    "form": "pierdes",
+    "tense": "presente"
+   },
+   {
+    "form": "pierda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "perdemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of perder in the presente: pierdo. Perder: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pierdo, pierdes, pierde, perdemos, pierden.",
+  "id": 31002
+ },
+ {
+  "source": "everyday",
+  "text": "Yo nunca ___ aparcar cerca de casa.",
+  "infinitive": "conseguir",
+  "english": "I never manage to park near home.",
+  "answers": [
+   {
+    "form": "consigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "consego",
+    "tense": "presente"
+   },
+   {
+    "form": "consigues",
+    "tense": "presente"
+   },
+   {
+    "form": "consiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "conseguimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of conseguir in the presente: consigo. Conseguir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: consigo, consigues, consigue, conseguimos, consiguen.",
+  "id": 31003
+ },
+ {
+  "source": "everyday",
+  "text": "La planta ___ energía del sol.",
+  "infinitive": "obtener",
+  "english": "The plant gets energy from the sun.",
+  "answers": [
+   {
+    "form": "obtiene",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "obtene",
+    "tense": "presente"
+   },
+   {
+    "form": "obtienen",
+    "tense": "presente"
+   },
+   {
+    "form": "obtenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "obtengo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of obtener in the presente: obtiene. Obtener: like tener: -go in yo, e>ie in tú, él, ellos. Full tense: obtengo, obtienes, obtiene, obtenemos, obtienen.",
+  "id": 31004
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre ___ buenos resultados con esta receta.",
+  "infinitive": "obtener",
+  "english": "I always get good results with this recipe.",
+  "answers": [
+   {
+    "form": "obtengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "obteno",
+    "tense": "presente"
+   },
+   {
+    "form": "obtienes",
+    "tense": "presente"
+   },
+   {
+    "form": "obtenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "obtenemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of obtener in the presente: obtengo. Obtener: like tener: -go in yo, e>ie in tú, él, ellos. Full tense: obtengo, obtienes, obtiene, obtenemos, obtienen.",
+  "id": 31005
+ },
+ {
+  "source": "everyday",
+  "text": "Sin agua, las plantas se ___ en pocos días.",
+  "infinitive": "morir",
+  "english": "Without water, plants die within a few days.",
+  "answers": [
+   {
+    "form": "mueren",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "moren",
+    "tense": "presente"
+   },
+   {
+    "form": "muere",
+    "tense": "presente"
+   },
+   {
+    "form": "mueran",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "morimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of morir in the presente: mueren. Morir: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: muero, mueres, muere, morimos, mueren.",
+  "id": 31006
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre ___ la velocidad cerca del colegio.",
+  "infinitive": "reducir",
+  "english": "I always slow down near the school.",
+  "answers": [
+   {
+    "form": "reduzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reduzo",
+    "tense": "presente"
+   },
+   {
+    "form": "reduces",
+    "tense": "presente"
+   },
+   {
+    "form": "reduzca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reducimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of reducir in the presente: reduzco. Reducir: -zco in yo, the rest is regular. Full tense: reduzco, reduces, reduce, reducimos, reducen.",
+  "id": 31007
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ miel en un pueblo de Soria.",
+  "infinitive": "producir",
+  "english": "I produce honey in a village in Soria.",
+  "answers": [
+   {
+    "form": "produzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "produzo",
+    "tense": "presente"
+   },
+   {
+    "form": "produces",
+    "tense": "presente"
+   },
+   {
+    "form": "produzca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "producimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of producir in the presente: produzco. Producir: -zco in yo, the rest is regular. Full tense: produzco, produces, produce, producimos, producen.",
+  "id": 31008
+ },
+ {
+  "source": "everyday",
+  "text": "El autobús se ___ delante del hospital.",
+  "infinitive": "detener",
+  "english": "The bus stops in front of the hospital.",
+  "answers": [
+   {
+    "form": "detiene",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "detene",
+    "tense": "presente"
+   },
+   {
+    "form": "detienen",
+    "tense": "presente"
+   },
+   {
+    "form": "detenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "detengo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of detener in the presente: detiene. Detener: like tener: -go in yo, e>ie in tú, él, ellos. Full tense: detengo, detienes, detiene, detenemos, detienen.",
+  "id": 31009
+ },
+ {
+  "source": "everyday",
+  "text": "Los incendios ___ miles de árboles cada verano.",
+  "infinitive": "destruir",
+  "english": "Fires destroy thousands of trees every summer.",
+  "answers": [
+   {
+    "form": "destruyen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "destruen",
+    "tense": "presente"
+   },
+   {
+    "form": "destruye",
+    "tense": "presente"
+   },
+   {
+    "form": "destruyan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "destruimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of destruir in the presente: destruyen. Destruir: verbs in -uir add y in yo, tú, él, ellos. Full tense: destruyo, destruyes, destruye, destruimos, destruyen.",
+  "id": 31010
+ },
+ {
+  "source": "everyday",
+  "text": "El frío ___ el agua en hielo.",
+  "infinitive": "convertir",
+  "english": "Cold turns water into ice.",
+  "answers": [
+   {
+    "form": "convierte",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "converte",
+    "tense": "presente"
+   },
+   {
+    "form": "convierten",
+    "tense": "presente"
+   },
+   {
+    "form": "convierta",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "convierto",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of convertir in the presente: convierte. Convertir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: convierto, conviertes, convierte, convertimos, convierten.",
+  "id": 31011
+ },
+ {
+  "source": "everyday",
+  "text": "Mis padres ___ mucho tiempo en su jardín.",
+  "infinitive": "invertir",
+  "english": "My parents invest a lot of time in their garden.",
+  "answers": [
+   {
+    "form": "invierten",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "inverten",
+    "tense": "presente"
+   },
+   {
+    "form": "invierte",
+    "tense": "presente"
+   },
+   {
+    "form": "inviertan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "invertimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of invertir in the presente: invierten. Invertir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: invierto, inviertes, invierte, invertimos, invierten.",
+  "id": 31012
+ },
+ {
+  "source": "everyday",
+  "text": "La valla ___ el paso de los coches.",
+  "infinitive": "impedir",
+  "english": "The fence prevents cars from getting through.",
+  "answers": [
+   {
+    "form": "impide",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "impede",
+    "tense": "presente"
+   },
+   {
+    "form": "impiden",
+    "tense": "presente"
+   },
+   {
+    "form": "impida",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "impido",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of impedir in the presente: impide. Impedir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: impido, impides, impide, impedimos, impiden.",
+  "id": 31013
+ },
+ {
+  "source": "everyday",
+  "text": "El ejercicio ___ muchas enfermedades.",
+  "infinitive": "prevenir",
+  "english": "Exercise prevents many illnesses.",
+  "answers": [
+   {
+    "form": "previene",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prevene",
+    "tense": "presente"
+   },
+   {
+    "form": "previenen",
+    "tense": "presente"
+   },
+   {
+    "form": "prevenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "prevengo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of prevenir in the presente: previene. Prevenir: like venir: -go in yo, e>ie in tú, él, ellos. Full tense: prevengo, previenes, previene, prevenimos, previenen.",
+  "id": 31014
+ },
+ {
+  "source": "everyday",
+  "text": "Los dos bares de la plaza ___ por los mismos clientes.",
+  "infinitive": "competir",
+  "english": "The two bars in the square compete for the same customers.",
+  "answers": [
+   {
+    "form": "compiten",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "competen",
+    "tense": "presente"
+   },
+   {
+    "form": "compite",
+    "tense": "presente"
+   },
+   {
+    "form": "compitan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "competimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of competir in the presente: compiten. Competir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: compito, compites, compite, competimos, compiten.",
+  "id": 31015
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ con veinte euros al mes.",
+  "infinitive": "contribuir",
+  "english": "I contribute twenty euros a month.",
+  "answers": [
+   {
+    "form": "contribuyo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contribuo",
+    "tense": "presente"
+   },
+   {
+    "form": "contribuyes",
+    "tense": "presente"
+   },
+   {
+    "form": "contribuya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "contribuimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of contribuir in the presente: contribuyo. Contribuir: verbs in -uir add y in yo, tú, él, ellos. Full tense: contribuyo, contribuyes, contribuye, contribuimos, contribuyen.",
+  "id": 31016
+ },
+ {
+  "source": "everyday",
+  "text": "En mi casa yo no ___ muchas normas.",
+  "infinitive": "imponer",
+  "english": "In my home I don't impose many rules.",
+  "answers": [
+   {
+    "form": "impongo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "impono",
+    "tense": "presente"
+   },
+   {
+    "form": "impones",
+    "tense": "presente"
+   },
+   {
+    "form": "imponga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "imponemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of imponer in the presente: impongo. Imponer: like poner: -go in yo, the rest is regular. Full tense: impongo, impones, impone, imponemos, imponen.",
+  "id": 31017
+ },
+ {
+  "source": "everyday",
+  "text": "Mi hermano ___ casi dos metros.",
+  "infinitive": "medir",
+  "english": "My brother is almost two metres tall.",
+  "answers": [
+   {
+    "form": "mide",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mede",
+    "tense": "presente"
+   },
+   {
+    "form": "miden",
+    "tense": "presente"
+   },
+   {
+    "form": "mida",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "mido",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of medir in the presente: mide. Medir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: mido, mides, mide, medimos, miden.",
+  "id": 31018
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ un metro setenta.",
+  "infinitive": "medir",
+  "english": "I am one metre seventy tall.",
+  "answers": [
+   {
+    "form": "mido",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "medo",
+    "tense": "presente"
+   },
+   {
+    "form": "mides",
+    "tense": "presente"
+   },
+   {
+    "form": "mida",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "medimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of medir in the presente: mido. Medir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: mido, mides, mide, medimos, miden.",
+  "id": 31019
+ },
+ {
+  "source": "everyday",
+  "text": "Mi amigo nunca ___.",
+  "infinitive": "mentir",
+  "english": "My friend never lies.",
+  "answers": [
+   {
+    "form": "miente",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mente",
+    "tense": "presente"
+   },
+   {
+    "form": "mienten",
+    "tense": "presente"
+   },
+   {
+    "form": "mienta",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "miento",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of mentir in the presente: miente. Mentir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: miento, mientes, miente, mentimos, mienten.",
+  "id": 31020
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre ___ la curiosidad de mis alumnos.",
+  "infinitive": "satisfacer",
+  "english": "I always satisfy my students' curiosity.",
+  "answers": [
+   {
+    "form": "satisfago",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "satisfazo",
+    "tense": "presente"
+   },
+   {
+    "form": "satisfaces",
+    "tense": "presente"
+   },
+   {
+    "form": "satisfaga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "satisfacemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of satisfacer in the presente: satisfago. Satisfacer: like hacer: -go in yo. Full tense: satisfago, satisfaces, satisface, satisfacemos, satisfacen.",
+  "id": 31021
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre me ___ con sus chistes.",
+  "infinitive": "reír",
+  "english": "I always laugh at his jokes.",
+  "answers": [
+   {
+    "form": "río",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reo",
+    "tense": "presente"
+   },
+   {
+    "form": "ríes",
+    "tense": "presente"
+   },
+   {
+    "form": "ría",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reímos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of reír in the presente: río. Reír: e>í, with an accent, in every person except nosotros (-eímos). Full tense: río, ríes, ríe, reímos, ríen.",
+  "id": 31022
+ },
+ {
+  "source": "everyday",
+  "text": "Los niños se ___ mucho con el payaso.",
+  "infinitive": "reír",
+  "english": "The children laugh a lot at the clown.",
+  "answers": [
+   {
+    "form": "ríen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reen",
+    "tense": "presente"
+   },
+   {
+    "form": "ríe",
+    "tense": "presente"
+   },
+   {
+    "form": "rían",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reímos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of reír in the presente: ríen. Reír: e>í, with an accent, in every person except nosotros (-eímos). Full tense: río, ríes, ríe, reímos, ríen.",
+  "id": 31023
+ },
+ {
+  "source": "everyday",
+  "text": "Este zumo no ___ azúcar.",
+  "infinitive": "contener",
+  "english": "This juice doesn't contain sugar.",
+  "answers": [
+   {
+    "form": "contiene",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contene",
+    "tense": "presente"
+   },
+   {
+    "form": "contienen",
+    "tense": "presente"
+   },
+   {
+    "form": "contenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "contengo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of contener in the presente: contiene. Contener: like tener: -go in yo, e>ie in tú, él, ellos. Full tense: contengo, contienes, contiene, contenemos, contienen.",
+  "id": 31024
+ },
+ {
+  "source": "everyday",
+  "text": "Primero yo ___ la tarjeta y luego marco el código.",
+  "infinitive": "introducir",
+  "english": "First I insert the card and then I key in the code.",
+  "answers": [
+   {
+    "form": "introduzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "introduzo",
+    "tense": "presente"
+   },
+   {
+    "form": "introduces",
+    "tense": "presente"
+   },
+   {
+    "form": "introduzca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "introducimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of introducir in the presente: introduzco. Introducir: -zco in yo, the rest is regular. Full tense: introduzco, introduces, introduce, introducimos, introducen.",
+  "id": 31025
+ },
+ {
+  "source": "everyday",
+  "text": "En invierno ___ el número de turistas.",
+  "infinitive": "disminuir",
+  "english": "In winter the number of tourists goes down.",
+  "answers": [
+   {
+    "form": "disminuye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "disminue",
+    "tense": "presente"
+   },
+   {
+    "form": "disminuyen",
+    "tense": "presente"
+   },
+   {
+    "form": "disminuya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "disminuyo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of disminuir in the presente: disminuye. Disminuir: verbs in -uir add y in yo, tú, él, ellos. Full tense: disminuyo, disminuyes, disminuye, disminuimos, disminuyen.",
+  "id": 31026
+ },
+ {
+  "source": "everyday",
+  "text": "¡Es demasiado difícil! Yo me ___.",
+  "infinitive": "rendir",
+  "english": "It's too difficult! I give up.",
+  "answers": [
+   {
+    "form": "rindo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "rendo",
+    "tense": "presente"
+   },
+   {
+    "form": "rindes",
+    "tense": "presente"
+   },
+   {
+    "form": "rinda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "rendimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of rendir in the presente: rindo. Rendir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: rindo, rindes, rinde, rendimos, rinden.",
+  "id": 31027
+ },
+ {
+  "source": "everyday",
+  "text": "Yo casi nunca ___ en las reuniones.",
+  "infinitive": "intervenir",
+  "english": "I hardly ever speak up in meetings.",
+  "answers": [
+   {
+    "form": "intervengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "interveno",
+    "tense": "presente"
+   },
+   {
+    "form": "intervienes",
+    "tense": "presente"
+   },
+   {
+    "form": "intervenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "intervenimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of intervenir in the presente: intervengo. Intervenir: like venir: -go in yo, e>ie in tú, él, ellos. Full tense: intervengo, intervienes, interviene, intervenimos, intervienen.",
+  "id": 31028
+ },
+ {
+  "source": "everyday",
+  "text": "Hace mucho sol. Yo ___ ir a la playa.",
+  "infinitive": "proponer",
+  "english": "It's very sunny. I suggest going to the beach.",
+  "answers": [
+   {
+    "form": "propongo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "propono",
+    "tense": "presente"
+   },
+   {
+    "form": "propones",
+    "tense": "presente"
+   },
+   {
+    "form": "proponga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "proponemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of proponer in the presente: propongo. Proponer: like poner: -go in yo, the rest is regular. Full tense: propongo, propones, propone, proponemos, proponen.",
+  "id": 31029
+ },
+ {
+  "source": "everyday",
+  "text": "Cuatro columnas ___ el techo.",
+  "infinitive": "sostener",
+  "english": "Four columns hold up the roof.",
+  "answers": [
+   {
+    "form": "sostienen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sostenen",
+    "tense": "presente"
+   },
+   {
+    "form": "sostiene",
+    "tense": "presente"
+   },
+   {
+    "form": "sostengan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sostenemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of sostener in the presente: sostienen. Sostener: like tener: -go in yo, e>ie in tú, él, ellos. Full tense: sostengo, sostienes, sostiene, sostenemos, sostienen.",
+  "id": 31030
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ mis fotos en un café del centro.",
+  "infinitive": "exponer",
+  "english": "I exhibit my photos in a café in the centre.",
+  "answers": [
+   {
+    "form": "expongo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "expono",
+    "tense": "presente"
+   },
+   {
+    "form": "expones",
+    "tense": "presente"
+   },
+   {
+    "form": "exponga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "exponemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of exponer in the presente: expongo. Exponer: like poner: -go in yo, the rest is regular. Full tense: expongo, expones, expone, exponemos, exponen.",
+  "id": 31031
+ },
+ {
+  "source": "everyday",
+  "text": "Hoy yo no ___ de mucho tiempo.",
+  "infinitive": "disponer",
+  "english": "Today I don't have much time available.",
+  "answers": [
+   {
+    "form": "dispongo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dispono",
+    "tense": "presente"
+   },
+   {
+    "form": "dispones",
+    "tense": "presente"
+   },
+   {
+    "form": "disponga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "disponemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of disponer in the presente: dispongo. Disponer: like poner: -go in yo, the rest is regular. Full tense: dispongo, dispones, dispone, disponemos, disponen.",
+  "id": 31032
+ },
+ {
+  "source": "everyday",
+  "text": "Mi gato ___ a los pájaros del jardín.",
+  "infinitive": "perseguir",
+  "english": "My cat chases the birds in the garden.",
+  "answers": [
+   {
+    "form": "persigue",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "persegue",
+    "tense": "presente"
+   },
+   {
+    "form": "persiguen",
+    "tense": "presente"
+   },
+   {
+    "form": "persiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "persigo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of perseguir in the presente: persigue. Perseguir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: persigo, persigues, persigue, perseguimos, persiguen.",
+  "id": 31033
+ },
+ {
+  "source": "everyday",
+  "text": "El curso ___ en junio, como todos los años.",
+  "infinitive": "concluir",
+  "english": "The course ends in June, as it does every year.",
+  "answers": [
+   {
+    "form": "concluye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "conclue",
+    "tense": "presente"
+   },
+   {
+    "form": "concluyen",
+    "tense": "presente"
+   },
+   {
+    "form": "concluya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "concluyo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of concluir in the presente: concluye. Concluir: verbs in -uir add y in yo, tú, él, ellos. Full tense: concluyo, concluyes, concluye, concluimos, concluyen.",
+  "id": 31034
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ a María cuando está enferma.",
+  "infinitive": "sustituir",
+  "english": "I stand in for María when she is ill.",
+  "answers": [
+   {
+    "form": "sustituyo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sustituo",
+    "tense": "presente"
+   },
+   {
+    "form": "sustituyes",
+    "tense": "presente"
+   },
+   {
+    "form": "sustituya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sustituimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of sustituir in the presente: sustituyo. Sustituir: verbs in -uir add y in yo, tú, él, ellos. Full tense: sustituyo, sustituyes, sustituye, sustituimos, sustituyen.",
+  "id": 31035
+ },
+ {
+  "source": "everyday",
+  "text": "Soy dentista y yo no ___ un diente sin motivo.",
+  "infinitive": "extraer",
+  "english": "I'm a dentist and I don't take out a tooth without a reason.",
+  "answers": [
+   {
+    "form": "extraigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "extrao",
+    "tense": "presente"
+   },
+   {
+    "form": "extraes",
+    "tense": "presente"
+   },
+   {
+    "form": "extraiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "extraemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of extraer in the presente: extraigo. Extraer: like traer: -aigo in yo, the rest is regular. Full tense: extraigo, extraes, extrae, extraemos, extraen.",
+  "id": 31036
+ },
+ {
+  "source": "everyday",
+  "text": "El tiempo ___ mucho en mi humor.",
+  "infinitive": "influir",
+  "english": "The weather affects my mood a lot.",
+  "answers": [
+   {
+    "form": "influye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "influe",
+    "tense": "presente"
+   },
+   {
+    "form": "influyen",
+    "tense": "presente"
+   },
+   {
+    "form": "influya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "influyo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of influir in the presente: influye. Influir: verbs in -uir add y in yo, tú, él, ellos. Full tense: influyo, influyes, influye, influimos, influyen.",
+  "id": 31037
+ },
+ {
+  "source": "everyday",
+  "text": "Cada primavera los pájaros ___ el nido.",
+  "infinitive": "reconstruir",
+  "english": "Every spring the birds rebuild their nest.",
+  "answers": [
+   {
+    "form": "reconstruyen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reconstruen",
+    "tense": "presente"
+   },
+   {
+    "form": "reconstruye",
+    "tense": "presente"
+   },
+   {
+    "form": "reconstruyan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reconstruimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of reconstruir in the presente: reconstruyen. Reconstruir: verbs in -uir add y in yo, tú, él, ellos. Full tense: reconstruyo, reconstruyes, reconstruye, reconstruimos, reconstruyen.",
+  "id": 31038
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre me ___ con dos besos.",
+  "infinitive": "despedir",
+  "english": "I always say goodbye with two kisses.",
+  "answers": [
+   {
+    "form": "despido",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "despedo",
+    "tense": "presente"
+   },
+   {
+    "form": "despides",
+    "tense": "presente"
+   },
+   {
+    "form": "despida",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "despedimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of despedir in the presente: despido. Despedir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: despido, despides, despide, despedimos, despiden.",
+  "id": 31039
+ },
+ {
+  "source": "everyday",
+  "text": "Esta empresa ___ fruta por toda España.",
+  "infinitive": "distribuir",
+  "english": "This company distributes fruit all over Spain.",
+  "answers": [
+   {
+    "form": "distribuye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "distribue",
+    "tense": "presente"
+   },
+   {
+    "form": "distribuyen",
+    "tense": "presente"
+   },
+   {
+    "form": "distribuya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "distribuyo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of distribuir in the presente: distribuye. Distribuir: verbs in -uir add y in yo, tú, él, ellos. Full tense: distribuyo, distribuyes, distribuye, distribuimos, distribuyen.",
+  "id": 31040
+ },
+ {
+  "source": "everyday",
+  "text": "Yo solo ___ las palabras exactas del testigo.",
+  "infinitive": "reproducir",
+  "english": "I am only reproducing the witness's exact words.",
+  "answers": [
+   {
+    "form": "reproduzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reproduzo",
+    "tense": "presente"
+   },
+   {
+    "form": "reproduces",
+    "tense": "presente"
+   },
+   {
+    "form": "reproduzca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reproducimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of reproducir in the presente: reproduzco. Reproducir: -zco in yo, the rest is regular. Full tense: reproduzco, reproduces, reproduce, reproducimos, reproducen.",
+  "id": 31041
+ },
+ {
+  "source": "everyday",
+  "text": "Mi vecina siempre me ___ en el ascensor.",
+  "infinitive": "sonreír",
+  "english": "My neighbour always smiles at me in the lift.",
+  "answers": [
+   {
+    "form": "sonríe",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sonree",
+    "tense": "presente"
+   },
+   {
+    "form": "sonríen",
+    "tense": "presente"
+   },
+   {
+    "form": "sonría",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sonrío",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of sonreír in the presente: sonríe. Sonreír: e>í, with an accent, in every person except nosotros (-eímos). Full tense: sonrío, sonríes, sonríe, sonreímos, sonríen.",
+  "id": 31042
+ },
+ {
+  "source": "everyday",
+  "text": "Yo te ___ el pescado; aquí es muy bueno.",
+  "infinitive": "sugerir",
+  "english": "I suggest the fish; it's very good here.",
+  "answers": [
+   {
+    "form": "sugiero",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sugero",
+    "tense": "presente"
+   },
+   {
+    "form": "sugieres",
+    "tense": "presente"
+   },
+   {
+    "form": "sugiera",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sugerimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of sugerir in the presente: sugiero. Sugerir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: sugiero, sugieres, sugiere, sugerimos, sugieren.",
+  "id": 31043
+ },
+ {
+  "source": "everyday",
+  "text": "Yo no ___ bien los nombres.",
+  "infinitive": "retener",
+  "english": "I don't remember names well.",
+  "answers": [
+   {
+    "form": "retengo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reteno",
+    "tense": "presente"
+   },
+   {
+    "form": "retienes",
+    "tense": "presente"
+   },
+   {
+    "form": "retenga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "retenemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of retener in the presente: retengo. Retener: like tener: -go in yo, e>ie in tú, él, ellos. Full tense: retengo, retienes, retiene, retenemos, retienen.",
+  "id": 31044
+ },
+ {
+  "source": "everyday",
+  "text": "Yo no ___ el futuro.",
+  "infinitive": "predecir",
+  "english": "I don't predict the future.",
+  "answers": [
+   {
+    "form": "predigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "predezo",
+    "tense": "presente"
+   },
+   {
+    "form": "predices",
+    "tense": "presente"
+   },
+   {
+    "form": "prediga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "predecimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of predecir in the presente: predigo. Predecir: like decir: -go in yo and e>i in tú, él, ellos. Full tense: predigo, predices, predice, predecimos, predicen.",
+  "id": 31045
+ },
+ {
+  "source": "everyday",
+  "text": "Tus palabras me ___.",
+  "infinitive": "herir",
+  "english": "Your words hurt me.",
+  "answers": [
+   {
+    "form": "hieren",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "heren",
+    "tense": "presente"
+   },
+   {
+    "form": "hiere",
+    "tense": "presente"
+   },
+   {
+    "form": "hieran",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "herimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of herir in the presente: hieren. Herir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: hiero, hieres, hiere, herimos, hieren.",
+  "id": 31046
+ },
+ {
+  "source": "everyday",
+  "text": "Cada mes yo ___ dinero a mi hija.",
+  "infinitive": "transferir",
+  "english": "Every month I transfer money to my daughter.",
+  "answers": [
+   {
+    "form": "transfiero",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "transfero",
+    "tense": "presente"
+   },
+   {
+    "form": "transfieres",
+    "tense": "presente"
+   },
+   {
+    "form": "transfiera",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "transferimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of transferir in the presente: transfiero. Transferir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: transfiero, transfieres, transfiere, transferimos, transfieren.",
+  "id": 31047
+ },
+ {
+  "source": "everyday",
+  "text": "Doce personas ___ el jurado.",
+  "infinitive": "constituir",
+  "english": "Twelve people make up the jury.",
+  "answers": [
+   {
+    "form": "constituyen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "constituen",
+    "tense": "presente"
+   },
+   {
+    "form": "constituye",
+    "tense": "presente"
+   },
+   {
+    "form": "constituyan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "constituimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of constituir in the presente: constituyen. Constituir: verbs in -uir add y in yo, tú, él, ellos. Full tense: constituyo, constituyes, constituye, constituimos, constituyen.",
+  "id": 31048
+ },
+ {
+  "source": "everyday",
+  "text": "Este tratamiento ___ los daños de la piel.",
+  "infinitive": "revertir",
+  "english": "This treatment reverses skin damage.",
+  "answers": [
+   {
+    "form": "revierte",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reverte",
+    "tense": "presente"
+   },
+   {
+    "form": "revierten",
+    "tense": "presente"
+   },
+   {
+    "form": "revierta",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "revierto",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of revertir in the presente: revierte. Revertir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: revierto, reviertes, revierte, revertimos, revierten.",
+  "id": 31049
+ },
+ {
+  "source": "everyday",
+  "text": "Yo te ___: el perro muerde.",
+  "infinitive": "advertir",
+  "english": "I'm warning you: the dog bites.",
+  "answers": [
+   {
+    "form": "advierto",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "adverto",
+    "tense": "presente"
+   },
+   {
+    "form": "adviertes",
+    "tense": "presente"
+   },
+   {
+    "form": "advierta",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "advertimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of advertir in the presente: advierto. Advertir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: advierto, adviertes, advierte, advertimos, advierten.",
+  "id": 31050
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ canciones en mi tiempo libre.",
+  "infinitive": "componer",
+  "english": "I write songs in my free time.",
+  "answers": [
+   {
+    "form": "compongo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "compono",
+    "tense": "presente"
+   },
+   {
+    "form": "compones",
+    "tense": "presente"
+   },
+   {
+    "form": "componga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "componemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of componer in the presente: compongo. Componer: like poner: -go in yo, the rest is regular. Full tense: compongo, compones, compone, componemos, componen.",
+  "id": 31051
+ },
+ {
+  "source": "everyday",
+  "text": "Por tu cara, yo ___ que hay buenas noticias.",
+  "infinitive": "deducir",
+  "english": "From your face, I gather there is good news.",
+  "answers": [
+   {
+    "form": "deduzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "deduzo",
+    "tense": "presente"
+   },
+   {
+    "form": "deduces",
+    "tense": "presente"
+   },
+   {
+    "form": "deduzca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "deducimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of deducir in the presente: deduzco. Deducir: -zco in yo, the rest is regular. Full tense: deduzco, deduces, deduce, deducimos, deducen.",
+  "id": 31052
+ },
+ {
+  "source": "everyday",
+  "text": "Este trabajo ___ mucha paciencia.",
+  "infinitive": "requerir",
+  "english": "This job requires a lot of patience.",
+  "answers": [
+   {
+    "form": "requiere",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "requere",
+    "tense": "presente"
+   },
+   {
+    "form": "requieren",
+    "tense": "presente"
+   },
+   {
+    "form": "requiera",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "requiero",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of requerir in the presente: requiere. Requerir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: requiero, requieres, requiere, requerimos, requieren.",
+  "id": 31053
+ },
+ {
+  "source": "everyday",
+  "text": "Cuando hago yoga, yo ___ los músculos poco a poco.",
+  "infinitive": "contraer",
+  "english": "When I do yoga, I contract my muscles little by little.",
+  "answers": [
+   {
+    "form": "contraigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "contrao",
+    "tense": "presente"
+   },
+   {
+    "form": "contraes",
+    "tense": "presente"
+   },
+   {
+    "form": "contraiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "contraemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of contraer in the presente: contraigo. Contraer: like traer: -aigo in yo, the rest is regular. Full tense: contraigo, contraes, contrae, contraemos, contraen.",
+  "id": 31054
+ },
+ {
+  "source": "everyday",
+  "text": "El móvil ___ con los aparatos del avión.",
+  "infinitive": "interferir",
+  "english": "The phone interferes with the plane's equipment.",
+  "answers": [
+   {
+    "form": "interfiere",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "interfere",
+    "tense": "presente"
+   },
+   {
+    "form": "interfieren",
+    "tense": "presente"
+   },
+   {
+    "form": "interfiera",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "interfiero",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of interferir in the presente: interfiere. Interferir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: interfiero, interfieres, interfiere, interferimos, interfieren.",
+  "id": 31055
+ },
+ {
+  "source": "everyday",
+  "text": "Es imposible: yo nunca ___ a todo el mundo.",
+  "infinitive": "complacer",
+  "english": "It's impossible: I never please everybody.",
+  "answers": [
+   {
+    "form": "complazco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "complazo",
+    "tense": "presente"
+   },
+   {
+    "form": "complaces",
+    "tense": "presente"
+   },
+   {
+    "form": "complazca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "complacemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of complacer in the presente: complazco. Complacer: -zco in yo, the rest is regular. Full tense: complazco, complaces, complace, complacemos, complacen.",
+  "id": 31056
+ },
+ {
+  "source": "everyday",
+  "text": "Me ___ anunciar el nombre de la ganadora.",
+  "infinitive": "placer",
+  "english": "I am pleased to announce the winner's name.",
+  "answers": [
+   {
+    "form": "place",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "placen",
+    "tense": "presente"
+   },
+   {
+    "form": "plazca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "plazco",
+    "tense": "presente"
+   },
+   {
+    "form": "places",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of placer in the presente: place. Placer: -zco in yo, the rest is regular.",
+  "id": 31057
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre ___ la maleta el mismo día.",
+  "infinitive": "deshacer",
+  "english": "I always unpack my suitcase the same day.",
+  "answers": [
+   {
+    "form": "deshago",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "deshazo",
+    "tense": "presente"
+   },
+   {
+    "form": "deshaces",
+    "tense": "presente"
+   },
+   {
+    "form": "deshaga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "deshacemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of deshacer in the presente: deshago. Deshacer: like hacer: -go in yo. Full tense: deshago, deshaces, deshace, deshacemos, deshacen.",
+  "id": 31058
+ },
+ {
+  "source": "everyday",
+  "text": "El precio ___ las bebidas.",
+  "infinitive": "excluir",
+  "english": "The price does not include drinks.",
+  "answers": [
+   {
+    "form": "excluye",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "exclue",
+    "tense": "presente"
+   },
+   {
+    "form": "excluyen",
+    "tense": "presente"
+   },
+   {
+    "form": "excluya",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "excluyo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of excluir in the presente: excluye. Excluir: verbs in -uir add y in yo, tú, él, ellos. Full tense: excluyo, excluyes, excluye, excluimos, excluyen.",
+  "id": 31059
+ },
+ {
+  "source": "everyday",
+  "text": "Yo no ___ la vida sin música.",
+  "infinitive": "concebir",
+  "english": "I can't imagine life without music.",
+  "answers": [
+   {
+    "form": "concibo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "concebo",
+    "tense": "presente"
+   },
+   {
+    "form": "concibes",
+    "tense": "presente"
+   },
+   {
+    "form": "conciba",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "concebimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of concebir in the presente: concibo. Concebir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: concibo, concibes, concibe, concebimos, conciben.",
+  "id": 31060
+ },
+ {
+  "source": "everyday",
+  "text": "Yo me ___ con cualquier ruido.",
+  "infinitive": "distraer",
+  "english": "I get distracted by any noise.",
+  "answers": [
+   {
+    "form": "distraigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "distrao",
+    "tense": "presente"
+   },
+   {
+    "form": "distraes",
+    "tense": "presente"
+   },
+   {
+    "form": "distraiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "distraemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of distraer in the presente: distraigo. Distraer: like traer: -aigo in yo, the rest is regular. Full tense: distraigo, distraes, distrae, distraemos, distraen.",
+  "id": 31061
+ },
+ {
+  "source": "everyday",
+  "text": "El agua ___ a cien grados.",
+  "infinitive": "hervir",
+  "english": "Water boils at a hundred degrees.",
+  "answers": [
+   {
+    "form": "hierve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "herve",
+    "tense": "presente"
+   },
+   {
+    "form": "hierven",
+    "tense": "presente"
+   },
+   {
+    "form": "hierva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "hiervo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of hervir in the presente: hierve. Hervir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: hiervo, hierves, hierve, hervimos, hierven.",
+  "id": 31062
+ },
+ {
+  "source": "everyday",
+  "text": "Los expertos ___ lluvias para mañana.",
+  "infinitive": "prever",
+  "english": "The experts forecast rain for tomorrow.",
+  "answers": [
+   {
+    "form": "prevén",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "preven",
+    "tense": "presente"
+   },
+   {
+    "form": "prevé",
+    "tense": "presente"
+   },
+   {
+    "form": "prevean",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "prevemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of prever in the presente: prevén. Prever: like ver: -eo in yo, and accents in tú, él and ellos (prevés, prevé, prevén). Full tense: preveo, prevés, prevé, prevemos, prevén.",
+  "id": 31063
+ },
+ {
+  "source": "everyday",
+  "text": "Yo no ___ en este vestido.",
+  "infinitive": "caber",
+  "english": "I don't fit into this dress.",
+  "answers": [
+   {
+    "form": "quepo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "cabo",
+    "tense": "presente"
+   },
+   {
+    "form": "cabes",
+    "tense": "presente"
+   },
+   {
+    "form": "quepa",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "cabemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of caber in the presente: quepo. Caber: only yo is irregular: quepo. Full tense: quepo, cabes, cabe, cabemos, caben.",
+  "id": 31078
+ },
+ {
+  "source": "everyday",
+  "text": "Yo me ___ mucho con mis sobrinos.",
+  "infinitive": "divertir",
+  "english": "I have a lot of fun with my nephews and nieces.",
+  "answers": [
+   {
+    "form": "divierto",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "diverto",
+    "tense": "presente"
+   },
+   {
+    "form": "diviertes",
+    "tense": "presente"
+   },
+   {
+    "form": "divierta",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "divertimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of divertir in the presente: divierto. Divertir: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: divierto, diviertes, divierte, divertimos, divierten.",
+  "id": 31079
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ las patatas en aceite de oliva.",
+  "infinitive": "freír",
+  "english": "I fry the potatoes in olive oil.",
+  "answers": [
+   {
+    "form": "frío",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "freo",
+    "tense": "presente"
+   },
+   {
+    "form": "fríes",
+    "tense": "presente"
+   },
+   {
+    "form": "fría",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "freímos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of freír in the presente: frío. Freír: e>í, with an accent, in every person except nosotros (-eímos). Full tense: frío, fríes, fríe, freímos, fríen.",
+  "id": 31085
+ },
+ {
+  "source": "everyday",
+  "text": "El cura ___ la mesa antes de comer.",
+  "infinitive": "bendecir",
+  "english": "The priest says grace before eating.",
+  "answers": [
+   {
+    "form": "bendice",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "bendece",
+    "tense": "presente"
+   },
+   {
+    "form": "bendicen",
+    "tense": "presente"
+   },
+   {
+    "form": "bendiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "bendigo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of bendecir in the presente: bendice. Bendecir: like decir: -go in yo and e>i in tú, él, ellos. Full tense: bendigo, bendices, bendice, bendecimos, bendicen.",
+  "id": 31088
+ },
+ {
+  "source": "everyday",
+  "text": "Mi abuela se ___ el pelo cada mes.",
+  "infinitive": "teñir",
+  "english": "My grandmother dyes her hair every month.",
+  "answers": [
+   {
+    "form": "tiñe",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "teñe",
+    "tense": "presente"
+   },
+   {
+    "form": "tiñen",
+    "tense": "presente"
+   },
+   {
+    "form": "tiña",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tiño",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of teñir in the presente: tiñe. Teñir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: tiño, tiñes, tiñe, teñimos, tiñen.",
+  "id": 31100
+ },
+ {
+  "source": "everyday",
+  "text": "Mis hijos ___ por el mando de la tele.",
+  "infinitive": "reñir",
+  "english": "My children fight over the TV remote.",
+  "answers": [
+   {
+    "form": "riñen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reñen",
+    "tense": "presente"
+   },
+   {
+    "form": "riñe",
+    "tense": "presente"
+   },
+   {
+    "form": "riñan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reñimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of reñir in the presente: riñen. Reñir: e>i in yo, tú, él, ellos; nosotros keeps the stem. Full tense: riño, riñes, riñe, reñimos, riñen.",
+  "id": 31125
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ en la foto con un sombrero.",
+  "infinitive": "aparecer",
+  "english": "I appear in the photo wearing a hat.",
+  "answers": [
+   {
+    "form": "aparezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aparezo",
+    "tense": "presente"
+   },
+   {
+    "form": "apareces",
+    "tense": "presente"
+   },
+   {
+    "form": "aparezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "aparecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of aparecer in the presente: aparezco. Aparecer: -zco in yo, the rest is regular. Full tense: aparezco, apareces, aparece, aparecemos, aparecen.",
+  "id": 31136
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ mis propias metas.",
+  "infinitive": "establecer",
+  "english": "I set my own goals.",
+  "answers": [
+   {
+    "form": "establezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "establezo",
+    "tense": "presente"
+   },
+   {
+    "form": "estableces",
+    "tense": "presente"
+   },
+   {
+    "form": "establezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "establecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of establecer in the presente: establezco. Establecer: -zco in yo, the rest is regular. Full tense: establezco, estableces, establece, establecemos, establecen.",
+  "id": 31137
+ },
+ {
+  "source": "everyday",
+  "text": "Mi compañera ___ todos los problemas técnicos.",
+  "infinitive": "resolver",
+  "english": "My colleague solves all the technical problems.",
+  "answers": [
+   {
+    "form": "resuelve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "resolve",
+    "tense": "presente"
+   },
+   {
+    "form": "resuelven",
+    "tense": "presente"
+   },
+   {
+    "form": "resuelva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "resuelvo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of resolver in the presente: resuelve. Resolver: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: resuelvo, resuelves, resuelve, resolvemos, resuelven.",
+  "id": 31138
+ },
+ {
+  "source": "everyday",
+  "text": "La abogada ___ a sus clientes con pasión.",
+  "infinitive": "defender",
+  "english": "The lawyer defends her clients passionately.",
+  "answers": [
+   {
+    "form": "defiende",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "defende",
+    "tense": "presente"
+   },
+   {
+    "form": "defienden",
+    "tense": "presente"
+   },
+   {
+    "form": "defienda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "defiendo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of defender in the presente: defiende. Defender: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: defiendo, defiendes, defiende, defendemos, defienden.",
+  "id": 31139
+ },
+ {
+  "source": "everyday",
+  "text": "En los viajes yo siempre ___ la comida local.",
+  "infinitive": "probar",
+  "english": "On trips I always try the local food.",
+  "answers": [
+   {
+    "form": "pruebo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "probo",
+    "tense": "presente"
+   },
+   {
+    "form": "pruebas",
+    "tense": "presente"
+   },
+   {
+    "form": "pruebe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "probamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of probar in the presente: pruebo. Probar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: pruebo, pruebas, prueba, probamos, prueban.",
+  "id": 31140
+ },
+ {
+  "source": "everyday",
+  "text": "Mi prima ___ en un teatro pequeño.",
+  "infinitive": "actuar",
+  "english": "My cousin acts in a small theatre.",
+  "answers": [
+   {
+    "form": "actúa",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "actua",
+    "tense": "presente"
+   },
+   {
+    "form": "actúan",
+    "tense": "presente"
+   },
+   {
+    "form": "actúe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "actúo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of actuar in the presente: actúa. Actuar: the u takes an accent (ú) in yo, tú, él, ellos. Full tense: actúo, actúas, actúa, actuamos, actúan.",
+  "id": 31141
+ },
+ {
+  "source": "everyday",
+  "text": "La película ___ después de los anuncios.",
+  "infinitive": "continuar",
+  "english": "The film continues after the adverts.",
+  "answers": [
+   {
+    "form": "continúa",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "continua",
+    "tense": "presente"
+   },
+   {
+    "form": "continúan",
+    "tense": "presente"
+   },
+   {
+    "form": "continúe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "continúo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of continuar in the presente: continúa. Continuar: the u takes an accent (ú) in yo, tú, él, ellos. Full tense: continúo, continúas, continúa, continuamos, continúan.",
+  "id": 31142
+ },
+ {
+  "source": "everyday",
+  "text": "El mapa ___ todas las estaciones.",
+  "infinitive": "mostrar",
+  "english": "The map shows all the stations.",
+  "answers": [
+   {
+    "form": "muestra",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "mostra",
+    "tense": "presente"
+   },
+   {
+    "form": "muestran",
+    "tense": "presente"
+   },
+   {
+    "form": "muestre",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "muestro",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of mostrar in the presente: muestra. Mostrar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: muestro, muestras, muestra, mostramos, muestran.",
+  "id": 31143
+ },
+ {
+  "source": "everyday",
+  "text": "Las clases ___ a las ocho y media.",
+  "infinitive": "comenzar",
+  "english": "Classes start at half past eight.",
+  "answers": [
+   {
+    "form": "comienzan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "comenzan",
+    "tense": "presente"
+   },
+   {
+    "form": "comienza",
+    "tense": "presente"
+   },
+   {
+    "form": "comiencen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "comenzamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of comenzar in the presente: comienzan. Comenzar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: comienzo, comienzas, comienza, comenzamos, comienzan.",
+  "id": 31144
+ },
+ {
+  "source": "everyday",
+  "text": "Este estudio ___ la importancia del sueño.",
+  "infinitive": "demostrar",
+  "english": "This study shows the importance of sleep.",
+  "answers": [
+   {
+    "form": "demuestra",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "demostra",
+    "tense": "presente"
+   },
+   {
+    "form": "demuestran",
+    "tense": "presente"
+   },
+   {
+    "form": "demuestre",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "demuestro",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of demostrar in the presente: demuestra. Demostrar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: demuestro, demuestras, demuestra, demostramos, demuestran.",
+  "id": 31145
+ },
+ {
+  "source": "everyday",
+  "text": "Yo le ___ una postal a mi abuela cada verano.",
+  "infinitive": "enviar",
+  "english": "I send my grandmother a postcard every summer.",
+  "answers": [
+   {
+    "form": "envío",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "envio",
+    "tense": "presente"
+   },
+   {
+    "form": "envías",
+    "tense": "presente"
+   },
+   {
+    "form": "envíe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "enviamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of enviar in the presente: envío. Enviar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: envío, envías, envía, enviamos, envían.",
+  "id": 31146
+ },
+ {
+  "source": "everyday",
+  "text": "Cada año yo ___ como persona.",
+  "infinitive": "crecer",
+  "english": "Every year I grow as a person.",
+  "answers": [
+   {
+    "form": "crezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "crezo",
+    "tense": "presente"
+   },
+   {
+    "form": "creces",
+    "tense": "presente"
+   },
+   {
+    "form": "crezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "crecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of crecer in the presente: crezco. Crecer: -zco in yo, the rest is regular. Full tense: crezco, creces, crece, crecemos, crecen.",
+  "id": 31147
+ },
+ {
+  "source": "everyday",
+  "text": "El ayuntamiento ___ el uso de la bicicleta.",
+  "infinitive": "promover",
+  "english": "The town council promotes cycling.",
+  "answers": [
+   {
+    "form": "promueve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "promove",
+    "tense": "presente"
+   },
+   {
+    "form": "promueven",
+    "tense": "presente"
+   },
+   {
+    "form": "promueva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "promuevo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of promover in the presente: promueve. Promover: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: promuevo, promueves, promueve, promovemos, promueven.",
+  "id": 31148
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ mucho en mi médica.",
+  "infinitive": "confiar",
+  "english": "I trust my doctor a lot.",
+  "answers": [
+   {
+    "form": "confío",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "confio",
+    "tense": "presente"
+   },
+   {
+    "form": "confías",
+    "tense": "presente"
+   },
+   {
+    "form": "confíe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "confiamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of confiar in the presente: confío. Confiar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: confío, confías, confía, confiamos, confían.",
+  "id": 31149
+ },
+ {
+  "source": "everyday",
+  "text": "La recepcionista ___ el teléfono.",
+  "infinitive": "atender",
+  "english": "The receptionist answers the phone.",
+  "answers": [
+   {
+    "form": "atiende",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "atende",
+    "tense": "presente"
+   },
+   {
+    "form": "atienden",
+    "tense": "presente"
+   },
+   {
+    "form": "atienda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "atiendo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of atender in the presente: atiende. Atender: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: atiendo, atiendes, atiende, atendemos, atienden.",
+  "id": 31150
+ },
+ {
+  "source": "everyday",
+  "text": "Cuando hay que fregar, yo ___.",
+  "infinitive": "desaparecer",
+  "english": "When there's washing-up to do, I disappear.",
+  "answers": [
+   {
+    "form": "desaparezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "desaparezo",
+    "tense": "presente"
+   },
+   {
+    "form": "desapareces",
+    "tense": "presente"
+   },
+   {
+    "form": "desaparezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "desaparecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of desaparecer in the presente: desaparezco. Desaparecer: -zco in yo, the rest is regular. Full tense: desaparezco, desapareces, desaparece, desaparecemos, desaparecen.",
+  "id": 31151
+ },
+ {
+  "source": "everyday",
+  "text": "Yo me ___ antes de la alarma.",
+  "infinitive": "despertar",
+  "english": "I wake up before the alarm.",
+  "answers": [
+   {
+    "form": "despierto",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "desperto",
+    "tense": "presente"
+   },
+   {
+    "form": "despiertas",
+    "tense": "presente"
+   },
+   {
+    "form": "despierte",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "despertamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of despertar in the presente: despierto. Despertar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: despierto, despiertas, despierta, despertamos, despiertan.",
+  "id": 31152
+ },
+ {
+  "source": "everyday",
+  "text": "En agosto yo ___ en la ciudad.",
+  "infinitive": "permanecer",
+  "english": "In August I stay in the city.",
+  "answers": [
+   {
+    "form": "permanezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "permanezo",
+    "tense": "presente"
+   },
+   {
+    "form": "permaneces",
+    "tense": "presente"
+   },
+   {
+    "form": "permanezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "permanecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of permanecer in the presente: permanezco. Permanecer: -zco in yo, the rest is regular. Full tense: permanezco, permaneces, permanece, permanecemos, permanecen.",
+  "id": 31153
+ },
+ {
+  "source": "everyday",
+  "text": "El viento ___ las hojas.",
+  "infinitive": "mover",
+  "english": "The wind moves the leaves.",
+  "answers": [
+   {
+    "form": "mueve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "move",
+    "tense": "presente"
+   },
+   {
+    "form": "mueven",
+    "tense": "presente"
+   },
+   {
+    "form": "mueva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "muevo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of mover in the presente: mueve. Mover: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: muevo, mueves, mueve, movemos, mueven.",
+  "id": 31154
+ },
+ {
+  "source": "everyday",
+  "text": "Los pájaros ___ hacia el sur en otoño.",
+  "infinitive": "volar",
+  "english": "Birds fly south in autumn.",
+  "answers": [
+   {
+    "form": "vuelan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "volan",
+    "tense": "presente"
+   },
+   {
+    "form": "vuela",
+    "tense": "presente"
+   },
+   {
+    "form": "vuelen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "volamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of volar in the presente: vuelan. Volar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: vuelo, vuelas, vuela, volamos, vuelan.",
+  "id": 31155
+ },
+ {
+  "source": "everyday",
+  "text": "En clase los alumnos ___ mucha confianza.",
+  "infinitive": "adquirir",
+  "english": "In class the students gain a lot of confidence.",
+  "answers": [
+   {
+    "form": "adquieren",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "adquiren",
+    "tense": "presente"
+   },
+   {
+    "form": "adquiere",
+    "tense": "presente"
+   },
+   {
+    "form": "adquieran",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "adquirimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of adquirir in the presente: adquieren. Adquirir: i>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: adquiero, adquieres, adquiere, adquirimos, adquieren.",
+  "id": 31156
+ },
+ {
+  "source": "everyday",
+  "text": "Antes de salir, yo siempre ___ el gas.",
+  "infinitive": "comprobar",
+  "english": "Before going out, I always check the gas.",
+  "answers": [
+   {
+    "form": "compruebo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "comprobo",
+    "tense": "presente"
+   },
+   {
+    "form": "compruebas",
+    "tense": "presente"
+   },
+   {
+    "form": "compruebe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "comprobamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of comprobar in the presente: compruebo. Comprobar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: compruebo, compruebas, comprueba, comprobamos, comprueban.",
+  "id": 31157
+ },
+ {
+  "source": "everyday",
+  "text": "El detenido lo ___ todo.",
+  "infinitive": "negar",
+  "english": "The man under arrest denies everything.",
+  "answers": [
+   {
+    "form": "niega",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "nega",
+    "tense": "presente"
+   },
+   {
+    "form": "niegan",
+    "tense": "presente"
+   },
+   {
+    "form": "niegue",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "niego",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of negar in the presente: niega. Negar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: niego, niegas, niega, negamos, niegan.",
+  "id": 31158
+ },
+ {
+  "source": "everyday",
+  "text": "En verano ___ muy pronto.",
+  "infinitive": "amanecer",
+  "english": "In summer it gets light very early.",
+  "answers": [
+   {
+    "form": "amanece",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "amanecen",
+    "tense": "presente"
+   },
+   {
+    "form": "amanezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "amanezco",
+    "tense": "presente"
+   },
+   {
+    "form": "amaneces",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of amanecer in the presente: amanece. Amanecer: -zco in yo, the rest is regular.",
+  "id": 31159
+ },
+ {
+  "source": "everyday",
+  "text": "Mis hijas ___ siempre todos los exámenes.",
+  "infinitive": "aprobar",
+  "english": "My daughters always pass all their exams.",
+  "answers": [
+   {
+    "form": "aprueban",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aproban",
+    "tense": "presente"
+   },
+   {
+    "form": "aprueba",
+    "tense": "presente"
+   },
+   {
+    "form": "aprueben",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "aprobamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of aprobar in the presente: aprueban. Aprobar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: apruebo, apruebas, aprueba, aprobamos, aprueban.",
+  "id": 31160
+ },
+ {
+  "source": "everyday",
+  "text": "Con cada viaje yo ___ de nuevo.",
+  "infinitive": "nacer",
+  "english": "With every trip I am born again.",
+  "answers": [
+   {
+    "form": "nazco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "nazo",
+    "tense": "presente"
+   },
+   {
+    "form": "naces",
+    "tense": "presente"
+   },
+   {
+    "form": "nazca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "nacemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of nacer in the presente: nazco. Nacer: -zco in yo, the rest is regular. Full tense: nazco, naces, nace, nacemos, nacen.",
+  "id": 31161
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre ___ los libros a tiempo.",
+  "infinitive": "devolver",
+  "english": "I always return books on time.",
+  "answers": [
+   {
+    "form": "devuelvo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "devolvo",
+    "tense": "presente"
+   },
+   {
+    "form": "devuelves",
+    "tense": "presente"
+   },
+   {
+    "form": "devuelva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "devolvemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of devolver in the presente: devuelvo. Devolver: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: devuelvo, devuelves, devuelve, devolvemos, devuelven.",
+  "id": 31162
+ },
+ {
+  "source": "everyday",
+  "text": "Mi abuela ___ a toda la familia en Navidad.",
+  "infinitive": "reunir",
+  "english": "My grandmother gets the whole family together at Christmas.",
+  "answers": [
+   {
+    "form": "reúne",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reune",
+    "tense": "presente"
+   },
+   {
+    "form": "reúnen",
+    "tense": "presente"
+   },
+   {
+    "form": "reúna",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reúno",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of reunir in the presente: reúne. Reunir: the weak vowel takes an accent in yo, tú, él, ellos. Full tense: reúno, reúnes, reúne, reunimos, reúnen.",
+  "id": 31163
+ },
+ {
+  "source": "everyday",
+  "text": "Los profesores ___ a los alumnos cada trimestre.",
+  "infinitive": "evaluar",
+  "english": "The teachers assess the students every term.",
+  "answers": [
+   {
+    "form": "evalúan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "evaluan",
+    "tense": "presente"
+   },
+   {
+    "form": "evalúa",
+    "tense": "presente"
+   },
+   {
+    "form": "evalúen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "evaluamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of evaluar in the presente: evalúan. Evaluar: the u takes an accent (ú) in yo, tú, él, ellos. Full tense: evalúo, evalúas, evalúa, evaluamos, evalúan.",
+  "id": 31164
+ },
+ {
+  "source": "everyday",
+  "text": "En el gimnasio yo ___ la espalda.",
+  "infinitive": "fortalecer",
+  "english": "At the gym I strengthen my back.",
+  "answers": [
+   {
+    "form": "fortalezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "fortalezo",
+    "tense": "presente"
+   },
+   {
+    "form": "fortaleces",
+    "tense": "presente"
+   },
+   {
+    "form": "fortalezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "fortalecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of fortalecer in the presente: fortalezco. Fortalecer: -zco in yo, the rest is regular. Full tense: fortalezco, fortaleces, fortalece, fortalecemos, fortalecen.",
+  "id": 31165
+ },
+ {
+  "source": "everyday",
+  "text": "Los viajes ___ la mente.",
+  "infinitive": "ampliar",
+  "english": "Travel broadens the mind.",
+  "answers": [
+   {
+    "form": "amplían",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "amplian",
+    "tense": "presente"
+   },
+   {
+    "form": "amplía",
+    "tense": "presente"
+   },
+   {
+    "form": "amplíen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "ampliamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of ampliar in the presente: amplían. Ampliar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: amplío, amplías, amplía, ampliamos, amplían.",
+  "id": 31166
+ },
+ {
+  "source": "everyday",
+  "text": "El reglamento ___ los móviles en clase.",
+  "infinitive": "prohibir",
+  "english": "The rules forbid phones in class.",
+  "answers": [
+   {
+    "form": "prohíbe",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "prohibe",
+    "tense": "presente"
+   },
+   {
+    "form": "prohíben",
+    "tense": "presente"
+   },
+   {
+    "form": "prohíba",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "prohíbo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of prohibir in the presente: prohíbe. Prohibir: the weak vowel takes an accent in yo, tú, él, ellos. Full tense: prohíbo, prohíbes, prohíbe, prohibimos, prohíben.",
+  "id": 31167
+ },
+ {
+  "source": "everyday",
+  "text": "El despertador ___ a las seis.",
+  "infinitive": "sonar",
+  "english": "The alarm clock goes off at six.",
+  "answers": [
+   {
+    "form": "suena",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sona",
+    "tense": "presente"
+   },
+   {
+    "form": "suenan",
+    "tense": "presente"
+   },
+   {
+    "form": "suene",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sueno",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of sonar in the presente: suena. Sonar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: sueno, suenas, suena, sonamos, suenan.",
+  "id": 31168
+ },
+ {
+  "source": "everyday",
+  "text": "Yo te ___ mucho tu ayuda.",
+  "infinitive": "agradecer",
+  "english": "I'm very grateful for your help.",
+  "answers": [
+   {
+    "form": "agradezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "agradezo",
+    "tense": "presente"
+   },
+   {
+    "form": "agradeces",
+    "tense": "presente"
+   },
+   {
+    "form": "agradezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "agradecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of agradecer in the presente: agradezco. Agradecer: -zco in yo, the rest is regular. Full tense: agradezco, agradeces, agradece, agradecemos, agradecen.",
+  "id": 31169
+ },
+ {
+  "source": "everyday",
+  "text": "Yo no me ___ de su nombre.",
+  "infinitive": "acordar",
+  "english": "I don't remember her name.",
+  "answers": [
+   {
+    "form": "acuerdo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "acordo",
+    "tense": "presente"
+   },
+   {
+    "form": "acuerdas",
+    "tense": "presente"
+   },
+   {
+    "form": "acuerde",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "acordamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of acordar in the presente: acuerdo. Acordar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: acuerdo, acuerdas, acuerda, acordamos, acuerdan.",
+  "id": 31170
+ },
+ {
+  "source": "everyday",
+  "text": "Mis padres se ___ de todo.",
+  "infinitive": "acordar",
+  "english": "My parents remember everything.",
+  "answers": [
+   {
+    "form": "acuerdan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "acordan",
+    "tense": "presente"
+   },
+   {
+    "form": "acuerda",
+    "tense": "presente"
+   },
+   {
+    "form": "acuerden",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "acordamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of acordar in the presente: acuerdan. Acordar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: acuerdo, acuerdas, acuerda, acordamos, acuerdan.",
+  "id": 31171
+ },
+ {
+  "source": "everyday",
+  "text": "Estos ejercicios ___ los músculos.",
+  "infinitive": "reforzar",
+  "english": "These exercises strengthen the muscles.",
+  "answers": [
+   {
+    "form": "refuerzan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reforzan",
+    "tense": "presente"
+   },
+   {
+    "form": "refuerza",
+    "tense": "presente"
+   },
+   {
+    "form": "refuercen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reforzamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of reforzar in the presente: refuerzan. Reforzar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: refuerzo, refuerzas, refuerza, reforzamos, refuerzan.",
+  "id": 31172
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ a un club de lectura.",
+  "infinitive": "pertenecer",
+  "english": "I belong to a book club.",
+  "answers": [
+   {
+    "form": "pertenezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "pertenezo",
+    "tense": "presente"
+   },
+   {
+    "form": "perteneces",
+    "tense": "presente"
+   },
+   {
+    "form": "pertenezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "pertenecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of pertenecer in the presente: pertenezco. Pertenecer: -zco in yo, the rest is regular. Full tense: pertenezco, perteneces, pertenece, pertenecemos, pertenecen.",
+  "id": 31173
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre ___ con el mar.",
+  "infinitive": "soñar",
+  "english": "I always dream about the sea.",
+  "answers": [
+   {
+    "form": "sueño",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "soño",
+    "tense": "presente"
+   },
+   {
+    "form": "sueñas",
+    "tense": "presente"
+   },
+   {
+    "form": "sueñe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "soñamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of soñar in the presente: sueño. Soñar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: sueño, sueñas, sueña, soñamos, sueñan.",
+  "id": 31174
+ },
+ {
+  "source": "everyday",
+  "text": "El bosque se ___ hasta la costa.",
+  "infinitive": "extender",
+  "english": "The forest stretches as far as the coast.",
+  "answers": [
+   {
+    "form": "extiende",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "extende",
+    "tense": "presente"
+   },
+   {
+    "form": "extienden",
+    "tense": "presente"
+   },
+   {
+    "form": "extienda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "extiendo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of extender in the presente: extiende. Extender: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: extiendo, extiendes, extiende, extendemos, extienden.",
+  "id": 31175
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ el pasaporte cada diez años.",
+  "infinitive": "renovar",
+  "english": "I renew my passport every ten years.",
+  "answers": [
+   {
+    "form": "renuevo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "renovo",
+    "tense": "presente"
+   },
+   {
+    "form": "renuevas",
+    "tense": "presente"
+   },
+   {
+    "form": "renueve",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "renovamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of renovar in the presente: renuevo. Renovar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: renuevo, renuevas, renueva, renovamos, renuevan.",
+  "id": 31176
+ },
+ {
+  "source": "everyday",
+  "text": "Yo no ___ para los negocios.",
+  "infinitive": "valer",
+  "english": "I'm no good at business.",
+  "answers": [
+   {
+    "form": "valgo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "valo",
+    "tense": "presente"
+   },
+   {
+    "form": "vales",
+    "tense": "presente"
+   },
+   {
+    "form": "valga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "valemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of valer in the presente: valgo. Valer: -go in yo, the rest is regular. Full tense: valgo, vales, vale, valemos, valen.",
+  "id": 31177
+ },
+ {
+  "source": "everyday",
+  "text": "Como árbitro, yo no ___ a ningún equipo.",
+  "infinitive": "favorecer",
+  "english": "As a referee, I don't favour any team.",
+  "answers": [
+   {
+    "form": "favorezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "favorezo",
+    "tense": "presente"
+   },
+   {
+    "form": "favoreces",
+    "tense": "presente"
+   },
+   {
+    "form": "favorezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "favorecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of favorecer in the presente: favorezco. Favorecer: -zco in yo, the rest is regular. Full tense: favorezco, favoreces, favorece, favorecemos, favorecen.",
+  "id": 31178
+ },
+ {
+  "source": "everyday",
+  "text": "El precio ___ según la temporada.",
+  "infinitive": "variar",
+  "english": "The price varies depending on the season.",
+  "answers": [
+   {
+    "form": "varía",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "varia",
+    "tense": "presente"
+   },
+   {
+    "form": "varían",
+    "tense": "presente"
+   },
+   {
+    "form": "varíe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "varío",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of variar in the presente: varía. Variar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: varío, varías, varía, variamos, varían.",
+  "id": 31179
+ },
+ {
+  "source": "everyday",
+  "text": "Mi perro ___ mucho pelo en primavera.",
+  "infinitive": "soltar",
+  "english": "My dog sheds a lot of hair in spring.",
+  "answers": [
+   {
+    "form": "suelta",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "solta",
+    "tense": "presente"
+   },
+   {
+    "form": "sueltan",
+    "tense": "presente"
+   },
+   {
+    "form": "suelte",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "suelto",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of soltar in the presente: suelta. Soltar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: suelto, sueltas, suelta, soltamos, sueltan.",
+  "id": 31180
+ },
+ {
+  "source": "everyday",
+  "text": "Yo te ___ diez euros a que llueve.",
+  "infinitive": "apostar",
+  "english": "I bet you ten euros it'll rain.",
+  "answers": [
+   {
+    "form": "apuesto",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aposto",
+    "tense": "presente"
+   },
+   {
+    "form": "apuestas",
+    "tense": "presente"
+   },
+   {
+    "form": "apueste",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "apostamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of apostar in the presente: apuesto. Apostar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: apuesto, apuestas, apuesta, apostamos, apuestan.",
+  "id": 31181
+ },
+ {
+  "source": "everyday",
+  "text": "El tren ___ su parada en Toledo.",
+  "infinitive": "efectuar",
+  "english": "The train makes its stop in Toledo.",
+  "answers": [
+   {
+    "form": "efectúa",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "efectua",
+    "tense": "presente"
+   },
+   {
+    "form": "efectúan",
+    "tense": "presente"
+   },
+   {
+    "form": "efectúe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "efectúo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of efectuar in the presente: efectúa. Efectuar: the u takes an accent (ú) in yo, tú, él, ellos. Full tense: efectúo, efectúas, efectúa, efectuamos, efectúan.",
+  "id": 31182
+ },
+ {
+  "source": "everyday",
+  "text": "Nadie te ___ a comer carne.",
+  "infinitive": "forzar",
+  "english": "Nobody is forcing you to eat meat.",
+  "answers": [
+   {
+    "form": "fuerza",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "forza",
+    "tense": "presente"
+   },
+   {
+    "form": "fuerzan",
+    "tense": "presente"
+   },
+   {
+    "form": "fuerce",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "fuerzo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of forzar in the presente: fuerza. Forzar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: fuerzo, fuerzas, fuerza, forzamos, fuerzan.",
+  "id": 31183
+ },
+ {
+  "source": "everyday",
+  "text": "El río ___ toda la ciudad.",
+  "infinitive": "atravesar",
+  "english": "The river runs through the whole city.",
+  "answers": [
+   {
+    "form": "atraviesa",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "atravesa",
+    "tense": "presente"
+   },
+   {
+    "form": "atraviesan",
+    "tense": "presente"
+   },
+   {
+    "form": "atraviese",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "atravieso",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of atravesar in the presente: atraviesa. Atravesar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: atravieso, atraviesas, atraviesa, atravesamos, atraviesan.",
+  "id": 31184
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ que no me gusta el fútbol.",
+  "infinitive": "confesar",
+  "english": "I confess that I don't like football.",
+  "answers": [
+   {
+    "form": "confieso",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "confeso",
+    "tense": "presente"
+   },
+   {
+    "form": "confiesas",
+    "tense": "presente"
+   },
+   {
+    "form": "confiese",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "confesamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of confesar in the presente: confieso. Confesar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: confieso, confiesas, confiesa, confesamos, confiesan.",
+  "id": 31185
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre me ___ en la primera fila.",
+  "infinitive": "sentar",
+  "english": "I always sit in the front row.",
+  "answers": [
+   {
+    "form": "siento",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sento",
+    "tense": "presente"
+   },
+   {
+    "form": "sientas",
+    "tense": "presente"
+   },
+   {
+    "form": "siente",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sentamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of sentar in the presente: siento. Sentar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: siento, sientas, sienta, sentamos, sientan.",
+  "id": 31186
+ },
+ {
+  "source": "everyday",
+  "text": "Los abuelos se ___ al sol cada tarde.",
+  "infinitive": "sentar",
+  "english": "The grandparents sit in the sun every afternoon.",
+  "answers": [
+   {
+    "form": "sientan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sentan",
+    "tense": "presente"
+   },
+   {
+    "form": "sienta",
+    "tense": "presente"
+   },
+   {
+    "form": "sienten",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sentamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of sentar in the presente: sientan. Sentar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: siento, sientas, sienta, sentamos, sientan.",
+  "id": 31187
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ la ropa en el balcón.",
+  "infinitive": "colgar",
+  "english": "I hang the washing on the balcony.",
+  "answers": [
+   {
+    "form": "cuelgo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "colgo",
+    "tense": "presente"
+   },
+   {
+    "form": "cuelgas",
+    "tense": "presente"
+   },
+   {
+    "form": "cuelgue",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "colgamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of colgar in the presente: cuelgo. Colgar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: cuelgo, cuelgas, cuelga, colgamos, cuelgan.",
+  "id": 31188
+ },
+ {
+  "source": "everyday",
+  "text": "Cuando llego a casa, yo ___ la luz.",
+  "infinitive": "encender",
+  "english": "When I get home, I turn on the light.",
+  "answers": [
+   {
+    "form": "enciendo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "encendo",
+    "tense": "presente"
+   },
+   {
+    "form": "enciendes",
+    "tense": "presente"
+   },
+   {
+    "form": "encienda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "encendemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of encender in the presente: enciendo. Encender: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: enciendo, enciendes, enciende, encendemos, encienden.",
+  "id": 31189
+ },
+ {
+  "source": "everyday",
+  "text": "En invierno ___ a las cinco.",
+  "infinitive": "atardecer",
+  "english": "In winter it gets dark at five.",
+  "answers": [
+   {
+    "form": "atardece",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "atardecen",
+    "tense": "presente"
+   },
+   {
+    "form": "atardezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "atardezco",
+    "tense": "presente"
+   },
+   {
+    "form": "atardeces",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of atardecer in the presente: atardece. Atardecer: -zco in yo, the rest is regular.",
+  "id": 31190
+ },
+ {
+  "source": "everyday",
+  "text": "En diciembre ___ muy temprano.",
+  "infinitive": "anochecer",
+  "english": "In December night falls very early.",
+  "answers": [
+   {
+    "form": "anochece",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "anochecen",
+    "tense": "presente"
+   },
+   {
+    "form": "anochezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "anochezco",
+    "tense": "presente"
+   },
+   {
+    "form": "anocheces",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of anochecer in the presente: anochece. Anochecer: -zco in yo, the rest is regular.",
+  "id": 31191
+ },
+ {
+  "source": "everyday",
+  "text": "Los agricultores ___ el trigo en otoño.",
+  "infinitive": "sembrar",
+  "english": "The farmers sow the wheat in autumn.",
+  "answers": [
+   {
+    "form": "siembran",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "sembran",
+    "tense": "presente"
+   },
+   {
+    "form": "siembra",
+    "tense": "presente"
+   },
+   {
+    "form": "siembren",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "sembramos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of sembrar in the presente: siembran. Sembrar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: siembro, siembras, siembra, sembramos, siembran.",
+  "id": 31192
+ },
+ {
+  "source": "everyday",
+  "text": "Los estudiantes se ___ delante del ministerio.",
+  "infinitive": "manifestar",
+  "english": "The students are demonstrating outside the ministry.",
+  "answers": [
+   {
+    "form": "manifiestan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "manifestan",
+    "tense": "presente"
+   },
+   {
+    "form": "manifiesta",
+    "tense": "presente"
+   },
+   {
+    "form": "manifiesten",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "manifestamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of manifestar in the presente: manifiestan. Manifestar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: manifiesto, manifiestas, manifiesta, manifestamos, manifiestan.",
+  "id": 31193
+ },
+ {
+  "source": "everyday",
+  "text": "Yo te ___ este restaurante.",
+  "infinitive": "recomendar",
+  "english": "I recommend this restaurant to you.",
+  "answers": [
+   {
+    "form": "recomiendo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "recomendo",
+    "tense": "presente"
+   },
+   {
+    "form": "recomiendas",
+    "tense": "presente"
+   },
+   {
+    "form": "recomiende",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "recomendamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of recomendar in the presente: recomiendo. Recomendar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: recomiendo, recomiendas, recomienda, recomendamos, recomiendan.",
+  "id": 31194
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ la leche en el microondas.",
+  "infinitive": "calentar",
+  "english": "I heat the milk in the microwave.",
+  "answers": [
+   {
+    "form": "caliento",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "calento",
+    "tense": "presente"
+   },
+   {
+    "form": "calientas",
+    "tense": "presente"
+   },
+   {
+    "form": "caliente",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "calentamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of calentar in the presente: caliento. Calentar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: caliento, calientas, calienta, calentamos, calientan.",
+  "id": 31195
+ },
+ {
+  "source": "everyday",
+  "text": "La directora ___ su nueva película en Almería.",
+  "infinitive": "rodar",
+  "english": "The director is shooting her new film in Almería.",
+  "answers": [
+   {
+    "form": "rueda",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "roda",
+    "tense": "presente"
+   },
+   {
+    "form": "ruedan",
+    "tense": "presente"
+   },
+   {
+    "form": "ruede",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "ruedo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of rodar in the presente: rueda. Rodar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: ruedo, ruedas, rueda, rodamos, ruedan.",
+  "id": 31196
+ },
+ {
+  "source": "everyday",
+  "text": "En Galicia ___ mucho en invierno.",
+  "infinitive": "llover",
+  "english": "In Galicia it rains a lot in winter.",
+  "answers": [
+   {
+    "form": "llueve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "llove",
+    "tense": "presente"
+   },
+   {
+    "form": "llueven",
+    "tense": "presente"
+   },
+   {
+    "form": "llueva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "lluevo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of llover in the presente: llueve. Llover: o>ue in yo, tú, él, ellos; nosotros keeps the stem.",
+  "id": 31197
+ },
+ {
+  "source": "everyday",
+  "text": "Mis tíos ___ ovejas.",
+  "infinitive": "criar",
+  "english": "My uncle and aunt raise sheep.",
+  "answers": [
+   {
+    "form": "crían",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "crian",
+    "tense": "presente"
+   },
+   {
+    "form": "cría",
+    "tense": "presente"
+   },
+   {
+    "form": "críen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "criamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of criar in the presente: crían. Criar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: crío, crías, cría, criamos, crían.",
+  "id": 31198
+ },
+ {
+  "source": "everyday",
+  "text": "Una mujer del pueblo ___ a los turistas.",
+  "infinitive": "guiar",
+  "english": "A woman from the village guides the tourists.",
+  "answers": [
+   {
+    "form": "guía",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "guia",
+    "tense": "presente"
+   },
+   {
+    "form": "guían",
+    "tense": "presente"
+   },
+   {
+    "form": "guíe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "guío",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of guiar in the presente: guía. Guiar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: guío, guías, guía, guiamos, guían.",
+  "id": 31199
+ },
+ {
+  "source": "everyday",
+  "text": "Si falla internet, yo ___ la conexión.",
+  "infinitive": "restablecer",
+  "english": "If the internet goes down, I restore the connection.",
+  "answers": [
+   {
+    "form": "restablezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "restablezo",
+    "tense": "presente"
+   },
+   {
+    "form": "restableces",
+    "tense": "presente"
+   },
+   {
+    "form": "restablezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "restablecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of restablecer in the presente: restablezco. Restablecer: -zco in yo, the rest is regular. Full tense: restablezco, restableces, restablece, restablecemos, restablecen.",
+  "id": 31200
+ },
+ {
+  "source": "everyday",
+  "text": "Los agentes ___ el tráfico por el puente.",
+  "infinitive": "desviar",
+  "english": "The officers are diverting traffic over the bridge.",
+  "answers": [
+   {
+    "form": "desvían",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "desvian",
+    "tense": "presente"
+   },
+   {
+    "form": "desvía",
+    "tense": "presente"
+   },
+   {
+    "form": "desvíen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "desviamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of desviar in the presente: desvían. Desviar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: desvío, desvías, desvía, desviamos, desvían.",
+  "id": 31201
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ la salsa con una cuchara de madera.",
+  "infinitive": "remover",
+  "english": "I stir the sauce with a wooden spoon.",
+  "answers": [
+   {
+    "form": "remuevo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "removo",
+    "tense": "presente"
+   },
+   {
+    "form": "remueves",
+    "tense": "presente"
+   },
+   {
+    "form": "remueva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "removemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of remover in the presente: remuevo. Remover: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: remuevo, remueves, remueve, removemos, remueven.",
+  "id": 31202
+ },
+ {
+  "source": "everyday",
+  "text": "Estos zapatos me ___.",
+  "infinitive": "apretar",
+  "english": "These shoes are too tight for me.",
+  "answers": [
+   {
+    "form": "aprietan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "apretan",
+    "tense": "presente"
+   },
+   {
+    "form": "aprieta",
+    "tense": "presente"
+   },
+   {
+    "form": "aprieten",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "apretamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of apretar in the presente: aprietan. Apretar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: aprieto, aprietas, aprieta, apretamos, aprietan.",
+  "id": 31203
+ },
+ {
+  "source": "everyday",
+  "text": "El público ___ a su equipo.",
+  "infinitive": "alentar",
+  "english": "The crowd cheers its team on.",
+  "answers": [
+   {
+    "form": "alienta",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "alenta",
+    "tense": "presente"
+   },
+   {
+    "form": "alientan",
+    "tense": "presente"
+   },
+   {
+    "form": "aliente",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "aliento",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of alentar in the presente: alienta. Alentar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: aliento, alientas, alienta, alentamos, alientan.",
+  "id": 31204
+ },
+ {
+  "source": "everyday",
+  "text": "El camino ___ hasta la ermita.",
+  "infinitive": "ascender",
+  "english": "The path climbs up to the chapel.",
+  "answers": [
+   {
+    "form": "asciende",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "ascende",
+    "tense": "presente"
+   },
+   {
+    "form": "ascienden",
+    "tense": "presente"
+   },
+   {
+    "form": "ascienda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "asciendo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of ascender in the presente: asciende. Ascender: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: asciendo, asciendes, asciende, ascendemos, ascienden.",
+  "id": 31205
+ },
+ {
+  "source": "everyday",
+  "text": "En enero las temperaturas ___ mucho.",
+  "infinitive": "descender",
+  "english": "In January temperatures drop a lot.",
+  "answers": [
+   {
+    "form": "descienden",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "descenden",
+    "tense": "presente"
+   },
+   {
+    "form": "desciende",
+    "tense": "presente"
+   },
+   {
+    "form": "desciendan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "descendemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of descender in the presente: descienden. Descender: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: desciendo, desciendes, desciende, descendemos, descienden.",
+  "id": 31206
+ },
+ {
+  "source": "everyday",
+  "text": "Me ___ la cabeza.",
+  "infinitive": "doler",
+  "english": "My head hurts.",
+  "answers": [
+   {
+    "form": "duele",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dole",
+    "tense": "presente"
+   },
+   {
+    "form": "duelen",
+    "tense": "presente"
+   },
+   {
+    "form": "duela",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "duelo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of doler in the presente: duele. Doler: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: duelo, dueles, duele, dolemos, duelen.",
+  "id": 31207
+ },
+ {
+  "source": "everyday",
+  "text": "Me ___ los pies después de caminar.",
+  "infinitive": "doler",
+  "english": "My feet hurt after walking.",
+  "answers": [
+   {
+    "form": "duelen",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "dolen",
+    "tense": "presente"
+   },
+   {
+    "form": "duele",
+    "tense": "presente"
+   },
+   {
+    "form": "duelan",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "dolemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of doler in the presente: duelen. Doler: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: duelo, dueles, duele, dolemos, duelen.",
+  "id": 31208
+ },
+ {
+  "source": "everyday",
+  "text": "Cuando hablo en público, me ___ las manos.",
+  "infinitive": "temblar",
+  "english": "When I speak in public, my hands shake.",
+  "answers": [
+   {
+    "form": "tiemblan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "temblan",
+    "tense": "presente"
+   },
+   {
+    "form": "tiembla",
+    "tense": "presente"
+   },
+   {
+    "form": "tiemblen",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "temblamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of temblar in the presente: tiemblan. Temblar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: tiemblo, tiemblas, tiembla, temblamos, tiemblan.",
+  "id": 31209
+ },
+ {
+  "source": "everyday",
+  "text": "En la foto yo ___ un sombrero rojo.",
+  "infinitive": "lucir",
+  "english": "In the photo I'm sporting a red hat.",
+  "answers": [
+   {
+    "form": "luzco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "luzo",
+    "tense": "presente"
+   },
+   {
+    "form": "luces",
+    "tense": "presente"
+   },
+   {
+    "form": "luzca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "lucimos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of lucir in the presente: luzco. Lucir: -zco in yo, the rest is regular. Full tense: luzco, luces, luce, lucimos, lucen.",
+  "id": 31210
+ },
+ {
+  "source": "everyday",
+  "text": "El perro ___ los huesos en el jardín.",
+  "infinitive": "enterrar",
+  "english": "The dog buries his bones in the garden.",
+  "answers": [
+   {
+    "form": "entierra",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "enterra",
+    "tense": "presente"
+   },
+   {
+    "form": "entierran",
+    "tense": "presente"
+   },
+   {
+    "form": "entierre",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "entierro",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of enterrar in the presente: entierra. Enterrar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: entierro, entierras, entierra, enterramos, entierran.",
+  "id": 31211
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ de insomnio.",
+  "infinitive": "padecer",
+  "english": "I suffer from insomnia.",
+  "answers": [
+   {
+    "form": "padezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "padezo",
+    "tense": "presente"
+   },
+   {
+    "form": "padeces",
+    "tense": "presente"
+   },
+   {
+    "form": "padezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "padecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of padecer in the presente: padezco. Padecer: -zco in yo, the rest is regular. Full tense: padezco, padeces, padece, padecemos, padecen.",
+  "id": 31212
+ },
+ {
+  "source": "everyday",
+  "text": "Si lo inflas demasiado, el globo ___.",
+  "infinitive": "reventar",
+  "english": "If you blow it up too much, the balloon bursts.",
+  "answers": [
+   {
+    "form": "revienta",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "reventa",
+    "tense": "presente"
+   },
+   {
+    "form": "revientan",
+    "tense": "presente"
+   },
+   {
+    "form": "reviente",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "reviento",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of reventar in the presente: revienta. Reventar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: reviento, revientas, revienta, reventamos, revientan.",
+  "id": 31213
+ },
+ {
+  "source": "everyday",
+  "text": "¡Cuidado! Ese perro ___.",
+  "infinitive": "morder",
+  "english": "Careful! That dog bites.",
+  "answers": [
+   {
+    "form": "muerde",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "morde",
+    "tense": "presente"
+   },
+   {
+    "form": "muerden",
+    "tense": "presente"
+   },
+   {
+    "form": "muerda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "muerdo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of morder in the presente: muerde. Morder: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: muerdo, muerdes, muerde, mordemos, muerden.",
+  "id": 31214
+ },
+ {
+  "source": "everyday",
+  "text": "Este material ___ del frío.",
+  "infinitive": "aislar",
+  "english": "This material insulates against the cold.",
+  "answers": [
+   {
+    "form": "aísla",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "aisla",
+    "tense": "presente"
+   },
+   {
+    "form": "aíslan",
+    "tense": "presente"
+   },
+   {
+    "form": "aísle",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "aíslo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of aislar in the presente: aísla. Aislar: the weak vowel takes an accent in yo, tú, él, ellos. Full tense: aíslo, aíslas, aísla, aislamos, aíslan.",
+  "id": 31215
+ },
+ {
+  "source": "everyday",
+  "text": "El azúcar se ___ en agua caliente.",
+  "infinitive": "disolver",
+  "english": "Sugar dissolves in hot water.",
+  "answers": [
+   {
+    "form": "disuelve",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "disolve",
+    "tense": "presente"
+   },
+   {
+    "form": "disuelven",
+    "tense": "presente"
+   },
+   {
+    "form": "disuelva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "disuelvo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of disolver in the presente: disuelve. Disolver: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: disuelvo, disuelves, disuelve, disolvemos, disuelven.",
+  "id": 31216
+ },
+ {
+  "source": "everyday",
+  "text": "Después de tanto trabajo, yo ___ unas vacaciones.",
+  "infinitive": "merecer",
+  "english": "After so much work, I deserve a holiday.",
+  "answers": [
+   {
+    "form": "merezco",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "merezo",
+    "tense": "presente"
+   },
+   {
+    "form": "mereces",
+    "tense": "presente"
+   },
+   {
+    "form": "merezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "merecemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of merecer in the presente: merezco. Merecer: -zco in yo, the rest is regular. Full tense: merezco, mereces, merece, merecemos, merecen.",
+  "id": 31217
+ },
+ {
+  "source": "everyday",
+  "text": "Mi vecino nos ___ por la ventana.",
+  "infinitive": "espiar",
+  "english": "My neighbour spies on us through the window.",
+  "answers": [
+   {
+    "form": "espía",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "espia",
+    "tense": "presente"
+   },
+   {
+    "form": "espían",
+    "tense": "presente"
+   },
+   {
+    "form": "espíe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "espío",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of espiar in the presente: espía. Espiar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: espío, espías, espía, espiamos, espían.",
+  "id": 31218
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ la ropa por la mañana.",
+  "infinitive": "tender",
+  "english": "I hang out the washing in the morning.",
+  "answers": [
+   {
+    "form": "tiendo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tendo",
+    "tense": "presente"
+   },
+   {
+    "form": "tiendes",
+    "tense": "presente"
+   },
+   {
+    "form": "tienda",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tendemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of tender in the presente: tiendo. Tender: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: tiendo, tiendes, tiende, tendemos, tienden.",
+  "id": 31219
+ },
+ {
+  "source": "everyday",
+  "text": "Para estudiar, yo me ___ en mi cuarto.",
+  "infinitive": "encerrar",
+  "english": "To study, I shut myself in my room.",
+  "answers": [
+   {
+    "form": "encierro",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "encerro",
+    "tense": "presente"
+   },
+   {
+    "form": "encierras",
+    "tense": "presente"
+   },
+   {
+    "form": "encierre",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "encerramos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of encerrar in the presente: encierro. Encerrar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: encierro, encierras, encierra, encerramos, encierran.",
+  "id": 31233
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ el lavavajillas cada mañana.",
+  "infinitive": "vaciar",
+  "english": "I empty the dishwasher every morning.",
+  "answers": [
+   {
+    "form": "vacío",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "vacio",
+    "tense": "presente"
+   },
+   {
+    "form": "vacías",
+    "tense": "presente"
+   },
+   {
+    "form": "vacíe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "vaciamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of vaciar in the presente: vacío. Vaciar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: vacío, vacías, vacía, vaciamos, vacían.",
+  "id": 31234
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ las plantas dos veces por semana.",
+  "infinitive": "regar",
+  "english": "I water the plants twice a week.",
+  "answers": [
+   {
+    "form": "riego",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "rego",
+    "tense": "presente"
+   },
+   {
+    "form": "riegas",
+    "tense": "presente"
+   },
+   {
+    "form": "riegue",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "regamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of regar in the presente: riego. Regar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: riego, riegas, riega, regamos, riegan.",
+  "id": 31240
+ },
+ {
+  "source": "everyday",
+  "text": "Entre semana yo me ___ a las once.",
+  "infinitive": "acostar",
+  "english": "On weekdays I go to bed at eleven.",
+  "answers": [
+   {
+    "form": "acuesto",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "acosto",
+    "tense": "presente"
+   },
+   {
+    "form": "acuestas",
+    "tense": "presente"
+   },
+   {
+    "form": "acueste",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "acostamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of acostar in the presente: acuesto. Acostar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: acuesto, acuestas, acuesta, acostamos, acuestan.",
+  "id": 31241
+ },
+ {
+  "source": "everyday",
+  "text": "Mis hijos se ___ a las nueve.",
+  "infinitive": "acostar",
+  "english": "My children go to bed at nine.",
+  "answers": [
+   {
+    "form": "acuestan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "acostan",
+    "tense": "presente"
+   },
+   {
+    "form": "acuesta",
+    "tense": "presente"
+   },
+   {
+    "form": "acuesten",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "acostamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of acostar in the presente: acuestan. Acostar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: acuesto, acuestas, acuesta, acostamos, acuestan.",
+  "id": 31242
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ los regalos con papel de periódico.",
+  "infinitive": "envolver",
+  "english": "I wrap presents in newspaper.",
+  "answers": [
+   {
+    "form": "envuelvo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "envolvo",
+    "tense": "presente"
+   },
+   {
+    "form": "envuelves",
+    "tense": "presente"
+   },
+   {
+    "form": "envuelva",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "envolvemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of envolver in the presente: envuelvo. Envolver: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: envuelvo, envuelves, envuelve, envolvemos, envuelven.",
+  "id": 31244
+ },
+ {
+  "source": "everyday",
+  "text": "Yo siempre ___ con ese escalón.",
+  "infinitive": "tropezar",
+  "english": "I always trip over that step.",
+  "answers": [
+   {
+    "form": "tropiezo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tropezo",
+    "tense": "presente"
+   },
+   {
+    "form": "tropiezas",
+    "tense": "presente"
+   },
+   {
+    "form": "tropiece",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tropezamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of tropezar in the presente: tropiezo. Tropezar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: tropiezo, tropiezas, tropieza, tropezamos, tropiezan.",
+  "id": 31249
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ en los Pirineos cada enero.",
+  "infinitive": "esquiar",
+  "english": "I ski in the Pyrenees every January.",
+  "answers": [
+   {
+    "form": "esquío",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "esquio",
+    "tense": "presente"
+   },
+   {
+    "form": "esquías",
+    "tense": "presente"
+   },
+   {
+    "form": "esquíe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "esquiamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of esquiar in the presente: esquío. Esquiar: the i takes an accent (í) in yo, tú, él, ellos. Full tense: esquío, esquías, esquía, esquiamos, esquían.",
+  "id": 31268
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ los platos y tú los secas.",
+  "infinitive": "fregar",
+  "english": "I wash the dishes and you dry them.",
+  "answers": [
+   {
+    "form": "friego",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "frego",
+    "tense": "presente"
+   },
+   {
+    "form": "friegas",
+    "tense": "presente"
+   },
+   {
+    "form": "friegue",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "fregamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of fregar in the presente: friego. Fregar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: friego, friegas, friega, fregamos, friegan.",
+  "id": 31269
+ },
+ {
+  "source": "everyday",
+  "text": "Yo me ___ en junio.",
+  "infinitive": "graduar",
+  "english": "I graduate in June.",
+  "answers": [
+   {
+    "form": "gradúo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "graduo",
+    "tense": "presente"
+   },
+   {
+    "form": "gradúas",
+    "tense": "presente"
+   },
+   {
+    "form": "gradúe",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "graduamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of graduar in the presente: gradúo. Graduar: the u takes an accent (ú) in yo, tú, él, ellos. Full tense: gradúo, gradúas, gradúa, graduamos, gradúan.",
+  "id": 31275
+ },
+ {
+  "source": "everyday",
+  "text": "Los niños ___ pan con chocolate.",
+  "infinitive": "merendar",
+  "english": "The children have bread and chocolate as an afternoon snack.",
+  "answers": [
+   {
+    "form": "meriendan",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "merendan",
+    "tense": "presente"
+   },
+   {
+    "form": "merienda",
+    "tense": "presente"
+   },
+   {
+    "form": "merienden",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "merendamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Ellos/ellas form of merendar in the presente: meriendan. Merendar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: meriendo, meriendas, merienda, merendamos, meriendan.",
+  "id": 31277
+ },
+ {
+  "source": "everyday",
+  "text": "Yo me ___ mucho en clase.",
+  "infinitive": "esforzar",
+  "english": "I make a big effort in class.",
+  "answers": [
+   {
+    "form": "esfuerzo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "esforzo",
+    "tense": "presente"
+   },
+   {
+    "form": "esfuerzas",
+    "tense": "presente"
+   },
+   {
+    "form": "esfuerce",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "esforzamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of esforzar in the presente: esfuerzo. Esforzar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: esfuerzo, esfuerzas, esfuerza, esforzamos, esfuerzan.",
+  "id": 31300
+ },
+ {
+  "source": "everyday",
+  "text": "Yo ___ el pan en la sartén.",
+  "infinitive": "tostar",
+  "english": "I toast the bread in the frying pan.",
+  "answers": [
+   {
+    "form": "tuesto",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "tosto",
+    "tense": "presente"
+   },
+   {
+    "form": "tuestas",
+    "tense": "presente"
+   },
+   {
+    "form": "tueste",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "tostamos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of tostar in the presente: tuesto. Tostar: o>ue in yo, tú, él, ellos; nosotros keeps the stem. Full tense: tuesto, tuestas, tuesta, tostamos, tuestan.",
+  "id": 31308
+ },
+ {
+  "source": "everyday",
+  "text": "Una mujer ___ el país.",
+  "infinitive": "gobernar",
+  "english": "A woman governs the country.",
+  "answers": [
+   {
+    "form": "gobierna",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "goberna",
+    "tense": "presente"
+   },
+   {
+    "form": "gobiernan",
+    "tense": "presente"
+   },
+   {
+    "form": "gobierne",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "gobierno",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of gobernar in the presente: gobierna. Gobernar: e>ie in yo, tú, él, ellos; nosotros keeps the stem. Full tense: gobierno, gobiernas, gobierna, gobernamos, gobiernan.",
+  "id": 31348
+ },
+ {
+  "source": "everyday",
+  "text": "En los Pirineos ___ mucho en enero.",
+  "infinitive": "nevar",
+  "english": "In the Pyrenees it snows a lot in January.",
+  "answers": [
+   {
+    "form": "nieva",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "neva",
+    "tense": "presente"
+   },
+   {
+    "form": "nievan",
+    "tense": "presente"
+   },
+   {
+    "form": "nieve",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "nievo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of nevar in the presente: nieva. Nevar: e>ie in yo, tú, él, ellos; nosotros keeps the stem.",
+  "id": 31349
+ },
+ {
+  "source": "everyday",
+  "text": "En Soria ___ casi todas las noches de enero.",
+  "infinitive": "helar",
+  "english": "In Soria there is a frost almost every night in January.",
+  "answers": [
+   {
+    "form": "hiela",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "hela",
+    "tense": "presente"
+   },
+   {
+    "form": "hielan",
+    "tense": "presente"
+   },
+   {
+    "form": "hiele",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "hielo",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of helar in the presente: hiela. Helar: e>ie in yo, tú, él, ellos; nosotros keeps the stem.",
+  "id": 31351
+ },
+ {
+  "source": "everyday",
+  "text": "¿Te ___ un helado?",
+  "infinitive": "apetecer",
+  "english": "Do you fancy an ice cream?",
+  "answers": [
+   {
+    "form": "apetece",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "apetecen",
+    "tense": "presente"
+   },
+   {
+    "form": "apetezca",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "apetezco",
+    "tense": "presente"
+   },
+   {
+    "form": "apeteces",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Él/ella form of apetecer in the presente: apetece. Apetecer: -zco in yo, the rest is regular. Full tense: apetezco, apeteces, apetece, apetecemos, apetecen.",
+  "id": 31352
+ },
+ {
+  "source": "everyday",
+  "text": "No sé por qué, pero yo siempre ___ a los mosquitos.",
+  "infinitive": "atraer",
+  "english": "I don't know why, but I always attract mosquitoes.",
+  "answers": [
+   {
+    "form": "atraigo",
+    "tense": "presente"
+   }
+  ],
+  "distractors": [
+   {
+    "form": "atrao",
+    "tense": "presente"
+   },
+   {
+    "form": "atraes",
+    "tense": "presente"
+   },
+   {
+    "form": "atraiga",
+    "tense": "presente de subjuntivo"
+   },
+   {
+    "form": "atraemos",
+    "tense": "presente"
+   }
+  ],
+  "explanation": "Yo form of atraer in the presente: atraigo. Atraer: like traer: -aigo in yo, the rest is regular. Full tense: atraigo, atraes, atrae, atraemos, atraen.",
+  "id": 31389
+ }
+]
