@@ -28,7 +28,7 @@
     "tense": "pronombre incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18001
  },
  {
@@ -60,7 +60,7 @@
     "tense": "pronombre incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18002
  },
  {
@@ -92,12 +92,12 @@
     "tense": "pronombre incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18003
  },
  {
   "source": "dialogue",
-  "text": "Ana, ¿a ti ___ ha perdido otra vez el paraguas?",
+  "text": "Ana, ¿a ti ___ perdió otra vez el paraguas?",
   "infinitive": "perder",
   "english": "Ana, did you lose your umbrella again?",
   "answers": [
@@ -124,12 +124,12 @@
     "tense": "pronombre incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18004
  },
  {
   "source": "story",
-  "text": "A Pedro y a mí ___ rompió el coche en la carretera.",
+  "text": "A Pedro y a mí ___ rompió el carro en la carretera.",
   "infinitive": "romper",
   "english": "Pedro and I had our car break down on the road.",
   "answers": [
@@ -156,12 +156,12 @@
     "tense": "orden incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18005
  },
  {
   "source": "story",
-  "text": "A mi abuela ___ olvidaron las gafas en el autobús.",
+  "text": "A mi abuela ___ olvidaron los lentes en el autobús.",
   "infinitive": "olvidar",
   "english": "My grandmother left her glasses on the bus.",
   "answers": [
@@ -188,7 +188,7 @@
     "tense": "pronombre incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18006
  },
  {
@@ -220,7 +220,7 @@
     "tense": "orden incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18007
  },
  {
@@ -252,14 +252,14 @@
     "tense": "orden incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18009
  },
  {
   "source": "dialogue",
-  "text": "A los vecinos ___ ha estropeado la lavadora otra vez.",
-  "infinitive": "estropear",
-  "english": "The neighbors' washing machine has broken down again.",
+  "text": "A los vecinos ___ descompuso la lavadora otra vez.",
+  "infinitive": "descomponer",
+  "english": "The neighbors' washing machine broke down again.",
   "answers": [
    {
     "form": "se les",
@@ -284,7 +284,7 @@
     "tense": "orden incorrecto"
    }
   ],
-  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/os/les) + verb agreeing with the thing.",
+  "explanation": "Unplanned event: se + the affected person (me/te/le/nos/les) + verb agreeing with the thing.",
   "id": 18010
  },
  {
@@ -801,7 +801,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Nos encanta tu coche. ¿___ prestas el fin de semana?",
+  "text": "Nos encanta tu carro. ¿___ prestas el fin de semana?",
   "infinitive": "prestar",
   "english": "We love your car. Will you lend it to us this weekend?",
   "answers": [
@@ -828,7 +828,7 @@
     "tense": "pronombre incorrecto"
    }
   ],
-  "explanation": "Indirect before direct: nos + lo, matching el coche.",
+  "explanation": "Indirect before direct: nos + lo, matching el carro.",
   "id": 18027
  },
  {
@@ -865,7 +865,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Pedimos unos zumos y el camarero ___ trae enseguida.",
+  "text": "Pedimos unos jugos y el mesero ___ trae enseguida.",
   "infinitive": "traer",
   "english": "We ordered some juices and the waiter brings them to us right away.",
   "answers": [
@@ -892,7 +892,7 @@
     "tense": "pronombre incorrecto"
    }
   ],
-  "explanation": "Indirect before direct: nos + los, matching zumos.",
+  "explanation": "Indirect before direct: nos + los, matching jugos.",
   "id": 18029
  },
  {
@@ -1265,7 +1265,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Cuando llego a casa, ___ pongo las zapatillas y descanso.",
+  "text": "Cuando llego a casa, ___ pongo las pantuflas y descanso.",
   "infinitive": "ponerse",
   "english": "When I get home, I put on my slippers and rest.",
   "answers": [
@@ -1977,7 +1977,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Los billetes ___ compran en la estación o en línea.",
+  "text": "Los boletos ___ compran en la estación o en línea.",
   "infinitive": "comprar",
   "english": "Tickets are bought at the station or online.",
   "answers": [

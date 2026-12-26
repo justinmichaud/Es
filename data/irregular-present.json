@@ -97,7 +97,7 @@
  },
  {
   "source": "news",
-  "text": "Todos los días la dependienta ___ la tienda a las ocho.",
+  "text": "Todos los días la vendedora ___ la tienda a las ocho.",
   "infinitive": "cerrar",
   "english": "Every day the shop assistant closes the shop at eight.",
   "answers": [
@@ -769,7 +769,7 @@
  },
  {
   "source": "home",
-  "text": "Yo ___ levantarme temprano, sobre las seis y media.",
+  "text": "Yo ___ levantarme temprano, como a las seis y media.",
   "infinitive": "soler",
   "english": "I usually get up early, around half past six.",
   "answers": [
@@ -801,7 +801,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Siempre yo ___ una ensalada de primero.",
+  "text": "Siempre yo ___ una ensalada de entrada.",
   "infinitive": "pedir",
   "english": "I always order a salad as a starter.",
   "answers": [
@@ -865,7 +865,7 @@
  },
  {
   "source": "travel",
-  "text": "Los camareros de este bar ___ el café muy caliente.",
+  "text": "Los meseros de este bar ___ el café muy caliente.",
   "infinitive": "servir",
   "english": "The waiters in this bar serve the coffee very hot.",
   "answers": [
@@ -1057,7 +1057,7 @@
  },
  {
   "source": "email",
-  "text": "Normalmente yo ___ la compra los viernes.",
+  "text": "Normalmente yo ___ las compras los viernes.",
   "infinitive": "hacer",
   "english": "Normally I do the shopping on Fridays.",
   "answers": [
@@ -1441,7 +1441,7 @@
  },
  {
   "source": "news",
-  "text": "Yo ___ un coche eléctrico desde hace un año.",
+  "text": "Yo ___ un carro eléctrico desde hace un año.",
   "infinitive": "conducir",
   "english": "I have been driving an electric car for a year.",
   "answers": [
@@ -1468,7 +1468,7 @@
     "tense": "futuro simple"
    }
   ],
-  "explanation": "Yo form of conducir ends in -zco (conduzco).",
+  "explanation": "Yo form of conducir ends in -zco (conduzco). In Latin America the everyday word for driving is 'manejar'; 'conducir' is more formal.",
   "id": 11050
  },
  {
@@ -1601,7 +1601,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Perdone, ¿qué ___ usted? No le oigo bien.",
+  "text": "Perdone, ¿qué ___ usted? No lo oigo bien.",
   "infinitive": "decir",
   "english": "Excuse me, what are you saying? I cannot hear you well.",
   "answers": [

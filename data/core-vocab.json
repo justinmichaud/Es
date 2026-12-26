@@ -113,7 +113,7 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "aparcar",
+  "es": "estacionar",
   "pos": "verb",
   "en": "to park",
   "distractors": [
@@ -121,22 +121,22 @@
    "to take apart",
    "to appear"
   ],
-  "example": "Tardé media hora en aparcar cerca del centro comercial.",
+  "example": "Tardé media hora en estacionar cerca del centro comercial.",
   "example_en": "It took me half an hour to park near the shopping centre.",
   "id": 15009
  },
  {
   "book": "Core A2–B1",
-  "es": "quedar",
+  "es": "quedar en",
   "pos": "verb",
-  "en": "to arrange to meet",
+  "en": "to agree to (do something)",
   "distractors": [
    "to hang up",
    "to break up",
    "to tidy up"
   ],
-  "example": "Hemos quedado con Ana a las ocho delante del cine.",
-  "example_en": "We have arranged to meet Ana at eight in front of the cinema.",
+  "example": "Quedamos en vernos con Ana a las ocho frente al cine.",
+  "example_en": "We agreed to meet Ana at eight in front of the cinema.",
   "id": 15010
  },
  {
@@ -155,7 +155,7 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "estropearse",
+  "es": "descomponerse",
   "pos": "verb",
   "en": "to break down",
   "distractors": [
@@ -163,8 +163,9 @@
    "to get lost",
    "to catch fire"
   ],
-  "example": "Se me ha estropeado el móvil justo antes del viaje.",
+  "example": "Se me descompuso el celular justo antes del viaje.",
   "example_en": "My phone broke down just before the trip.",
+  "note": "Also 'dañarse' (Colombia, the Caribbean).",
   "id": 15012
  },
  {
@@ -177,7 +178,7 @@
    "to throw away",
    "to pay for"
   ],
-  "example": "Un técnico vendrá mañana para arreglar el grifo de la cocina.",
+  "example": "Un técnico vendrá mañana para arreglar la llave del agua de la cocina.",
   "example_en": "A technician will come tomorrow to fix the kitchen tap.",
   "id": 15013
  },
@@ -261,7 +262,7 @@
    "to cook",
    "to hide"
   ],
-  "example": "En ese hotel te cobran un extra por usar el aparcamiento.",
+  "example": "En ese hotel te cobran un extra por usar el estacionamiento.",
   "example_en": "In that hotel they charge you extra for using the car park.",
   "id": 15019
  },
@@ -275,7 +276,7 @@
    "to spend",
    "to borrow"
   ],
-  "example": "Estamos ahorrando para comprarnos un piso en el barrio.",
+  "example": "Estamos ahorrando para comprarnos un apartamento en el barrio.",
   "example_en": "We are saving to buy ourselves a flat in the neighbourhood.",
   "id": 15020
  },
@@ -295,7 +296,7 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "ingresar",
+  "es": "depositar",
   "pos": "verb",
   "en": "to deposit money",
   "distractors": [
@@ -303,13 +304,13 @@
    "to invest",
    "to borrow money"
   ],
-  "example": "Mañana voy al banco para ingresar el cheque que me dieron.",
+  "example": "Mañana voy al banco para depositar el cheque que me dieron.",
   "example_en": "Tomorrow I'm going to the bank to deposit the cheque they gave me.",
   "id": 15022
  },
  {
   "book": "Core A2–B1",
-  "es": "rellenar",
+  "es": "llenar",
   "pos": "verb",
   "en": "to fill in",
   "distractors": [
@@ -317,22 +318,22 @@
    "to cancel",
    "to sign"
   ],
-  "example": "Tienes que rellenar este formulario con tus datos personales.",
+  "example": "Tienes que llenar este formulario con tus datos personales.",
   "example_en": "You have to fill in this form with your personal details.",
   "id": 15023
  },
  {
   "book": "Core A2–B1",
-  "es": "apuntarse",
+  "es": "inscribirse",
   "pos": "verb",
   "en": "to sign up",
   "distractors": [
-   "to point at",
-   "to take notes",
-   "to aim"
+   "to write down",
+   "to describe",
+   "to unsubscribe"
   ],
-  "example": "Me he apuntado a un curso de cocina los martes.",
-  "example_en": "I have signed up for a cooking course on Tuesdays.",
+  "example": "Me inscribí en un curso de cocina los martes.",
+  "example_en": "I signed up for a cooking course on Tuesdays.",
   "id": 15024
  },
  {
@@ -401,7 +402,7 @@
    "to invite",
    "to wait for"
   ],
-  "example": "Salimos temprano para evitar el atasco de la carretera.",
+  "example": "Salimos temprano para evitar el embotellamiento de la carretera.",
   "example_en": "We left early to avoid the traffic jam on the road.",
   "id": 15029
  },
@@ -499,7 +500,7 @@
    "to settle in",
    "to stare blankly"
   ],
-  "example": "¿Te has fijado en lo cansada que parecía María?",
+  "example": "¿Te fijaste en lo cansada que parecía María?",
   "example_en": "Did you notice how tired Maria looked?",
   "id": 15036
  },
@@ -519,7 +520,7 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "enfadarse",
+  "es": "enojarse",
   "pos": "verb",
   "en": "to get angry",
   "distractors": [
@@ -527,7 +528,7 @@
    "to get dizzy",
    "to give up"
   ],
-  "example": "Mi padre se enfada cuando alguien llega tarde a cenar.",
+  "example": "Mi padre se enoja cuando alguien llega tarde a cenar.",
   "example_en": "My father gets angry when someone arrives late for dinner.",
   "id": 15038
  },
@@ -659,7 +660,7 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "facturar",
+  "es": "registrar",
   "pos": "verb",
   "en": "to check in (luggage)",
   "distractors": [
@@ -667,8 +668,9 @@
    "to send a fax",
    "to pack"
   ],
-  "example": "Tenemos que facturar las maletas dos horas antes del vuelo.",
+  "example": "Tenemos que registrar las maletas dos horas antes del vuelo.",
   "example_en": "We have to check in the suitcases two hours before the flight.",
+  "note": "Regional: 'documentar' in Mexico, 'despachar' in much of South America.",
   "id": 15048
  },
  {
@@ -695,7 +697,7 @@
    "to lock",
    "to reserve"
   ],
-  "example": "Vamos a alquilar un coche para recorrer la costa.",
+  "example": "Vamos a alquilar un carro para recorrer la costa.",
   "example_en": "We are going to rent a car to tour the coast.",
   "id": 15050
  },
@@ -723,8 +725,9 @@
    "to brake",
    "to park"
   ],
-  "example": "Es peligroso adelantar a otro coche en una curva.",
+  "example": "Es peligroso adelantar a otro carro en una curva.",
   "example_en": "It is dangerous to overtake another car on a bend.",
+  "note": "In Mexico and Central America, 'rebasar' is more common.",
   "id": 15052
  },
  {
@@ -793,7 +796,7 @@
    "to extend",
    "to understand"
   ],
-  "example": "La dependienta nos atendió muy amablemente y nos explicó todo.",
+  "example": "La vendedora nos atendió muy amablemente y nos explicó todo.",
   "example_en": "The shop assistant served us very kindly and explained everything to us.",
   "id": 15057
  },
@@ -827,21 +830,21 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "apetecer",
+  "es": "tener ganas de",
   "pos": "verb",
-  "en": "to feel like",
+  "en": "to feel like (doing)",
   "distractors": [
    "to be hungry",
-   "to smell good",
-   "to be cheap"
+   "to be good at",
+   "to be in a hurry"
   ],
-  "example": "¿Te apetece dar un paseo después de la comida?",
+  "example": "¿Tienes ganas de dar un paseo después de la comida?",
   "example_en": "Do you feel like going for a walk after lunch?",
   "id": 15060
  },
  {
   "book": "Core A2–B1",
-  "es": "echar de menos",
+  "es": "extrañar",
   "pos": "verb",
   "en": "to miss (someone)",
   "distractors": [
@@ -849,7 +852,7 @@
    "to look for",
    "to regret"
   ],
-  "example": "Echo de menos a mis amigos desde que vivo en el extranjero.",
+  "example": "Extraño a mis amigos desde que vivo en el extranjero.",
   "example_en": "I miss my friends since I started living abroad.",
   "id": 15061
  },
@@ -877,7 +880,7 @@
    "to switch on",
    "to answer"
   ],
-  "example": "Estaba tan enfadado que me colgó el teléfono sin despedirse.",
+  "example": "Estaba tan enojado que me colgó el teléfono sin despedirse.",
   "example_en": "He was so angry that he hung up on me without saying goodbye.",
   "id": 15063
  },
@@ -1059,7 +1062,7 @@
    "fever",
    "cough"
   ],
-  "example": "Cogí un resfriado y me quedé en la cama dos días.",
+  "example": "Me dio un resfriado y me quedé en la cama dos días.",
   "example_en": "I caught a cold and stayed in bed for two days.",
   "id": 15076
  },
@@ -1079,7 +1082,7 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "el atasco",
+  "es": "el embotellamiento",
   "pos": "noun",
   "en": "traffic jam",
   "distractors": [
@@ -1087,7 +1090,7 @@
    "roadworks",
    "speed limit"
   ],
-  "example": "Llegamos tarde porque había un atasco enorme en la autopista.",
+  "example": "Llegamos tarde porque había un embotellamiento enorme en la autopista.",
   "example_en": "We arrived late because there was a huge traffic jam on the motorway.",
   "id": 15078
  },
@@ -1115,7 +1118,7 @@
    "shortage",
    "protest march"
   ],
-  "example": "Mañana habrá huelga de autobuses y tendré que ir andando.",
+  "example": "Mañana habrá huelga de autobuses y tendré que ir caminando.",
   "example_en": "Tomorrow there will be a bus strike and I will have to walk.",
   "id": 15080
  },
@@ -1129,7 +1132,7 @@
    "landlord",
    "mortgage"
   ],
-  "example": "El alquiler de este piso sube cada año.",
+  "example": "El alquiler de este apartamento sube cada año.",
   "example_en": "The rent for this flat goes up every year.",
   "id": 15081
  },
@@ -1247,15 +1250,15 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "la asignatura",
+  "es": "la materia",
   "pos": "noun",
   "en": "school subject",
   "distractors": [
-   "assignment",
-   "signature",
+   "material",
+   "timetable",
    "exam"
   ],
-  "example": "La asignatura que más me gusta es la historia.",
+  "example": "La materia que más me gusta es la historia.",
   "example_en": "The subject I like most is history.",
   "id": 15090
  },
@@ -1269,7 +1272,7 @@
    "apples",
    "points"
   ],
-  "example": "¿Me dejas tus apuntes de ayer? No pude ir a clase.",
+  "example": "¿Me prestas tus apuntes de ayer? No pude ir a clase.",
   "example_en": "Can you lend me your notes from yesterday? I couldn't go to class.",
   "id": 15091
  },
@@ -1339,7 +1342,7 @@
    "mouse",
    "keyboard"
   ],
-  "example": "La pantalla de mi ordenador se ha roto con el golpe.",
+  "example": "La pantalla de mi computadora se rompió con el golpe.",
   "example_en": "My computer screen broke with the knock.",
   "id": 15096
  },
@@ -1367,36 +1370,38 @@
    "fireplace",
    "insulation"
   ],
-  "example": "Enciende la calefacción, que hace mucho frío en el salón.",
+  "example": "Enciende la calefacción, que hace mucho frío en la sala.",
   "example_en": "Turn on the heating, it's very cold in the living room.",
   "id": 15098
  },
  {
   "book": "Core A2–B1",
-  "es": "el grifo",
+  "es": "la llave del agua",
   "pos": "noun",
   "en": "tap",
   "distractors": [
-   "griffin",
+   "keyhole",
    "pipe",
    "sink"
   ],
-  "example": "El grifo del baño gotea y no me deja dormir.",
+  "example": "La llave del baño gotea y no me deja dormir.",
   "example_en": "The bathroom tap drips and doesn't let me sleep.",
+  "note": "Regional: 'el grifo', 'el caño' (Peru), 'la canilla' (Argentina, Uruguay).",
   "id": 15099
  },
  {
   "book": "Core A2–B1",
-  "es": "la bombilla",
+  "es": "el foco",
   "pos": "noun",
   "en": "light bulb",
   "distractors": [
-   "bomb",
    "candle",
+   "fuse",
    "switch"
   ],
-  "example": "Se ha fundido la bombilla de la cocina y no tengo otra.",
-  "example_en": "The kitchen light bulb has blown and I don't have another.",
+  "example": "Se fundió el foco de la cocina y no tengo otro.",
+  "example_en": "The kitchen light bulb blew and I don't have another.",
+  "note": "Regional: 'el bombillo' (Colombia, the Caribbean).",
   "id": 15100
  },
  {
@@ -1409,7 +1414,7 @@
    "fuse",
    "cable"
   ],
-  "example": "No hay ningún enchufe cerca de la cama para cargar el móvil.",
+  "example": "No hay ningún enchufe cerca de la cama para cargar el celular.",
   "example_en": "There is no socket near the bed to charge the phone.",
   "id": 15101
  },
@@ -1465,7 +1470,7 @@
    "zebra crossing",
    "speed camera"
   ],
-  "example": "Cuando el semáforo se puso en rojo, todos los coches se pararon.",
+  "example": "Cuando el semáforo se puso en rojo, todos los carros se pararon.",
   "example_en": "When the traffic light turned red, all the cars stopped.",
   "id": 15105
  },
@@ -1499,16 +1504,17 @@
  },
  {
   "book": "Core A2–B1",
-  "es": "constipado/-a",
+  "es": "resfriado/-a",
   "pos": "adjective",
   "en": "having a cold",
   "distractors": [
-   "constipated",
+   "refreshed",
    "frozen",
    "tired"
   ],
-  "example": "Estoy constipado, así que hoy me quedaré en casa.",
+  "example": "Estoy resfriado, así que hoy me quedaré en casa.",
   "example_en": "I have a cold, so today I will stay at home.",
+  "note": "Avoid 'constipado' for a cold: in much of Latin America it can be understood as 'constipated'.",
   "id": 15108
  },
  {
@@ -1535,7 +1541,7 @@
    "shy",
    "polite"
   ],
-  "example": "La camarera era muy simpática y nos recomendó el mejor plato.",
+  "example": "La mesera era muy simpática y nos recomendó el mejor plato.",
   "example_en": "The waitress was very friendly and recommended the best dish.",
   "id": 15110
  },
@@ -1647,7 +1653,7 @@
    "short",
    "tall"
   ],
-  "example": "La calle es tan ancha que pueden pasar cuatro coches.",
+  "example": "La calle es tan ancha que pueden pasar cuatro carros.",
   "example_en": "The street is so wide that four cars can pass.",
   "id": 15118
  },
@@ -1731,7 +1737,7 @@
    "scared",
    "abandoned"
   ],
-  "example": "Después de la mudanza estábamos agotados y nos dormimos pronto.",
+  "example": "Después de la mudanza estábamos agotados y nos dormimos temprano.",
   "example_en": "After the move we were exhausted and went to sleep early.",
   "id": 15124
  },
@@ -1927,8 +1933,8 @@
    "for fun",
    "by chance"
   ],
-  "example": "Por fin han arreglado el ascensor de nuestro edificio.",
-  "example_en": "At last they have fixed the lift in our building.",
+  "example": "Por fin arreglaron el ascensor de nuestro edificio.",
+  "example_en": "At last they fixed the lift in our building.",
   "id": 15138
  },
  {

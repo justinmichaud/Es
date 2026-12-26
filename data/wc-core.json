@@ -212,7 +212,7 @@
  {
   "target": "mudarse",
   "source": "Core A2–B1",
-  "text": "El mes que viene nos vamos a ___ a un piso más grande.",
+  "text": "El mes que viene nos vamos a ___ a un apartamento más grande.",
   "english": "Next month we are going to move to a bigger flat.",
   "options": [
    {
@@ -240,9 +240,9 @@
   "id": 16008
  },
  {
-  "target": "aparcar",
+  "target": "estacionar",
   "source": "Core A2–B1",
-  "text": "No encuentro sitio para ___ el coche; todas las calles están llenas.",
+  "text": "No encuentro lugar para ___ el carro; todas las calles están llenas.",
   "english": "I can't find a place to park the car; all the streets are full.",
   "options": [
    {
@@ -251,7 +251,7 @@
     "correct": false
    },
    {
-    "es": "aparcar",
+    "es": "estacionar",
     "en": "to park",
     "correct": true
    },
@@ -266,37 +266,37 @@
     "correct": false
    }
   ],
-  "explanation": "Needing a 'sitio' (space) for the car points to parking it.",
+  "explanation": "Needing a 'lugar' (space) for the car points to parking it.",
   "id": 16009
  },
  {
-  "target": "quedar",
+  "target": "quedar en",
   "source": "Core A2–B1",
-  "text": "Hemos ___ con Marta para vernos a las ocho en la puerta del cine.",
-  "english": "We have arranged to meet Marta at eight at the cinema door.",
+  "text": "___ en vernos con Marta a las ocho en la puerta del cine.",
+  "english": "We agreed to meet Marta at eight at the cinema door.",
   "options": [
    {
-    "es": "quedado",
-    "en": "arranged to meet",
+    "es": "Quedamos",
+    "en": "we agreed",
     "correct": true
    },
    {
-    "es": "discutido",
-    "en": "argued",
+    "es": "Olvidamos",
+    "en": "we forgot",
     "correct": false
    },
    {
-    "es": "estudiado",
-    "en": "studied",
+    "es": "Estudiamos",
+    "en": "we studied",
     "correct": false
    },
    {
-    "es": "ayudado",
-    "en": "helped",
+    "es": "Ayudamos",
+    "en": "we helped",
     "correct": false
    }
   ],
-  "explanation": "'Quedar con' plus 'para vernos' describes arranging a meeting.",
+  "explanation": "'Quedar en' + infinitive means to agree to do something.",
   "id": 16010
  },
  {
@@ -330,7 +330,7 @@
   "id": 16011
  },
  {
-  "target": "estropearse",
+  "target": "descomponerse",
   "source": "Core A2–B1",
   "text": "La lavadora se ___ ayer y tuvimos que llamar al técnico.",
   "english": "The washing machine broke down yesterday and we had to call the technician.",
@@ -346,17 +346,17 @@
     "correct": false
    },
    {
-    "es": "estropeó",
+    "es": "descompuso",
     "en": "it broke down",
     "correct": true
    },
    {
-    "es": "enfadó",
+    "es": "enojó",
     "en": "it got angry",
     "correct": false
    }
   ],
-  "explanation": "Only 'estropearse' applies to a machine, and calling a technician confirms it.",
+  "explanation": "Only 'descomponerse' applies to a machine, and calling a technician confirms it.",
   "id": 16012
  },
  {
@@ -381,7 +381,7 @@
     "correct": false
    },
    {
-    "es": "aparcar",
+    "es": "estacionar",
     "en": "to park",
     "correct": false
    }
@@ -486,7 +486,7 @@
   "english": "This shirt is too small for me; tomorrow I'm going to take it back to the shop.",
   "options": [
    {
-    "es": "rellenar",
+    "es": "llenar",
     "en": "to fill in",
     "correct": false
    },
@@ -496,7 +496,7 @@
     "correct": true
    },
    {
-    "es": "aparcar",
+    "es": "estacionar",
     "en": "to park",
     "correct": false
    },
@@ -512,7 +512,7 @@
  {
   "target": "prestar",
   "source": "Core A2–B1",
-  "text": "¿Me puedes ___ tu bolígrafo? Se me ha olvidado el mío en casa.",
+  "text": "¿Me puedes ___ tu bolígrafo? Se me olvidó el mío en casa.",
   "english": "Can you lend me your pen? I forgot mine at home.",
   "options": [
    {
@@ -621,7 +621,7 @@
     "correct": false
    },
    {
-    "es": "ingresa",
+    "es": "deposita",
     "en": "he deposits",
     "correct": false
    }
@@ -630,13 +630,13 @@
   "id": 16021
  },
  {
-  "target": "ingresar",
+  "target": "depositar",
   "source": "Core A2–B1",
   "text": "Ayer ___ cien euros en mi cuenta del banco.",
   "english": "Yesterday I deposited a hundred euros into my bank account.",
   "options": [
    {
-    "es": "ingresé",
+    "es": "deposité",
     "en": "I deposited",
     "correct": true
    },
@@ -656,11 +656,11 @@
     "correct": false
    }
   ],
-  "explanation": "Money goes into an account by 'ingresar'.",
+  "explanation": "Money goes into an account by 'depositar'.",
   "id": 16022
  },
  {
-  "target": "rellenar",
+  "target": "llenar",
   "source": "Core A2–B1",
   "text": "Antes de entrar, tienes que ___ este formulario con tus datos.",
   "english": "Before going in, you have to fill in this form with your details.",
@@ -671,7 +671,7 @@
     "correct": false
    },
    {
-    "es": "aparcar",
+    "es": "estacionar",
     "en": "to park",
     "correct": false
    },
@@ -681,7 +681,7 @@
     "correct": false
    },
    {
-    "es": "rellenar",
+    "es": "llenar",
     "en": "to fill in",
     "correct": true
    }
@@ -690,9 +690,9 @@
   "id": 16023
  },
  {
-  "target": "apuntarse",
+  "target": "inscribirse",
   "source": "Core A2–B1",
-  "text": "Quiero ___ a un curso de cocina que empieza en octubre.",
+  "text": "Quiero ___ en un curso de cocina que empieza en octubre.",
   "english": "I want to sign up for a cooking course that starts in October.",
   "options": [
    {
@@ -706,7 +706,7 @@
     "correct": false
    },
    {
-    "es": "apuntarme",
+    "es": "inscribirme",
     "en": "to sign up",
     "correct": true
    },
@@ -716,7 +716,7 @@
     "correct": false
    }
   ],
-  "explanation": "Joining a course that starts soon is 'apuntarse a'.",
+  "explanation": "Joining a course that starts soon is 'inscribirse en'.",
   "id": 16024
  },
  {
@@ -736,7 +736,7 @@
     "correct": true
    },
    {
-    "es": "enfadó",
+    "es": "enojó",
     "en": "she got angry",
     "correct": false
    },
@@ -752,7 +752,7 @@
  {
   "target": "aprobar",
   "source": "Core A2–B1",
-  "text": "Estudié mucho y por fin ___ el examen: ¡ya tengo el carné de conducir!",
+  "text": "Estudié mucho y por fin ___ el examen: ¡ya tengo la licencia de conducir!",
   "english": "I studied hard and finally passed the exam: I now have my driving licence!",
   "options": [
    {
@@ -761,7 +761,7 @@
     "correct": true
    },
    {
-    "es": "suspendí",
+    "es": "reprobé",
     "en": "I failed",
     "correct": false
    },
@@ -791,7 +791,7 @@
     "correct": false
    },
    {
-    "es": "rellenar",
+    "es": "llenar",
     "en": "to fill in",
     "correct": false
    },
@@ -842,7 +842,7 @@
  {
   "target": "evitar",
   "source": "Core A2–B1",
-  "text": "Para ___ los atascos, mi padre sale de casa a las seis de la mañana.",
+  "text": "Para ___ los embotellamientos, mi padre sale de casa a las seis de la mañana.",
   "english": "To avoid the traffic jams, my father leaves home at six in the morning.",
   "options": [
    {
@@ -932,7 +932,7 @@
  {
   "target": "intentar",
   "source": "Core A2–B1",
-  "text": "Ayer ___ arreglar el grifo yo solo, pero no lo conseguí y llamé al fontanero.",
+  "text": "Ayer ___ arreglar la llave del agua yo solo, pero no lo conseguí y llamé al plomero.",
   "english": "Yesterday I tried to fix the tap myself, but I didn't manage and called the plumber.",
   "options": [
    {
@@ -1026,7 +1026,7 @@
   "english": "I've been in Madrid for a month and still haven't got used to the city noise.",
   "options": [
    {
-    "es": "apuntado",
+    "es": "inscrito",
     "en": "signed up",
     "correct": false
    },
@@ -1101,8 +1101,8 @@
     "correct": false
    },
    {
-    "es": "apunta",
-    "en": "she signs up",
+    "es": "asoma",
+    "en": "she leans out",
     "correct": false
    }
   ],
@@ -1110,13 +1110,13 @@
   "id": 16037
  },
  {
-  "target": "enfadarse",
+  "target": "enojarse",
   "source": "Core A2–B1",
   "text": "Mi jefe se ___ muchísimo cuando llegamos tarde y empieza a gritar.",
   "english": "My boss gets very angry when we arrive late and starts shouting.",
   "options": [
    {
-    "es": "enfada",
+    "es": "enoja",
     "en": "he gets angry",
     "correct": true
    },
@@ -1326,7 +1326,7 @@
   "english": "I'm allergic to pollen and I can't stop sneezing in spring.",
   "options": [
    {
-    "es": "aparcar",
+    "es": "estacionar",
     "en": "to park",
     "correct": false
    },
@@ -1371,7 +1371,7 @@
     "correct": false
    },
    {
-    "es": "apuntó",
+    "es": "inscribió",
     "en": "she signed up",
     "correct": false
    }
@@ -1410,7 +1410,7 @@
   "id": 16047
  },
  {
-  "target": "facturar",
+  "target": "registrar",
   "source": "Core A2–B1",
   "text": "En el aeropuerto, tuvimos que ___ las maletas antes de pasar el control.",
   "english": "At the airport, we had to check in our suitcases before going through security.",
@@ -1421,12 +1421,12 @@
     "correct": false
    },
    {
-    "es": "rellenar",
-    "en": "to fill",
+    "es": "apagar",
+    "en": "to turn off",
     "correct": false
    },
    {
-    "es": "facturar",
+    "es": "registrar",
     "en": "to check in",
     "correct": true
    },
@@ -1456,12 +1456,12 @@
     "correct": true
    },
    {
-    "es": "aparcó",
+    "es": "estacionó",
     "en": "it parked",
     "correct": false
    },
    {
-    "es": "facturó",
+    "es": "registró",
     "en": "it checked in",
     "correct": false
    }
@@ -1472,7 +1472,7 @@
  {
   "target": "alquilar",
   "source": "Core A2–B1",
-  "text": "Como no tenemos coche, vamos a ___ uno por tres días para ir a la costa.",
+  "text": "Como no tenemos carro, vamos a ___ uno por tres días para ir a la costa.",
   "english": "As we have no car, we are going to rent one for three days to go to the coast.",
   "options": [
    {
@@ -1491,7 +1491,7 @@
     "correct": false
    },
    {
-    "es": "rellenar",
+    "es": "llenar",
     "en": "to fill in",
     "correct": false
    }
@@ -1506,7 +1506,7 @@
   "english": "To get to the park, you have to cross the street at the pedestrian crossing.",
   "options": [
    {
-    "es": "aparcar",
+    "es": "estacionar",
     "en": "to park",
     "correct": false
    },
@@ -1532,11 +1532,11 @@
  {
   "target": "adelantar",
   "source": "Core A2–B1",
-  "text": "En la autopista, el camión ___ a un coche que iba muy despacio.",
+  "text": "En la autopista, el camión ___ a un carro que iba muy despacio.",
   "english": "On the motorway, the truck overtook a car that was going very slowly.",
   "options": [
    {
-    "es": "aparcó",
+    "es": "estacionó",
     "en": "it parked",
     "correct": false
    },
@@ -1581,7 +1581,7 @@
     "correct": false
    },
    {
-    "es": "apuntarte",
+    "es": "inscribirte",
     "en": "to sign up",
     "correct": false
    }
@@ -1682,7 +1682,7 @@
  {
   "target": "atender",
   "source": "Core A2–B1",
-  "text": "En esa panadería, la dependienta me ___ enseguida y con una sonrisa.",
+  "text": "En esa panadería, la vendedora me ___ enseguida y con una sonrisa.",
   "english": "In that bakery, the shop assistant served me right away and with a smile.",
   "options": [
    {
@@ -1770,39 +1770,39 @@
   "id": 16059
  },
  {
-  "target": "apetecer",
+  "target": "tener ganas de",
   "source": "Core A2–B1",
-  "text": "Hoy no me ___ cocinar; ¿pedimos una pizza?",
+  "text": "Hoy no ___ cocinar; ¿pedimos una pizza?",
   "english": "I don't feel like cooking today; shall we order a pizza?",
   "options": [
    {
-    "es": "duele",
-    "en": "it hurts",
+    "es": "tengo miedo de",
+    "en": "I'm afraid of",
     "correct": false
    },
    {
-    "es": "falta",
-    "en": "it is lacking",
+    "es": "tengo la culpa de",
+    "en": "I'm to blame for",
     "correct": false
    },
    {
-    "es": "apetece",
-    "en": "it appeals",
+    "es": "tengo ganas de",
+    "en": "I feel like",
     "correct": true
    },
    {
-    "es": "sobra",
-    "en": "it is left over",
+    "es": "me arrepiento de",
+    "en": "I regret",
     "correct": false
    }
   ],
-  "explanation": "Suggesting pizza shows no desire to cook: 'apetecer'.",
+  "explanation": "Suggesting pizza shows no desire to cook: 'tener ganas de'.",
   "id": 16060
  },
  {
-  "target": "echar de menos",
+  "target": "extrañar",
   "source": "Core A2–B1",
-  "text": "Vivo lejos de mi familia y la ___ de menos, sobre todo en Navidad.",
+  "text": "Vivo lejos de mi familia y la ___ mucho, sobre todo en Navidad.",
   "english": "I live far from my family and I miss them, especially at Christmas.",
   "options": [
    {
@@ -1811,7 +1811,7 @@
     "correct": false
    },
    {
-    "es": "echo",
+    "es": "extraño",
     "en": "I miss",
     "correct": true
    },
@@ -1826,7 +1826,7 @@
     "correct": false
    }
   ],
-  "explanation": "'Echar de menos' is the fixed phrase for missing someone.",
+  "explanation": "'Extrañar' means to miss someone.",
   "id": 16061
  },
  {
@@ -1876,7 +1876,7 @@
     "correct": false
    },
    {
-    "es": "rellenó",
+    "es": "llenó",
     "en": "he filled in",
     "correct": false
    },
@@ -1922,7 +1922,7 @@
  {
   "target": "la carta",
   "source": "Core A2–B1",
-  "text": "El camarero nos trajo la ___ para elegir el postre.",
+  "text": "El mesero nos trajo la ___ para elegir el postre.",
   "english": "The waiter brought us the menu so we could choose dessert.",
   "options": [
    {
@@ -2012,7 +2012,7 @@
  {
   "target": "el problema",
   "source": "Core A2–B1",
-  "text": "Tengo un ___ con el coche: no arranca y no sé por qué.",
+  "text": "Tengo un ___ con el carro: no arranca y no sé por qué.",
   "english": "I have a problem with the car: it won't start and I don't know why.",
   "options": [
    {
@@ -2106,7 +2106,7 @@
   "english": "On TV there is a programme that lasts an hour and teaches recipes every week.",
   "options": [
    {
-    "es": "mando",
+    "es": "control",
     "en": "remote control",
     "correct": false
    },
@@ -2132,7 +2132,7 @@
  {
   "target": "el equipaje",
   "source": "Core A2–B1",
-  "text": "Facturamos todo el ___ en el mostrador antes de pasar el control.",
+  "text": "Registramos todo el ___ en el mostrador antes de pasar el control.",
   "english": "We checked in all the luggage at the desk before going through security.",
   "options": [
    {
@@ -2141,7 +2141,7 @@
     "correct": false
    },
    {
-    "es": "billete",
+    "es": "boleto",
     "en": "ticket",
     "correct": false
    },
@@ -2256,7 +2256,7 @@
   "english": "With this cold I have a runny nose, a cough and a slight fever, but nothing serious.",
   "options": [
    {
-    "es": "atasco",
+    "es": "embotellamiento",
     "en": "traffic jam",
     "correct": false
    },
@@ -2310,9 +2310,9 @@
   "id": 16077
  },
  {
-  "target": "el atasco",
+  "target": "el embotellamiento",
   "source": "Core A2–B1",
-  "text": "Estuvimos una hora parados en el ___ de la autopista, rodeados de coches.",
+  "text": "Estuvimos una hora parados en el ___ de la autopista, rodeados de carros.",
   "english": "We were stuck for an hour in the traffic jam on the motorway, surrounded by cars.",
   "options": [
    {
@@ -2331,7 +2331,7 @@
     "correct": false
    },
    {
-    "es": "atasco",
+    "es": "embotellamiento",
     "en": "traffic jam",
     "correct": true
    }
@@ -2356,7 +2356,7 @@
     "correct": false
    },
    {
-    "es": "atasco",
+    "es": "embotellamiento",
     "en": "traffic jam",
     "correct": false
    },
@@ -2402,7 +2402,7 @@
  {
   "target": "el alquiler",
   "source": "Core A2–B1",
-  "text": "Pago un ___ de seiscientos euros al mes por mi piso pequeño.",
+  "text": "Pago un ___ de seiscientos euros al mes por mi apartamento pequeño.",
   "english": "I pay six hundred euros a month in rent for my small flat.",
   "options": [
    {
@@ -2462,7 +2462,7 @@
  {
   "target": "el barrio",
   "source": "Core A2–B1",
-  "text": "Hay un mercado en mi ___ y voy andando a comprar fruta cada día.",
+  "text": "Hay un mercado en mi ___ y voy caminando a comprar fruta cada día.",
   "english": "There is a market in my neighbourhood and I walk there to buy fruit every day.",
   "options": [
    {
@@ -2481,7 +2481,7 @@
     "correct": false
    },
    {
-    "es": "piso",
+    "es": "apartamento",
     "en": "flat",
     "correct": false
    }
@@ -2492,7 +2492,7 @@
  {
   "target": "la avería",
   "source": "Core A2–B1",
-  "text": "El coche no arranca por una ___ del motor y hay que llamar a la grúa.",
+  "text": "El carro no arranca por una ___ del motor y hay que llamar a la grúa.",
   "english": "The car won't start because of a breakdown in the engine and we have to call the tow truck.",
   "options": [
    {
@@ -2536,8 +2536,8 @@
     "correct": false
    },
    {
-    "es": "bombilla",
-    "en": "light bulb",
+    "es": "lámpara",
+    "en": "lamp",
     "correct": false
    },
    {
@@ -2552,7 +2552,7 @@
  {
   "target": "la queja",
   "source": "Core A2–B1",
-  "text": "Presenté una ___ en la tienda porque el móvil llegó roto.",
+  "text": "Presenté una ___ en la tienda porque el celular llegó roto.",
   "english": "I made a complaint at the shop because the phone arrived broken.",
   "options": [
    {
@@ -2582,7 +2582,7 @@
  {
   "target": "el sueldo",
   "source": "Core A2–B1",
-  "text": "Mi ___ de camarero es bajo: me pagan poco y no puedo ahorrar casi nada.",
+  "text": "Mi ___ de mesero es bajo: me pagan poco y no puedo ahorrar casi nada.",
   "english": "My waiter's salary is low: they pay me little and I can hardly save anything.",
   "options": [
    {
@@ -2626,7 +2626,7 @@
     "correct": true
    },
    {
-    "es": "camarero",
+    "es": "mesero",
     "en": "waiter",
     "correct": false
    },
@@ -2670,7 +2670,7 @@
   "id": 16089
  },
  {
-  "target": "la asignatura",
+  "target": "la materia",
   "source": "Core A2–B1",
   "text": "La historia es mi ___ favorita porque el profesor cuenta cosas muy interesantes.",
   "english": "History is my favourite subject because the teacher tells very interesting things.",
@@ -2681,7 +2681,7 @@
     "correct": false
    },
    {
-    "es": "asignatura",
+    "es": "materia",
     "en": "school subject",
     "correct": true
    },
@@ -2696,7 +2696,7 @@
     "correct": false
    }
   ],
-  "explanation": "A subject taught by a teacher is an asignatura.",
+  "explanation": "A subject taught by a teacher is a materia.",
   "id": 16090
  },
  {
@@ -2792,7 +2792,7 @@
  {
   "target": "la noticia",
   "source": "Core A2–B1",
-  "text": "Tengo una buena ___: mi hermana ha encontrado trabajo en Madrid.",
+  "text": "Tengo una buena ___: mi hermana encontró trabajo en Madrid.",
   "english": "I have good news: my sister has found a job in Madrid.",
   "options": [
    {
@@ -2852,7 +2852,7 @@
  {
   "target": "la pantalla",
   "source": "Core A2–B1",
-  "text": "Me duelen los ojos porque paso muchas horas mirando la ___ del ordenador.",
+  "text": "Me duelen los ojos porque paso muchas horas mirando la ___ de la computadora.",
   "english": "My eyes hurt because I spend many hours looking at the computer screen.",
   "options": [
    {
@@ -2866,8 +2866,8 @@
     "correct": true
    },
    {
-    "es": "bombilla",
-    "en": "light bulb",
+    "es": "lámpara",
+    "en": "lamp",
     "correct": false
    },
    {
@@ -2901,8 +2901,8 @@
     "correct": true
    },
    {
-    "es": "grifo",
-    "en": "tap",
+    "es": "espejo",
+    "en": "mirror",
     "correct": false
    }
   ],
@@ -2940,29 +2940,29 @@
   "id": 16098
  },
  {
-  "target": "el grifo",
+  "target": "la llave del agua",
   "source": "Core A2–B1",
-  "text": "Cierra bien el ___ del baño: gotea toda la noche y no me deja dormir.",
+  "text": "Cierra bien la ___ del baño: gotea toda la noche y no me deja dormir.",
   "english": "Turn the bathroom tap off properly: it drips all night and doesn't let me sleep.",
   "options": [
    {
-    "es": "techo",
-    "en": "ceiling",
+    "es": "lámpara",
+    "en": "lamp",
     "correct": false
    },
    {
-    "es": "grifo",
+    "es": "llave",
     "en": "tap",
     "correct": true
    },
    {
-    "es": "ascensor",
-    "en": "lift",
+    "es": "cortina",
+    "en": "curtain",
     "correct": false
    },
    {
-    "es": "enchufe",
-    "en": "socket",
+    "es": "puerta",
+    "en": "door",
     "correct": false
    }
   ],
@@ -2970,28 +2970,28 @@
   "id": 16099
  },
  {
-  "target": "la bombilla",
+  "target": "el foco",
   "source": "Core A2–B1",
-  "text": "Se ha fundido la ___ del salón y ahora la habitación está a oscuras.",
-  "english": "The living room light bulb has blown and now the room is dark.",
+  "text": "Se fundió el ___ de la sala y ahora la habitación está a oscuras.",
+  "english": "The living room light bulb blew and now the room is dark.",
   "options": [
    {
-    "es": "ventana",
-    "en": "window",
+    "es": "espejo",
+    "en": "mirror",
     "correct": false
    },
    {
-    "es": "basura",
-    "en": "rubbish",
+    "es": "sofá",
+    "en": "sofa",
     "correct": false
    },
    {
-    "es": "parada",
-    "en": "stop",
+    "es": "piso",
+    "en": "floor",
     "correct": false
    },
    {
-    "es": "bombilla",
+    "es": "foco",
     "en": "light bulb",
     "correct": true
    }
@@ -3002,7 +3002,7 @@
  {
   "target": "el enchufe",
   "source": "Core A2–B1",
-  "text": "No encuentro un ___ libre para cargar el móvil en toda la habitación.",
+  "text": "No encuentro un ___ libre para cargar el celular en toda la habitación.",
   "english": "I can't find a free socket to charge my phone anywhere in the room.",
   "options": [
    {
@@ -3011,8 +3011,8 @@
     "correct": true
    },
    {
-    "es": "grifo",
-    "en": "tap",
+    "es": "cuadro",
+    "en": "picture",
     "correct": false
    },
    {
@@ -3032,7 +3032,7 @@
  {
   "target": "la basura",
   "source": "Core A2–B1",
-  "text": "Por favor, saca la ___ antes de dormir; el cubo ya está lleno.",
+  "text": "Por favor, saca la ___ antes de dormir; el bote ya está lleno.",
   "english": "Please take out the rubbish before going to bed; the bin is already full.",
   "options": [
    {
@@ -3041,8 +3041,8 @@
     "correct": true
    },
    {
-    "es": "bombilla",
-    "en": "light bulb",
+    "es": "lámpara",
+    "en": "lamp",
     "correct": false
    },
    {
@@ -3062,7 +3062,7 @@
  {
   "target": "la mudanza",
   "source": "Core A2–B1",
-  "text": "La ___ fue cansada: llevamos las cajas y los muebles al piso nuevo.",
+  "text": "La ___ fue cansada: llevamos las cajas y los muebles al apartamento nuevo.",
   "english": "The move was tiring: we carried the boxes and furniture to the new flat.",
   "options": [
    {
@@ -3092,7 +3092,7 @@
  {
   "target": "la parada",
   "source": "Core A2–B1",
-  "text": "Bajé del autobús en la ___ equivocada y volví a casa andando.",
+  "text": "Bajé del autobús en la ___ equivocada y volví a casa caminando.",
   "english": "I got off the bus at the wrong stop and walked home.",
   "options": [
    {
@@ -3141,8 +3141,8 @@
     "correct": false
    },
    {
-    "es": "grifo",
-    "en": "tap",
+    "es": "espejo",
+    "en": "mirror",
     "correct": false
    }
   ],
@@ -3196,7 +3196,7 @@
     "correct": true
    },
    {
-    "es": "constipada",
+    "es": "resfriada",
     "en": "having a cold",
     "correct": false
    },
@@ -3210,7 +3210,7 @@
   "id": 16107
  },
  {
-  "target": "constipado/-a",
+  "target": "resfriado/-a",
   "source": "Core A2–B1",
   "text": "Mi madre está ___ y no deja de estornudar ni de sonarse la nariz.",
   "english": "My mother has a cold and keeps sneezing and blowing her nose.",
@@ -3221,7 +3221,7 @@
     "correct": false
    },
    {
-    "es": "constipada",
+    "es": "resfriada",
     "en": "having a cold",
     "correct": true
    },
@@ -3411,7 +3411,7 @@
     "correct": true
    },
    {
-    "es": "constipado",
+    "es": "resfriado",
     "en": "having a cold",
     "correct": false
    }
@@ -3436,7 +3436,7 @@
     "correct": true
    },
    {
-    "es": "constipado",
+    "es": "resfriado",
     "en": "having a cold",
     "correct": false
    },
@@ -3542,7 +3542,7 @@
  {
   "target": "soltero/-a",
   "source": "Core A2–B1",
-  "text": "Mi tío no tiene esposa ni hijos: es ___ y vive solo en un piso pequeño.",
+  "text": "Mi tío no tiene esposa ni hijos: es ___ y vive solo en un apartamento pequeño.",
   "english": "My uncle has no wife or children: he is single and lives alone in a small flat.",
   "options": [
    {
@@ -3812,7 +3812,7 @@
  {
   "target": "mientras tanto",
   "source": "Core A2–B1",
-  "text": "Papá hace la cena. ___, los niños aprovechan para hacer los deberes.",
+  "text": "Papá hace la cena. ___, los niños aprovechan para hacer la tarea.",
   "english": "Dad makes dinner. In the meantime, the children take the chance to do their homework.",
   "options": [
    {
@@ -3872,7 +3872,7 @@
  {
   "target": "por eso",
   "source": "Core A2–B1",
-  "text": "Mi móvil no tiene batería, ___ no puedo llamarte ahora.",
+  "text": "Mi celular no tiene batería, ___ no puedo llamarte ahora.",
   "english": "My phone has no battery, that's why I can't call you now.",
   "options": [
    {

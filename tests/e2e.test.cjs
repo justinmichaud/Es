@@ -112,12 +112,12 @@ test('cloze: a wrong pick is graded wrong, the right answer is revealed and the 
 });
 
 test('cloze: with several correct answers, selecting only some of them is wrong', async t => {
-  const multi = byTitle['Past tenses'].items.find(i => i.answers.length > 1);
+  const multi = byTitle['Present · past · future'].items.find(i => i.answers.length > 1);
   assert.ok(multi, 'dataset should contain a multi-answer item');
-  const page = await open(t, { challenge: 'Past tenses', seed: { items: {}, challenge: 'past' } });
+  const page = await open(t, { challenge: 'Present · past · future', seed: { items: {}, challenge: 'time-frame' } });
   // force that item to be the one shown: mark every other item as seen and not due
-  const others = {}; for (const i of byTitle['Past tenses'].items) if (i.id !== multi.id) others[i.id] = { box: 1, seen: 1, right: 1, wrong: 0, due: Date.now() + 1e10 };
-  await page.evaluate(([k, items]) => { localStorage.setItem(k, JSON.stringify({ items, challenge: 'past' })); }, [KEY, others]);
+  const others = {}; for (const i of byTitle['Present · past · future'].items) if (i.id !== multi.id) others[i.id] = { box: 1, seen: 1, right: 1, wrong: 0, due: Date.now() + 1e10 };
+  await page.evaluate(([k, items]) => { localStorage.setItem(k, JSON.stringify({ items, challenge: 'time-frame' })); }, [KEY, others]);
   await page.reload(); await page.waitForSelector('#sentence:not(:empty)');
   const s = await shown(page); assert.equal(s.it.id, multi.id);
   await reveal(page); await pick(page, [multi.answers[0].form]); await page.click('#action');

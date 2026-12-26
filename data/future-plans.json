@@ -65,7 +65,7 @@
  },
  {
   "source": "diary entry",
-  "text": "Si ahorro cada mes, el año que viene yo ___ comprar un coche.",
+  "text": "Si ahorro cada mes, el año que viene yo ___ comprar un carro.",
   "infinitive": "poder",
   "english": "If I save every month, next year I will be able to buy a car.",
   "answers": [
@@ -669,7 +669,7 @@
  },
  {
   "source": "text message",
-  "text": "Tranquilo, el paquete ___ el jueves, me lo han confirmado.",
+  "text": "Tranquilo, el paquete ___ el jueves, me lo confirmaron.",
   "infinitive": "llegar",
   "english": "Don't worry, the package will arrive on Thursday, they've confirmed it to me.",
   "answers": [
@@ -925,34 +925,34 @@
  },
  {
   "source": "restaurant dialogue",
-  "text": "Señor camarero, ¿me ___ un café con leche, por favor?",
-  "infinitive": "poner",
-  "english": "Waiter, could you give me a coffee with milk, please?",
+  "text": "Disculpe, ¿me ___ un café con leche, por favor?",
+  "infinitive": "traer",
+  "english": "Excuse me, would you bring me a coffee with milk, please?",
   "answers": [
    {
-    "form": "pondría",
+    "form": "traería",
     "tense": "condicional simple"
    }
   ],
   "distractors": [
    {
-    "form": "pondré",
+    "form": "traeré",
     "tense": "futuro simple"
    },
    {
-    "form": "puso",
+    "form": "trajo",
     "tense": "pretérito indefinido"
    },
    {
-    "form": "pondrían",
+    "form": "traerían",
     "tense": "condicional simple"
    },
    {
-    "form": "pongo",
+    "form": "traigo",
     "tense": "presente"
    }
   ],
-  "explanation": "A polite request to an 'usted' addressee uses the conditional; poner has the stem pondr-.",
+  "explanation": "A polite request to an 'usted' addressee uses the conditional: traería.",
   "id": 13030
  },
  {
@@ -1141,7 +1141,7 @@
  },
  {
   "source": "text message",
-  "text": "Si te va bien, nosotros ___ quedar a las seis frente al cine.",
+  "text": "Si te va bien, nosotros ___ vernos a las seis frente al cine.",
   "infinitive": "poder",
   "english": "If it suits you, we could meet at six in front of the cinema.",
   "answers": [
@@ -1293,7 +1293,7 @@
  },
  {
   "source": "advice",
-  "text": "Yo que tú no ___ ese coche tan viejo.",
+  "text": "Yo que tú no ___ ese carro tan viejo.",
   "infinitive": "comprar",
   "english": "If I were you, I wouldn't buy that old car.",
   "answers": [
@@ -1605,34 +1605,34 @@
  },
  {
   "source": "text message",
-  "text": "Esta noche me ___ cenar fuera; ¿te apuntas?",
-  "infinitive": "apetecer",
-  "english": "Tonight I'd fancy eating out; are you in?",
+  "text": "Esta noche me ___ cenar fuera; ¿vienes?",
+  "infinitive": "encantar",
+  "english": "Tonight I'd love to eat out; are you coming?",
   "answers": [
    {
-    "form": "apetecería",
+    "form": "encantaría",
     "tense": "condicional simple"
    }
   ],
   "distractors": [
    {
-    "form": "apeteció",
+    "form": "encantó",
     "tense": "pretérito indefinido"
    },
    {
-    "form": "apetecerían",
+    "form": "encantarían",
     "tense": "condicional simple"
    },
    {
-    "form": "apetecerías",
+    "form": "encantarías",
     "tense": "condicional simple"
    },
    {
-    "form": "apetecían",
+    "form": "encantaban",
     "tense": "pretérito imperfecto"
    }
   ],
-  "explanation": "A soft wish uses the conditional apetecería with a singular infinitive subject.",
+  "explanation": "A soft wish uses the conditional encantaría with a singular infinitive subject.",
   "id": 13052
  },
  {
@@ -1849,7 +1849,7 @@
  },
  {
   "source": "diary entry",
-  "text": "Ya lo he decidido y ya tengo el dinero: yo ___ un piso en Madrid.",
+  "text": "Ya lo decidí y ya tengo el dinero: yo ___ un apartamento en Madrid.",
   "infinitive": "comprar",
   "english": "I have decided and I already have the money: I am going to buy a flat in Madrid.",
   "answers": [
@@ -1880,7 +1880,7 @@
     "tense": "condicional simple"
    }
   ],
-  "explanation": "'Ya lo he decidido' and 'ya tengo el dinero' show a firm intention, so ir a + infinitive; vas/vamos a comprar have the wrong person for 'yo'.",
+  "explanation": "'Ya lo decidí' and 'ya tengo el dinero' show a firm intention, so ir a + infinitive; vas/vamos a comprar have the wrong person for 'yo'.",
   "id": 13059
  },
  {
@@ -1957,7 +1957,7 @@
  },
  {
   "source": "news",
-  "text": "Mis padres se ___ a Cádiz el año próximo: ya han vendido la casa.",
+  "text": "Mis padres se ___ a Cádiz el año próximo: ya vendieron la casa.",
   "infinitive": "mudar",
   "english": "My parents are going to move to Cádiz next year: they have already sold the house.",
   "answers": [
@@ -1993,9 +1993,9 @@
  },
  {
   "source": "sports commentary",
-  "text": "Mira cómo corre ese niño sin mirar al suelo: ___ con el bordillo.",
+  "text": "Mira cómo corre ese niño sin mirar al suelo: ___ con el escalón.",
   "infinitive": "tropezar",
-  "english": "Look how that boy runs: he is going to trip on the kerb.",
+  "english": "Look how that boy runs: he is going to trip on the step.",
   "answers": [
    {
     "form": "va a tropezar",
@@ -2029,7 +2029,7 @@
  },
  {
   "source": "school",
-  "text": "Marta ha estudiado muchísimo y ___ el examen, seguro.",
+  "text": "Marta estudió muchísimo y ___ el examen, seguro.",
   "infinitive": "aprobar",
   "english": "Marta has studied a lot and she is going to pass the exam, for sure.",
   "answers": [
@@ -2137,7 +2137,7 @@
  },
  {
   "source": "text message",
-  "text": "Te prometo que esta noche yo ___ los deberes antes de dormir.",
+  "text": "Te prometo que esta noche yo ___ la tarea antes de dormir.",
   "infinitive": "terminar",
   "english": "I promise I will finish my homework tonight before I sleep.",
   "answers": [

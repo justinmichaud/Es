@@ -1052,7 +1052,7 @@
  {
   "target": "el campamento",
   "source": "Dune",
-  "text": "Armamos las tiendas y encendimos fuego para pasar la noche en el ___.",
+  "text": "Armamos las carpas y encendimos fuego para pasar la noche en el ___.",
   "english": "We put up the tents and lit a fire to spend the night in the camp.",
   "options": [
    {
@@ -1236,7 +1236,7 @@
   "english": "With so much noise in the street, it is impossible to concentrate on the homework.",
   "options": [
    {
-    "es": "enfadarse",
+    "es": "enojarse",
     "en": "to get angry",
     "correct": false
    },
@@ -1611,7 +1611,7 @@
     "correct": false
    },
    {
-    "es": "enfadados",
+    "es": "enojados",
     "en": "angry",
     "correct": false
    }
@@ -1641,7 +1641,7 @@
     "correct": false
    },
    {
-    "es": "enfadado",
+    "es": "enojado",
     "en": "angry",
     "correct": false
    }
@@ -1922,7 +1922,7 @@
  {
   "target": "a lo lejos",
   "source": "Dune",
-  "text": "Mira, ___ se ve una tienda entre las dunas, ¿vamos hacia allí?",
+  "text": "Mira, ___ se ve una carpa entre las dunas, ¿vamos hacia allí?",
   "english": "Look, in the distance you can see a tent among the dunes, shall we go there?",
   "options": [
    {

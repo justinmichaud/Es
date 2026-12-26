@@ -9,6 +9,12 @@ Sources
 - Aula Internacional syllabus (Difusión): https://www.difusion.com/aula-internacional-plus
 - SLA: Bardovi-Harlig 2000 (tense-aspect); Andersen & Shirai (Aspect Hypothesis); Cepeda et al. 2006 (spacing); Rohrer & Taylor 2007 and Kornell & Bjork 2008 (interleaving); Roediger & Karpicke 2006 (retrieval practice).
 
+## 0. Regional norm: Latin American Spanish
+
+All Spanish in `data/` is Latin American, never Peninsular (Castilian): ustedes and not vosotros, the past tenses as in section 2, and Latin American words (carro, celular, computadora, jugo, papa, apartamento, boleto, mesero, estacionar, enojarse, extrañar). Where Latin American countries differ, pick a widely understood word and put the variants in the vocab card's `note`. `tests/latin-american.test.mjs` rejects the common Peninsular words and forms.
+
+Exceptions, kept because every irregular verb needs a card: conducir (manejar is the everyday word) and apetecer (tener ganas de). Their explanations say so. Place names and euros in example sentences are setting, not dialect.
+
 ## 1. What to include and exclude
 
 **A2 (include) [H]**
@@ -33,7 +39,7 @@ Sources
 |---|---|---|
 | imperfecto de subjuntivo, and si + imperfecto de subjuntivo | Exclude. B2. Receptive exposure only. | [H] |
 | condicional compuesto, futuro perfecto, pretérito anterior, perfecto de subjuntivo | Exclude. B2 or higher. | [H] |
-| vosotros | Include in the presente, pretérito perfecto and imperfecto (it is in Spanish textbook paradigms), but cap it at 10-15% of items. Drop vosotros imperative forms. | [M] |
+| vosotros | Exclude everywhere, along with *os* and *vuestro*. The app teaches Latin American Spanish: ustedes is the only plural "you". | [H] |
 | voseo | Exclude from items. Teach as a recognition note only. | [M] |
 | presente histórico, futuro de probabilidad, and perífrasis beyond ir a, estar + gerundio, tener que, acabar de, empezar a, volver a | Exclude. Treat tener que, acabar de and empezar a as vocabulary chunks, not tenses. | [M] |
 | subjuntivo scope at B1 | Limit to: querer/esperar/ojalá que, es + adjective + que (importante, necesario, posible), cuando + future reference, para que, tal vez/quizá. Stay in the present tense. | [H] |
@@ -44,7 +50,7 @@ Sources
 ## 2. Contrasts worth drilling (ranked by learner difficulty x frequency)
 
 1. **Indefinido vs imperfecto [H, hardest and most frequent].** Indefinido cues: ayer, anoche, el año pasado, de repente, en 2019, una vez, durante tres años, entonces. Imperfecto cues: de niño/a, siempre, todos los días, mientras, cuando era, cada verano, a menudo. Trap: sentences that fit either aspect, for example "Ayer hacía frío" (descriptive imperfecto) vs "Ayer hizo frío" (a bounded event). Use only one-cue, one-reading sentences. Use story-pair sentences ("Mientras cocinaba, sonó el teléfono") so each tense has its own slot, but give the blank only one of them.
-2. **Indefinido vs perfecto [H].** Perfecto cues: hoy, esta mañana/semana, este año, ya, todavía no, últimamente, alguna vez, nunca. Indefinido cues: ayer, el lunes pasado, hace dos años. **Spain vs Latin America trap [H].** Latin America (and some parts of Spain, such as Galicia and Asturias) often uses indefinido with hoy and alguna vez. Rule: use perfecto with open-time cues and a Peninsular-neutral register, mark the dataset "Spain norm" in the feedback, and avoid "hoy/esta semana" items that have a plausible indefinido distractor. If a distractor shares a lemma and person with the perfecto answer, remove it.
+2. **Indefinido vs perfecto [H].** The app follows the Latin American norm. A finished action takes the indefinido even if it happened today: "Esta mañana desayuné", "Hoy no pude ir", "Ya terminé". The perfecto is for a period or situation that is still open: hasta ahora, en lo que va del año, últimamente, todavía no, nunca, alguna vez, and repeated events within esta semana / este año. Never use hoy, esta mañana or a bare ya as the cue for a perfecto answer. Parts of Latin America (such as the Río de la Plata) also use the indefinido with open-time cues, so never offer the same person's indefinido as a wrong option on a perfecto card.
 3. **Perfecto vs pluscuamperfecto [M].** Cue: a past reference point ("Cuando llegué, ya había salido"), antes de, ya, todavía no. Use ya or a stated second event to set the reference.
 4. **Presente / futuro simple / ir a / present for the future [H].** Trap: all four are often defensible (mañana voy / iré / voy a ir). Never offer two as distractors for a sentence that supports both. Fixed rules: "ya voy", scheduled events ("el tren sale a las 5") favour presente. Intention or evidence ("¡Mira esas nubes! Va a llover") favours ir a. Predictions and promises ("Algún día viviré en Chile") favour futuro. Instead of testing futuro vs ir a, test time frame (present/past/future, see challenge 1).
 5. **Condicional vs imperfecto for politeness [M].** "Quería/Querría/Quiero un café" are all legitimate. Do not use as a distractor pair. Use condicional for advice ("Yo que tú, iría al médico") and conditional + distractor presente.
@@ -56,7 +62,7 @@ General rule for every item: exactly one defensible answer. If a native speaker 
 ## 3. Item design
 
 - **Options [M]:** 6-8 shuffled. Fewer than 5 permits guessing, more than 9 is a recognition chore.
-- **Multi-select [M]:** Avoid it as the default. Use multi-select only where two forms are genuinely both correct (e.g. Spain/LatAm variants such as perfecto and indefinido with a neutral cue; mark both as accepted). Otherwise one correct answer plus plausible distractors works best.
+- **Multi-select [M]:** Avoid it as the default. Use multi-select only where two forms are genuinely both correct (e.g. voy a llamar / llamaré / llamo with mañana). Otherwise one correct answer plus plausible distractors works best.
 - **Distractor types [H]:**
   1. Same verb, other tense (the contrast under test).
   2. Same tense, wrong person or number.

@@ -745,7 +745,7 @@
  },
  {
   "source": "news",
-  "text": "El año pasado mi hermano ___ su primer coche.",
+  "text": "El año pasado mi hermano ___ su primer carro.",
   "infinitive": "comprar",
   "english": "Last year my brother bought his first car.",
   "answers": [
@@ -1021,7 +1021,7 @@
  },
  {
   "source": "diary entry",
-  "text": "Hace un mes yo ___ el carné de conducir.",
+  "text": "Hace un mes yo ___ la licencia de conducir.",
   "infinitive": "sacar",
   "english": "A month ago I got my driving licence.",
   "answers": [
@@ -1473,9 +1473,9 @@
  },
  {
   "source": "dialogue",
-  "text": "Mamá, yo ya ___ los deberes, ¿puedo salir?",
+  "text": "Mamá, hasta ahora yo solo ___ la tarea de inglés; ¿puedo salir?",
   "infinitive": "terminar",
-  "english": "Mum, I have already finished my homework, can I go out?",
+  "english": "Mum, so far I have only finished my English homework; can I go out?",
   "answers": [
    {
     "form": "he terminado",
@@ -1500,14 +1500,14 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Ya' = completed before now, so the pretérito perfecto.",
+  "explanation": "'Hasta ahora' = up to the present, so the pretérito perfecto.",
   "id": 10045
  },
  {
   "source": "work chat",
-  "text": "Esta mañana nosotros ___ tres cafés en la oficina.",
+  "text": "En lo que va de la semana, nosotros ___ veinte cafés en la oficina.",
   "infinitive": "beber",
-  "english": "This morning we have drunk three coffees in the office.",
+  "english": "So far this week, we have drunk twenty coffees in the office.",
   "answers": [
    {
     "form": "hemos bebido",
@@ -1532,14 +1532,14 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto.",
+  "explanation": "'En lo que va de la semana' = period not finished, so the pretérito perfecto.",
   "id": 10046
  },
  {
   "source": "school diary",
-  "text": "Hoy el profesor nos ___ mucha tarea y estoy cansado.",
+  "text": "Últimamente el profesor nos ___ mucha tarea y estoy cansado.",
   "infinitive": "poner",
-  "english": "Today the teacher has given us a lot of homework and I'm tired.",
+  "english": "Lately the teacher has given us a lot of homework and I'm tired.",
   "answers": [
    {
     "form": "ha puesto",
@@ -1564,7 +1564,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'Hoy' = time not yet over, so the pretérito perfecto.",
+  "explanation": "'Últimamente' = period reaching the present, so the pretérito perfecto.",
   "id": 10047
  },
  {
@@ -1601,9 +1601,9 @@
  },
  {
   "source": "diary entry",
-  "text": "Esta mañana yo me ___ muy temprano para llegar al aeropuerto.",
+  "text": "Últimamente yo me ___ muy temprano para ir al gimnasio.",
   "infinitive": "levantar",
-  "english": "This morning I have got up very early to reach the airport.",
+  "english": "Lately I have been getting up very early to go to the gym.",
   "answers": [
    {
     "form": "he levantado",
@@ -1628,7 +1628,7 @@
     "tense": "pretérito pluscuamperfecto"
    }
   ],
-  "explanation": "'Esta mañana' = time not yet over, so the pretérito perfecto.",
+  "explanation": "'Últimamente' = period reaching the present, so the pretérito perfecto.",
   "id": 10049
  },
  {
@@ -1677,7 +1677,7 @@
  },
  {
   "source": "email",
-  "text": "La semana que viene mi hermana ___ el piso nuevo.",
+  "text": "La semana que viene mi hermana ___ el apartamento nuevo.",
   "infinitive": "ver",
   "english": "Next week my sister will see the new flat.",
   "answers": [
@@ -1981,7 +1981,7 @@
  },
  {
   "source": "work chat",
-  "text": "Mañana yo ___ pronto del trabajo.",
+  "text": "Mañana yo ___ temprano del trabajo.",
   "infinitive": "salir",
   "english": "Tomorrow I will leave work early.",
   "answers": [
@@ -2145,7 +2145,7 @@
  },
  {
   "source": "dialogue",
-  "text": "¡Qué hambre tengo! Ahora mismo yo ___ un bocadillo.",
+  "text": "¡Qué hambre tengo! Ahora mismo yo ___ un sándwich.",
   "infinitive": "preparar",
   "english": "I'm so hungry! I'm going to make a sandwich right now.",
   "answers": [
@@ -2217,7 +2217,7 @@
  },
  {
   "source": "diary entry",
-  "text": "Estoy muy cansada, así que esta noche yo me ___ pronto.",
+  "text": "Estoy muy cansada, así que esta noche yo me ___ temprano.",
   "infinitive": "acostar",
   "english": "I'm very tired, so tonight I'm going to bed early.",
   "answers": [
@@ -2257,7 +2257,7 @@
  },
  {
   "source": "dialogue",
-  "text": "Mira ese coche: no frena y ___ con el camión.",
+  "text": "Mira ese carro: no frena y ___ con el camión.",
   "infinitive": "chocar",
   "english": "Look at that car: it isn't braking and it's going to crash into the truck.",
   "answers": [
@@ -2293,7 +2293,7 @@
  },
  {
   "source": "diary entry",
-  "text": "He decidido cambiar de vida: el próximo año yo ___ un negocio propio.",
+  "text": "Decidí cambiar de vida: el próximo año yo ___ un negocio propio.",
   "infinitive": "abrir",
   "english": "I've decided to change my life: next year I'm going to open my own business.",
   "answers": [
@@ -2328,7 +2328,7 @@
     "tense": "pretérito perfecto"
    }
   ],
-  "explanation": "'He decidido' = prior intention, so ir a + infinitive; the simple future and the present (planned event) also work.",
+  "explanation": "'Decidí' = prior intention, so ir a + infinitive; the simple future and the present (planned event) also work.",
   "id": 10066
  },
  {
@@ -2557,7 +2557,7 @@
  },
  {
   "source": "magazine",
-  "text": "Dentro de veinte años, la gente ___ en coches eléctricos.",
+  "text": "Dentro de veinte años, la gente ___ en carros eléctricos.",
   "infinitive": "viajar",
   "english": "In twenty years, people will travel in electric cars.",
   "answers": [
